@@ -6662,3 +6662,14 @@ The [external RAI packet](research/reality_framework/grut_s2_final_synthesis_202
 records independent review priorities and commit-pinned replay
 instructions. External replication is pending. The synthesis documents
 the conditions for separately authorized reopening.
+
+
+### 2026-12-01 · Work · Living working-theory book and research index
+
+The new [GRUT working-theory book](books/GRUT_WORKING_THEORY.md) connects the
+S2 and GRUT-RAI evidence to 23 chapters and 25 declared assumptions. Its
+source index covers the 8,134-path S2 tree and 106 campaign directories.
+Verified 247 pinned repository targets and 116 HTML anchors. Pandoc and
+LibreOffice produced a 45-page PDF proof with 326 equations. The book
+carries the inherited foundational verdict B/C and gives a reciprocal
+citation record for future experiments.

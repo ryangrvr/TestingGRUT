@@ -1,0 +1,1160 @@
+---
+title: Grand Responsive Universe Theory
+subtitle: A living working theory of reality
+author: GRUT research program
+date: 1 December 2026
+lang: en-US
+documentclass: book
+classoption: [oneside, openany]
+fontsize: 11pt
+geometry: margin=0.9in
+toc-depth: 2
+---
+
+<style>
+html { color: #162126; background: #fff; }
+body {
+  max-width: 49rem; padding: 2rem; margin: auto;
+  font: 1.10rem/1.56 "Latin Modern Roman", Georgia, serif;
+}
+#title-block-header { text-align: left; margin: 0 0 2.5rem; }
+#title-block-header .title {
+  color: #193c3b; font-size: 2.65rem; line-height: 1.09;
+  letter-spacing: -.025em; margin: 0 0 1rem;
+}
+#title-block-header .subtitle { font-size: 1.42rem; color: #364d4c; }
+#title-block-header .author, #title-block-header .date { font-size: 1.04rem; }
+nav#TOC { border-top: 1px solid #a7b7b2; padding-top: 1rem; }
+nav#TOC::before {
+  content: "Contents"; display: block; font-size: 1.8rem;
+  font-weight: bold; color: #193c3b;
+}
+nav#TOC ul { list-style: none; padding-left: 1rem; }
+nav#TOC > ul { padding-left: 0; }
+nav#TOC > ul > li { margin: .3em 0 .65em; }
+nav#TOC > ul > li > a { font-weight: bold; }
+h1, h2, h3, h4 { color: #193c3b; margin: 1.35em 0 .45em; line-height: 1.15; }
+h1 { font-size: 2.15rem; }
+h2 { font-size: 1.55rem; }
+h3 { font-size: 1.15rem; }
+p { margin: .62em 0 .77em; orphans: 3; widows: 3; }
+blockquote {
+  border-left: 2px solid #7d9d95; margin: 1em 0; padding: .05em 1.1em;
+  color: #304744;
+}
+a { color: #235952; text-decoration-thickness: .05em; text-underline-offset: .13em; }
+table { width: 100%; border-collapse: collapse; font-size: .89em; }
+th { text-align: left; background: #eaf0ed; }
+th, td { vertical-align: top; padding: .43em .53em; border-bottom: 1px solid #bdccc6; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+math { font-family: "Latin Modern Math", "DejaVu Math TeX Gyre", math; }
+math[display="block"] { margin: .7em 0; break-inside: avoid; }
+code, pre { font-family: "DejaVu Sans Mono", monospace; font-size: .84em; }
+pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-wrap: anywhere; }
+@page {
+  size: Letter; margin: .8in .9in .78in;
+  @bottom-center { content: counter(page); color: #566966; font: 9pt Georgia, serif; }
+}
+@page :first { @bottom-center { content: none; } }
+@media print {
+  html { font-size: 11pt; }
+  body { font-size: 11pt; line-height: 1.45; max-width: none; margin: 0; padding: 0; }
+  #title-block-header { padding-top: 2.04in; margin: 0; break-after: page; }
+  #title-block-header .title { max-width: 5.9in; font-size: 37pt; }
+  #title-block-header .subtitle { font-size: 18pt; }
+  #title-block-header .author, #title-block-header .date { font-size: 12pt; }
+  #TOC { break-after: page; padding-top: .32in; }
+  h1, h2, h3, h4 { break-after: avoid; }
+  section.level1 > h1 { break-before: page; margin-top: .1in; padding-bottom: .12in; border-bottom: 1px solid #a7b7b2; }
+  section.level2 > h2 { break-before: page; margin-top: .1in; }
+  section.level1 > h1 + section.level2 > h2 { break-before: auto; }
+  #TOC + section.level1 > h1 { break-before: auto; }
+  table { break-inside: auto; margin-bottom: .75em; }
+  a { text-decoration: none; }
+}
+</style>
+
+# Preface
+
+What could one physical world become through its own interactions? It could contain stable structures that carry traces of their past. Those traces might change what the structures can observe, how they respond, and whether they can persist. If the same process also accounts for the shared geometry and laws those structures experience, it would explain much more than the operation of a device built inside a world whose rules were already supplied.
+
+The **Grand Responsive Universe Theory**, or **GRUT**, takes this question as its starting point. The original work asked whether reality itself has a constitutive response and whether one principle can account for geometry, matter, time, memory and observation. Subsequent calculations moved the strongest affirmative result to a setting where the physical book could be kept: specify the world, specify the interactions, include the observer and its resources, and compute what can actually happen. A relationship can carry a record. A record can alter a later response. That response can support the organization that made it possible. Each of those statements now has a bounded mathematical realization.
+
+This book develops a **working theory of physical organization**, then states the candidate that would connect it to a deeper account of reality. The finite models use ordinary quantum mechanics or a declared classical limit. Some of their processes join up under one fixed law. The proposed pre-spatial law remains under development. The continuum work adopts measured and tested physics wherever the calculation uses it. The program has established **zero new fundamental physical laws**. Its current overall verdict is **B/C**. B recognizes the integrated effective framework and its demonstrated mechanisms. C records the residual freedom in the proposed fundamental selections. [S2 verdict][S2-verdict] · [November working manuscript][November] · [U₁ collective constituents][U12]
+
+### How to read this book
+
+Parts I and II build the affirmative account of identity, access, memory and development. Part III asks what would make many such structures inhabit a shared causal world. Part IV connects that question to the actual empirical domains of gravity, matter and the universe's history. Part V holds the assumptions, vulnerable claims and tests so this document can evolve with the research. The appendices give the main mathematical links, the archived sources and the PDF export.
+
+Status attaches to a claim and its premises. **Adopted** means a rule or fact used as input. **Derived** means a conclusion follows within a specified mathematical domain. **Demonstrated** means a scoped construction or numerical witness was executed. **Closed** records the outcome of a specific attempted inference or tested route. **Hypothesis** and **open** mark physical content still to be established. A computation can be internally replayed and await external replication. A model consequence can be testable while being fully consistent with established physics. A **distinctive prediction** requires a measurable difference from a matched competing description.
+
+Future experiments should cite the Git commit of this manuscript and the exact claim or assumption they test. The links point to the evidence available for the first assembly, dated 1 December 2026. Archival results, their negative controls and earlier theoretical essays remain part of the evidence trail. [Preserved negative results][S2-negative] · [Reproduction index][S2-replay] · [Older book corpus charter][Old-corpus]
+
+### Contents
+
+- [Part I. One world and its observable parts](#part-i-one-world-and-its-observable-parts)
+  - [Chapter 1. The proposition](#chapter-1-the-proposition)
+  - [Chapter 2. The mathematical world](#chapter-2-the-mathematical-world)
+  - [Chapter 3. Memory and time within a closed world](#chapter-3-memory-and-time-within-a-closed-world)
+  - [Chapter 4. Observation, coherence and experience](#chapter-4-observation-coherence-and-experience)
+- [Part II. How physical identity develops](#part-ii-how-physical-identity-develops)
+  - [Chapter 5. Organization with freedom left inside it](#chapter-5-organization-with-freedom-left-inside-it)
+  - [Chapter 6. What a physical observer can read](#chapter-6-what-a-physical-observer-can-read)
+  - [Chapter 7. Resources, timing and solvency](#chapter-7-resources-timing-and-solvency)
+  - [Chapter 8. Development passes between identities](#chapter-8-development-passes-between-identities)
+  - [Chapter 9. Historical identity after damage](#chapter-9-historical-identity-after-damage)
+- [Part III. From relationships to causal structure](#part-iii-from-relationships-to-causal-structure)
+  - [Chapter 10. The architecture of a relationship](#chapter-10-the-architecture-of-a-relationship)
+  - [Chapter 11. Why a stable graph can leak](#chapter-11-why-a-stable-graph-can-leak)
+  - [Chapter 12. What would count as space](#chapter-12-what-would-count-as-space)
+  - [Chapter 13. A law capable of building causal boundaries](#chapter-13-a-law-capable-of-building-causal-boundaries)
+  - [Chapter 14. From a causal network to relativistic spacetime](#chapter-14-from-a-causal-network-to-relativistic-spacetime)
+- [Part IV. Matter, gravity and cosmic history](#part-iv-matter-gravity-and-cosmic-history)
+  - [Chapter 15. Gravity as a physical interaction and a benchmark](#chapter-15-gravity-as-a-physical-interaction-and-a-benchmark)
+  - [Chapter 16. Gravitational coherence and physical records](#chapter-16-gravitational-coherence-and-physical-records)
+  - [Chapter 17. Matter and the selection of laws](#chapter-17-matter-and-the-selection-of-laws)
+  - [Chapter 18. Candidate 1 and organized matter](#chapter-18-candidate-1-and-organized-matter)
+  - [Chapter 19. Cosmology, vacuum and the original response idea](#chapter-19-cosmology-vacuum-and-the-original-response-idea)
+- [Part V. The working theory and its tests](#part-v-the-working-theory-and-its-tests)
+  - [Chapter 20. Assumptions and targets](#chapter-20-assumptions-and-targets)
+  - [Chapter 21. The controlling evidence](#chapter-21-the-controlling-evidence)
+  - [Chapter 22. The experiment that could connect the parts](#chapter-22-the-experiment-that-could-connect-the-parts)
+  - [Chapter 23. The view of reality we can defend](#chapter-23-the-view-of-reality-we-can-defend)
+- [Appendices](#appendices)
+  - [Appendix A. Four reusable derivations](#appendix-a-four-reusable-derivations)
+  - [Appendix B. TestingGRUT research index](#appendix-b-testinggrut-research-index)
+  - [Appendix C. Reading, reproducing and exporting the book](#appendix-c-reading-reproducing-and-exporting-the-book)
+
+# Part I. One world and its observable parts
+
+## Chapter 1. The proposition
+
+Consider a physically closed world with enough structure for distinct parts to interact. One interaction changes a degree of freedom. If some later interaction can use that change, the world's past has altered the physical conditions of its future. If organization protects the change or allows it to be copied, corrected or used to build another organization, the effects can outlast the particular encounter and even its original bearer. This idea can be stated without attributing memory to empty space, assigning a universal relaxation time, or allowing the laws to evolve at each stage.
+
+> **GRUT's working claim.** Relationships can produce protected physical distinctions. The organization that protects them determines which interactions can access them. When accessible distinctions affect later actions, they can change the relationships and resources available for further organization.
+
+Here **identity** means a persistence claim about a physical distinction or organization under specified disturbances. **Observation** means access to statistics of a physical effect. **Memory** means a degree of freedom whose present state carries usable information about an earlier event or condition. **Development** means a change in the operations or organizations physically attainable under declared conditions. An apparatus that continues to function has persistence. It develops when it acquires a capacity it did not previously have. A population regenerates when it can replace lost members. These quantities can change independently.
+
+### Why this belongs to physics
+
+An organizing principle earns physical content when two matched worlds in its domain are expected to behave differently as a result of a controlled change. In the finite record experiments the change can be access to a surviving historical bit, moving a control register beyond interaction, or adding a second physical contact to a protected sector. The outcome is a probability, a rate, a work balance, or an accessible logical operation. The premise and the output can each be inspected. This is the core method throughout the book.
+
+Observations set hard boundary conditions on the wider conjecture. Quantum mechanics predicts phase-sensitive interference and correlations, including Bell-inequality violations under the conditions of the tested experiments. Relativity describes observed gravitational waves and supplies the tested low-energy spacetime benchmark. Observed cosmic microwave background spectra and anisotropies constrain the history of hot matter and radiation. These facts guide the required limits of a deeper candidate. The current book uses them as evidence about reality, alongside the finite GRUT calculations, with the physical assumptions of each calculation exposed. [Bell experiment][Bell] · [Binary-black-hole gravitational wave observation][LIGO] · [CMB spectrum][FIRAS] · [Planck cosmological analysis][Planck]
+
+### The book's two questions
+
+The first question is how a world whose microscopic rules are known can become responsive. Much of the book answers it through actual models. The second is whether the physical requirements of organization and accessibility help determine the rule that makes our own world possible. The bridge is causal structure. A theory of identity in an already available spacetime can be physically useful. A foundational claim requires a law that explains the organization of influence itself, together with the conditions that select the relevant world from alternatives. That is where the book moves from effective physics to a conjecture about the microscopic architecture.
+
+## Chapter 2. The mathematical world
+
+### States, physical effects and records
+
+An observable algebra $\mathfrak A$ contains the observables of a declared model. A state $\omega$ assigns normalized positive expectations. For finite systems, a density matrix $\rho\ge0$ with $\operatorname{tr}\rho=1$ gives $\omega(A)=\operatorname{tr}(\rho A)$. In the Hamiltonian models,
+
+$$
+U_t=e^{-iHt/\hbar},
+\qquad \omega_t(A)=\operatorname{tr}(\rho\,U_t^\dagger A U_t).
+$$
+
+An effect $0\le E\le I$ represents one event, with probability $\omega(E)$. A physical instrument $\{\mathcal I_r\}_r$ assigns a completely positive map to each readout. Its total map is trace preserving. This description can include the register and environmental degrees that support an ordinary readout. Its probability rule is adopted quantum mechanics. The working framework can also use a physical algebra after imposing constraints. When a tensor-product split is available it induces partial tracing, and a general subalgebra defines a restriction of the state.
+
+Two states can agree on every allowed effect of one subsystem and disagree on a joint effect. For example, the two states $(|00\rangle\pm|11\rangle)/\sqrt{2}$ have the same marginal for either spin, yet have opposite expectations of $X\otimes X$. The distinction exists physically in their different correlations. It becomes available to an observer only if an interaction can carry it into a readable outcome. The physical existence of a distinction, the accessibility of that distinction, and its ability to influence a given process are three separate facts.
+
+### What specifies a GRUT candidate
+
+The current pre-spatial candidate uses the tuple
+
+$$
+\mathfrak U_N=(\mathfrak A_N,\mathcal S_{0,N},C_{\mathrm{kin}},S_{\mathrm{adm}},H_N).
+$$
+
+The algebra describes physical variables. The state class $\mathcal S_{0,N}$ declares preparations or allowed boundary data. The constraints $C_{\mathrm{kin}}$ specify physical sectors and conserved quantities. The set $S_{\mathrm{adm}}$ describes elementary admissible generators. The Hamiltonian $H_N$ sets the dynamics, including allowed couplings and their strengths. Model size is indexed by $N$. A sequence of candidates across sizes needs one fixed scaling prescription. In a generally covariant limit, the dynamics and clock variables would have to be reformulated in that limit's physical observable framework.
+
+Reachability under sequences of controls differs from the support of the elementary law. A series of many transitions can do something that a single allowed term cannot. Conversely, omitting a temporary transition from a low-energy description can erase the very path that enables virtual influence. These distinctions will matter for locality.
+
+A complete description also identifies admissible preparations and instruments for every experiment. In a working finite test they may be supplied by engineered registers. When claiming spontaneous emergence, the theorist must derive what can serve as a constituent and carry an observation. Algebraic closure and a time-independent equation by themselves leave many choices of subsystem, state, interaction and physical probe. [Mathematical framework][S2-math] · [Foundational obstructions][S2-obstructions]
+
+### A common operational quantity
+
+Given two sender interventions at $A$, use the resulting physical states $\rho_0(t)$ and $\rho_1(t)$ under the same evolution. For a receiver $B$ with available effects $\mathcal E_B(t)$, define
+
+$$
+D_T(A\to B)=
+\sup_{0\le t\le T,\,E\in\mathcal E_B(t)}
+\left|\operatorname{tr}\!\left(E[\rho_1(t)-\rho_0(t)]\right)\right|.
+$$
+
+The definition measures how much a controlled difference at $A$ can change a readable probability at $B$ by time $T$. Receiver resources and time are part of the specification of the effect set. With full effects on a reduced accessible state this is trace distance, $D(\rho_0,\rho_1)=\tfrac12\|\rho_1-\rho_0\|_1$. Restrictions can only decrease the supremum. A joint exterior receiver is a distinct test from many single-site readouts.
+
+The operational quantity gives one precise language for masking, signal reach, recovery and causal boundaries. Energy, time and cost still have their own ledgers. A difference in accessible probability can help a task when the apparatus can convert the difference into action of sufficient value. A task can lose that benefit when the action is too costly or the record becomes obsolete.
+
+## Chapter 3. Memory and time within a closed world
+
+### Effective response from the rest of the world
+
+Inside a closed quantum world, the degrees eliminated from an effective description can serve as a bath for the retained variables. They can absorb energy, entropy and coherence locally while staying part of the physical whole. They can also return these resources and carry initial correlations. Treating the rest as an inexhaustible or freshly reset bath is an additional approximation. The admissible strength of that approximation is part of a model's result.
+
+A projection displays the origin of effective memory. Let $\mathcal P$ retain the variables of interest in Liouville space, $\mathcal Q=1-\mathcal P$, and $\mathcal L\rho=-i[H,\rho]/\hbar$. Eliminating the complementary equation gives an exact finite-dimensional identity for $x=\mathcal P\rho$:
+
+$$
+\frac{d x(t)}{dt}
+=\mathcal P\mathcal L x(t)
++\int_0^t K(t-s)x(s)\,ds + I(t),
+$$
+
+$$
+K(\tau)=\mathcal P\mathcal L e^{\mathcal Q\mathcal L\mathcal Q\tau}
+\mathcal Q\mathcal L\mathcal P,\qquad
+I(t)=\mathcal P\mathcal L e^{\mathcal Q\mathcal L\mathcal Q t}\mathcal Q\rho(0).
+$$
+
+Here the exponential linking the complementary operators acts on the complementary space. The memory term comes from propagation through that space. The inhomogeneous term comes from what the projection discarded at the start. Changing which degrees interact or are retained can change both terms even when the overall law is fixed. A simple exponential response can be a useful reduced model in a regime where one relaxation scale dominates. A universal vacuum response would require an independent derivation.
+
+There is a concrete GRUT realization. Fixed probe couplings and two internal configurations give kernels $K_0(t)=g^2 I$ and $K_1(t)=g^2e^{-iJt\sigma_x}$ in the declared hidden two-mode model, with $\hbar=1$. The receiver can be dark in the first sector and recover an entire qubit at a calibrated transfer time in the second. If a classical stable routing record selects the latter with probability $p$, the phase-corrected channel there is $p\rho+(1-p)|0\rangle\langle0|\operatorname{tr}\rho$. The difference of two orthogonal computational inputs then has receiver contrast $p$. For a Bell-reference process test the entanglement fidelity is $(1+3p)/4$. In the acquired-routing test the active preparation gives $0.90$ and $0.925$. The graph and readout couplings in this calibration are supplied. [Acquired response and controls][U3] · [Projection and reduced dynamics][S2-math]
+
+### Physical clocks and histories
+
+An internal clock is itself a physical system. If $E_{\tau r}$ is a declared joint effect for clock outcome $\tau$ and record $r$, then
+
+$$
+p(r\mid\tau)=\frac{\omega(E_{\tau r})}{\omega(\sum_s E_{\tau s})},
+\qquad \omega(\sum_s E_{\tau s})>0.
+$$
+
+Two descriptions of the same event transport both state and effects. In a unitary change of representation, replacing $\rho$ by $W\rho W^\dagger$ and $E$ by $WEW^\dagger$ preserves their trace pairing. Two devices given the same numeral can correspond to different joint events. The physical question is which experiment each numeral identifies.
+
+F5 realizes interacting clocks with matched noisy readouts. A common physical record event gives $2/3$ in the two transported descriptions, and a matched writer removal gives zero in both. This agreement is compatible with arbitrary supplied finite unitary steps in the cyclic construction. An inverse wrap cancels the history's total unitary around the cycle. The compatible boundary was supplied. Clock consistency thereby tests descriptions of an event while leaving the selection of dynamics open in this class. [F5 proof and controls][F5]
+
+The parameter $t$ is an input in the finite Hamiltonian representation. Clocks and physical records realize comparisons within it. Preparation and entropy gradients explain why usable records accumulate in finite windows of the developmental models. A global thermodynamic arrow or the relativistic structure of time requires more evidence than closure, clock covariance or a stationary constraint.
+
+## Chapter 4. Observation, coherence and experience
+
+### A measurement lives inside the world
+
+A minimal recording interaction can correlate a system and a ready memory. A unitary may produce $\alpha|0\rangle|M_0\rangle+\beta|1\rangle|M_1\rangle$ with distinguishable records. When the records are orthogonal, the system's off-diagonal marginal terms vanish. Full access to system and memory can still distinguish this correlated state from an incoherent mixture. Environment interactions can spread that information over many variables and make recovery operationally difficult.
+
+The GRUT question concerns which interactions make a distinction usable by an internal reader. In the coherent routing example a joint effect on the routing record and both endpoints can distinguish coherence that disappears from smaller accessible restrictions. A physical partition of access determines what evidence an observer has. Born weights are part of the quantum description used in these calculations. The mechanism that would turn the description into a unique realized outcome, if one is proposed, is a separate physical question. The archived Born audit rejected a stronger inference from unmatched purification and record controls. [Coherent routing][U3] · [Born audit and its limits][S2-obstructions]
+
+### A constraint on modifying the dynamics
+
+A proposal that localization is an additional physical process must be tested against the full interacting Hamiltonian. A Hermitian Lindblad term $-\gamma[L,[L,\rho]]/2$ gives
+
+$$
+\frac{d}{dt}\operatorname{tr}(\rho H)
+=-\frac{\gamma}{2}\operatorname{tr}\!\left(\rho[L,[L,H]]\right)
+$$
+
+from that term. For a single Hermitian $L$ in finite dimensions, exact mean-energy conservation for every state requires $[L,[L,H]]=0$. In an eigenbasis of $L$, each matrix element of the double commutator is $(\ell_i-\ell_j)^2H_{ij}$. Thus it vanishes exactly when $[L,H]=0$. In a record fixture with a noncommuting interaction, localizing the record alone can change interaction energy. A physically different proposal would need a specified energy account and independent tests of operational signaling and quantum bounds. The result concerns the stated single-operator generator. It leaves room for different mathematical structures with their own tests. [Foundational and historical limits][S2-negative]
+
+### Perspective and what is open
+
+An operational perspective consists of a physical subsystem, its access, its time resolution and its usable records. It can change when the subsystem forms new physical connections. Two observers may therefore carry different information about a common world without any contradiction. Where both realize the same calibrated effect they must agree on its probabilities. Agreement on an effect is neither access to the full state nor agreement about the mechanisms available to the other observer.
+
+Subjective experience enters the original GRUT question as a motivation. The current mathematical account concerns physical records and restricted access. An intrinsic relation between organization and experience would require an explicit bridge from physical variables to the proposed phenomenon. A claim that experience biases physical outcomes would require different empirical probabilities or dynamics, with a specified alternative, a controlled experiment and consistency with observed quantum behavior. Both avenues remain hypotheses or open questions.
+
+# Part II. How physical identity develops
+
+## Chapter 5. Organization with freedom left inside it
+
+### A protected distinction from ordinary exchange
+
+Consider four spin halves with equal antiferromagnetic exchange,
+
+$$
+H_{\mathrm{tet}}=J\sum_{i<j}\mathbf S_i\cdot\mathbf S_j
+=\frac{J}{2}(\mathbf S_{\mathrm{tot}}^2-3I),\qquad J>0 .
+$$
+
+The spin operators are dimensionless. The spectrum above the shifted ground energy is $0,J,3J$, with multiplicities $2,9,5$. The lowest space is two-dimensional even though it has total spin zero. Its distinction is carried by the multiplicity of spin-zero representations. One basis uses the singlet in each of two selected pairs as its first state and the singlet combination of their two triplets as its second. A change of this basis changes the logical representation consistently.
+
+An isolated one-site spin has a reduced state independent of the encoded qubit by rotational invariance. Physical exchanges of two sites act on the multiplicity and generate the logical matrix algebra. When a probe touches only one spin, the three spectator spins carry a two-dimensional multiplicity on which that contact acts trivially. This is a physical example of a collective identity with degrees of freedom that remain available for future operations. The interaction gap gives spectral protection in the stated sector. Thermal lifetime, perturbation-induced splitting and accessibility of the swap operators require their own calculation.
+
+### When four protected parts become one
+
+The first exchange hierarchy assembles four such quartets into a 16-spin component. The interquartet exchange is weak compared with $J$. Since single-spin operators leave the local singlet, the leading intergroup distinction arises through virtual excitations. In the symmetric arm family of the V1 benchmark, with a fixed contact budget $a+6b+3c=7$, the leading planar coefficient is
+
+$$
+g_{\mathrm{eff}}=\frac{j^2}{8J}(a+c)(b-c).
+$$
+
+Here $a$ is the anchor weight, $b$ the crossed-arm weight, $c$ the aligned-arm weight, and $j$ the weak microscopic exchange scale. For positive coefficient the weak-coupling ground sector is a doublet. Negative coefficient favors a unique ground state in the stated family. At $b=c$ independent spectator-arm symmetry gives the flat weakly coupled 16-state band in that family. A bare second-order cancellation at a different parameter point requires a separate all-orders test.
+
+For the original crossed-contact fixture the benchmark gives an exact symmetry-protected doublet and a positive full-space gap with controlled complementary-space error. The small gap is of order $j^2/J$, as expected for virtual exchange. Four independent child qubits initially admit 16 states. The selected collective ground band has two. Hierarchical integration retains a collective freedom while restricting the constituent freedoms. Holding arbitrary earlier logical payloads through such a transition would require a storage and transfer mechanism beyond the ground-sector construction. The contact geometry, warm assembly rule, cold readiness, exchange strokes and finite donor preparation are identified inputs of the V1 benchmark. [Exchange hierarchy and reproduction][November] · [November synthesis][S2]
+
+## Chapter 6. What a physical observer can read
+
+Access grows through physical interactions. A record port coupled to a collective degree of freedom can read information that each of its microscopic contacts alone conceals. In the two-tetrahedron calculation, equal total exchange and fixed evolution time still allow zero, one or three independent components of the source logical state to reach a record. The arrangement of the contacts selects the channel. A supplied internal clock can change the available readout through the same physical world without resetting its data between stages. These results are consequences of the tested exchange operators, probe preparation and record readout. [Worked spin and clock calculations][November]
+
+### A classical test of the same organizing idea
+
+The parity benchmark starts with four modules, each containing switches $p_i,u_i,v_i$. The pin has energy $Jp_i$ and the logical variable is $x_i=u_i\oplus v_i$. A contact costs energy $j(\chi_i\oplus\chi_j)$ for the physical port values $\chi_i,\chi_j$. At $J=10j$ and four contacts the following spectra of ground configurations were enumerated.
+
+| Contacts at equal total strength | Logical ground states | Gap above the full ground manifold |
+|---|---:|---:|
+| Cycle of pinned ports | 16 | $J+2j$ |
+| Cycle of parity ports | 2 | $2j$ |
+| Parity path grounded at one end | 1 | $j$ |
+
+In the parity cycle all $x_i$ agree. A uniform sample within either logical ground sector has uniform marginals on $u_i$ alone and $v_i$ alone. Reading the pair gives the common sign exactly. Each sector also has a residual freedom. With $x_i=Q$, one can choose the $u_i$ and set $v_i=u_i\oplus Q$. Relations such as $z_i=u_i\oplus u_{i+1}$ then make an additional alphabet, with $\bigoplus_i z_i=0$ around the cycle. The collective bit is protected by the cycle energy. The $u_i$ freedom and the $z_i$ relations require their own tests of stability, usefulness and physical generation.
+
+Similar access and viability logic thus appears in both exchange and parity. Two successful substrates bound the scope of a conclusion about what physical organization can do. A universal theorem would need to state which structural hypotheses they share and prove the result over that class. [Classical parity and the matched contact geometries][V4]
+
+### The work value of a readable difference
+
+For two equally likely prepared cue states polarized by $0.30$ relative to ideal opposite encodings, the assumed keyed donor pays one work quantum for a correct sign. If $D_{\mathcal{A}}$ is the contrast of the ideal opposite encodings under the available effect set, optimal expected receipt under the donor law is $0.50+0.15 D_{\mathcal{A}}$. With service cost $0.60$ and extra cost $c$, the fresh positive-balance condition is
+
+$$
+D_{\mathcal{A}}>\frac{0.10+c}{0.15}.
+$$
+
+This uses the ideal-encoding normalization. Using contrast of the already polarized cues instead gives receipt $0.50+D_{\mathrm{cue}}/2$. A correct calculation must apply the polarization only once. The cliff arises from a particular resource schedule. It is a useful equality to benchmark in spin and parity, and it changes when the donor law or costs change. It does not supply energetic value to information by itself. [Accessibility and donor law][V4]
+
+## Chapter 7. Resources, timing and solvency
+
+### The world supplies its own work
+
+An internal engine must account for the physical provision of its donor state, battery, memory and entropy sink. With an initially uncorrelated equilibrium bath at temperature $T$ and a cyclic apparatus, ideal extracted work is bounded by the decrease of the nonequilibrium free energy of the resources. In a fixed Hamiltonian convention, $F_T(\rho)=\operatorname{tr}H\rho-k_BT S(\rho)$, where $S(\rho)=-\operatorname{tr}\rho\ln\rho$ is dimensionless. Interaction energy, correlations, work storage and finite-bath changes matter when the hypotheses of the ideal reduction are relaxed. One unknown equiprobable degenerate bit reset to a pure reference has a free-energy increase $k_BT\ln2$ in the ideal model. Side information, reversible operations and incomplete resets change the physical account.
+
+The worked parity donor uses a prepared three-bit correlation. Each pair marginal is uniform. Its joint parity is zero with probability $0.65$. Reversible concentration exposes that biased binary variable, and in the ideal single-bath cycle the packet's usable free energy is
+
+$$
+k_BT[\ln 2-h(0.65)]=0.045700542\,k_BT ,
+$$
+
+where $h$ is binary entropy in nats. The cycle consumes the packet's preparation advantage. A charged packet and a blank memory are resources even when the calculation places both inside a larger closed world. An equilibrium bath alone supplies no cyclic free-energy surplus under these hypotheses. This corrects the interpretation of stipulated commissioning fees in the earlier register simulations. Their abstract fees can model a design, and the thermodynamic calculation gives a separate physical account of what implementing a cycle can cost. [Single-bath parity cycle][V4] · [Finite-bath Landauer principle][Landauer]
+
+There is also an exact finite-reservoir account. Start $A,B$ in a product state $\rho_A\otimes\tau_B$, where $\tau_B=e^{-\beta H_B}/Z$, the joint evolution is unitary, and heat into $A$ is defined by $Q_A=-\Delta E_B$. Then, with entropy in nats,
+
+$$
+\Delta S_A-\beta Q_A=I(A:B)_{\mathrm{final}}+D(\rho'_B\|\tau_B).
+$$
+
+The final mutual information and the relative entropy of the altered bath are nonnegative. The derivation uses conservation of total entropy and expansion of $\ln\tau_B$. A prepared finite sink can therefore behave differently after previous cycles. I1's reused-bath control demonstrates such a change in a specific acquisition and recovery model. Fresh-bath resets require a physical account. [Finite-reservoir mathematics][S2-math] · [I1 reuse control][I1]
+
+### When refreshing a record is worth paying for
+
+Suppose a binary environmental key flips with probability $\lambda$ per encounter. Assume a stationary symmetric Markov key, an ideal retained record between refreshes and a fresh useful margin $v$ before recurring deficit $d>0$. The pre-cap per-encounter margin at age $n$ is $v(1-2\lambda)^n-d$. For a new acquisition costing $C$, a periodic policy has positive uncapped average balance for some refresh interval exactly when
+
+$$
+C<S_{\max}(\lambda)=\sum_{n\ge0}[v(1-2\lambda)^n-d]_+ .
+$$
+
+For $v>d$ the continuous approximation with $b=-\ln(1-2\lambda)$ has area $[v-d-d\ln(v/d)]/b$. For linear acquisition costs $C(k)=ck+C_0$ and small $\lambda$ this gives the stated $1/\lambda$ viable-depth scaling, at fixed other parameters. It follows from the finite useful lifetime of a record relative to its acquisition cost. It is conditioned on the refresh model and ceases to describe an apparatus when volatility, interference, recurrence or work accounting changes those premises.
+
+Positive mean work, realized work in a finite window, probability of surviving a drawdown, and readiness to invest are separate observables. A high average receipt can coexist with early bankruptcy. A fresh assay with an independent cue can distinguish observing a changed environment from retaining a lucky old sign. That distinction guides both the inheritance experiments and the estimate of usable development. [Cumulative-development consolidation][V2] · [Refresh and viability proof][V4]
+
+## Chapter 8. Development passes between identities
+
+### A continuous handoff
+
+The finite inheritance model follows $A\to A+B\to B\to B+C$. The original reader earns the work to assemble the physical port $B$. Selective removal takes away $A$ and its private routes, while leaving the actual acquired port and its actual reserve. $B$ reads a newly supplied cue, obtains credited work and pays for further construction. Among the 3,351 qualifying matched continuations, inherited organization produces 251 functional $C$ readers. An initially unbound control with matched starting resources produces 145. The difference is about 3.16 percentage points. The 86 strict fresh-work provenance histories show that the whole successor purse can be earned from the first successful fresh observation onward.
+
+The observed one-slot success fraction $251/3351$ is about $0.0749$ by the stated horizon. The total process starts with 48,000 histories, so the conditional fraction describes qualifiers, and the corresponding all-start frequency is much smaller. This bounded demonstration concerns the supplied exchange body, clocks, donor routes and selective-removal protocol. It shows why structural inheritance, functional inheritance and developmental inheritance need different readouts. One can preserve bonds, perform a new operation with them, and use that operation to build something further. [Inheritance, protocol and controls][V3]
+
+### Cooperation and renewal
+
+Cooperation extends the time that existing systems can act together. Across 7,736 matched continuations, the guarded work-sharing arm gives mean joint operating time 98.85 versus 66.48 for separate escrows. Functional successor production is 4.369% versus 4.421%. The paired interval on the successor difference spans zero. Free pooling extends average joint operation further, while eliminating the reserve floor can let one failing reader drain another. A particular cooperation-enabled history realizes an additional handoff. Population-level comparisons reach a different conclusion from that individual witness.
+
+A simple exact ceiling explains one obstruction. With $m$ irreversible slots and neutral selection among six faces of which two are suitable, the expected number of suitable slots is at most $m/3$. Actual functional offspring can only be fewer. This uses linearity of expectation and works with correlated slots. Two slots have ceiling $2/3$ even with full funding. For equivalent slots with sequential conditional probabilities $f,p,s$ for funding, suitable choice and functional completion, the expectation is $\mathcal R_{\mathrm{dev}}=mfps$. A supercritical mean implies positive survival probability for the specified independent stationary branching process with the usual nondegeneracy and resources. Finite stocks, shared disturbances and population feedback have different survival problems. [Regeneration, paired controls and renewal bound][V4]
+
+### Generative information changes the reachable future
+
+The later parity generativity study reports a finite-batch mean of $1.110$ functional offspring per parent over the tested life cycle under its declared modeling and calibration, compared with $0.442$ for erased templating. A survey produces a three-position construction record that biases the next contact choice. The apparatus charges probes, resets, copies and operating leases. These numbers and the reported later adaptive parity replay are carried as reported evidence pending an independent replay of those archives. They suggest concrete controls for the research program. Equalize resources, retain off-axis assay passers, compare erased and mismatched records, and test reversals with policies that respond to their own observations.
+
+An exact cardinality limit follows independently under equal prior probabilities of the three useful axes and access to the marker alone. For $r$ distinct marker values $M$, an optimal decoder has success
+
+$$
+p_{\mathrm{opt}}=\frac13\sum_m \max_e P(M=m\mid E=e)\le\frac r3 .
+$$
+
+Two values can reach at most $2/3$. If the matched two-slot calibration requires suitability above $75.46\%$, three distinguishable marker states are necessary under those assumptions. Extra side information, biased task priors or different funding would change the bound. For a ternary uniform target and decoding accuracy $p$, Fano's inequality gives $I(E;M)\ge\log_2 3-h_2(p)-(1-p)$, using base-two entropy $h_2$. That is a necessary information condition. The cardinality result uses the restricted physical output alphabet directly.
+
+Inherited specialization can save survey costs while a persistent wrong record can amplify errors across generations. A scalar geometric-mean estimate that assumes everyone begins correctly aligned omits this carried error load. A multitype model needs a state vector for aligned, misaligned and learning lineages, with transition matrices for environmental histories and corresponding resource policies. This is the next statistical level of the problem. Successful finite-batch regeneration does not yet establish expanding capabilities or sustained renewal in an unconditioned population.
+
+## Chapter 9. Historical identity after damage
+
+### From changed response to self-maintenance
+
+In the acquired-routing control, cutting the cue after writing leaves the subsequent channel available. Moving the physical detent away from the accessible interaction removes the channel. The cue does not have to remain present when the acquired organization already carries its effect. The test distinguishes retention of a distinction somewhere in the full world from its influence on a particular process.
+
+PR #10 closes a finite physical feedback loop. A written bond routes a prepared internal packet into a bank. Occupation of the bank detunes the erasure pathway. At model time eight the full retention is 98.635% in the active arm, 33.496% with the route disabled, and 39.763% with detuning disabled. The two routed arms have nearly equal bank loading. The protection benefit depends on the physical use of the resource. The isolated two-state reduction gives a maximum erasure $4J_e^2/(4J_e^2+\Delta^2 b^2)$ for erase coupling $J_e$ and fixed bank occupation $b$. The full-sector certificate includes the actual complement bandwidth and the probability that a relevant bank is absent. One occupied bank can support retention without continuous fuel use in this finite model. [Resource-supported persistence][U10] · [Full protection estimate][U11]
+
+### Renewal and the value of a surviving record
+
+PR #11 adds an internal reserve and sink. A reversible audit can be set only after the first packet has drained, with the bank empty and the record absent. Under one stationary Hamiltonian a later rewritten bond can load the second packet. The raw terminal audited effect at time 60 measures $43.93\%$ in the active arm, $9.73\%$ with detuning removed, and zero with reserve delivery blocked. The blank starting arm gives $0.07073\%$. The full energy expectation stays at eight model units. The packet supply, apparatus geometry and reversible audit are prepared inputs. The terminal effect uses all histories independently of an intermediate selection.
+
+PR #12 adds two written contents $r_0,r_1$ and a protected four-spin backup with value $h$. A stationary writer from the established blank stage $b$ has the factor $|r_h\rangle\langle b|\otimes |h_L\rangle\langle h_L|$ plus its adjoint, summed over the labels. The bank responds to written presence. In each intact backup sector the dynamics reduces exactly to the PR #11 renewal for the corresponding written content, giving raw correct-label audited renewal $43.9301\%$ at time 60 from a written start. A separate damaged-state calculation starts from the same blank target and donor with only the backup varied. At time 12 correct and inverted backups give the same 17.2505% charged restoration, of opposite bits. The equally mixed backup yields 8.6252% in each arm of the readout. This restores a classical bit using surviving history.
+
+If two histories lead to the same state of every degree of freedom available to a common recovery process, that process must give the same output statistics. More generally the maximum distinction of the recovered outputs is bounded by the available input distinction, because a recovery channel pulls any output effect back to an allowed effect on its input. Energy enables the physical action, and recoverable historical information determines which action can restore the original content. This connects the algebra of observation to the physical ledger of maintenance. [Audited replenishment][U11] · [Tagged renewal and matched controls][U12] · [Private and correctable subsystems][QEC]
+
+### The coded development and integration campaigns
+
+TestingGRUT's D and I campaigns test related links with different instruments. D1 moves branch information into a supplied record and actuator. D2 orders a register and accounts for defects carried into a reservoir. D3 restores a historical label with an explicitly accessible backup. D4 adds redundant recognition and finds history collisions outside its declared separated one-site fault class. A short drain can recover a state while consuming the very record that would sustain another repair. Which faults and which horizons can be repaired are therefore part of the claim.
+
+D5 develops one of four possible patterns from blank under a time-independent Hamiltonian with a supplied route, grammar and clock. D6 uses an acquired coupling-sign record in later tasks. D7 uses a programme record to preserve unknown quantum information in a declared dephasing ensemble. With phase branches $\pm\phi$, programme states $\rho_b$ and weights $\pi_b$, its optimum is $(1+\|C\|_1)/2$ for $C=\sum_b\pi_b e^{-2i(-1)^b\phi}\rho_b$. Discarding the programme replaces the trace norm by $|\operatorname{tr}C|$. This is a different task from the classical bit restoration of PR #12.
+
+I1 integrates a sign assay and record-conditioned recovery with an energy ledger. I2 finds that the cheapest permitted persistence policy at its registered target uses no sensor. I3 gives a complementary prediction task where paid historical information is useful, with success $0.759906$ against the $0.70$ criterion under a $10\,k_BT_b$ cap in the declared class. Severe noise and prolonged delay remove that advantage. The common theory predicts when accessible history can make a physical difference. Which task gains from it is an output. [Developmental evidence and replay map][S1-replay] · [D7 functional recovery][D7] · [I2 persistence][I2] · [I3 predictive memory][I3]
+
+### What a developmental theory must explain together
+
+The current results support protection, access, memory, repair, development and inheritance as physical effects within declared models. Some are joined continuously under one stationary rule in the bounded reported parity construction. No current calculation puts unlimited renewable resources, improving capabilities, formation of protected constituents and a common scalable geometry together under one microscopic law. These are identifiable missing interfaces. A living theory can keep the successful subdescriptions while asking what common parent law, if any, makes their joint physical realization possible.
+
+# Part III. From relationships to causal structure
+
+## Chapter 10. The architecture of a relationship
+
+### Capacity is physical
+
+U₁ explores the idea that the ability to enter an interaction is a dynamical variable. It treats a link as a physical register rather than a line drawn after the calculation. In U₁B write $s_{ij}\in\{0,m,b,r\}$ for its empty, reserved, established and written stages. A reservation locks one unit of capacity at each endpoint. A subsequent transition can establish the contact. A written stage can carry information that changes downstream transport.
+
+For spare capacity $q_i$, the sector condition is
+
+$$
+C_i=q_i+\sum_{j\ne i}\mathbf 1_{s_{ij}\ne 0}=Q.
+$$
+
+The same local charge law holds at every factor. A link transition consumes or restores spare capacity so that $[H,C_i]=0$ for each $i$. Spin exchange conditioned on usable link occupation preserves these charges. For instance,
+
+$$
+H_{\mathrm{ex}}=J\sum_{i<j}(P^b_{ij}+P^r_{ij})\,\mathbf S_i\cdot\mathbf S_j
+$$
+
+realizes the ordinary four-spin singlet code in a prepared occupied clique. This is a joint realization of capacity and spin, with spin representation and couplings supplied. A deeper representation-theoretic account might start with fixed contraction content and derive the allowed algebra of recoupling and capacity. It would need explicit physical matrix elements that change organization. A recoupling identity that changes only a basis does not establish that graph-changing process.
+
+### Boundaries can form through occupation
+
+PR #7 prepares four unmarked vertices with a single free binding unit per site, symmetric opportunity for encounters, and a stationary writing law. Two recorded pairs form with 68.29% probability at the declared formation time. The three labelled matchings are equiprobable. Conditional on the recorded structure, independently coupled record-sensitive and bond-sensitive probes select the same partner. Their joint exterior contrast is small over the tested first horizon. Binding exhausts spare capacity in that example, and writing changes the accessible inner channel.
+
+PR #8 increases the capacity and keeps incidence pivots active. Under proportional free-capacity transport, exterior contrast is about $0.25079$ for the record-sensitive probe and $0.50107$ for the bond-sensitive probe. Under the two-unit transport law the corresponding figures are about $5.21\times10^{-6}$ and $0.003069$. Both arms use the same capacity constraint. The response law is what changes. For $Q=2$, $q(q-1)/2$ acts as the threshold. It can be represented by an occupation dependence of a two-quantum process, since $(a^\dagger)^2a^2=q(q-1)$ for a bosonic ladder. The physical rule requiring that process remains a choice.
+
+PR #9 admits formation beyond pairs with empty, reserved, established and written stages. The stationary law permits weak symmetric encounters between previously disjoint components and gives a bounded assembly witness with a size-uniform short-time collective cut estimate in the tested saturated setup. Adding a previous written wedge strengthens one closure matrix element, yet reduces the total written-triangle yield at the common readout in the tested sizes. An individual transition and the yield of a coherent process can respond differently to the same change. The original readout remains part of the evidence. [Unmarked pairing][U7] · [Cooperative transport][U8] · [Multistage establishment][U9]
+
+### The complete state can preserve symmetry
+
+If $[H,U_\pi]=0$ and $\rho_0=U_\pi\rho_0U_\pi^\dagger$ for all vertex permutations, the evolved state retains that invariance. It can still carry correlated alternatives identifiable by relational records. In the equal coherent superposition of the three matching configurations in the four-vertex example, the full trace distance to their incoherent equal mixture is $2/3$. Occupation-only effects have the same probabilities. Restricted access can remove all observable contrast between those two global states. This formalizes conditional differentiation within one symmetric physical whole. The status of individual measurement outcomes remains the quantum foundational question discussed in Chapter 4. [Matching coherence and access][U8]
+
+## Chapter 11. Why a stable graph can leak
+
+### The full transition structure
+
+PR #5 supplies a counterexample to identifying a persistent graph with causal isolation. In its complete finite Hamiltonian, degree-preserving two-edge swaps can act on edges that share no incidence. Two apparently disconnected four-cycles retain their original graph with probability bounded below by about $99.8216\%$ at all times in the calibrated example. The excitation can still arrive in the other component with the original graph restored, with probability bounded below by approximately the same figure at the calculated half-beat time. A weak resonant virtual coupling can delay transfer and allow a large eventual effect. In this fixture the leading effective rate scales as $\Delta^{-2}$ with the record detuning. Increasing detuning therefore solves a timing problem over a finite horizon. Exact separation is a statement about support.
+
+Let $P_A,P_B$ select declared source and receiver subspaces. In a finite-dimensional stationary model,
+
+$$
+P_BH^kP_A=0\quad\text{for every } k\ge0
+\quad\Longleftrightarrow\quad
+P_Be^{-iHt/\hbar}P_A=0\quad\text{for every }t.
+$$
+
+The power series proves the forward direction and taking derivatives at zero proves the reverse. Cayley–Hamilton gives a finite verification in the relevant invariant sector. If the first nonzero matrix element occurs at order $\ell$, the leading amplitude is $(-it/\hbar)^\ell P_BH^\ell P_A/\ell!$. A suitable state then has leading arrival probability proportional to $t^{2\ell}$. Suppression at high order is an early-time result. A finite-speed bound requires uniform control on coefficients, the number of routes and the time and size range.
+
+### Incidence gating and what survives it
+
+PR #6 gives a useful exact control. It restricts rewiring to connected motifs licensed by a retained incidence relation. On the two-cycle test, the component membership and excitation count within each component are conserved. The graph can change within components at zero binding detuning. A local acquired record can open an allowed channel without a separate clock term in that routing Hamiltonian. On the tested bridge family the first permitted arrival order grows with path length. Existing boundaries are part of the supplied configuration.
+
+Local moves on a changing graph need another scaling test. For the registered disjoint-pivot schedules on a prepared path of length $L$, the PR #8 analysis gives $D_2(L)=\infty$ for $L\ge4$, $D_3(L)=\Theta(\sqrt L)$ and $D_Q(L)=\Theta(\log L)$ for $Q\ge4$. These are controlled schedule depths. A convex degree penalty $U\sum_i(d_i-2)^2$ does not create a length-growing barrier along every route. In the given defect route a single $2U$ creation cost is followed by resonant steps. The stationary tree estimate is a logarithmic lower bound to a finite threshold. It leaves linear autonomous propagation undecided. Scheduled control, autonomous dynamics and low-energy propagation are distinct questions. [Virtual shortcut][U5] · [Exact incidence gating][U6] · [Pivot scaling and defect route][U8]
+
+### Protected constituents still need contact selection
+
+With eight spins, 35 partitions into two four-spin blocks each define a rank-four product singlet code. The sum of the code projectors is ten times the projector onto the 14-dimensional total singlet. Some partitions share an exact state, so spin protection alone does not select physical constituent membership. Orthogonal occupied-link records can distinguish the prepared partitions when accessible.
+
+In PR #12 one staged cross contact leaves the logical multiplicities untouched even through virtual spin states. A second staged contact acting on another spin of each block resolves additional logical structure. For the matched four-stage contact model, with stage hopping rate $u$ and the other couplings fixed as given in the packet, the mixed logical coefficient of the exact zero-energy Schur operator first appears at
+
+$$
+-\frac{2056423813376}{73515074470827}\,u^8 .
+$$
+
+Separate rational elimination checks orders two through seven are zero and verifies this coefficient. Two exchange readouts see the coupling under the full time evolution of the total-singlet fixture. These are two observables of the same model support. The allowed contacts are supplied, and the virtual path length is independent of any notional remote distance in that fixture.
+
+An encoded chain also shows that a history lifetime can grow at fixed local couplings. Its prepared Ising structure has a normalized end-mode observable with commutator norm $2K\mathcal N_M(h/K)^M$, for $M$ blocks and $0<h/K<1$. At $K=1,h=1/2$, 32 blocks certify a history-flip probability below one percent for about $4.96\times10^8$ model time units. That estimates memory protection on supplied support. It does not bound growing exterior access or the support of link assembly. Both results locate a precise burden for foundations: determine how protected constituents can contact each other when their architecture itself is allowed to change. [Constituent partitions, rational calculation and encoded chain][U12-detail] · [Strong zero modes][Fendley]
+
+## Chapter 12. What would count as space
+
+### Observable separation
+
+A graph of occupied relationships, the support of possible transformations and the architecture of available signals can differ. Candidate space in GRUT is the stable large-scale organization of physical influence. There must be an independent way to identify regions and measure their relations, alongside the test of information transfer. An operational arrival time can be defined by
+
+$$
+\tau_{\epsilon}^{(p)}(A,B)=
+\inf\{T:D_T^{(p)}(A\to B)\ge\epsilon\}
+$$
+
+for probe family $p$ and a fixed resource protocol. It can be asymmetric, infinite or dependent on history. Approximate metric properties, stable neighbors and common distances for different probes are conclusions to establish. Different physical signals can have different speeds and thresholds. The wager is that independent probes recover compatible regions and limiting causal structure.
+
+Under full permutation symmetry of both state and dynamics, a covariant fixed-label sender and receiver have the same unconditioned statistics for all distinct ordered pairs. Relabel the preparation and effect together to see this directly. A nontrivial conditioned distance then has to come from a physical difference in relational role, not the names of the microscopic factors. The first double-commutator norm is likewise pair-transitive on equivalent unrestricted factors. Taking access to emergent collective organizations seriously is one possible response. It has to be backed by actual operations by which those organizations identify themselves to one another.
+
+### Why a port response is a restricted view
+
+F1 considers linear spring networks with measured response $B^{\mathsf T}(K+zI)^{-1}B$. Full visibility of every mode can still leave distinct graphs related by an orthogonal transformation of hidden coordinates. In the stated class one grounded weighted cycle and a distinct pendant triangle have exactly the same port response and transformed preparation, with port Krylov rank four. F2 adds calibrated singleton and pair interventions and obtains stiffness reconstruction in the stronger declared class. Singleton-only measurements have their own worst-case counterexample. In the continuum examples conformally covariant massless probes can preserve a calibrated response across conformally related backgrounds. Weak nonconformal probes can remove particular ambiguities once physical access is available. Geometry reconstruction depends on the probe and the physical model class. [F1 and F2 scope and controls][S2-obstructions]
+
+### Three counterexamples that guide construction
+
+1. A ring of five-site cliques and a periodic cubic lattice can have the same number of vertices and six occupied contacts per vertex under identical permutation-invariant occupied-link hopping. Their neighborhood counts nevertheless grow respectively as $10r-3$ and $1+6r+12\binom r2+8\binom r3$ at radii below wraparound. At $N=64{,}000$ and $r=19$ the counts are 187 and 9,919. These are two prepared sectors. Capacity and symmetry permit both. A physical selection mechanism must account for which extended organization forms.
+2. CP-12 compares its recorded six-site ring with the complete graph and matter dynamics. A receiver three recorded edges away gives more than 550 times the short-lag signed response of one two edges away, at ring retention above $90.4\%$. An active chord provides the stronger route. This fails the tested recorded-ring metric. Other CP-12 calculations find bounded organization, graph–matter correlations and gauge response without deriving a common extended geometry. [Source-resolved propagation test][CP12]
+3. In the prepared ten-site U₁ cycle, certified internal arrival by 1.25 and a joint exterior threshold time at least 6.719 give an autonomy ratio of at least $5.38$ for the declared probes. A growing-ratio example uses exterior size $N=M^5$ and an erase rate proportional to $M^{-3/2}$. This shows how dilution and explicitly scaled loss can produce an increasing window. To derive collective autonomy at fixed microscopic rates one must explain that suppression inside the dynamics. [Operational autonomy][U11]
+
+These results tell us what the proposed geometry must do. It needs a common meaning for differently coupled probes, along with a physical origin for their interaction support. Conditions that produce spare capacity, strong retention or a low-dimensional drawing of a graph can contribute to that objective. Each leaves independent tests.
+
+## Chapter 13. A law capable of building causal boundaries
+
+### The replaceable hypothesis
+
+The candidate is that a new contact requires a compatibility witness that is created, transported or transformed within the same dynamics. It might be a carrier that records a prior physical interaction, or a collective representation relation with physically constrained support. A template for its first transition is
+
+$$
+H_{\mathrm{reserve}}
+=\sum_{i<j}\left[
+\lambda |m\rangle\langle0|_{ij}\,a_i a_j W_{ij}
++\mathrm{h.c.}\right].
+$$
+
+Here $a_i$ lowers spare capacity and $W_{ij}$ acts on physical witness degrees of freedom. Charge preservation follows if $W_{ij}$ preserves the $C_k$. Covariance under permutations of all variables makes the sum invariant. The witness dynamics, state preparation, excitation spectrum and rate scaling are the open physical content. A list of permitted distant pairs could give any desired pattern, so it cannot establish the mechanism that produces such a pattern.
+
+The two limiting controls are exact. If $W_{ij}=I$ and endpoints have spare capacity, all pairs are permitted to reserve in a first-order matrix element. If formation requires endpoints already in the same occupied component and all other moves preserve those components, the empty graph cannot merge. The reverse of a permitted same-component edge addition preserves the path that licensed it. In a world whose full Hamiltonian is strictly factorized across two independently prepared parts, even correlations cannot arise between those parts. Some deeper interaction support must permit the first contact.
+
+An individual weak matrix element can hide a collective channel. From a given source $i$ with its links to a set $B$ initially empty, the first reservation action toward $B$ on $\Psi$ has squared norm
+
+$$
+|\lambda|^2\sum_{j\in B}\|a_i a_j W_{ij}\Psi\|^2 ,
+$$
+
+provided the witnesses leave the individual link labels untouched. Orthogonality of the destination occupations gives the sum. If all ready weights have order-one norm, scaling $\lambda$ as $1/\sqrt{|B|}$ retains a finite collective action. This argument explains the orthogonal-destination encounter normalization and its limitation. It concerns the first step, and the full receiver experiment still needs transport, accessible effects and bounds on higher orders. [Encounter scaling and matched closure controls][U9]
+
+### Test the actual microscopic law
+
+Use successive sizes drawn from one declared family of unmarked preparations and one rule for couplings and resources. Establish the raw yield of protected constituents and the physical cost of reading the information that identifies them. Assign candidate distances using a declared physical record before sending any probe used for the propagation comparison. If the readout selects a branch, measure before signal release and report the probability of that branch. A rare prepared success can demonstrate a possibility. A scaling claim about typical organization needs control of the yield.
+
+Send two independently coupled probes, such as a matter excitation and an encoded phase readout with a different physical coupling. Compare their effective distance ordering and travel times. Verify usefulness of inner transfer and bound the contrast available to a joint exterior receiver. Evaluate the full dynamics and account for leakage from any protected band.
+
+A possible finite-speed target for bounded sender regions and each tested probe is
+
+$$
+D_T^{(p)}(A\to\mathrm{Ext}_r A)
+\le C e^{-\mu(r-vT)}+\eta_N(T)\quad(r>vT)
+$$
+
+with $C,\mu,v$ independent of total size, and a controlled error $\eta_N$ in the declared scaling window. A different shape of bound can be scientifically worthwhile if its large-distance limit and operational meaning are fixed. A contrast that stays above a fixed threshold at bounded times and increasing distances fails any claimed vanishing tail in that limit. If probes recover incompatible regions, the common-geometry claim fails on the tested family. Measuring a common cone on a particular prepared graph remains a calibration. Deriving one from an evolving architecture under a common law is the target. Standard bounds use an interaction support as an input, while the U₁ candidate must give a physical origin for the relevant support. [Lieb–Robinson bounds][LR] · [Linked-cluster effective dynamics][SW]
+
+## Chapter 14. From a causal network to relativistic spacetime
+
+A stable finite-speed network is a first result. Relativity requires more. The effective theory must explain which scales and clocks define physical events, where a smooth approximation applies, how probes transform between frames and why the relevant limiting causal structure is shared. Three-dimensional volume scaling must hold over a suitable growing range and survive changes in probe and preparation in the admissible phase. Effective matter needs its own dispersion and interactions. A massive particle may travel slower than a causal limiting speed, so unequal arrival speeds do not by themselves settle whether probes share a relativistic spacetime.
+
+F3 makes one boundary exact. Two declared covariant scalar actions can share homogeneous stress, a metric solution, the ADM constraint algebra and positive reduced modes while obtaining scalar sound speeds $c_s^2=17/19$ and $1$ at the frozen point. The nested subluminal effective cone is compatible with the matched geometric background. The characteristic difference survives invertible local field redefinitions. A stronger condition on the metric-null polarization kernel gives a restriction in that first-derivative class, and the premises of that result are more informative than shared gravity or constraint closure alone.
+
+The physical lesson is that a background and its constraints do not determine all perturbative laws. A graph limit that reproduces static distances still has to predict causal response and the kinetic terms of its fields. An effective gravitational explanation would further need a map to metric observables and the stress that sources them, with a controlled comparison to general relativity. Neither linearized dispersion nor equality of metric histories supplies that map by itself. [Stress-matched cone obstruction][F3] · [Review of bounded correspondence claims][S2-obstructions]
+
+# Part IV. Matter, gravity and cosmic history
+
+## Chapter 15. Gravity as a physical interaction and a benchmark
+
+General relativity is an empirical input to the present continuum calculations. In units with $c=1$ its leading equation is
+
+$$
+G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G\,T_{\mu\nu}.
+$$
+
+It connects a metric to conserved matter stress, with the field equations and boundary data specifying a solution. A theory that derives this limit would need to identify the emergent metric and stress as physical observables, recover their relation on an appropriate family of states and show the accuracy of the approximation. The observations include gravitational radiation from a merging binary, which tests a dynamical phenomenon far beyond the force between static sources. [Gravitational-wave observation][LIGO]
+
+The weak-field model starts from a quasistatic potential $\Phi$ and localized sources of density $\rho_{\mathrm m}$. Extremizing
+
+$$
+E[\Phi]=\int d^3x\,\left[
+\frac{|\nabla\Phi|^2}{8\pi G}+\rho_{\mathrm m}\Phi\right]
+$$
+
+under fixed boundary conditions gives $\nabla^2\Phi=4\pi G\rho_{\mathrm m}$. Evaluating the expression at the solution gives the usual energy $\tfrac12\int\rho_{\mathrm m}\Phi$. For separated masses the mutual energy is $-Gm_A m_B/r$ after omitting the self terms. The same force law can be implemented by several different theories of interaction or mediation. Static attraction thereby calibrates a low-energy response and leaves open what physical degrees of freedom account for it.
+
+### What organization can contribute
+
+An organized bound state can affect gravity through the energy and stress it carries. Its internal structure can matter in a calibrated tidal or radiative response. A monopole signal at known total mass need not distinguish internal composition. Identifying organization through gravity requires an effect that survives comparison with ordinary matter of the same relevant stress distribution or with an appropriately matched conventional object. This is the comparison developed by the Candidate 1 gravitational study.
+
+The foundational problem asks whether effective gravity follows from the microscopic law of relationships. The stationary graph calculations leave that bridge open. Sharing a metric with matter is consistent with multiple kinetic theories, as F3 shows. A weak-field potential response is also compatible with multiple accounts of coherence. [Coupled consistency and its scope][F3]
+
+## Chapter 16. Gravitational coherence and physical records
+
+### The two-path weak-field comparison
+
+Use two masses with two narrow, slowly moving path alternatives each. Treat path transitions, retardation and radiation as negligible in the tested quasistatic model. Let $E_{ij}=-Gm_A m_B/r_{ij}$ be the calibrated branch energies. The combination
+
+$$
+4\hbar J=E_{00}+E_{11}-E_{01}-E_{10}
+$$
+
+survives subtraction of every constant or term depending only on one mass's path. Under coherent phase evolution it gives a joint term $\hbar JZ_A Z_B$ after local phases are removed. Consider Markov Gaussian phase noise with covariance $2t\Gamma$, where
+
+$$
+\Gamma=\begin{pmatrix}\gamma_A&\kappa\\ \kappa&\gamma_B\end{pmatrix}\succeq0.
+$$
+
+The diagonal entries govern single coherences. A joint interferometer also calibrates the cross covariance $\kappa$. For the declared $|+\rangle_A|+\rangle_B$ input, partial transposition of the resulting two-qubit state gives the exact finite-time entanglement condition
+
+$$
+\sin^2(2Jt)+\sinh^2(\kappa t)>
+\sinh(\gamma_A t)\sinh(\gamma_B t).
+$$
+
+The small-time sign is determined by $4J^2-\det\Gamma$. The archive additionally constructs a continuous measurement-and-classical-feedback realization of the same unconditional reduced evolution when $\det\Gamma\ge4J^2$ in the declared class. This is a scoped distinction between models. It needs the full phase covariance and calibrated preparation. Which actual apparatus is feasible and which microscopic process produces the calibrated noise are separate questions. [Weak-field comparison and reproduction][Gravity-records] · [Measurement and feedback model][KTM] · [Gravitational branch-phase proposal][Bose]
+
+Adding more sources can make collective modes visible. In the equal-coupling, equal-local-rate star, the relevant partial-transpose small-time matrix on the tested cut has a coupled two-mode block with eigenvalues $\gamma\pm2\sqrt{N}|J|$, and the orthogonal source modes have value $\gamma$. Pair tests see a threshold $2|J|$. The collective cut can witness a stronger condition within the stated calibration. This parallels the capacity problem: many weak channels can be collectively usable. The collective graph and noise assumptions remain essential. [Collective weak-field control][Gravity-records]
+
+### How an actual mediator would enter
+
+In a linear quantum field description, the cause of a response and the fluctuations that accompany it can be written using two kernels. For a Hermitian field $\varphi$ coupled to a classical source with the declared sign convention,
+
+$$
+D_R(x,y)=\frac{i}{\hbar}\Theta(x^0-y^0)
+\langle[\varphi(x),\varphi(y)]\rangle,\qquad
+D_H(x,y)=\frac12\langle\{\delta\varphi(x),\delta\varphi(y)\}\rangle .
+$$
+
+The retarded kernel controls linear causal response, and the symmetrized kernel describes fluctuations. In a Gaussian influence functional these kernels control the reduced histories driven by two source branches. The static force can agree for models with different noise, memory, access to mediator degrees or correlations. A final coherent gate can also agree if a constrained auxiliary description reduces to the same explicit joint phase. A theory of mediation must compare dynamical histories and the physical records they leave.
+
+The GRUT mediation studies develop resource bounds within specified additive, often linear Gaussian, mediator classes. In a general operator-valued model, an explicit nonadditive branch generator changes the phase accounting. The combination $H_{00}-H_{01}-H_{10}+H_{11}$ tests that term at the representation used. Bounds derived with zero joint branch generator cannot be carried unchanged into a direct-interaction or constrained description that has a nonzero generator after elimination. The main research gain is a sharper question for experiment: determine what simultaneous phase, fluctuation, disturbance and record data distinguish matched dynamical descriptions. Entanglement alone does not identify a unique microscopic mediator. [Mediated interaction and accessible records][Gravity-records] · [Historical constitutive framework][Old-II]
+
+## Chapter 17. Matter and the selection of laws
+
+### Constraints can leave real freedom
+
+Our observed matter is described to high accuracy in the tested regimes by quantum fields with particular symmetries, particle content, parameters and interactions. The present GRUT continuum models take that tested structure as an input when they use it. A foundational matter derivation would need to produce physical representations, dispersion, interactions and an empirical matching to the observed spectrum and forces.
+
+F4 tests a much narrower selection proposal. In the specified compact faithful quotient with right-handed neutrinos and generic Dirac Yukawas, there is an integer family of charges
+
+$$
+Y=Y_{\mathrm{SM}}+3k(B-L),\qquad k\in\mathbb Z .
+$$
+
+The anomaly and ordinary connected-phase tests permit physically distinct members in that class. Operators can eliminate the relevant connected matter phases modulo gauge for all the tested integer family, while the dimension of the least $B-L$-violating operator grows with $|k|$ under the archived bounds. A supplied low-dimension Majorana term is a further constraint, not a consequence of the previous checks. The neutron benchmark selects the conventional member $k=0$ empirically in this family. The data can select among alternatives already allowed by the theory. Selection through those data is different from predicting the value before using them. [Charge selection and empirical comparison][F4]
+
+There is a general template for these obstructions. Let $R(x)$ contain the declared observable responses of a physical candidate $x$. Let $L(x)$ be a target such as charge ratios, geometric adjacency or a kinetic coefficient. If two physically inequivalent models have $R(x)=R(y)$ but $L(x)\ne L(y)$, the requested inference fails on that model class with those data. A stronger experiment can refine $R$. A separately supported premise can narrow the class. F1–F5 provide concrete witnesses of both the problem and the kinds of additional structure needed. Law selection is a physical inference problem before it is a philosophical statement.
+
+### Developmental viability as evidence
+
+Some laws permit persistent distinctions, access, renewable work and inheritance. Others fail one or more of those tasks in specified models. This yields useful viability criteria. A law being compatible with developing observers and a law arising because it supports development are different hypotheses. To make the latter physical requires a mechanism or boundary principle that restricts alternatives and changes an observation or an independently testable relationship. Congeniality to the existence of observers by itself allows many microscopic dynamics. [Law-selection obstructions][S2-obstructions]
+
+## Chapter 18. Candidate 1 and organized matter
+
+### A worked matter example
+
+Candidate 1 is the independent covariant scalar EFT considered in the S2 report. Its fields include a real binding field $\phi$, a complex charge carrier $X$, and a real reporter $D$. It adopts Einstein gravity and the specified ordinary matter sector with right-handed neutrinos. With convention $(-+++)$ and $\hbar=c=1$, the new-scalar potential in the archived leading action is
+
+$$
+\begin{aligned}
+U={}&\frac{\lambda_\phi}{4}(\phi^2-v^2)^2
++g_X^2\phi^2|X|^2+\lambda_X|X|^4\\
+&+\frac12(m_{D0}^2+h_D^2\phi^2)D^2
++\frac{\lambda_D}{4}D^4 .
+\end{aligned}
+$$
+
+The scalar kinetic terms are canonical, the Einstein term is $M_P^2R/2$, and the benchmark vacuum has $\phi=+v$, $X=D=0$ with the renormalized cosmological term set to zero for the asymptotically flat calculation. The carrier has a global $U(1)_X$ at the declared action. In the vacuum, $m_X=g_Xv$. A configuration with $\phi$ reduced inside can carry $X$ charge at lower effective carrier mass. Gradient and quartic energy must also be paid. Well below the regimes of strong gravitational backreaction, the existence and stability calculations use finite charged profiles. The benchmark values and counterterm prescription are part of the archive, including $g_X=0.1$, $\lambda_\phi=0.01$, $\lambda_X=0.001$, $v/M_P=10^{-5}$ and the stated scalar matching. [Candidate 1 action, parameters and assumptions][Candidate1]
+
+### What the four completed tests establish
+
+| Campaign | Result within the benchmark | What remains open |
+|---|---|---|
+| **C1. Energetic channels** | The paired one-carrier quantity is $-0.2000692\pm0.0032516$ and equal fission is $-3067.9203\pm0.0801$ in the archived $g_Xv$ units. Both tested thresholds are negative at the specified scalar one-loop order and allowances. | General decay network, all-cutoff estimates and additional corrections beyond the declared order. |
+| **C2. Continuum stability** | Verified exact-charge profiles at 39,944, 39,943 and 19,972. The leading flat scalar linear problem is stable at fixed charge modulo the identified symmetry directions. | Nonlinear lifetime, robustness to changes of action or formation and environmental evolution. |
+| **C3. Reporter scattering** | Leading elastic scattering is reproducible for the prepared target in the declared approximation. The corresponding conventional well with the same reporter mass profile gives the same elastic prediction. | Production of the target, available probes, and a distinguished measurable signal. |
+| **C4. Gravitational interface** | The shared metric supplies a real coupling and the declared matter profiles admit quantitative weak-field estimates. | Physical abundance and a structural gravitational observation that distinguishes the matched alternatives. |
+
+The controlling verdicts are **A/A/C/C**, with the unchanged investigation closed. Stability describes a prepared organized object, and formation asks whether the physical world populates that state. Those are independent claims. The earlier charge-generation, leakage, mediator and cosmological debris studies use additional action choices or histories. They belong in their own formation archives. Their values are not assumed in the original scalar benchmark or in the common U₁ candidate. No observation of Candidate 1 matter follows from the calculation. [C-series final report][Candidate1] · [C-series pins and replays][S2-replay] · [Formation review archive][Formation]
+
+Candidate 1 shows how the program can give a proposed physical organization a serious test without claiming a new fundamental sector of nature. The calculation identifies exactly what is protected in a stated theory, what could be measured if prepared, and where a matched conventional comparator already accounts for the result.
+
+## Chapter 19. Cosmology, vacuum and the original response idea
+
+### A universe has a history
+
+Expansion, an early near-thermal radiation field and the pattern of cosmic perturbations supply evidence about a common physical history. A cosmological GRUT candidate has to produce appropriate thermal and perturbation physics, along with a viable expansion history. This is a different task from obtaining a long-lived structure in a finite Hamiltonian or preparing an exactly de Sitter background.
+
+For a homogeneous and isotropic general-relativistic model with $c=1$, one conventional benchmark is
+
+$$
+H^2=\frac{8\pi G}{3}\rho+\frac{\Lambda}{3}-\frac{k}{a^2},
+\qquad \dot\rho+3H(\rho+p)=0 .
+$$
+
+The scale factor $a(t)$, spatial curvature parameter $k$, contents $\rho,p$ and chosen initial conditions determine the predicted evolution under the adopted law. Empirical success of a matched conventional cosmology can validate a regime of agreement. Recovering the same formula by inserting the same ingredients gives a consistency check. Derivation of the background, perturbations, matter abundance and the admissible initial state would require additional computation and independent observational constraints. [Primary background observations][FIRAS] · [Conditional cosmological fit][Planck] · [GRUT cosmology archive][Old-VI]
+
+### Vacuum shifts illustrate underdetermination
+
+Adding $cI$ to a fixed-background Hamiltonian leaves normalized density-matrix evolution unchanged. A covariant vacuum term $-\Delta\rho\int d^4x\sqrt{-g}$ changes the stress by $-\Delta\rho\,g_{\mu\nu}$. The ordinary physical distinction between those operations is an obstruction to inferring gravitating vacuum energy from ordinary response or state evolution alone. A proposed vacuum principle must say how it fixes the covariantly matched term, control renormalization and thresholds, and make contact with observations other than the value it is intended to explain. The registered vacuum investigations do not derive today's positive vacuum density. [Vacuum construction and scope][Vacuum] · [S2 obstruction ledger][S2-obstructions]
+
+### What survives from the constitutive program
+
+The original GRUT pursued a common vacuum response, with crystallinity and fluidity as organizing images and a universal relaxation scale as a candidate. An exponential memory kernel can be an effective description under appropriate hypotheses. A universal value such as the historical 41.9 million years requires evidence specific to the vacuum. The old proposed gravitational-impedance identification, approximate 689 Hz decoherence feature, dark-matter and expansion mechanisms, baryogenesis claim and proposed consciousness resonance remain historical hypotheses or unsuccessful routes at their stated scope. The early noise model's thermal-origin problem remains on the record. The central idea of internal responsiveness survives in the exact organization-dependent kernels of Chapter 3.
+
+The intermediate constitutive program used closed-time-path influence functionals, retarded response and the noise kernel. The fluctuation–dissipation and KMS relation is a standard equilibrium input with its appropriate temperature and state domain. The computed flat transverse-traceless kernel contains a cut rather than the asserted universal pole in the registered scope. Its leading spectral behavior in the stated convention is $s=5$, rejecting the registered $s=3$ in that calculation. A de Sitter tail in a specified field and state is a conditional response. The TT-only projection remains a structural selection in the archived branch. Agreement with the standard linear cosmology at the chosen parameter point is an inherited compatibility result. These findings explain why the current book uses the effective response methods without elevating a specific constitutive ansatz into a law of nature. [Constitutive framework][Old-II] · [Gravitational response calculations][Old-IV] · [Memory and time corpus][Old-V] · [Cosmology corpus][Old-VI]
+
+### Open physical obligations
+
+An admissible state of the world must make the resources of internal development possible. Closure, stationarity and cyclic clock consistency admit many states. They leave the cosmological origin of free-energy gradients and the observed thermodynamic arrow open. Long-lived local reservoirs, entropy sinks and gradients can be derived once their initial conditions and dynamics are specified. To account for their origin as features of our universe, GRUT needs boundary data or a state-selection law with observable consequences. A good organization model lowers the conceptual burden of explaining how such a world can develop. It also makes the remaining physical question more precise.
+
+# Part V. The working theory and its tests
+
+## Chapter 20. Assumptions and targets
+
+The book starts from three commitments: one closed quantum world, physically relational degrees of freedom, and a declared class of initial conditions. The fourth slot is a replaceable rule for elementary transformations. These are four kinds of input. The actual way a calculation uses them appears below. When a calculation assumes an ordinary theory in one regime and the larger project hopes to derive that theory in a deeper regime, both entries remain visible.
+
+### Common physical commitments
+
+| ID | Input and use | Scope or dependency |
+|---|---|---|
+| A01 | Treat the modeled world as one closed physical system. Count instruments, fuel, clocks and sinks in its inventory where closure is claimed. | Starting commitment. A finite model's closure is a calculational assumption about its scope. |
+| A02 | Adopt quantum states, observable algebras, positivity, Born probabilities and unitary microscopic dynamics in the quantum branch. | Established physics used as input. The classical parity branch supplies a declared classical model and its own dynamics. |
+| A03 | Specify genuine physical equivalences, symmetries and constraints for the candidate. | Includes exactly which relabelings act on all fields and records. Gauge redundancy and physical exchange symmetry have to be identified in each model. |
+| A04 | Supply a state class, physical preparation and a probability measure or weights when making a typicality claim. | Include energy, boundary, entropy, initial correlations and resources. An imposed history, Gibbs bath or graph changes the claim. |
+| A05 | Use the declared dynamics and time variable. A physical-clock version supplies a state, clock effects and conditioning denominator. | Finite Hamiltonian time and relativistic time are different levels of description. |
+| A06 | Specify the operations and effects physically available to an observer or controller. | Include contact support, ancillas, resolution, readout and costs. Access is an operational input unless derived in a given model. |
+| A07 | Specify how scales and parameters are matched across models and what errors are admitted. | A finite fit, an asymptotic estimate and a continuum correspondence need distinct controls. |
+
+### Material and operational fixtures
+
+| ID | Input and use | Scope or dependency |
+|---|---|---|
+| A08 | Supply spin representation, signs and strength of exchange, contact geometry and prepared spectral sector where used. | Spin gap, degeneracy, exact masking and logical readout use these particular algebraic and physical inputs. |
+| A09 | Supply physical parity switches, a contact energy, permitted joins and the keyed donor law in the classical benchmarks. | Classical access and work results use this model. The symmetry of its supplied operations is testable. |
+| A10 | Include energy-bearing donor packets, reset devices, reserve, retirement rule, temperature and sinks. | A single-bath identity requires its initial product and Gibbs hypotheses. The finite register fees must be matched to an implementation for a physical cost claim. |
+| A11 | Fix cue volatility, acquisition cost, age dependence and refresh rule when evaluating surplus. | A Markov key and ideal storage underlie the analytic depth limit. |
+| A12 | Fix offspring eligibility, number of slots, renewal stock, environmental dependence and assay. | The expectation identity uses conditional probabilities. Long-run branching inferences require independence or an explicitly modeled joint process. |
+| A13 | Define fault class, survivor information and the recovery target. | Recovery of a classical bit with intact backup differs from restoring arbitrary quantum payloads or repairing the backup itself. |
+| A14 | State the preparation and ledger of the finite renewal device. | Bank, packets, detuning, audit and late effect are implemented in the given Hamiltonian. Finite raw yield is the established result. |
+
+### The U₁ microscopic candidate
+
+| ID | Input and use | Scope or dependency |
+|---|---|---|
+| A15 | Use constituents and link registers transforming under the specified permutation action. | Their labels are mathematical data. A background metric is absent from the foundational candidate. Potential pair variables and factorization are still chosen kinematics. |
+| A16 | Use finite conserved per-constituent capacity with a stated sector value and physical link stages. | Supports bounded differentiation. Capacity conservation admits inequivalent geometries and different transport laws. |
+| A17 | Declare the actual elementary supports, matrix elements, rates and any size normalizations. | Incidence, pair creation, threshold transport, pivots and control scheduling are separate choices with separate controls. |
+| A18 | Test a dynamical compatibility witness for new contacts. | This is the first conjecture to replace or constrain. Its carriers, production law, allowed support and resource cost require a complete construction. |
+| A19 | Give a physical prescription for identifying emergent constituents and region records before measuring propagation. | The prescription and probe budget may be part of the test. A claimed typical metric also needs a nonvanishing yield and stability range. |
+| A20 | Retain the full interaction in locality tests, or prove a bound on eliminated states, virtual channels and the resulting error. | This is a condition on claims about full evolution. A low-energy fit may use a more restricted domain when stated. |
+
+### Continuum and empirical commitments
+
+| ID | Input and use | Scope or dependency |
+|---|---|---|
+| A21 | Use observed low-energy spacetime, general relativity, and the calibrated matter description where the continuum theory invokes them. | Adopted benchmarks. The microscopic bridge has to recover or improve them in the measured regimes. |
+| A22 | Specify phase conventions, sources, preparations and the noise or mediator class in weak-field coherence tests. | The two-path bound uses the stated branch energies and covariance. The representation of the underlying mediator is an independent inference. |
+| A23 | Fix the full action, counterterms, charge, state and order of approximation for Candidate 1. | The S2 C-series uses its original scalar action. Formation and other action variants retain separate evidence. |
+| A24 | Supply cosmological boundary and state data, matter content, metric dynamics and a covariant vacuum-energy term where used. | Their observed values and the low-entropy history are not selected by the current closure arguments. |
+| A25 | Fix empirical comparisons, uncertainty and the reachable measurement before claiming a distinctive effect. | A model can explain why an engineered construction works inside standard physics. A new law needs a result beyond its matched baseline. |
+
+### What the theory has to earn
+
+The priority targets are spontaneous identifiable constituent formation, persistent accessible records, a full-dynamics common causal architecture under scaling, and a controlled continuum comparison. Farther targets are the observed dimensionality and relativistic structure, effective matter and gravitational dynamics, the admissible cosmological state, and a distinctive observation. Quantum outcome and experience questions remain explicit rather than being bundled into any success of functional observation. New assumptions can be useful when they are independently motivated and predictive. The program earns more by retiring assumptions with derivations than by renaming them as conclusions. [Assumption and evidence basis][S2-math] · [Current U₁ scaffold][Architecture]
+
+## Chapter 21. The controlling evidence
+
+The claim that the universe can develop responsive organization draws on multiple declared constructions. The following tests locate the strongest links and the limitations that keep them physically interpretable.
+
+| Question | Earned conclusion and its boundary | Evidence |
+|---|---|---|
+| Can one collective retain an internal freedom? | Exact singlet multiplicity, geometric selection of a higher-level band, and physically exposed logical operations under specified couplings. Identifying arbitrary constituent support requires more information. | [Spin and record calculations][November] · [Constituent overlaps][U12] |
+| Can history change a later operation? | Acquired routing, source-removal and detent-relocation controls under a supplied closed Hamiltonian. Physically useful access depends on the channel. | [Routing][U3] |
+| Can useful records help structures persist or develop? | Finite response, resource-supported retention, inherited construction and restoration of an original classical label. The useful resources and fault classes matter. | [D and I replays][S1-replay] · [Finite renewal][U11] · [Tagged repair][U12] |
+| Can conservation and symmetry create a boundary? | Unmarked pair formation and capacity-dependent finite isolation, with explicit response-law and collective-receiver controls. Larger-scale geometry remains open. | [Capacity studies][U7] · [Cooperative threshold][U8] · [Establishment][U9] |
+| Can stable organization fix where influence propagates? | Stable graph records coexist with virtual bypasses. Incidence preserves supplied components. Scheduled folding and autonomous propagation require separate bounds. | [Graph loophole][U5] · [Incidence control][U6] · [Pivot analysis][U8] |
+| Can observations recover a geometry unambiguously? | Exact indistinguishable port witnesses and exact reconstruction under stronger calibrated interventions. These results apply to their physical classes. | [F1/F2 and CP-12][S2-obstructions] |
+| Do gravity, consistency and phase conditions fix matter laws? | Shared stress and constraints permit different matter cones. Charge and phase criteria permit inequivalent physical choices. | [F3][F3] · [F4][F4] |
+| Does internal clock agreement select the dynamics? | F5 preserves arbitrary supplied finite steps in its admissible cyclic class. The difference between comparing one event and selecting a law is exact. | [F5][F5] |
+| Does a prepared stable object establish a new physical species? | Candidate 1 has favorable computed energetic and linear stability results. The reporter and gravitational comparisons allow matched conventional accounts and empirical access remains open. | [C1–C4][Candidate1] |
+| Does closure derive cosmic initial conditions or today's vacuum density? | The stated histories and vacuum choices remain inputs. The tested structural and response principles leave explicit physical alternatives. | [Vacuum work][Vacuum] · [S2 negative record][S2-negative] |
+
+Earlier stages also record precise failures. Stationary symmetry and closure left the subsystem decomposition free in the tested class. Some record or force readouts had matched control models. Thermally supplied data and preparation correlations altered purported arrows or signatures. Computational repairs, such as the C2 pivot amendment, preserve the initial failure and document why the repaired proof meets the original criterion. These outcomes are scientifically useful. A positive result that survives known hostile controls makes a narrower and stronger claim. [Evidence map][S2-evidence] · [Controlling obstructions][S2-obstructions] · [Novelty audit][S2-novelty]
+
+## Chapter 22. The experiment that could connect the parts
+
+The first task is to supply one concrete law for production and transport of the compatibility witness in Chapter 13. Its matrix elements and the admissible preparations must be explicit. A bound on amplitudes can then ask whether that law permits enough first encounters and avoids an order-one collective exterior channel. Both conclusions must refer to the same variables, generator, state family and scale prescription.
+
+The smallest informative comparison has three arms. The unrestricted encounter arm calibrates assembly and collective leakage. The incidence-only arm calibrates separation and the obstruction to first contact. The witness arm must satisfy a fixed formation criterion and a fixed causal test on the same preparations. Measure selection yield, adjacency records, internal arrival, exterior contrast, time and resource costs. Predeclare which changes of predicate and calibration will count as alterations of the hypothesis.
+
+A positive finite result joins two pieces of the theory. An increasing range with independently coupled probes and controlled signal tails adds evidence for a shared causal phase. For an empirical theory of our spacetime, the phase has to recover measured large-scale dimension, approximate Lorentz symmetry and effective laws of stress, matter and motion. A predicted spatial or dynamical feature then needs a matched comparator and a measurement with calibrated uncertainty. There can be a real scientific gain at each step, including a sharp failure that isolates which premise was insufficient.
+
+### A test that comes from this book
+
+Every book-derived experiment can use the following record in its GitHub protocol. A replay uses the exact version of the source and declares whether changed conditions create a new comparison.
+
+~~~text
+Question and book chapter
+Book revision: TestingGRUT commit and books/GRUT_WORKING_THEORY.md
+Evidence inherited: GitHub commit, paths, controls and known failure
+Assumptions used: IDs from Chapter 20, with any new premise spelled out
+Model and preparation: state family, generator, resource count, scaling rule
+Test: effect or observable, protocol, time window and comparator
+Decision: numerical or analytical pass and fail conditions
+Result: raw outputs, uncertainty, replay command and review status
+Book update: changed claim, retained scope, links to the result revision
+~~~
+
+When writing a new section of this book, attach the originating test and its fixed revision. When opening a test suggested by the book, cite its chapter and fixed revision as well as the source result it extends. The live branch is the reading copy. A commit is the version used in an argument. This makes it possible to adjust the theory while preserving what any earlier test actually measured.
+
+## Chapter 23. The view of reality we can defend
+
+An interacting world can produce distinctions that stay meaningful even as its constituents change. It can contain physical observers with different access to the same global state. An event can alter an organization, and the altered organization can carry information that changes what the world can do later. In tested systems this can build protected identities, redirect information and energy, support finite renewal, and transmit a capability beyond the lifetime of its original builder. The key physical content is that the organization itself changes the possible future interactions.
+
+This working picture recovers the ambition behind the earlier idea of a responsive universe. It gives responsiveness a mechanism that can be inspected and tested. It also identifies a demanding next question. If allowable interactions can change with physical organization, why do the organized parts of our world share sufficient locality and stable relational geometry to support a common spacetime? Finite capacity, closure and protection leave that question open. A successful microscopic answer would connect the physics of internal development to the architecture of the whole.
+
+The first assembly of the book therefore carries a precise standing claim. GRUT is an integrated effective framework with physical and mathematical results inside established laws. The common microscopic selection of geometry and law remains open. Candidate 1 retains its separate disposition. External replication of the program-level record remains pending. **Foundational verdict B/C.** [Controlling verdict and reopening criteria][S2-verdict] · [Independent review packet][S2-review] · [Reopening criteria][S2-reopen]
+
+# Appendices
+
+## Appendix A. Four reusable derivations
+
+### Accessible contrast and recovery
+
+Let $\Delta=\rho_1-\rho_0$ and write $\Delta=\Delta_+-\Delta_-$ from its positive and negative spectral parts. Both parts have the same trace because $\operatorname{tr}\Delta=0$. For any effect $E$, $-\operatorname{tr}\Delta_-\le\operatorname{tr}(E\Delta)\le\operatorname{tr}\Delta_+$. Choosing $E$ to project onto the positive eigenspace achieves the upper bound. Thus unrestricted contrast is $\|\Delta\|_1/2$. With equal priors the optimal success distinguishing the two alternatives is $(1+D)/2$.
+
+If a common completely positive trace-preserving recovery map $\mathcal R$ acts on the available states, $\operatorname{tr}(E\mathcal R(\Delta))=\operatorname{tr}(\mathcal R^\dagger(E)\Delta)$. Positivity and unit preservation of $\mathcal R^\dagger$ keep the pulled-back operator an effect. This proves the recovery bound and the no-history result when the accessible states are equal. If the available effects are physically restricted, the appropriate comparison is to the input protocols that actually implement those pulled-back effects. This stresses the difference between mathematical information and access in the device. [Historical repair and operational foundations][S2-math] · [Tagged renewal controls][U12]
+
+### The entropy ledger
+
+For an initially uncorrelated $A,B$ and a unitary on their total system, $I(A:B)_{\mathrm{final}}=\Delta S_A+\Delta S_B$. The initial Gibbs state has $\ln\tau_B=-\beta H_B-\ln Z$. Expanding the relative entropy of the final bath gives $D(\rho'_B\|\tau_B)=\beta\Delta E_B-\Delta S_B$. Adding cancels the bath entropy difference. This yields the finite-reservoir identity in Chapter 7. If the bath is correlated with the apparatus at the start, the initial information changes the account. If the Hamiltonian at the endpoints changes, the work and free-energy comparison must match those endpoints. [Finite-bath result][Landauer] · [GRUT resource framework][S2-math]
+
+### Virtual dynamics from an exact elimination
+
+For $H\psi=E\psi$, put $u=P\psi$ and $w=Q\psi$, where $P+Q=I$, $PQ=0$. The complementary equation gives $w=(E-QHQ)^{-1}QHPu$ whenever the inverse exists on the complementary sector. Substituting into the retained equation gives
+
+$$
+\left[PHP+PHQ(E-QHQ)^{-1}QHP\right]u=E u .
+$$
+
+This solves the eigenvalue reduction exactly. A time-dependent approximation using an energy-independent effective Hamiltonian requires error control of the spectral band, the states and the readout at the relevant times. The complete unitary check in PR #12 supplies one such direct comparison of effect support. Counting invisible intermediate occupations alone would miss the mixed eighth-order term. [Full calculation][U12-detail] · [Linked-cluster effective Hamiltonians][SW]
+
+### What calibrated data can identify
+
+View preparations and dynamics as physical model data modulo true equivalences. A target $L$ can be recovered from observations $R$ on that class only if it is constant on each fiber $R^{-1}(r)$. When it is constant, define the inferred $L$ at response $r$ by its value on any representative. When it varies, no function of $r$ can recover it for every candidate. This elementary criterion explains why equality of all measured curves can coexist with different hidden physics. Extra data or a principled class restriction can remove a chosen ambiguity. Their own physical availability and motivation become the next premises. [F-series counterexamples and reconstruction][S2-obstructions]
+
+## Appendix B. TestingGRUT research index
+
+The archive is pinned to [TestingGRUT at 54ef3ed][Testing-tree], the S2 source revision used by this first assembly. The earlier [S1 inventory and campaign replay][S1-replay] and [S2 evidence map][S2-evidence] give claim-level detail. The list below goes from the book's scientific questions to protocols, derivations, controls and raw output. Repository archives include unexecuted proposals and failed runs. A path's existence is provenance. Scientific standing follows the controlling result and review in the relevant packet.
+
+### From a chapter to the controlling work
+
+| Subject in this book | TestingGRUT campaigns and controlling record |
+|---|---|
+| Chapters 1–4. Closed dynamics, physical observation and internal clocks | [Closure and selection work][Closure] · [Access obstruction][Access] · [Measurement adjudication][Born-audit] · [Construction 1][Construction1] · [F5][F5] |
+| Chapters 5–9. Organization, resources and development | [D1/I1 contact and recovery evidence][I1] · [D2 ordering][D2] · [D3 restoration][D3] · [D4 recognition][D4] · [D5 prospective history][D5] · [D6 learned response][D6] · [D7 logical payload][D7] · [I2][I2] · [I3][I3] |
+| Chapters 10–14. Relational geometry and causal support | [CP-12 source-resolved test][CP12] · [F1 reconstruction][F1] · [F2 complementary interactions][F2] · [F3 kinetic cone][F3] · [GRUT-RAI results through U₁C][RAI-tree] |
+| Chapters 15–19. Gravitation, gauge, matter and vacuum | [Constitutive and gravitational record][Old-IV] · [F4 charges][F4] · [Candidate 1][Candidate1] · [Formation review][Formation] · [Vacuum][Vacuum] · [Reported gravitational coherence file][Gravity-records] |
+| Chapters 20–23. Gates, alternatives and next experiments | [Frozen S1 result archive][S1-replay] · [S2 evidence][S2-evidence] · [Obstructions][S2-obstructions] · [Negative results][S2-negative] · [External review][S2-review] |
+
+### Companion calculations outside TestingGRUT
+
+The GRUT-RAI repository contains the later U₁ experiments. The source revision for the combined stack is [f3f506c][RAI-tree]. The PRs describe the individual dependency and readout. The pinned tree contains their source, specification, output and evidence notes.
+
+| GRUT-RAI packet | Reading point |
+|---|---|
+| [PR #3][U3] | Fixed-law response kernels, acquired routing, cue removal, relocated record and phase-sensitive access. |
+| [PR #5][U5] and [PR #6][U6] | Virtual graph bypass and incidence-gated exact isolation with acquired routing. |
+| [PR #7][U7] and [PR #8][U8] | Unmarked boundaries, comparative transport thresholds, coherence restrictions and pivot-depth bounds. |
+| [PR #9][U9] | Multistage establishment, weak encounters, joint cut bound and adverse triangle-yield result. |
+| [PR #10][U10] and [PR #11][U11] | Resource-supported retention, exact two-packet renewal effects and prepared-cycle autonomy. |
+| [PR #12][U12] | Exact tagged lift, overlapping constituent codes, rational virtual coefficient and fixed-rate history protection on a prepared chain. |
+
+The [V1 release packet][V1], [V2 consolidation][V2], [V3 inheritance archive][V3] and [V4 viability archive][V4] are the separate dated developmental fixtures used in this book. The later V5 generative and continuous adaptive results are described as reported work until their replay sources receive a fixed review and license the stronger claim. The [December architecture note][Architecture] is the starting outline for this master. The present book expands it into a narrative, an assumption ledger and a GitHub research index.
+
+
+### Companion benchmarks
+
+These dated research notes were read alongside the GitHub record. The hashes identify the precise local source documents used for this assembly. The underlying notes originate outside the pinned TestingGRUT tree. Their in-book results can be cited at the chapter and commit of this manuscript. A new replay should attach the exact benchmark inputs and code to its GitHub evidence.
+
+| Benchmarks | Source filename |
+|---|---|
+| V1 exchange hierarchy | GRUT_V1.0_RC.md |
+| V2 cumulative development | GRUT_V2.0_Developmental_Working_Theory.md |
+| V3 finite inheritance | GRUT_V3_Inheritance.md |
+| V4 regeneration and parity | GRUT_V4_Regeneration_and_Developmental_Viability.md |
+| 29 November working synthesis | GRUT_Working_Theory_2026-11-29.md |
+| Weak-field coherence and record calculation | GRUT_Gravity_Coherence_and_Physical_Records.md |
+| 1 December architecture sketch | GRUT_Working_Theory_Architecture_2026-12-01.md |
+
+SHA-256 values in the same order:
+
+~~~text
+8c05bd365d613d16843e408f58e536f65645dcbd5980358a501519a23ffee165  V1
+f0d435793346f72cc4e53d0f7083e849c4af66100f1b19c236311dac5b6379ea  V2
+d4c1c49e6ae713d0177992069d39a63f74cec9f4b4c50c32e630b5f6751b218a  V3
+ca337def768ecb4fbc17d1117f054d8bfb90c9fad673e48b08d32840e7d8c691  V4
+811b846aed6620c2a00a673b3aef7b535406828c68baa99beed05adec52db9c7  November
+3c10ce27e22de417debcae7797021a52e47f45c5aa060e03b1e47468dbe122a1  Gravity-records
+15768b9dfdf0090d02e661b3ef12926d177d323b86937da7a5869b5f1c31a16e  Architecture
+~~~
+
+<!-- BEGIN PINNED REPOSITORY DIRECTORY INDEX -->
+
+### Inventory at the source revision
+
+This snapshot contains **8,134 tracked paths** and **1,734 Markdown files**. The research directory contains **6,339 tracked paths** in **106 campaign directories**. The fixed source tree makes all paths discoverable, including numerical artifacts and notes outside the main scientific narrative.
+
+| Repository area | Tracked paths at the source revision |
+|---|---:|
+| [research](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research) | 6,339 |
+| [PHYSICS_LEDGER](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/PHYSICS_LEDGER) | 520 |
+| [Root-level files](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d) | 390 |
+| [calc](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/calc) | 263 |
+| [program](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/program) | 172 |
+| [provenance](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/provenance) | 124 |
+| [playground](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/playground) | 80 |
+| [rrp](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/rrp) | 55 |
+| [archive](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/archive) | 53 |
+| [release](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/release) | 48 |
+| [GRUT_III](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/GRUT_III) | 37 |
+| [uploads](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/uploads) | 22 |
+| [books](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/books) | 12 |
+| [docs](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/docs) | 7 |
+| [handover](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/handover) | 7 |
+| [de Sitter absorptive response v1.0](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/GRUT_de_Sitter_Absorptive_Response_v1.0) | 3 |
+| [.vscode](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/.vscode) | 1 |
+| [gate](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/gate) | 1 |
+
+### Campaign directory index
+
+The groupings aid navigation. Each title opens the directory at the same commit. The entry points are files present in that directory and can include exploratory materials. Governing verdicts and dependencies are identified in the chapter cross-reference and campaign packets.
+
+#### Relational graphs, gauge dynamics and causal probes
+
+| Campaign directory | Tracked paths | First reference |
+|---------------------------------------------------------------|--------------:|-------------------|
+| [charged density dynamics · 20261015](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/charged_density_dynamics_20261015) | 36 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/charged_density_dynamics_20261015/REPORT.md) |
+| [charged memory bridge · 20261015](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/charged_memory_bridge_20261015) | 12 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/charged_memory_bridge_20261015/REPORT.md) |
+| [cp12 active host feasibility · 20261016](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_active_host_feasibility_20261016) | 36 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_active_host_feasibility_20261016/REPORT.md) |
+| [cp12 autonomous flux gate](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_autonomous_flux_gate) | 39 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_autonomous_flux_gate/REPORT.md) |
+| [cp12 charged accessibility gate](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_charged_accessibility_gate) | 15 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_charged_accessibility_gate/REPORT.md) |
+| [cp12 connected bridge penalty](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_connected_bridge_penalty) | 3 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_connected_bridge_penalty/REPORT.md) |
+| [cp12 distance history](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_distance_history) | 27 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_distance_history/REPORT.md) |
+| [cp12 dynamical suppression · 20261015](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_dynamical_suppression_20261015) | 35 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_dynamical_suppression_20261015/REPORT.md) |
+| [cp12 energy matched preparation](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_energy_matched_preparation) | 18 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_energy_matched_preparation/REPORT.md) |
+| [cp12 exchangeability selection](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_exchangeability_selection) | 1 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_exchangeability_selection/REPORT.md) |
+| [cp12 extensive circulation bounds](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_extensive_circulation_bounds) | 20 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_extensive_circulation_bounds/REPORT.md) |
+| [cp12 flux loop gate](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_flux_loop_gate) | 37 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_flux_loop_gate/REPORT.md) |
+| [cp12 flux protection tradeoff](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_flux_protection_tradeoff) | 2 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_flux_protection_tradeoff/REPORT.md) |
+| [cp12 ground connectivity](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_ground_connectivity) | 33 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_ground_connectivity/REPORT.md) |
+| [cp12 holonomy locality gate](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_holonomy_locality_gate) | 2 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_holonomy_locality_gate/REPORT.md) |
+| [cp12 local circulation resource](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_local_circulation_resource) | 13 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_local_circulation_resource/REPORT.md) |
+| [cp12 phase motif indistinguishability](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_phase_motif_indistinguishability) | 2 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_phase_motif_indistinguishability/REPORT.md) |
+| [cp12 preparation minentropy audit](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_preparation_minentropy_audit) | 2 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_preparation_minentropy_audit/REPORT.md) |
+| [cp12 protected loop onset](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_protected_loop_onset) | 2 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_protected_loop_onset/REPORT.md) |
+| [cp12 qn degree2 ground exclusion](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_qn_degree2_ground_exclusion) | 6 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_qn_degree2_ground_exclusion/REPORT.md) |
+| [cp12 relational record gate](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_relational_record_gate) | 27 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_relational_record_gate/REPORT.md) |
+| [cp12 response error gate](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_response_error_gate) | 14 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_response_error_gate/REPORT.md) |
+| [cp12 shortcut dynamics · 20261015](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_shortcut_dynamics_20261015) | 24 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_shortcut_dynamics_20261015/REPORT.md) |
+| [cp12 source resolved propagation · 20261015](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_source_resolved_propagation_20261015) | 45 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_source_resolved_propagation_20261015/REPORT.md) |
+| [cp12 topology sensitive preparation](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_topology_sensitive_preparation) | 15 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_topology_sensitive_preparation/REPORT.md) |
+| [cp12 unfiltered record gate](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_unfiltered_record_gate) | 25 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_unfiltered_record_gate/REPORT.md) |
+| [cp12 unmasked formation](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_unmasked_formation) | 15 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_unmasked_formation/REPORT.md) |
+| [formation entropy bridge · 20261015](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/formation_entropy_bridge_20261015) | 1 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/formation_entropy_bridge_20261015) |
+| [loop density construction · 20261015](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/loop_density_construction_20261015) | 1 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/loop_density_construction_20261015) |
+| [shortcut locality builder · 20261015](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/shortcut_locality_builder_20261015) | 2 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/shortcut_locality_builder_20261015/REPORT.md) |
+
+#### Physical records, development and transport instruments
+
+| Campaign directory | Tracked paths | First reference |
+|---------------------------------------------------------------|--------------:|-------------------|
+| [GRUT construction 1 · 20261106](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_construction_1_20261106) | 10 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_construction_1_20261106/REPORT.md) |
+| [GRUT d2 development · 20261123](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d2_development_20261123) | 24 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d2_development_20261123/REPORT.md) |
+| [GRUT d3 record repair · 20261124](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d3_record_repair_20261124) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d3_record_repair_20261124/REPORT.md) |
+| [GRUT d4 internal recognition · 20261124](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d4_internal_recognition_20261124) | 20 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d4_internal_recognition_20261124/REPORT.md) |
+| [GRUT d5 prospective · 20261124](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d5_prospective_20261124) | 21 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d5_prospective_20261124/REPORT.md) |
+| [GRUT d6 adaptive · 20261125](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d6_adaptive_20261125) | 14 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d6_adaptive_20261125/REPORT.md) |
+| [GRUT d7 functional recovery · 20261125](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d7_functional_recovery_20261125) | 11 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d7_functional_recovery_20261125/REPORT.md) |
+| [GRUT i1 integrated · 20261125](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_i1_integrated_20261125) | 21 | [Derivations](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_i1_integrated_20261125/DERIVATIONS.md) |
+| [GRUT i2 persistence · 20261125](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_i2_persistence_20261125) | 17 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_i2_persistence_20261125/REPORT.md) |
+| [GRUT i3 predictive memory · 20261126](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_i3_predictive_memory_20261126) | 18 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_i3_predictive_memory_20261126/REPORT.md) |
+| [GRUT memory candidate · 20261019](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_memory_candidate_20261019) | 32 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_memory_candidate_20261019/REPORT.md) |
+| [GRUT memory candidate 20261019 review](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_memory_candidate_20261019_review) | 3 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_memory_candidate_20261019_review) |
+| [GRUT moving channel encoding · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_moving_channel_encoding_20261018) | 17 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_moving_channel_encoding_20261018/REPORT.md) |
+| [GRUT p1 preparation · 20261017](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_p1_preparation_20261017) | 21 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_p1_preparation_20261017/REPORT.md) |
+
+#### Foundational inference, vacuum and program synthesis
+
+| Campaign directory | Tracked paths | First reference |
+|---------------------------------------------------------------|--------------:|-------------------|
+| [GRUT closed whole handoff · 20261019](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closed_whole_handoff_20261019) | 2 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closed_whole_handoff_20261019) |
+| [GRUT closed whole theory · 20261019](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closed_whole_theory_20261019) | 46 | [Overview](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closed_whole_theory_20261019/README.md) |
+| [GRUT closure control · 20261019](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closure_control_20261019) | 2 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closure_control_20261019) |
+| [GRUT closure forcing · 20261027](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closure_forcing_20261027) | 84 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closure_forcing_20261027) |
+| [GRUT closure fork · 20261019](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closure_fork_20261019) | 15 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closure_fork_20261019/REPORT.md) |
+| [GRUT emergence synthesis · 20261105](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_emergence_synthesis_20261105) | 24 | [Overview](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_emergence_synthesis_20261105/README.md) |
+| [GRUT f1 operational reconstruction · 20261126](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f1_operational_reconstruction_20261126) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f1_operational_reconstruction_20261126/REPORT.md) |
+| [GRUT f2 complementary interactions · 20261126](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f2_complementary_interactions_20261126) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f2_complementary_interactions_20261126/REPORT.md) |
+| [GRUT f3 coupled consistency · 20261126](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f3_coupled_consistency_20261126) | 22 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f3_coupled_consistency_20261126/REPORT.md) |
+| [GRUT f4 charge selection · 20261126](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f4_charge_selection_20261126) | 20 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f4_charge_selection_20261126/REPORT.md) |
+| [GRUT f5 closure consistency · 20261127](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f5_closure_consistency_20261127) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f5_closure_consistency_20261127/REPORT.md) |
+| [GRUT foundational access · 20261106](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_foundational_access_20261106) | 3 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_foundational_access_20261106/REPORT.md) |
+| [GRUT q vacuum construction · 20261021](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_q_vacuum_construction_20261021) | 132 | [Handoff](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_q_vacuum_construction_20261021/HANDOFF.md) |
+| [GRUT research reset · 20261106](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_research_reset_20261106) | 181 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_research_reset_20261106) |
+| [GRUT s1 integrated synthesis · 20261127](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s1_integrated_synthesis_20261127) | 18 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s1_integrated_synthesis_20261127) |
+| [GRUT s2 final synthesis · 20261128](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128) | 12 | [Synthesis](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/GRUT_WORKING_THEORY_FINAL.md) |
+| [GRUT vacuum principle · 20261021](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_vacuum_principle_20261021) | 33 | [Overview](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_vacuum_principle_20261021/README.md) |
+| [GRUT working theory v2 · 20261101](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_working_theory_v2_20261101) | 1901 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_working_theory_v2_20261101) |
+
+#### Matter, formation and parallel constructive campaigns
+
+| Campaign directory | Tracked paths | First reference |
+|---------------------------------------------------------------|--------------:|-------------------|
+| [constructive sprint · 20261015](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/constructive_sprint_20261015) | 58 | [Overview](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/constructive_sprint_20261015/README.md) |
+| [GRUT a1 fixed conversion · 20261017](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_a1_fixed_conversion_20261017) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_a1_fixed_conversion_20261017/REPORT.md) |
+| [GRUT b1 neutral escape · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b1_neutral_escape_20261018) | 21 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b1_neutral_escape_20261018/REPORT.md) |
+| [GRUT b2 actual source · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_actual_source_20261018) | 17 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_actual_source_20261018/REPORT.md) |
+| [GRUT b2 bulk boundary · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_bulk_boundary_20261018) | 18 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_bulk_boundary_20261018/REPORT.md) |
+| [GRUT b2 collision channel · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_collision_channel_20261018) | 18 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_collision_channel_20261018/REPORT.md) |
+| [GRUT b2 consolidation · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_consolidation_20261018) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_consolidation_20261018/REPORT.md) |
+| [GRUT b2 diagnosis · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_diagnosis_20261018) | 30 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_diagnosis_20261018/REPORT.md) |
+| [GRUT b2 feasibility closeout · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_feasibility_closeout_20261018) | 9 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_feasibility_closeout_20261018) |
+| [GRUT b2 instrument stability · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_instrument_stability_20261018) | 18 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_instrument_stability_20261018/REPORT.md) |
+| [GRUT b2 kernel note · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_kernel_note_20261018) | 3 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_kernel_note_20261018) |
+| [GRUT b2 real axis · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_real_axis_20261018) | 20 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_real_axis_20261018/REPORT.md) |
+| [GRUT b2 right boundary · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_right_boundary_20261018) | 18 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_right_boundary_20261018/REPORT.md) |
+| [GRUT b2 scaling analysis · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_scaling_analysis_20261018) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_scaling_analysis_20261018/REPORT.md) |
+| [GRUT b2 source bridge · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_source_bridge_20261018) | 17 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_source_bridge_20261018/REPORT.md) |
+| [GRUT b2 source output · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_source_output_20261018) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_source_output_20261018/REPORT.md) |
+| [GRUT b2 source spectrum · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_source_spectrum_20261018) | 24 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_b2_source_spectrum_20261018/REPORT.md) |
+| [GRUT c1 quantum channels · 20261127](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_c1_quantum_channels_20261127) | 15 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_c1_quantum_channels_20261127/REPORT.md) |
+| [GRUT c2 continuum stability · 20261127](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_c2_continuum_stability_20261127) | 14 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_c2_continuum_stability_20261127/REPORT.md) |
+| [GRUT c3 empirical feasibility · 20261127](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_c3_empirical_feasibility_20261127) | 10 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_c3_empirical_feasibility_20261127/REPORT.md) |
+| [GRUT c4 gravitational accessibility · 20261127](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_c4_gravitational_accessibility_20261127) | 12 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_c4_gravitational_accessibility_20261127/REPORT.md) |
+| [GRUT candidate 1 · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_20261018) | 46 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_20261018/REPORT.md) |
+| [GRUT candidate 1 energy · 20261019](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_energy_20261019) | 34 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_energy_20261019/REPORT.md) |
+| [GRUT candidate 1 fluctuations · 20261019](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_fluctuations_20261019) | 36 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_fluctuations_20261019/REPORT.md) |
+| [GRUT candidate 1 quantum · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_quantum_20261018) | 34 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_quantum_20261018/REPORT.md) |
+| [GRUT candidate 1 stability · 20261018](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_stability_20261018) | 61 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_candidate_1_stability_20261018/REPORT.md) |
+| [GRUT formation review · 20261025](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_formation_review_20261025) | 1120 | [File list](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_formation_review_20261025) |
+| [GRUT issue13 3d review · 20261021](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_issue13_3d_review_20261021) | 257 | [Overview](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_issue13_3d_review_20261021/README.md) |
+| [GRUT issue13 cross review · 20261020](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_issue13_cross_review_20261020) | 62 | [Overview](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_issue13_cross_review_20261020/README.md) |
+| [GRUT issue13 wall history · 20261020](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_issue13_wall_history_20261020) | 635 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_issue13_wall_history_20261020/REPORT.md) |
+| [path b protected transport · 20261016](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/path_b_protected_transport_20261016) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/path_b_protected_transport_20261016/REPORT.md) |
+| [wm2 charge constraint · 20261017](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_charge_constraint_20261017) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_charge_constraint_20261017/REPORT.md) |
+| [wm2 conditioned receiver · 20261016](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_conditioned_receiver_20261016) | 29 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_conditioned_receiver_20261016/REPORT.md) |
+| [wm2 defect assembly · 20261016](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_defect_assembly_20261016) | 19 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_defect_assembly_20261016/REPORT.md) |
+| [wm2 detuning receiver · 20261016](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_detuning_receiver_20261016) | 17 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_detuning_receiver_20261016/REPORT.md) |
+| [wm2 fuel lock · 20261016](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_fuel_lock_20261016) | 20 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_fuel_lock_20261016/REPORT.md) |
+| [wm2 generator classification · 20261017](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_generator_classification_20261017) | 18 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_generator_classification_20261017/REPORT.md) |
+| [wm2 history formation · 20261016](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_history_formation_20261016) | 24 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_history_formation_20261016/REPORT.md) |
+| [wm2 many carrier · 20261017](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_many_carrier_20261017) | 23 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_many_carrier_20261017/REPORT.md) |
+| [wm2 physical regime · 20261017](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_physical_regime_20261017) | 42 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_physical_regime_20261017/REPORT.md) |
+| [wm2 positive residual · 20261017](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_positive_residual_20261017) | 35 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_positive_residual_20261017/REPORT.md) |
+| [wm2 prepared disorder · 20261016](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_prepared_disorder_20261016) | 16 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_prepared_disorder_20261016/REPORT.md) |
+| [wm2 proof matter challenge · 20261017](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_proof_matter_challenge_20261017) | 22 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_proof_matter_challenge_20261017/REPORT.md) |
+| [wm2 schmidt receiver · 20261017](https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_schmidt_receiver_20261017) | 43 | [Report](https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/wm2_schmidt_receiver_20261017/REPORT.md) |
+
+### Browse every path in the pinned archive
+
+From a checkout containing the source commit, list the complete tree or drill into an area. The pin documents the evidence used by the first assembly. Later research can add new source pins and chapter references.
+
+~~~sh
+archive_revision=54ef3edfc186dcaa86307e3b91fd59220e302a0d
+git ls-tree -r --name-only "$archive_revision"
+git ls-tree -r --name-only "$archive_revision" research/reality_framework
+~~~
+
+<!-- END PINNED REPOSITORY DIRECTORY INDEX -->
+
+## Appendix C. Reading, reproducing and exporting the book
+
+### Where to check the exact tests
+
+The [S2 reproduction index][S2-replay] pins the C1–C4 commands, archive hashes, failed first runs and accepted verification scope. It links to the [S1 replay index][S1-replay] for the D, I and F series. For the recent relational models the [PR #11 packet][U11] specifies the two-packet replay, clock and transport controls. The [PR #12 derivations][U12-detail] give both a numerical replay and a separate rational test at the constituent result revision. Floating-point re-creation can require the recorded software and error tolerance. Preserving raw source and test definitions lets readers check any update independently of the prose.
+
+### Turn the single Markdown source into a PDF
+
+The Markdown file includes the manuscript metadata, contents, math, tables and links. It is the maintained source. Pandoc reads the front matter and displays the equations. One portable export uses Pandoc and LibreOffice Writer from the repository root:
+
+~~~sh
+pandoc books/GRUT_WORKING_THEORY.md --from=markdown+gfm_auto_identifiers \
+  --to=docx --standalone -o GRUT_WORKING_THEORY.docx
+soffice --headless --convert-to pdf GRUT_WORKING_THEORY.docx
+~~~
+
+For a browser-print edition with the embedded page styling, generate a standalone HTML file and open it locally. Use the browser's Print to PDF command and enable background colors if desired. The MathML equations need no remote script.
+
+~~~sh
+pandoc books/GRUT_WORKING_THEORY.md --from=markdown+gfm_auto_identifiers \
+  --to=html5 --standalone --section-divs --mathml \
+  -o GRUT_WORKING_THEORY.html
+~~~
+
+Use a filename or metadata that records the source commit when sharing a PDF. Pagination depends on the available fonts and rendering engine. Making scientific changes in the Markdown keeps the reading and archived versions traceable. A commit-pinned PDF is an export of that version.
+
+### Primary physics references used in this first assembly
+
+- [Hensen et al., loophole-free Bell inequality violation][Bell]. Operational quantum correlations in the reported experiment.
+- [LIGO and Virgo, gravitational waves from a binary black hole merger][LIGO]. An empirical dynamical gravity benchmark.
+- [Fixsen et al., full COBE/FIRAS microwave spectrum][FIRAS] and [Planck 2018 cosmological parameters][Planck]. Thermal spectrum and the observed cosmological comparison.
+- [Kretschmann, Kribs and Spekkens, private and correctable subsystems][QEC]. General context for hiding distinctions and making them recoverable given access.
+- [Reeb and Wolf, finite-size Landauer principle][Landauer]. Correlations and changes in a finite bath enter the erasure account.
+- [Nachtergaele and Sims, Lieb–Robinson bounds][LR] and [Bravyi, DiVincenzo and Loss, Schrieffer–Wolff transformation][SW]. Physical locality and control of effective interactions, with stated support premises.
+- [Fendley, strong zero modes][Fendley]. Conventional context for fixed-rate protected history on a prepared Ising chain.
+- [Bose et al., gravity-mediated branch phases][Bose] and [Kafri, Taylor and Milburn, a classical channel model][KTM]. Distinct weak-field coherence comparisons.
+
+[Testing-tree]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d
+[RAI-tree]: https://github.com/ryangrvr/GRUT-RAI/tree/f3f506c742958029deb73ef833cee569d27b1860
+[S2]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/GRUT_WORKING_THEORY_FINAL.md
+[S2-verdict]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/FINAL_PROGRAM_VERDICT.md
+[S2-evidence]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/FINAL_EVIDENCE_MAP.md
+[S2-math]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/COMPLETE_MATHEMATICAL_FRAMEWORK.md
+[S2-obstructions]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/FOUNDATIONAL_OBSTRUCTIONS.md
+[S2-negative]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/NEGATIVE_RESULTS_INDEX.md
+[S2-novelty]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/SCIENTIFIC_NOVELTY_AND_LIMITATIONS.md
+[S2-replay]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/REPRODUCTION_INDEX.md
+[S2-review]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/EXTERNAL_RAI_REVIEW_PACKET.md
+[S2-reopen]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/RESEARCH_REOPENING_CRITERIA.md
+[S1-replay]: https://github.com/ryangrvr/TestingGRUT/blob/a2b6d3a2a806e52b088ad3fa10f8ce789d6659a9/research/reality_framework/grut_s1_integrated_synthesis_20261127/REPRODUCTION_INDEX.md
+[Old-corpus]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/books/CORPUS_CHARTER.md
+[Old-II]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/books/BOOK_II_CONSTITUTIVE_FRAMEWORK.md
+[Old-IV]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/books/BOOK_IV_GRAVITY_SPACETIME_RESPONSE.md
+[Old-V]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/books/BOOK_V_MEMORY_THERMODYNAMICS_TIME.md
+[Old-VI]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/books/BOOK_VI_COSMOLOGY.md
+[Closure]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_closure_forcing_20261027
+[Access]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_foundational_access_20261106/REPORT.md
+[Born-audit]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/program/EC_BORN_01_PHASE2A_ADJUDICATION.md
+[Construction1]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_construction_1_20261106/REPORT.md
+[D2]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d2_development_20261123/PROOF.md
+[D3]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d3_record_repair_20261124/PROOF.md
+[D4]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d4_internal_recognition_20261124/PROOF.md
+[D5]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d5_prospective_20261124/PROOF.md
+[D6]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d6_adaptive_20261125/PROOF.md
+[D7]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_d7_functional_recovery_20261125/PROOF.md
+[I1]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_i1_integrated_20261125
+[I2]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_i2_persistence_20261125/DERIVATIONS.md
+[I3]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_i3_predictive_memory_20261126/FEASIBILITY.md
+[CP12]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/cp12_source_resolved_propagation_20261015/REPORT.md
+[F1]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f1_operational_reconstruction_20261126
+[F2]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f2_complementary_interactions_20261126
+[F3]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f3_coupled_consistency_20261126/CONE_OBSTRUCTION.md
+[F4]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f4_charge_selection_20261126
+[F5]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_f5_closure_consistency_20261127/DERIVATIONS.md
+[Candidate1]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/CANDIDATE_1_FINAL_REPORT.md
+[Formation]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_formation_review_20261025
+[Vacuum]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_vacuum_principle_20261021
+[U3]: https://github.com/ryangrvr/GRUT-RAI/pull/3
+[U5]: https://github.com/ryangrvr/GRUT-RAI/pull/5
+[U6]: https://github.com/ryangrvr/GRUT-RAI/pull/6
+[U7]: https://github.com/ryangrvr/GRUT-RAI/pull/7
+[U8]: https://github.com/ryangrvr/GRUT-RAI/pull/8
+[U9]: https://github.com/ryangrvr/GRUT-RAI/pull/9
+[U10]: https://github.com/ryangrvr/GRUT-RAI/pull/10
+[U11]: https://github.com/ryangrvr/GRUT-RAI/pull/11
+[U12]: https://github.com/ryangrvr/GRUT-RAI/pull/12
+[U12-detail]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/relational_constituents_20261201/EFFECTIVE_INTERACTIONS.md
+[V1]: #companion-benchmarks
+[V2]: #companion-benchmarks
+[V3]: #companion-benchmarks
+[V4]: #companion-benchmarks
+[November]: #companion-benchmarks
+[Gravity-records]: #companion-benchmarks
+[Architecture]: #companion-benchmarks
+[Bell]: https://arxiv.org/abs/1508.05949
+[LIGO]: https://doi.org/10.1103/PhysRevLett.116.061102
+[FIRAS]: https://arxiv.org/abs/astro-ph/9605054
+[Planck]: https://arxiv.org/abs/1807.06209
+[Landauer]: https://arxiv.org/abs/1306.4352
+[QEC]: https://arxiv.org/abs/0711.3438
+[LR]: https://arxiv.org/abs/math-ph/0506030
+[SW]: https://arxiv.org/abs/1105.0675
+[Fendley]: https://arxiv.org/abs/1512.03441
+[Bose]: https://arxiv.org/abs/1707.06050
+[KTM]: https://arxiv.org/abs/1401.0946
