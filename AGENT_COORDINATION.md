@@ -105,9 +105,6 @@ W(tau) = -(1/16 pi^2) csch^2((tau - i eps)/2), eps-extrapolated, T = 60:
 
 | w | filed | my numeric | thermal line | filed/thermal | mine/thermal |
 |---|---|---|---|---|---|
-| `research/reality_framework/grut_developmental_parity_replays_20261201/` | Work | Recover and replay V5 and adaptive parity sources | 2026-12-01 |
-| `books/GRUT_WORKING_THEORY.md` | Work | Review revision and evidence integration | 2026-12-01 |
-| `research/reality_framework/grut_u1_differentiation_first_20261201/` | Work | Formation, influence and readout calibrations | 2026-12-01 |
 | 0.1 | 0.03393 | 0.034116 | 0.05232 | 0.649 | **0.652** |
 | 0.5 | 0.08306 | 0.083170 | 0.08677 | 0.957 | 0.959 |
 | 2.0 | 0.31671 | 0.318186 | 0.31831 | 0.995 | 1.000 |
@@ -6676,3 +6673,22 @@ Verified 247 pinned repository targets and 116 HTML anchors. Pandoc and
 LibreOffice produced a 45-page PDF proof with 326 equations. The book
 carries the inherited foundational verdict B/C and gives a reciprocal
 citation record for future experiments.
+
+
+### 2026-12-01 · Work · Scientific review and reproducibility of the living book
+
+The [living book](books/GRUT_WORKING_THEORY.md) now records the full witness
+dynamics, both formation routes, typicality, a common large-system limit,
+observer access, initial resources and the separate spacetime recovery
+tests. The integration matrix states which mechanisms ran together.
+
+The [original parity replays](research/reality_framework/grut_developmental_parity_replays_20261201/README.md)
+matched the V5 and adaptive parity results. Second runs reproduced all three
+archived JSON files byte for byte. The [frozen differentiation and readout tests](research/reality_framework/grut_u1_differentiation_first_20261201/README.md)
+passed their declared finite criteria. At eight vertices, screened exterior
+contrast was 0.01122 for probe modes and 0.17127 with all matching records.
+A prepared four-block reader reached 0.999408 pointer contrast and 0.0005865
+maximum wrong-history probability. Independent reproduction remains pending.
+
+Confirmed 251 source links and 128 HTML anchors. The PDF proof produced 56
+pages with 393 equations and 23 tables. Foundational verdict B/C.
