@@ -105,6 +105,8 @@ W(tau) = -(1/16 pi^2) csch^2((tau - i eps)/2), eps-extrapolated, T = 60:
 
 | w | filed | my numeric | thermal line | filed/thermal | mine/thermal |
 |---|---|---|---|---|---|
+| `books/GRUT_WORKING_THEORY.md` | Work | Review revision and evidence integration | 2026-12-01 |
+| `research/reality_framework/grut_u1_differentiation_first_20261201/` | Work | Formation, influence and readout calibrations | 2026-12-01 |
 | 0.1 | 0.03393 | 0.034116 | 0.05232 | 0.649 | **0.652** |
 | 0.5 | 0.08306 | 0.083170 | 0.08677 | 0.957 | 0.959 |
 | 2.0 | 0.31671 | 0.318186 | 0.31831 | 0.995 | 1.000 |
