@@ -1,0 +1,151 @@
+{
+  "adverse_extra_flip": {
+    "0.0": {
+      "energy_shell": 4,
+      "expected_spent_work": 1.8423545084824735,
+      "pointer_contrast": 1.0000000000000004,
+      "reference_fidelity_pointer_coherent_inverse": 1.0,
+      "reference_fidelity_pointer_traced": 0.4999999999999999,
+      "two_repairs": 0.891806656761246,
+      "wrong_history": 0.0,
+      "wrong_history_and_complete": 0.0
+    },
+    "0.025": {
+      "energy_shell": 4,
+      "expected_spent_work": 1.8402003329664107,
+      "pointer_contrast": 0.9961323805311402,
+      "reference_fidelity_pointer_coherent_inverse": 0.9959930389410679,
+      "reference_fidelity_pointer_traced": 0.4974024514179835,
+      "two_repairs": 0.8905658145188697,
+      "wrong_history": 0.004006284324346014,
+      "wrong_history_and_complete": 0.0022057537982357223
+    },
+    "0.075": {
+      "energy_shell": 4,
+      "expected_spent_work": 1.823090734204244,
+      "pointer_contrast": 0.9657344605850109,
+      "reference_fidelity_pointer_coherent_inverse": 0.9646525522561836,
+      "reference_fidelity_pointer_traced": 0.47719053939168693,
+      "two_repairs": 0.8806952832242881,
+      "wrong_history": 0.0352936683559091,
+      "wrong_history_and_complete": 0.019449973974251696
+    },
+    "0.15": {
+      "energy_shell": 4,
+      "expected_spent_work": 1.7669448409086521,
+      "pointer_contrast": 0.8699680697419565,
+      "reference_fidelity_pointer_coherent_inverse": 0.8677735811841881,
+      "reference_fidelity_pointer_traced": 0.41599782514003636,
+      "two_repairs": 0.8481106530000788,
+      "wrong_history": 0.13141847720615502,
+      "wrong_history_and_complete": 0.0726089476170901
+    }
+  },
+  "analytical_two_repairs": 0.8918066567612453,
+  "declared_gate": true,
+  "disabled_work": {
+    "energy_shell": 4,
+    "expected_spent_work": 0.0,
+    "pointer_contrast": 1.0000000000000004,
+    "reference_fidelity_pointer_coherent_inverse": 1.0000000000000004,
+    "reference_fidelity_pointer_traced": 0.4999999999999999,
+    "two_repairs": 0.0,
+    "wrong_history": 0.0,
+    "wrong_history_and_complete": 0.0
+  },
+  "full_tape_reduction": {
+    "current_at_pi": [
+      0.023961112507069532,
+      -0.047922225014139036,
+      0.047922225014139064,
+      0.4066468269693717
+    ],
+    "full_amplitude_residual": 3.95516952522712e-16,
+    "grade_multiplicities": [
+      1,
+      3,
+      3,
+      9,
+      9
+    ],
+    "labelled_register_states": 50
+  },
+  "history": {
+    "energy_shell": 4,
+    "expected_spent_work": 1.8423545084824735,
+    "pointer_contrast": 1.0000000000000004,
+    "reference_fidelity_pointer_coherent_inverse": 1.0,
+    "reference_fidelity_pointer_traced": 0.4999999999999999,
+    "two_repairs": 0.891806656761246,
+    "wrong_history": 0.0,
+    "wrong_history_and_complete": 0.0
+  },
+  "packet_scaling": [
+    {
+      "expected_fraction_of_work_used": 0.6445680157842296,
+      "fully_restored_probability": 0.6445680157842296,
+      "probability_at_least_half_work_used": 0.6445680157842296,
+      "supplied_pairs_of_packets": 1,
+      "time": 1.5707963267948966
+    },
+    {
+      "expected_fraction_of_work_used": 0.9211772542412354,
+      "fully_restored_probability": 0.8918066567612447,
+      "probability_at_least_half_work_used": 0.950547851721226,
+      "supplied_pairs_of_packets": 2,
+      "time": 3.141592653589793
+    },
+    {
+      "expected_fraction_of_work_used": 0.8247540935174634,
+      "fully_restored_probability": 0.5153815685513902,
+      "probability_at_least_half_work_used": 0.9819604718931018,
+      "supplied_pairs_of_packets": 4,
+      "time": 6.283185307179586
+    },
+    {
+      "expected_fraction_of_work_used": 0.7299662325650937,
+      "fully_restored_probability": 0.13397634061376637,
+      "probability_at_least_half_work_used": 0.9842420095046505,
+      "supplied_pairs_of_packets": 8,
+      "time": 12.566370614359172
+    },
+    {
+      "expected_fraction_of_work_used": 0.6653290547832287,
+      "fully_restored_probability": 0.0021243999553214096,
+      "probability_at_least_half_work_used": 0.9487870814908952,
+      "supplied_pairs_of_packets": 16,
+      "time": 25.132741228718345
+    },
+    {
+      "expected_fraction_of_work_used": 0.637953457916226,
+      "fully_restored_probability": 0.023686964603552175,
+      "probability_at_least_half_work_used": 0.8538425029589881,
+      "supplied_pairs_of_packets": 32,
+      "time": 50.26548245743669
+    },
+    {
+      "expected_fraction_of_work_used": 0.6220447744784354,
+      "fully_restored_probability": 0.002782902433525554,
+      "probability_at_least_half_work_used": 0.6868691554866093,
+      "supplied_pairs_of_packets": 64,
+      "time": 100.53096491487338
+    },
+    {
+      "expected_fraction_of_work_used": 0.6142942150014669,
+      "fully_restored_probability": 0.004643215246144634,
+      "probability_at_least_half_work_used": 0.6555421874753435,
+      "supplied_pairs_of_packets": 128,
+      "time": 201.06192982974676
+    }
+  ],
+  "reader_disabled": {
+    "energy_shell": 4,
+    "expected_spent_work": 1.8423545084824722,
+    "pointer_contrast": 1.1102230246251565e-16,
+    "reference_fidelity_pointer_coherent_inverse": 0.9999999999999997,
+    "reference_fidelity_pointer_traced": 0.9999999999999997,
+    "two_repairs": 0.8918066567612455,
+    "wrong_history": 0.0,
+    "wrong_history_and_complete": 0.0
+  }
+}

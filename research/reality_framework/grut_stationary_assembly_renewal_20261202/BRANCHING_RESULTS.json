@@ -1,0 +1,111 @@
+{
+  "erased_rank_overlap": {
+    "distinct_children": 10,
+    "forward_gram_matrix": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        0.3333333333333334
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.3333333333333334,
+        0.0
+      ],
+      [
+        0.0,
+        0.3333333333333334,
+        1.0000000000000002,
+        0.0
+      ],
+      [
+        0.3333333333333334,
+        0.0,
+        0.0,
+        1.0000000000000002
+      ]
+    ],
+    "gram_eigenvalues": [
+      0.6666666666666669,
+      0.6666666666666669,
+      1.3333333333333337,
+      1.3333333333333337
+    ],
+    "number_of_parents": 4
+  },
+  "exact_enumeration": [
+    {
+      "M": 1,
+      "expected_open_depth_moment": 4,
+      "ranked_histories": 1
+    },
+    {
+      "M": 2,
+      "expected_open_depth_moment": 10,
+      "ranked_histories": 2
+    },
+    {
+      "M": 3,
+      "expected_open_depth_moment": 20,
+      "ranked_histories": 6
+    },
+    {
+      "M": 4,
+      "expected_open_depth_moment": 35,
+      "ranked_histories": 24
+    },
+    {
+      "M": 5,
+      "expected_open_depth_moment": 56,
+      "ranked_histories": 120
+    },
+    {
+      "M": 6,
+      "expected_open_depth_moment": 84,
+      "ranked_histories": 720
+    },
+    {
+      "M": 7,
+      "expected_open_depth_moment": 120,
+      "ranked_histories": 5040
+    }
+  ],
+  "height_samples": [
+    {
+      "M": 1024,
+      "analytic_tail_upper": 5.3292903127536796e-08,
+      "analytic_threshold": 50,
+      "max_height": 29,
+      "mean_depth": 11.030619303385416,
+      "mean_height": 20.979166666666668,
+      "min_height": 17,
+      "observed_above_tail": 0,
+      "samples": 96
+    },
+    {
+      "M": 8192,
+      "analytic_tail_upper": 8.284487540421992e-10,
+      "analytic_threshold": 65,
+      "max_height": 36,
+      "mean_depth": 15.22519048055013,
+      "mean_height": 29.760416666666668,
+      "min_height": 25,
+      "observed_above_tail": 0,
+      "samples": 96
+    },
+    {
+      "M": 65536,
+      "analytic_tail_upper": 1.2936220029569645e-11,
+      "analytic_threshold": 80,
+      "max_height": 43,
+      "mean_depth": 19.361676692962646,
+      "mean_height": 37.989583333333336,
+      "min_height": 34,
+      "observed_above_tail": 0,
+      "samples": 96
+    }
+  ],
+  "seed": 8013
+}

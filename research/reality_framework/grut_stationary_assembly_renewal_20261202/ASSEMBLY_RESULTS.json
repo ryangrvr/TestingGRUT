@@ -1,0 +1,605 @@
+{
+  "declared_targets": {
+    "blank_active_assembly": false,
+    "bounded_propagation": true,
+    "mature_window": true,
+    "shortcut_control": true
+  },
+  "exterior_channel_check": {
+    "arrival": 0.48871822506613194,
+    "coherent_graph_joint_contrast": 0.4887182250661322,
+    "seed": 72419
+  },
+  "label_checks": {
+    "5": {
+      "A": {
+        "intertwiner_max_error": 5.551115123125783e-16,
+        "labelled_states": 301,
+        "reduced_states": 6
+      },
+      "B": {
+        "intertwiner_max_error": 5.551115123125783e-16,
+        "labelled_states": 301,
+        "reduced_states": 6
+      }
+    },
+    "6": {
+      "A": {
+        "intertwiner_max_error": 1.2212453270876722e-15,
+        "labelled_states": 2881,
+        "reduced_states": 10
+      },
+      "B": {
+        "intertwiner_max_error": 1.2212453270876722e-15,
+        "labelled_states": 2881,
+        "reduced_states": 10
+      }
+    }
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "radii": [
+    {
+      "R": 8,
+      "active_from_blank": [
+        {
+          "mature_probability": 0.06743347843767958,
+          "mean_length_fraction": 0.12592815935708204,
+          "mean_relative_depth": 0.09904174805039898,
+          "probe": "A"
+        },
+        {
+          "mature_probability": 0.5749762457222403,
+          "mean_length_fraction": 0.6494129162042668,
+          "mean_relative_depth": 0.4110302617555356,
+          "probe": "B"
+        }
+      ],
+      "diluted_star": {
+        "bound_below": 0.0002568991402501347,
+        "exterior": 0.0006096402095723724,
+        "individual_shortcut": 0.35355339059327373
+      },
+      "formation": [
+        {
+          "angle": 1.3089969389957472,
+          "binomial_max_error": 8.881784197001252e-16,
+          "success": 0.9869667461994327
+        },
+        {
+          "angle": 1.5707963267948966,
+          "binomial_max_error": 4.440892098500626e-16,
+          "success": 0.9999999999999996
+        },
+        {
+          "angle": 1.832595714594046,
+          "binomial_max_error": 1.3183898417423734e-15,
+          "success": 0.986966746199433
+        }
+      ],
+      "mature_probes": [
+        {
+          "measurements": [
+            {
+              "band": 0.666096004712287,
+              "exterior": 0.0012924914055100901,
+              "exterior_bound": 0.027120647383467946,
+              "found_prefix_grade": 0.9999999511599357,
+              "full_cut_norm_difference": 0.0002219606064329201,
+              "full_cut_norm_upper": 0.011019216821909584,
+              "time": 1.0,
+              "weight_mu": 1.3169578969248168
+            }
+          ],
+          "probe": "A"
+        },
+        {
+          "measurements": [
+            {
+              "band": 0.3261892688965226,
+              "exterior": 0.0007597158598546022,
+              "exterior_bound": 0.056712104552275384,
+              "found_prefix_grade": 0.9999999511523765,
+              "full_cut_norm_difference": 0.00022197770797800705,
+              "full_cut_norm_upper": 0.011019216821909584,
+              "time": 1.0,
+              "weight_mu": 0.9552764490343649
+            }
+          ],
+          "probe": "B"
+        }
+      ]
+    },
+    {
+      "R": 16,
+      "active_from_blank": [
+        {
+          "mature_probability": 0.018481278160949178,
+          "mean_length_fraction": 0.035327712299977644,
+          "mean_relative_depth": 0.02485871562400814,
+          "probe": "A"
+        },
+        {
+          "mature_probability": 0.2291290572616016,
+          "mean_length_fraction": 0.302122609364707,
+          "mean_relative_depth": 0.15885100837835214,
+          "probe": "B"
+        }
+      ],
+      "diluted_star": {
+        "bound_below": 0.0002258055790911852,
+        "exterior": 0.0005487045215432756,
+        "individual_shortcut": 0.25
+      },
+      "formation": [
+        {
+          "angle": 1.3089969389957472,
+          "binomial_max_error": 4.996003610813204e-16,
+          "success": 0.9968500533026079
+        },
+        {
+          "angle": 1.5707963267948966,
+          "binomial_max_error": 3.552713678800501e-15,
+          "success": 0.9999999999999964
+        },
+        {
+          "angle": 1.832595714594046,
+          "binomial_max_error": 1.3600232051658168e-15,
+          "success": 0.9968500533026057
+        }
+      ],
+      "mature_probes": [
+        {
+          "measurements": [
+            {
+              "band": 0.014176954350227013,
+              "exterior": 8.95544944682922e-15,
+              "exterior_bound": 4.5247573087717415e-13,
+              "found_prefix_grade": 1.0,
+              "time": 0.5,
+              "weight_mu": 2.7686593833135706
+            },
+            {
+              "band": 0.169421088611689,
+              "exterior": 5.095457972380949e-10,
+              "exterior_bound": 2.4537587349840653e-08,
+              "found_prefix_grade": 1.0,
+              "time": 1.0,
+              "weight_mu": 2.0634370688955603
+            },
+            {
+              "band": 0.8663014303927635,
+              "exterior": 1.883271146108044e-05,
+              "exterior_bound": 0.0007355295144984069,
+              "found_prefix_grade": 0.9999999999994508,
+              "full_cut_norm_difference": 7.451770771239806e-07,
+              "full_cut_norm_upper": 0.00026546382976483574,
+              "time": 2.0,
+              "weight_mu": 1.3169578969248168
+            }
+          ],
+          "probe": "A"
+        },
+        {
+          "measurements": [
+            {
+              "band": 0.008142897822437756,
+              "exterior": 1.397379276738531e-11,
+              "exterior_bound": 3.668045262304349e-09,
+              "found_prefix_grade": 1.0000000000000004,
+              "time": 0.5,
+              "weight_mu": 1.8200672506750604
+            },
+            {
+              "band": 0.050241984800017764,
+              "exterior": 1.2570283658757007e-08,
+              "exterior_bound": 3.4116572002269282e-06,
+              "found_prefix_grade": 0.9999999999999999,
+              "time": 1.0,
+              "weight_mu": 1.4106356426188031
+            },
+            {
+              "band": 0.3409155311006501,
+              "exterior": 1.3530463919145691e-05,
+              "exterior_bound": 0.0032162628027482144,
+              "found_prefix_grade": 0.9999999999994512,
+              "full_cut_norm_difference": 7.451773950122764e-07,
+              "full_cut_norm_upper": 0.00026546382976483574,
+              "time": 2.0,
+              "weight_mu": 0.9552764490343649
+            }
+          ],
+          "probe": "B"
+        }
+      ]
+    },
+    {
+      "R": 32,
+      "active_from_blank": [
+        {
+          "mature_probability": 0.00436130724057532,
+          "mean_length_fraction": 0.007477140753831435,
+          "mean_relative_depth": 0.005135879707123395,
+          "probe": "A"
+        },
+        {
+          "mature_probability": 0.06526065726618523,
+          "mean_length_fraction": 0.07219258087979008,
+          "mean_relative_depth": 0.030539460806495566,
+          "probe": "B"
+        }
+      ],
+      "diluted_star": {
+        "bound_below": 0.00021019590348704192,
+        "exterior": 0.0005182398899461501,
+        "individual_shortcut": 0.17677669529663687
+      },
+      "formation": [
+        {
+          "angle": 1.3089969389957472,
+          "binomial_max_error": 7.216449660063518e-16,
+          "success": 0.9998156662082931
+        },
+        {
+          "angle": 1.5707963267948966,
+          "binomial_max_error": 8.881784197001252e-16,
+          "success": 1.0000000000000009
+        },
+        {
+          "angle": 1.832595714594046,
+          "binomial_max_error": 3.885780586188048e-16,
+          "success": 0.999815666208294
+        }
+      ],
+      "mature_probes": [
+        {
+          "measurements": [
+            {
+              "band": 0.9456909684505693,
+              "exterior": 7.254283839577891e-09,
+              "exterior_bound": 5.410036666982622e-07,
+              "found_prefix_grade": 1.0000000000000004,
+              "full_cut_norm_difference": 9.1040472192308e-12,
+              "full_cut_norm_upper": 8.144097987190591e-08,
+              "time": 4.0,
+              "weight_mu": 1.3169578969248168
+            }
+          ],
+          "probe": "A"
+        },
+        {
+          "measurements": [
+            {
+              "band": 0.7418609533077922,
+              "exterior": 6.2772710013651815e-09,
+              "exterior_bound": 1.0344346416341799e-05,
+              "found_prefix_grade": 1.0000000000000002,
+              "full_cut_norm_difference": 9.104047218417837e-12,
+              "full_cut_norm_upper": 8.144097987190591e-08,
+              "time": 4.0,
+              "weight_mu": 0.9552764490343649
+            }
+          ],
+          "probe": "B"
+        }
+      ]
+    },
+    {
+      "R": 64,
+      "active_from_blank": [
+        {
+          "mature_probability": 0.0006886609438620531,
+          "mean_length_fraction": 0.0015709916118288813,
+          "mean_relative_depth": 0.0010574642747948264,
+          "probe": "A"
+        },
+        {
+          "mature_probability": 0.024173842180480208,
+          "mean_length_fraction": 0.024878050577256526,
+          "mean_relative_depth": 0.007397802701000914,
+          "probe": "B"
+        }
+      ],
+      "diluted_star": {
+        "bound_below": 0.00020238180097964495,
+        "exterior": 0.0005030112187582695,
+        "individual_shortcut": 0.125
+      },
+      "formation": [
+        {
+          "angle": 1.3089969389957472,
+          "binomial_max_error": 6.661338147750939e-16,
+          "success": 0.9999992841151268
+        },
+        {
+          "angle": 1.5707963267948966,
+          "binomial_max_error": 2.220446049250313e-16,
+          "success": 0.9999999999999998
+        },
+        {
+          "angle": 1.832595714594046,
+          "binomial_max_error": 3.885780586188048e-16,
+          "success": 0.9999992841151255
+        }
+      ],
+      "mature_probes": [
+        {
+          "measurements": [
+            {
+              "band": 0.003099850610042558,
+              "exterior": 2.840559868430345e-52,
+              "exterior_bound": 4.1916128286842404e-50,
+              "found_prefix_grade": 1.0000000000000002,
+              "time": 2.0,
+              "weight_mu": 2.7686593833135706
+            },
+            {
+              "band": 0.6242610222643632,
+              "exterior": 1.934432024650472e-33,
+              "exterior_bound": 3.6251621299800237e-31,
+              "found_prefix_grade": 1.0,
+              "time": 4.0,
+              "weight_mu": 2.0634370688955603
+            },
+            {
+              "band": 0.9702437382199361,
+              "exterior": 2.0165370040362415e-15,
+              "exterior_bound": 2.926849673809643e-13,
+              "found_prefix_grade": 1.000000000000001,
+              "full_cut_norm_difference": 1.535820569950516e-21,
+              "full_cut_norm_upper": 3.952964736013961e-15,
+              "time": 8.0,
+              "weight_mu": 1.3169578969248168
+            }
+          ],
+          "probe": "A"
+        },
+        {
+          "measurements": [
+            {
+              "band": 0.0009246923984345454,
+              "exterior": 1.1136294456138321e-38,
+              "exterior_bound": 1.8102507840338795e-34,
+              "found_prefix_grade": 0.9999999999999999,
+              "time": 2.0,
+              "weight_mu": 1.8200672506750604
+            },
+            {
+              "band": 0.11734564102207264,
+              "exterior": 3.826089393455596e-27,
+              "exterior_bound": 1.354757453055078e-22,
+              "found_prefix_grade": 0.9999999999999999,
+              "time": 4.0,
+              "weight_mu": 1.4106356426188031
+            },
+            {
+              "band": 0.7517985713484918,
+              "exterior": 2.51895714219122e-15,
+              "exterior_bound": 1.0700550278128339e-10,
+              "found_prefix_grade": 1.0000000000000002,
+              "full_cut_norm_difference": 1.53582056968654e-21,
+              "full_cut_norm_upper": 3.952964736013961e-15,
+              "time": 8.0,
+              "weight_mu": 0.9552764490343649
+            }
+          ],
+          "probe": "B"
+        }
+      ]
+    },
+    {
+      "R": 128,
+      "active_from_blank": [
+        {
+          "mature_probability": 5.0381007627260474e-05,
+          "mean_length_fraction": 0.0002577638340242225,
+          "mean_relative_depth": 0.00019350298516556064,
+          "probe": "A"
+        },
+        {
+          "mature_probability": 0.00959783975273098,
+          "mean_length_fraction": 0.01033937290550013,
+          "mean_relative_depth": 0.002058513378377837,
+          "probe": "B"
+        }
+      ],
+      "diluted_star": {
+        "bound_below": 0.00019847336369750222,
+        "exterior": 0.0004953998987950027,
+        "individual_shortcut": 0.08838834764831843
+      },
+      "formation": [
+        {
+          "angle": 1.3089969389957472,
+          "binomial_max_error": 8.604228440844963e-16,
+          "success": 0.9999999999866134
+        },
+        {
+          "angle": 1.5707963267948966,
+          "binomial_max_error": 2.4424906541753444e-15,
+          "success": 0.9999999999999976
+        },
+        {
+          "angle": 1.832595714594046,
+          "binomial_max_error": 7.216449660063518e-16,
+          "success": 0.9999999999866157
+        }
+      ],
+      "mature_probes": [
+        {
+          "measurements": [
+            {
+              "band": 0.9770683695099187,
+              "exterior": 2.9956629454537563e-28,
+              "exterior_bound": 8.566449013079616e-26,
+              "found_prefix_grade": 0.9999999999999966,
+              "full_cut_norm_difference": 5.059722435567945e-41,
+              "full_cut_norm_upper": 4.73330358415974e-30,
+              "time": 16.0,
+              "weight_mu": 1.3169578969248168
+            }
+          ],
+          "probe": "A"
+        },
+        {
+          "measurements": [
+            {
+              "band": 0.812942318218136,
+              "exterior": 7.737944373939279e-28,
+              "exterior_bound": 1.1450177625475249e-20,
+              "found_prefix_grade": 1.0000000000000007,
+              "full_cut_norm_difference": 5.059722407736541e-41,
+              "full_cut_norm_upper": 4.73330358415974e-30,
+              "time": 16.0,
+              "weight_mu": 0.9552764490343649
+            }
+          ],
+          "probe": "B"
+        }
+      ]
+    },
+    {
+      "R": 256,
+      "active_from_blank": [
+        {
+          "mature_probability": 2.715645521636609e-06,
+          "mean_length_fraction": 5.4782629905670706e-05,
+          "mean_relative_depth": 4.485132995728402e-05,
+          "probe": "A"
+        },
+        {
+          "mature_probability": 0.00149067986710454,
+          "mean_length_fraction": 0.0018660162417628015,
+          "mean_relative_depth": 0.00033207301238076753,
+          "probe": "B"
+        }
+      ],
+      "diluted_star": {
+        "bound_below": 0.00019651892381417839,
+        "exterior": 0.0004915965152241755,
+        "individual_shortcut": 0.0625
+      },
+      "formation": [
+        {
+          "angle": 1.3089969389957472,
+          "binomial_max_error": 4.0245584642661925e-16,
+          "success": 1.0000000000000002
+        },
+        {
+          "angle": 1.5707963267948966,
+          "binomial_max_error": 1.1102230246251565e-15,
+          "success": 0.9999999999999989
+        },
+        {
+          "angle": 1.832595714594046,
+          "binomial_max_error": 7.424616477180734e-16,
+          "success": 0.999999999999998
+        }
+      ],
+      "mature_probes": [
+        {
+          "measurements": [
+            {
+              "band": 0.9819149332133802,
+              "exterior": 1.2932964412697902e-53,
+              "exterior_bound": 7.338404869369275e-51,
+              "found_prefix_grade": 0.9999999999999928,
+              "full_cut_norm_difference": 6.440761167681918e-80,
+              "full_cut_norm_upper": 3.421997662957671e-60,
+              "time": 32.0,
+              "weight_mu": 1.3169578969248168
+            }
+          ],
+          "probe": "A"
+        },
+        {
+          "measurements": [
+            {
+              "band": 0.8263477428101274,
+              "exterior": 1.422816097444591e-52,
+              "exterior_bound": 1.31106567654934e-40,
+              "found_prefix_grade": 1.0000000000000007,
+              "full_cut_norm_difference": 6.4407613062917534e-80,
+              "full_cut_norm_upper": 3.421997662957671e-60,
+              "time": 32.0,
+              "weight_mu": 0.9552764490343649
+            }
+          ],
+          "probe": "B"
+        }
+      ]
+    },
+    {
+      "R": 512,
+      "active_from_blank": [
+        {
+          "mature_probability": 8.134733525870991e-08,
+          "mean_length_fraction": 1.3190342006694194e-05,
+          "mean_relative_depth": 1.1089508096350743e-05,
+          "probe": "A"
+        },
+        {
+          "mature_probability": 0.00017707634096095047,
+          "mean_length_fraction": 0.00018032684993040218,
+          "mean_relative_depth": 1.9796945840938115e-05,
+          "probe": "B"
+        }
+      ],
+      "diluted_star": {
+        "bound_below": 0.0001955416648314012,
+        "exterior": 0.0004896964812799821,
+        "individual_shortcut": 0.044194173824159216
+      },
+      "formation": [
+        {
+          "angle": 1.3089969389957472,
+          "binomial_max_error": 2.7755575615628914e-16,
+          "success": 0.9999999999999998
+        },
+        {
+          "angle": 1.5707963267948966,
+          "binomial_max_error": 1.7763568394002505e-15,
+          "success": 0.9999999999999982
+        },
+        {
+          "angle": 1.832595714594046,
+          "binomial_max_error": 2.636779683484747e-16,
+          "success": 1.000000000000001
+        }
+      ],
+      "mature_probes": [
+        {
+          "measurements": [
+            {
+              "band": 0.9831663874456923,
+              "exterior": 4.764695983868122e-104,
+              "exterior_bound": 5.3852186026782684e-101,
+              "found_prefix_grade": 0.9999999999999889,
+              "full_cut_norm_difference": 1.2324197737541868e-157,
+              "full_cut_norm_upper": 8.98130552080366e-121,
+              "time": 64.0,
+              "weight_mu": 1.3169578969248168
+            }
+          ],
+          "probe": "A"
+        },
+        {
+          "measurements": [
+            {
+              "band": 0.8342129059886774,
+              "exterior": 9.489721797254776e-102,
+              "exterior_bound": 1.7188932082257787e-80,
+              "found_prefix_grade": 0.9999999999999989,
+              "full_cut_norm_difference": 1.2324199282975483e-157,
+              "full_cut_norm_upper": 8.98130552080366e-121,
+              "time": 64.0,
+              "weight_mu": 0.9552764490343649
+            }
+          ],
+          "probe": "B"
+        }
+      ]
+    }
+  ],
+  "scipy": "1.17.0"
+}
