@@ -6692,3 +6692,22 @@ maximum wrong-history probability. Independent reproduction remains pending.
 
 Confirmed 251 source links and 128 HTML anchors. The PDF proof produced 56
 pages with 393 equations and 23 tables. Foundational verdict B/C.
+
+
+### 2026-12-01 · Work · Research Edition 1.0
+
+Research Edition 1.0 freezes the [living manuscript](books/GRUT_WORKING_THEORY.md)
+at 759b0d604430ddd08b52ed9b1239e3a993740d59. The [release record](publications/grut-research-edition-1.0/README.md)
+has 50 evidence rows and 25 assumptions, plus kept failures and review standing.
+
+The [science packet](research/reality_framework/grut_edition1_controls_20261201/README.md)
+checks physical permutation references, third-order tagged transport, the frozen
+capacity-two formation miss, and a fixed-support readout bound for the bare Ising
+mode. The gravity reruns reproduce the finite PPT and closed-loop comparisons.
+
+Reran V1–V4, the exact Node archives, selected D and I controls, the pinned U₁
+packets, and the C-series. C1 completed 1,932 Jost points and 34 radial batches
+with both quoted values and allowances exactly reproduced. C2–C4 JSON matches
+the archives. Verified 262 pinned paths, 136 HTML anchors, both package manifests,
+and 67 PDF pages. The final ZIP reproduced six core programs byte for byte from
+a fresh extraction. External scientific review remains pending. Verdict B/C.
