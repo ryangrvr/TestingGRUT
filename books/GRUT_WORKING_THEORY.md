@@ -1,8 +1,8 @@
 ---
 title: Grand Responsive Universe Theory
-subtitle: A living working theory of reality
-author: GRUT research program
-date: 1 December 2026
+subtitle: A Working Framework for Physical Organization, Historical Identity, and Emergent Causal Structure
+author: D. Ryan Grover for the GRUT research program
+date: Research Edition 1.0 · 1 December 2026
 lang: en-US
 documentclass: book
 classoption: [oneside, openany]
@@ -75,6 +75,24 @@ pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-w
 }
 </style>
 
+# Abstract
+
+The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. In a supplied-backup model, renewal restores one of two historical classical contents. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
+
+The pre-spatial candidate compares assembly-first and differentiation-first routes under declared laws and initial states. It keeps extended locality, dimensional selection, relativistic dynamics, matter, gravity, and microscopic law selection as independent obligations. Continuum results use established quantum mechanics, general relativity and effective field theory in their specified domains. The program has established **zero new fundamental physical laws** and **no distinctive empirically confirmed prediction**. The program-level verdict is **B/C**, an integrated effective framework with unresolved foundational selection.
+
+## Scientific contributions
+
+1. An operational description of physical distinctions, their accessible information, and their dynamical influence, with separate time and resource accounts.
+2. Explicit models linking acquired records to changed transport, finite resource-supported protection, renewal, and supported historical recovery.
+3. Relational capacity models and finite controls that expose specific obstructions to deriving extended locality from weak per-pair encounters, bond persistence, or permutation symmetry alone.
+4. Conditional constraints on inference from restricted response, supplied symmetries and static interactions, including a resource comparison between specified classes of additive linear and finite-level mediators.
+5. A claim-indexed research record that connects frozen assumptions, matched controls, adverse outcomes, executable replays and unresolved tests.
+
+The edition is an archival theoretical research report. Originality is assessed at the level of a particular model or derivation, under its declared assumptions. Established methods and unresolved proposals retain their own entries in the [novelty ledger](#claim-level-novelty-and-literature-comparison).
+
+The research program was directed by D. Ryan Grover. AI assistance was used for drafting, calculations, code and research audits. In-house replays, independent implementations inside the program and external reproduction have separate standing.
+
 # Preface
 
 What could one physical world become through its own interactions? It could contain stable structures that carry traces of their past. Those traces might change what the structures can observe, how they respond, and whether they can persist. If the same process also accounts for the shared geometry and laws those structures experience, it would explain much more than the operation of a device built inside a world whose rules were already supplied.
@@ -89,7 +107,7 @@ Parts I and II build the affirmative account of identity, access, memory and dev
 
 Status attaches to a claim and its premises. **Adopted** means a rule or fact used as input. **Derived** means a conclusion follows within a specified mathematical domain. **Demonstrated** means a scoped construction or numerical witness was executed. **Closed** records the outcome of a specific attempted inference or tested route. **Hypothesis** and **open** mark physical content still to be established. A computation can be internally replayed and await external replication. A model consequence can be testable while being fully consistent with established physics. A **distinctive prediction** requires a measurable difference from a matched competing description.
 
-Future experiments should cite the Git commit of this manuscript and the exact claim or assumption they test. The links point to the evidence available for the first assembly, dated 1 December 2026. Archival results, their negative controls and earlier theoretical essays remain part of the evidence trail. [Preserved negative results][S2-negative] · [Reproduction index][S2-replay] · [Older book corpus charter][Old-corpus]
+Future experiments should cite the Git commit of this manuscript and the exact claim or assumption they test. The links point to fixed evidence revisions. This edition preserves the first assembly and records later corrections by commit. Archival results, their negative controls and earlier theoretical essays remain part of the evidence trail. [Preserved negative results][S2-negative] · [Reproduction index][S2-replay] · [Older book corpus charter][Old-corpus]
 
 The first scientific review adds two physical routes through U₁, a common large-system test, and a record of which mechanisms have operated together. The recovered parity replays and the new finite controls are pinned to their own evidence revision. [Parity archives][Parity-replays] · [Differentiation and readout controls][Differentiation]
 
@@ -148,7 +166,17 @@ Observations set hard boundary conditions on the wider conjecture. Quantum mecha
 
 The first question is how a world whose microscopic rules are known can become responsive. Much of the book answers it through actual models. The second is whether the physical requirements of organization and accessibility help determine the rule that makes our own world possible. The bridge is causal structure. A theory of identity in an already available spacetime can be physically useful. A foundational claim requires a law that explains the organization of influence itself, together with the conditions that select the relevant world from alternatives. That is where the book moves from effective physics to a conjecture about the microscopic architecture.
 
-The idea of one physical whole leaves its initial interaction pattern open. An assembly-first model starts with dormant links and asks how new contact becomes possible. A differentiation-first model starts with active interactions and asks how the same dynamics develops relatively autonomous parts. Both can share the U₁ algebra and conservation laws. They make different predictions about the initial transport and about which operations must change as a boundary forms. [Two microscopic routes](#two-routes-to-a-boundary)
+Physical closure states that the model's physical account includes all systems it uses. It leaves several independent propositions to be declared or tested.
+
+| Proposition | Physical specification |
+|---|---|
+| Closure | Evolution and the declared initial conditions refer to the physical system itself. |
+| Microscopic connectivity | The full interaction algebra does or does not couple chosen factors or sectors. A closed model can have exactly decoupled factors. |
+| Initial correlations | Entanglement or classical correlations are properties of the prepared state. Local trace-preserving operations cannot signal through shared entanglement without an interaction or communication channel. |
+| Operational connectivity | An admissible preparation, evolution and receiver instrument transmit a specified distinction within a declared horizon. |
+| Geometric connectivity | An independently tested effective geometry connects the regions in question. |
+
+An assembly-first model starts with dormant operational links and asks how contact becomes possible. A differentiation-first model starts with active interactions and asks whether those dynamics develop relatively autonomous parts. Both fit the U₁ research family. They differ in initial conditions, potential interactions or both, which a matched test must record. [Two microscopic routes](#two-routes-to-a-boundary)
 
 ## Chapter 2. The mathematical world
 
@@ -173,7 +201,19 @@ $$
 \mathfrak U_N=(\mathfrak A_N,\mathcal S_{0,N},C_{\mathrm{kin}},S_{\mathrm{adm}},H_N).
 $$
 
-The algebra describes physical variables. The state class $\mathcal S_{0,N}$ declares preparations or allowed boundary data. The constraints $C_{\mathrm{kin}}$ specify physical sectors and conserved quantities. The set $S_{\mathrm{adm}}$ describes elementary admissible generators. The Hamiltonian $H_N$ sets the dynamics, including allowed couplings and their strengths. Model size is indexed by $N$. A sequence of candidates across sizes needs one fixed scaling prescription. In a generally covariant limit, the dynamics and clock variables would have to be reformulated in that limit's physical observable framework.
+The algebra describes physical variables. The state class $\mathcal S_{0,N}$ declares preparations or allowed boundary data. The data $C_{\mathrm{kin}}$ specify the kinematic restrictions and the choice of physical state space. Conserved observables of $H_N$ are a separate part of the candidate record. The set $S_{\mathrm{adm}}$ describes elementary admissible generators. The Hamiltonian $H_N$ sets the dynamics, including allowed couplings and their strengths. Model size is indexed by $N$. A sequence of candidates across sizes needs one fixed scaling prescription. In a generally covariant limit, the dynamics and clock variables would have to be reformulated in that limit's physical observable framework.
+
+In a finite model a constraint can select $\mathcal H_{\mathrm{phys}}=\bigcap_a\ker C_a$ from an auxiliary Hilbert space. The generator and admissible instruments must respect that physical domain. A conserved observable $Q_b$ satisfies $[H_N,Q_b]=0$ on the domain. Its eigenspaces are preserved, and selecting a particular eigenvalue is an additional condition. In an unbounded extension the relevant domains and preservation under the unitary group must be established.
+
+| Structure | Content |
+|---|---|
+| Kinematic restriction | Defines which states or equivalence classes are physical before evolution. |
+| Conserved observable | Has invariant spectral sectors under the stated dynamics. |
+| Gauge equivalence | Treats multiple descriptions as the same physical description. It requires a physical observable algebra and a consistent prescription for the states. |
+| Ordinary physical symmetry | Transforms states or effects and is covariant with the dynamics. Its orbit members can remain physically distinguishable. |
+| Dynamical selection rule | Constrains transitions of the specified $H_N$ or admissible operations. Composite and virtual transitions need their own test. |
+
+For example, $[H_N,U_\pi]=0$ gives permutation symmetry of the law on the stated representation. Restricting effects to the commutant of $U_\pi$, and selecting invariant vectors as the only physical states, are different choices. Chapter 12 works out their consequences for matchings and internal endpoint roles. [Permutation comparison][Edition-controls] · [Quantum reference frames][Frames]
 
 Reachability under sequences of controls differs from the support of the elementary law. A series of many transitions can do something that a single allowed term cannot. Conversely, omitting a temporary transition from a low-energy description can erase the very path that enables virtual influence. These distinctions will matter for locality.
 
@@ -228,7 +268,11 @@ $$
 
 Here the exponential linking the complementary operators acts on the complementary space. The memory term comes from propagation through that space. The inhomogeneous term comes from what the projection discarded at the start. Changing which degrees interact or are retained can change both terms even when the overall law is fixed. A simple exponential response can be a useful reduced model in a regime where one relaxation scale dominates. A universal vacuum response would require an independent derivation.
 
-There is a concrete GRUT realization. Fixed probe couplings and two internal configurations give kernels $K_0(t)=g^2 I$ and $K_1(t)=g^2e^{-iJt\sigma_x}$ in the declared hidden two-mode model, with $\hbar=1$. The receiver can be dark in the first sector and recover an entire qubit at a calibrated transfer time in the second. If a classical stable routing record selects the latter with probability $p$, the phase-corrected channel there is $p\rho+(1-p)|0\rangle\langle0|\operatorname{tr}\rho$. The difference of two orthogonal computational inputs then has receiver contrast $p$. For a Bell-reference process test the entanglement fidelity is $(1+3p)/4$. In the acquired-routing test the active preparation gives $0.90$ and $0.925$. The graph and readout couplings in this calibration are supplied. [Acquired response and controls][U3] · [Projection and reduced dynamics][S2-math]
+There is a concrete GRUT realization. Fixed probe couplings and two internal configurations give kernels $K_0(t)=g^2 I$ and $K_1(t)=g^2e^{-iJt\sigma_x}$ in the declared hidden two-mode model, with $\hbar=1$. The receiver can be dark in the first sector and recover an entire qubit at a calibrated transfer time in the second. For the following channel description, assume a classical record in the routing basis, statistically independent of the transmitted input, stationary throughout the transfer, with connected-sector probability $p$. At the calibrated time after phase correction the channel on the qubit is
+$$
+\mathcal N_p(\rho)=p\rho+(1-p)|0\rangle\langle0|\operatorname{tr}\rho .
+$$
+An input correlated with the record or a switching record during the protocol requires working from the joint dynamics. The difference of two orthogonal computational inputs then has receiver contrast $p$. For a Bell-reference process test the entanglement fidelity is $(1+3p)/4$. In the acquired-routing test the active preparation gives $0.90$ and $0.925$. The graph and readout couplings in this calibration are supplied. [Acquired response and controls][U3] · [Projection and reduced dynamics][S2-math]
 
 ### Physical clocks and histories
 
@@ -353,13 +397,13 @@ The final mutual information and the relative entropy of the altered bath are no
 
 ### When refreshing a record is worth paying for
 
-Suppose a binary environmental key flips with probability $\lambda$ per encounter. Assume a stationary symmetric Markov key, an ideal retained record between refreshes and a fresh useful margin $v$ before recurring deficit $d>0$. The pre-cap per-encounter margin at age $n$ is $v(1-2\lambda)^n-d$. For a new acquisition costing $C$, a periodic policy has positive uncapped average balance for some refresh interval exactly when
+Suppose a binary environmental key flips with probability $\lambda$ per encounter. Assume a stationary symmetric Markov key with $0\leq\lambda\leq1/2$, an ideal retained record between refreshes and a fresh useful margin $v$ before recurring deficit $d>0$. In this range the positive margins form an initial interval. The pre-cap per-encounter margin at age $n$ is $v(1-2\lambda)^n-d$. For a new acquisition costing $C$, a periodic policy has positive uncapped average balance for some refresh interval exactly when
 
 $$
 C<S_{\max}(\lambda)=\sum_{n\ge0}[v(1-2\lambda)^n-d]_+ .
 $$
 
-For $v>d$ the continuous approximation with $b=-\ln(1-2\lambda)$ has area $[v-d-d\ln(v/d)]/b$. For linear acquisition costs $C(k)=ck+C_0$ and small $\lambda$ this gives the stated $1/\lambda$ viable-depth scaling, at fixed other parameters. It follows from the finite useful lifetime of a record relative to its acquisition cost. It is conditioned on the refresh model and ceases to describe an apparatus when volatility, interference, recurrence or work accounting changes those premises.
+For $v>d$ and $0<\lambda<1/2$, the continuous approximation with $b=-\ln(1-2\lambda)$ has area $[v-d-d\ln(v/d)]/b$. For linear acquisition costs $C(k)=ck+C_0$ and small $\lambda$ this gives the stated $1/\lambda$ viable-depth scaling, at fixed other parameters. It follows from the finite useful lifetime of a record relative to its acquisition cost. Its scope is the refresh model. Volatility, interference, recurrence or work accounting outside those premises require a separate family of bounds.
 
 Positive mean work, realized work in a finite window, probability of surviving a drawdown, and readiness to invest are separate observables. A high average receipt can coexist with early bankruptcy. A fresh assay with an independent cue can distinguish observing a changed environment from retaining a lucky old sign. That distinction guides both the inheritance experiments and the estimate of usable development. [Cumulative-development consolidation][V2] · [Refresh and viability proof][V4]
 
@@ -373,7 +417,7 @@ The observed one-slot success fraction $251/3351$ is about $0.0749$ by the state
 
 ### Cooperation and renewal
 
-Cooperation extends the time that existing systems can act together. Across 7,736 matched continuations, the guarded work-sharing arm gives mean joint operating time 98.85 versus 66.48 for separate escrows. Functional successor production is 4.369% versus 4.421%. The paired interval on the successor difference spans zero. Free pooling extends average joint operation further, while eliminating the reserve floor can let one failing reader drain another. A particular cooperation-enabled history realizes an additional handoff. Population-level comparisons reach a different conclusion from that individual witness.
+Cooperation extends the time that existing systems can act together. In the 7,736 matched continuations with independent inputs, the guarded work-sharing arm gives mean joint operating time 98.85 versus 66.48 for separate escrows. Functional successor production is 4.369% versus 4.421%. The paired interval on the successor difference spans zero. Free pooling extends average joint operation further, while eliminating the reserve floor can let one failing reader drain another. A particular cooperation-enabled history realizes an additional handoff. Population-level comparisons reach a different conclusion from that individual witness.
 
 A simple exact ceiling explains one obstruction. With $m$ irreversible slots and neutral selection among six faces of which two are suitable, the expected number of suitable slots is at most $m/3$. Actual functional offspring can only be fewer. This uses linearity of expectation and works with correlated slots. Two slots have ceiling $2/3$ even with full funding. For equivalent slots with sequential conditional probabilities $f,p,s$ for funding, suitable choice and functional completion, the expectation is $\mathcal R_{\mathrm{dev}}=mfps$. A supercritical mean implies positive survival probability for the specified independent stationary branching process with the usual nondegeneracy and resources. Finite stocks, shared disturbances and population feedback have different survival problems. [Regeneration, paired controls and renewal bound][V4]
 
@@ -405,7 +449,16 @@ PR #10 closes a finite physical feedback loop. A written bond routes a prepared 
 
 PR #11 adds an internal reserve and sink. A reversible audit can be set only after the first packet has drained, with the bank empty and the record absent. Under one stationary Hamiltonian a later rewritten bond can load the second packet. The raw terminal audited effect at time 60 measures $43.93\%$ in the active arm, $9.73\%$ with detuning removed, and zero with reserve delivery blocked. The blank starting arm gives $0.07073\%$. The full energy expectation stays at eight model units. The packet supply, apparatus geometry and reversible audit are prepared inputs. The terminal effect uses all histories independently of an intermediate selection.
 
-PR #12 adds two written contents $r_0,r_1$ and a protected four-spin backup with value $h$. A stationary writer from the established blank stage $b$ has the factor $|r_h\rangle\langle b|\otimes |h_L\rangle\langle h_L|$ plus its adjoint, summed over the labels. The bank responds to written presence. In each intact backup sector the dynamics reduces exactly to the PR #11 renewal for the corresponding written content, giving raw correct-label audited renewal $43.9301\%$ at time 60 from a written start. A separate damaged-state calculation starts from the same blank target and donor with only the backup varied. At time 12 correct and inverted backups give the same 17.2505% charged restoration, of opposite bits. The equally mixed backup yields 8.6252% in each arm of the readout. This restores a classical bit using surviving history.
+PR #12 adds two written contents $r_0,r_1$ and a protected four-spin backup with value $h$. A stationary writer from the established blank stage $b$ has the factor $|r_h\rangle\langle b|\otimes |h_L\rangle\langle h_L|$ plus its adjoint, summed over the labels. The bank responds to written presence. In each intact backup sector the dynamics reduces exactly to the PR #11 renewal for the corresponding written content, giving raw correct-label audited renewal $43.9301\%$ at time 60 from a written start. A separate damaged-state calculation starts from the same blank target and donor with only the backup varied. At time 12 correct and inverted backups give the same 17.2505% charged restoration, of opposite bits. The equally mixed backup yields 8.6252% in each arm of the readout. The test restores a classical bit using the surviving supplied backup. It does not test entanglement fidelity for arbitrary unknown input or autonomous preparation of the backup.
+
+The scope depends on what the target and input are.
+
+| Task | Success test and evidence |
+|---|---|
+| Restore a known pattern | Recover a declared arrangement or stage. PR #11 tests written-stage renewal. |
+| Recover an unknown classical label | Vary the label while fixing the damaged target. PR #12 restores the label with an intact supplied backup. Its inverted and mixed controls establish how the backup determines the output. |
+| Recover an arbitrary quantum state | Test the channel on coherent inputs, including an entangled reference. D7 studies a specified dephasing ensemble. The two historical contents of PR #12 do not test that task or create the backup autonomously. |
+| Pass on a generative rule | A distinct organization later constructs or acts on fresh conditions using acquired information. The adaptive parity trials test this with supplied resources. |
 
 If two histories lead to the same state of every degree of freedom available to a common recovery process, that process must give the same output statistics. More generally the maximum distinction of the recovered outputs is bounded by the available input distinction, because a recovery channel pulls any output effect back to an allowed effect on its input. Energy enables the physical action, and recoverable historical information determines which action can restore the original content. This connects the algebra of observation to the physical ledger of maintenance. [Audited replenishment][U11] · [Tagged renewal and matched controls][U12] · [Private and correctable subsystems][QEC]
 
@@ -469,6 +522,12 @@ A positive mean fraction of sites in small motifs can give a probability bound f
 
 If $[H,U_\pi]=0$ and $\rho_0=U_\pi\rho_0U_\pi^\dagger$ for all vertex permutations, the evolved state retains that invariance. It can still carry correlated alternatives identifiable by relational records. In the equal coherent superposition of the three matching configurations in the four-vertex example, the full trace distance to their incoherent equal mixture is $2/3$. Occupation-only effects have the same probabilities. Restricted access can remove all observable contrast between those two global states. This formalizes conditional differentiation within one symmetric physical whole. The status of individual measurement outcomes remains the quantum foundational question discussed in Chapter 4. [Matching coherence and access][U8]
 
+### A formation test beyond pairs
+
+Under a stationary capacity-two graph Hamiltonian, every allowed edge addition or deletion has amplitude $(N-1)^{-1/2}$, and the initial graph is empty. Its complete graph-only evolution admits an exact orbit reduction into path and cycle sizes. The code verifies the reduction against all labelled graphs at four and six vertices. At $N=28$, the probability of a component containing at least half the vertices is $0.00315$ at $t=1$, $0.73623$ at $t=2$, and $0.24485$ at $t=4$. At time two, the largest fraction has mean $0.63203$ and standard deviation $0.19056$.
+
+The frozen finite criterion was probability at least $0.80$ at both times one and two for $N=20,24,28$. The model misses it. The time slices establish that large components can occur under this organizing law. They give neither a trajectory lifetime of a particular component nor large-system typicality. The supplied degree bound also limits occupied-link graphs to paths and cycles, with at most linear ball growth. This is a formation control with no matter probe. [Fixed specification][Edition-spec] · [Orbit derivation and raw results][Edition-controls]
+
 ## Chapter 11. Why a stable graph can leak
 
 ### The full transition structure
@@ -511,6 +570,15 @@ For a normalized history observable $\Gamma$ with eigenvalues $\pm1$, the sector
 
 A finite readout control deliberately couples the ready pointer through $\eta\Gamma_\ell\otimes X_R$, where $\Gamma_\ell$ is the normalized truncation of the memory mode to the first $\ell$ blocks. The missing tail determines the added commutator norm, $2|\eta|\sqrt{1-(\mathcal N_M/\mathcal N_\ell)^2}$. On the prepared eight-block chain the four-block reader reaches pointer contrast $0.999408$ with a maximum wrong-history probability $0.0005865$ at the declared readout. The one-block reader gives $0.958600$ and $0.016361$. Its error exceeds the one-percent criterion. The code gives the measurement and retention bounds on the same evolutions.
 
+A general fixed-support check gives a quantitative constraint on the next integration. Let $P_\ell=\prod_{j\le\ell}X_j$ and let $V$ include every added interaction acting only on the first $\ell$ blocks and an apparatus. Write $\Gamma_M=a\Gamma_\ell\otimes I+bP_\ell\otimes\Gamma_{M-\ell}$ with $b=r^\ell\mathcal N_M/\mathcal N_{M-\ell}$ and $a=\mathcal N_M/\mathcal N_\ell$, where $r=h/K$. The two tail eigenvalues give the two commutator blocks $a[V,\Gamma_\ell]\pm b[V,P_\ell]$. Their maximum norm is at least $b\|[V,P_\ell]\|$.
+
+For histories related by full chain parity $P_M$, a common ready apparatus and pointer-only effects, $D_{\mathrm{ptr}}(t)\le t\|[V,P_\ell]\|/\hbar$. This follows by comparing the full unitary with its conjugate by $P_M$, which commutes with the bare chain Hamiltonian. For $t>0$,
+$$
+\|[H_{\mathrm{mem}}+V,\Gamma_M]\|\ \ge\
+\max\!\left(0,\frac{b\hbar D_{\mathrm{ptr}}(t)}{t}-2K\mathcal N_M r^M\right).
+$$
+At fixed $\ell$ and readout time, finite contrast places a nonzero asymptotic lower bound on the full commutator with the bare mode. The original exponentially improving **uniform norm certificate** fails in that domain. An actual error bound for selected states, a dressed mode, a distributed apparatus, or a syndrome-based recovery mechanism can have different behavior. The finite matrix checks use matched parity preparations and do not model recharge or repair. [Fixed-support analysis and replay][Edition-controls]
+
 This closes a readout-and-protection interface in one finite fixture. It supplies a controlled multiblock interaction and a ready pointer. With fixed $\ell$, the certified tail contribution need not decrease as the chain grows. A full viability test must include the couplings and ledgers for writing, repair, replenishment and rewiring, and show their effect on the very protection used by the organization. [Controlled reader and wrong-history test][Differentiation]
 
 ## Chapter 12. What would count as space
@@ -536,7 +604,7 @@ F1 considers linear spring networks with measured response $B^{\mathsf T}(K+zI)^
 
 1. A ring of five-site cliques and a periodic cubic lattice can have the same number of vertices and six occupied contacts per vertex under identical permutation-invariant occupied-link hopping. Their neighborhood counts nevertheless grow respectively as $10r-3$ and $1+6r+12\binom r2+8\binom r3$ at radii below wraparound. At $N=64{,}000$ and $r=19$ the counts are 187 and 9,919. These are two prepared sectors. Capacity and symmetry permit both. A physical selection mechanism must account for which extended organization forms.
 2. CP-12 compares its recorded six-site ring with the complete graph and matter dynamics. A receiver three recorded edges away gives more than 550 times the short-lag signed response of one two edges away, at ring retention above $90.4\%$. An active chord provides the stronger route. This fails the tested recorded-ring metric. Other CP-12 calculations find bounded organization, graph–matter correlations and gauge response without deriving a common extended geometry. [Source-resolved propagation test][CP12]
-3. In the prepared ten-site U₁ cycle, certified internal arrival by 1.25 and a joint exterior threshold time at least 6.719 give an autonomy ratio of at least $5.38$ for the declared probes. A growing-ratio example uses exterior size $N=M^5$ and an erase rate proportional to $M^{-3/2}$. This shows how dilution and explicitly scaled loss can produce an increasing window. To derive collective autonomy at fixed microscopic rates one must explain that suppression inside the dynamics. [Operational autonomy][U11]
+3. In the prepared ten-site U₁ cycle, certified internal arrival by 1.25 and a joint exterior threshold time of at least about 6.719 give a certified autonomy ratio of about $5.38$ for the declared probes. A growing-ratio example uses exterior size $N=M^5$ and an erase rate proportional to $M^{-3/2}$. This shows how dilution and explicitly scaled loss can produce an increasing window. To derive collective autonomy at fixed microscopic rates one must explain that suppression inside the dynamics. [Operational autonomy][U11]
 
 These results tell us what the proposed geometry must do. It needs a common meaning for differently coupled probes, along with a physical origin for their interaction support. Conditions that produce spare capacity, strong retention or a low-dimensional drawing of a graph can contribute to that objective. Each leaves independent tests.
 
@@ -552,7 +620,22 @@ Declare a family of physical state spaces and preparations, one prescription for
 | Transport and observables | Give the size of the source, exterior and record region, conditional yield, time and distance window, and joint receiver contrast for the full law. Track access costs and consistent local dynamics as the model grows. |
 | Resources | Keep the fuel, correlations and disposal budget within the same limit used for transport. Report work and entropy burdens per constituent, per repair cycle or per durable result as appropriate. |
 
-The order of limits matters. Vanishing contrast at fixed time for an increasing exterior is an autonomy statement of finite horizon. It may leave open what happens on a time scale growing with the system or a region whose own size grows. In PR #11 the prepared-cycle example changes both the exterior size and erasure rate. In the matching control the vacuum and one-probe sector has $\|H_N\|\le N+2$ under the declared normalization. The number of labelled perfect matchings alone is $(N-1)!!$, giving an available storage entropy per vertex that grows at least as $\tfrac12\ln N+O(1)$. The pure preparation has zero von Neumann entropy. The distinction is why the storage model, the physical status of labels and the admissible state ensemble count alongside the energy norm. [Operational autonomy][U11] · [Energy, storage and cut bounds][Differentiation]
+The order of limits matters. Vanishing contrast at fixed time for an increasing exterior is an autonomy statement of finite horizon. It may leave open what happens on a time scale growing with the system or a region whose own size grows. In PR #11 the prepared-cycle example changes both the exterior size and erasure rate. In the matching control the vacuum and one-probe sector has $\|H_N\|\le N+2$ under the declared normalization. The number of labelled perfect matchings is $(N-1)!!$ for even $N$. Stirling's formula gives $\ln[(N-1)!!]=\tfrac N2\ln N-\tfrac N2+\tfrac12\ln 2+O(N^{-1})$. The logarithmic capacity of that labelled sector per vertex diverges. The pure preparation has zero von Neumann entropy. The distinction is why the storage model, the physical status of labels and the admissible state ensemble count alongside the energy norm. [Operational autonomy][U11] · [Energy, storage and cut bounds][Differentiation]
+
+### What if permutations are gauge?
+
+One can retain physical labels, restrict to permutation-invariant effects while keeping all representation sectors, or impose a strict model in which the state vectors themselves are permutation invariant. The answer about information depends on which of these physical assumptions is made.
+
+| Perfect-matching graph sector at $N=8$ | Accessible distinction or count |
+|---|---|
+| Labelled states and effects | 105 orthogonal matchings. |
+| Invariant effects on the full state space | A symmetric coherent orbit state and the uniform labelled mixture have distinguishability $104/105$, attained by the invariant projection onto the coherent state. |
+| Strict invariant-vector graph space | One physical vector at full matching. Including partial matchings gives five bond-count vectors. |
+| Strict invariant-vector space with two ordered physical endpoint tags | Two vectors at full matching. The tags share a dimer or occupy different dimers. |
+
+The last row supplies two physical reference roles that transform along with the vertices. It preserves a relational bit and eliminates any reference to an absolute partner name. For degree at most two, the unmarked strict gauge graph states are multisets of path and cycle lengths. The logarithm of the orbit count grows at most as $O(\sqrt N)$. The different state counts do not select which model is realized, how reference roles arise, or which preparation ensemble a cosmology would use. [State counting and reference tags][Edition-controls] · [Quantum reference frames][Frames]
+
+The quotient leaves some transport paths intact. In the screened matching law, prepare the invariant state with the two tags in separate dimers and the excitation at the sender. The invariant receiver detects the excitation at its tag. Two dimer deletions and a free-to-free hop give a nonzero $H^3$ matrix element. The corresponding coefficients of $H$ and $H^2$ vanish. The physically defined protocol still has a third-order amplitude even though every absolute labelling has been removed. This example isolates the separate debt in the dynamics that establish, read and move the tags. [Tagged transport proof and exact expansion][Edition-controls]
 
 ## Chapter 13. A law capable of building causal boundaries
 
@@ -567,7 +650,9 @@ H_{\mathrm{reserve}}
 +\mathrm{h.c.}\right].
 $$
 
-Here $a_i$ lowers spare capacity and $W_{ij}$ acts on physical witness degrees of freedom. Charge preservation follows if $W_{ij}$ preserves the $C_k$. Covariance under permutations of all variables makes the sum invariant. The witness dynamics, state preparation, excitation spectrum and rate scaling are the open physical content. A list of permitted distant pairs could give any desired pattern, so it cannot establish the mechanism that produces such a pattern.
+Here $a_i$ lowers spare capacity and $W_{ij}$ acts first on the witness degrees of freedom. The definition must give the Hilbert space, common domains of the products and their adjoints, the physical preparation and range of the witness action, and the generator of witness creation and transport. In a finite register model the balanced raising and lowering factors conserve capacity if the witness preserves each capacity sector and the elementary operation maps the physical subspace to itself. Covariance under permutations of all variables makes the sum invariant. An unbounded version also owes an actual self-adjoint Hamiltonian or a specified well-posed unitary dynamics.
+
+For the reservation diagnostic below, require preservation of the empty-link subspace before the raising operator acts. State which other destination occupations $W_{ij}$ can change. In particular, preserving capacity alone does not imply that source preparations are sent into mutually orthogonal destination sectors.
 
 The two limiting controls are exact. If $W_{ij}=I$ and endpoints have spare capacity, all pairs are permitted to reserve in a first-order matrix element. If formation requires endpoints already in the same occupied component and all other moves preserve those components, the empty graph cannot merge. The reverse of a permitted same-component edge addition preserves the path that licensed it. In a world whose full Hamiltonian is strictly factorized across two independently prepared parts, even correlations cannot arise between those parts. Some deeper interaction support must permit the first contact.
 
@@ -577,7 +662,7 @@ $$
 F_i(B,\Psi)=|\lambda|^2\sum_{j\in B}\|a_i a_j W_{ij}\Psi\|^2 ,
 $$
 
-provided the witnesses leave the individual link labels untouched. Orthogonality of the destination occupations gives the sum. If all ready weights have order-one norm, scaling $\lambda$ as $1/\sqrt{|B|}$ retains a finite collective action. A candidate needs three separate tests: bounded encounter action on the declared state family, useful nonzero assembly during the relevant windows, and adequate suppression of $F_i$ toward an independently identified exterior at increasing separation. Positive $F_i$ establishes some first-step amplitude in its domain. Usable formation also depends on the later stages. [Encounter scaling and matched closure controls][U9]
+provided each term lands in a mutually orthogonal destination sector and $|m\rangle\langle0|_{ij}$ is isometric on the post-witness input's empty-link support. For example, an empty star with every witness preserving its reservation labels before the raising operation satisfies both conditions. In general one must take the norm of the coherent sum of the actual reservation actions, including cross terms. If all ready weights have order-one norm, scaling $\lambda$ as $1/\sqrt{|B|}$ retains a finite collective action. A candidate needs three separate tests: bounded encounter action on the declared state family, useful nonzero assembly during the relevant windows, and adequate suppression of $F_i$ toward an independently identified exterior at increasing separation. Positive $F_i$ establishes some first-step amplitude in its domain. Usable formation also depends on the later stages. [Encounter scaling and matched closure controls][U9]
 
 ### The witness itself is an interaction channel
 
@@ -595,7 +680,7 @@ This retains the full generator in the true evolution. The estimate needs a phys
 
 ### Two routes to a boundary
 
-Assembly-first treats initially dormant operational links as the starting point. Some physical mechanism must permit a first binding, and any underlying channel supplying that mechanism counts in the leakage test. Strictly independent tensor factors with a factorized Hamiltonian cannot develop a relation from a product state. Differentiation-first starts from an active interacting whole without a selected partition. Its microscopic burden is to suppress an available channel as organization develops. Neither route selects a geometry by construction. Compare them with a declared common state and generator framework, and treat the permitted initial interactions as a physical difference in the model. Related high-connectivity to low-connectivity proposals appear in quantum graphity. [Quantum graphity][Graphity]
+Assembly-first treats initially dormant operational links as the starting point. Some physical mechanism must permit a first binding, and any underlying channel supplying that mechanism counts in the leakage test. Factorized evolution preserves product states and permits no controllable signal across that factorization, even when a prepared state is entangled. Differentiation-first adds a nontrivial premise to closure: it starts with active interactions on the declared initial support and without a selected partition. Its microscopic burden is to suppress an available channel as organization develops. Neither route selects a geometry by construction. Compare them with a declared common state and generator framework, and treat the permitted initial interactions as a physical difference in the model. Related high-connectivity to low-connectivity proposals appear in quantum graphity. [Quantum graphity][Graphity]
 
 In the finite **differentiation-first control**, the organization term creates and removes matching edges in an unmarked capacity-one system. Before binding, weak probe hops are available between all vertices. A formed pair activates a strong internal hop and consumes the spare capacity needed by the weak background at its endpoints. The tag is read at a declared formation time, before the sender probe enters. In an eight-vertex readout with every subsequent matching change retained, the partner probability is $0.89238$. The exterior probe contrast is $0.01122$, versus $0.23490$ with residual all-pair transport. Granting the receiver every matching register raises the screened contrast to $0.17127$. A contact-only control at the same size has probe contrast $0.00719$ and contrast $0.20253$ with all matching records. The relative ordering depends on the receiver.
 
@@ -706,7 +791,26 @@ $$
 
 The small-time sign is determined by $4J^2-\det\Gamma$. The archive additionally constructs a continuous measurement-and-classical-feedback realization of the same unconditional reduced evolution when $\det\Gamma\ge4J^2$ in the declared class. This is a scoped distinction between models. It needs the full phase covariance and calibrated preparation. Which actual apparatus is feasible and which microscopic process produces the calibrated noise are separate questions. [Weak-field comparison and reproduction][Gravity-records] · [Measurement and feedback model][KTM] · [Gravitational branch-phase proposal][Bose]
 
-Adding more sources can make collective modes visible. In the equal-coupling, equal-local-rate star, the relevant partial-transpose small-time matrix on the tested cut has a coupled two-mode block with eigenvalues $\gamma\pm2\sqrt{N}|J|$, and the orthogonal source modes have value $\gamma$. Pair tests see a threshold $2|J|$. The collective cut can witness a stronger condition within the stated calibration. This parallels the capacity problem: many weak channels can be collectively usable. The collective graph and noise assumptions remain essential. [Collective weak-field control][Gravity-records]
+### The whole interaction can differ from its pairs
+
+Let one probe couple to $N$ sources through $H/\hbar=J Z_A\sum_{j=1}^N Z_{B_j}$. Give each site the same independent phase-diffusion rate $\gamma$. On the probe–sources partial transpose, the coefficient matrix in the dephasing convention above is
+$$
+M_{A|B_1\cdots B_N}=
+\begin{pmatrix}
+\gamma & 2iJ\mathbf 1_N^{\mathsf T}\\
+-2iJ\mathbf 1_N & \gamma I_N
+\end{pmatrix}.
+$$
+The cross Hamiltonian becomes an antisymmetric imaginary coefficient under the partial transpose. Only the source vector $\mathbf 1_N/\sqrt N$ couples to the probe in this matrix. The two eigenvalues there are $\gamma\pm2\sqrt N|J|$. All other eigenvalues are $\gamma$. A positive matrix makes the transformed semigroup completely positive and hence preserves a positive partial transpose across this cut. That positivity is a weaker property than separability for general many-source states.
+
+For an explicit entanglement witness prepare the sources in $(|0^N\rangle+|1^N\rangle)/\sqrt2$ in product with the probe's $|+\rangle$. Within that source code each $Z_{B_j}$ gives the same logical sign. The effective pair has coupling $NJ$ and dephasing rates $(\gamma,N\gamma)$, so the two-path criterion witnesses short-time entanglement if $\gamma<2\sqrt N|J|$. The source coherence is supplied, with zero initial entanglement across the tested cut. For $2|J|\le\gamma<2\sqrt N|J|$, each separately tested pair admits the specified classical-feedback realization, yet the assembled and prepared star can entangle across the collective cut. At $N=2,\gamma/|J|=2.5$ and $|J|t=0.12$ its smallest partial-transpose eigenvalue is $-0.006491978$. Rate correlations, other preparations or other links require a new calculation. This is the same reason that the capacity models include joint-exterior observables. A pairwise marginal can miss a usable collective variable. [Full density matrix and feedback construction][Gravity-records] · [Multi-mass antecedent][Multi-mass]
+
+A physical monitor can also add a distinction to two models that agree on their unconditional channel. In the Gaussian example observe $Y=\xi+\eta$, with independent error covariance $2tN_{\mathrm{mon}}$. Conditional phase correction leaves the noise rate
+$$
+\Gamma_{\mathrm{res}}=
+\Gamma-\Gamma(\Gamma+N_{\mathrm{mon}})^{-1}\Gamma
+$$
+when the inverse exists. At $\Gamma/|J|=3I$, $N_{\mathrm{mon}}/|J|=1.5I$ and $|J|t=0.2$ the minimum partial-transpose eigenvalue changes from $+0.067842788$ to $-0.076994398$. The example assumes that the monitor actually reads the disturbing phase with the declared statistics and backaction. A separability-preserving classical-message protocol on the stated cut cannot reveal cross-cut entanglement by conditioning on its own transcript from a separable input. [Monitored phase diffusion][Gravity-records] · [Environment-assisted correction][Env-correction]
 
 ### How an actual mediator would enter
 
@@ -720,7 +824,32 @@ $$
 
 The retarded kernel controls linear causal response, and the symmetrized kernel describes fluctuations. In a Gaussian influence functional these kernels control the reduced histories driven by two source branches. The static force can agree for models with different noise, memory, access to mediator degrees or correlations. A final coherent gate can also agree if a constrained auxiliary description reduces to the same explicit joint phase. A theory of mediation must compare dynamical histories and the physical records they leave.
 
-The GRUT mediation studies develop resource bounds within specified additive, often linear Gaussian, mediator classes. In a general operator-valued model, an explicit nonadditive branch generator changes the phase accounting. The combination $H_{00}-H_{01}-H_{10}+H_{11}$ tests that term at the representation used. Bounds derived with zero joint branch generator cannot be carried unchanged into a direct-interaction or constrained description that has a nonzero generator after elimination. The main research gain is a sharper question for experiment: determine what simultaneous phase, fluctuation, disturbance and record data distinguish matched dynamical descriptions. Entanglement alone does not identify a unique microscopic mediator. [Mediated interaction and accessible records][Gravity-records] · [Historical constitutive framework][Old-II]
+### Equivalence depends on the experiment
+
+| Level | Data matched | What still needs to be compared |
+|---|---|---|
+| Static | Equilibrium force or calibrated branch energies. | Coherent implementation, noise and time dependence. |
+| Gate | The final reduced coherent transformation on matched inputs and controls. | Intermediate disturbance, fluctuations, reset and observable records. |
+| Dynamical | The relevant histories and joint outcome distributions under a specified set of interventions. | Other observables, state preparations and scale regimes. |
+
+A fixed force alone leaves open whether a given source preparation shows coherent entanglement. A gate can agree after a mediator resets even when the mediator histories differ. These distinctions are conditional on the instruments and operational access. They apply to comparisons between effective and microscopic descriptions of gravity as well as to controlled laboratory bus models. [Retarded source calculation][Linear-gravity] · [A separate scattering criterion][Carney]
+
+### A resource bound for a closed displacement loop
+
+Use a calibrated interaction picture with branch labels $a,b\in\{0,1\}$, an additive linear mediator, and closed displacement paths $f_A,f_B$. Each arm's physical linear generator is $\hbar L(\dot f_i)$. The commutator is central, $[L(f),L(g)]=i\Omega(f,g)I$. In a reference state $\sigma$ with finite variances, use $\|f\|_\sigma=\mathrm{sd}_\sigma L(f)$ and let $B_i$ be the length of $f_i$ in that norm. Weyl composition gives the mixed phase $\Phi=\oint\Omega(f_A,df_B)$ up to orientation. Finite variances bound $|\Omega(f,g)|\le2\|f\|_\sigma\|g\|_\sigma$ on the declared domains.
+
+Choose two opposite arc-length points on the first loop and their affine midpoint $m$. The distance of any first-loop point from $m$ is at most $B_A/4$. Subtracting $m$ has no effect on the integral because the second path closes. This yields
+$$
+|\Phi|\ \le\ \frac{B_A B_B}{2}.
+$$
+The bound applies to the lifted phase of the declared closed loop. Its resources are integrated coupling uncertainties divided by $\hbar$. An energy or entropy budget needs separate physical measurements. A vacuum oscillator rectangle saturates the bound. A smooth control confirms a smaller phase. A non-Gaussian four-pulse qubit bus returns to its initial ray on all branches and gives $|\Phi|=\pi/3$ with $B_A=B_B=\pi/\sqrt6$, above the bound $\pi^2/12$ for the specified linear class at the same budgets. Both have executable checks. These comparisons use the independently calibrated generator, branch preparation and reset. [Derivation and replays][Edition-controls] · [Geometric gates][Ion-gates]
+
+More generally put $X_B^a=H_{a0}-H_{a1}$ and $D=X_B^0-X_B^1$. For normalized branch rays evolving in the same physical comparison frame with nonzero overlap $z_a=\langle E_{a1}|E_{a0}\rangle$,
+$$
+\hbar\,\frac{d}{dt}\arg z_a
+=-\operatorname{Re}\frac{\langle E_{a1}|X_B^a| E_{a0}\rangle}{z_a}.
+$$
+The mixed phase rate thus contains contributions from $D$ as well as differences between branch expectations of an additive generator. A constrained auxiliary variable may yield $D\ne0$ when eliminated without supplying an independently fluctuating mediator degree of freedom. For instance eliminating $q$ from $kq^2/2-q(ag_A+bg_B)$ leaves a term $-abg_Ag_B/k$. A phase–resource test must identify that part of the generator or bound its effect. The reported bounds distinguish declared model classes. Their possible use in gravity requires independently coupled observables and a separate physical justification of the model's gauge treatment and intervention support. [Weak-field comparison][Gravity-records] · [Quantum-field mediation precedent][Linear-gravity]
 
 ## Chapter 17. Matter and the selection of laws
 
@@ -847,7 +976,7 @@ A failure stays attached to the frozen specification and to the output that deci
 
 | ID | Input and use | Scope or dependency |
 |---|---|---|
-| A15 | Use constituents and link registers transforming under the specified permutation action. | Their labels are mathematical data. A background metric is absent from the foundational candidate. Potential pair variables and factorization are still chosen kinematics. |
+| A15 | Use constituents and link registers transforming under the specified permutation action. | A background metric is absent from the foundational candidate. Declare whether the labels are physical or redundant, and how the admissible sectors and physical reference registers are constructed. Potential pair variables and factorization are still chosen kinematics. |
 | A16 | Use finite conserved per-constituent capacity with a stated sector value and physical link stages. | Supports bounded differentiation. Capacity conservation admits inequivalent geometries and different transport laws. |
 | A17 | Declare the actual elementary supports, matrix elements, rates and any size normalizations. | Incidence, pair creation, threshold transport, pivots and control scheduling are separate choices with separate controls. Give the initially available probe interactions even when the link records start blank. |
 | A18 | Test explicit support-changing laws for formation or differentiation. | A compatibility witness is one assembly-first conjecture. Screening of initially available channels is a differentiation-first alternative. Specify the dynamics and resources of either. |
@@ -925,7 +1054,36 @@ An entry is demonstrated only at the scope recorded in its third column. Each op
 | Shared geometry, relativistic fields and gravity | Open | Each recovery step needs matched independent evidence. |
 | Complete developmental and foundational integration | Open | A joint mechanism under one generator and state family with validated empirical consequences. |
 
+### Claim-level novelty and literature comparison
+
+This ledger classifies the result itself. A novel microscopic law would need a stronger claim and an independent empirical discriminator. A specific construction or check can be useful within established physics. The comparison identifies direct precedents and does not assign priority to the program.
+
+| Result | Classification and scope |
+|---|---|
+| Contractivity of accessible contrast under recovery, projection-derived memory, finite-reservoir entropy identity | Established mathematics, applied to the physical instruments and ledger of the declared fixtures. [Error-correcting subsystems][QEC] · [Finite-reservoir Landauer identity][Landauer] |
+| Four-spin singlet protection and strong-zero-mode lifetime | Known representation-theoretic and many-body mechanisms. Their use in these access and readout fixtures is a specified application. [Quantum error correction][KL] · [Strong zero modes][Fendley] |
+| Capacity-stage renewal, supported historical recovery and parity generativity | GRUT-specific models and controls built from ordinary quantum and declared classical dynamics. The terms and blank or backup registers are supplied. [Renewal][U11] · [Recovery][U12] · [Parity replays][Parity-replays] |
+| Staged two-contact coupling and screened matching | Calculations of the particular GRUT Hamiltonians. Perturbative orders, rates and receiver domains are fixed by each model. [Spin contacts][U12-detail] · [Matching replay][Differentiation] |
+| Permutation reduction and fixed-support readout comparison | Applications of group reduction and norm bounds. The tag-dependent third-order path and readout bound concern the specified Hamiltonians. [Reference frames][Frames] · [Derivation and replay][Edition-controls] |
+| Covariance threshold and phase–resource comparisons | Technical results for declared instrument and mediator classes. Precedents include classical force-noise bounds, environment-assisted correction and geometric bus gates. Formulation-level priority remains open. [Noise inequality][Force-noise] · [Environment readout][Env-correction] · [Geometric gates][Ion-gates] |
+| Compatibility witness, dimensional selection and fundamental law selection | Open physical hypotheses or recovery targets. Existing controls constrain particular routes. [Formational counterexample][Edition-controls] · [Foundational obstructions][S2-obstructions] |
+
+| Research tradition | Relevant point of comparison | GRUT's bounded result or debt |
+|---|---|---|
+| Quantum graphity and causal sets | Graphity already studies dynamical connectivity without a fixed background distance. Causal sets take causal order and local finiteness as primitive. | Capacity tests show the difference between occupied links and all permitted transitions. They have not supplied a shared, extended spacetime. [Graphity][Graphity] · [Causal sets][Causal-sets] |
+| Loop quantum gravity and group field theory | Spin networks use representation data to describe geometry. Group field theory builds many-body models of quantum-geometric degrees of freedom. | GRUT's staged spin contact is an explicit physical operator on prepared sectors. A recoupling basis change alone does not show a physical link transition or derive the capacity rule. [Spin networks][Spin-networks] · [Group field theory][GFT] |
+| Geometry from entanglement | Holographic work studies how connected geometry varies with quantum entanglement in a defined theory. | GRUT tests transport and operational access in finite systems. It has no duality or continuum metric reconstruction. [Entanglement and geometry][Entangled-space] |
+| Lieb–Robinson bounds and quantum cellular automata | Propagation and index results start with an interaction or cell support. | The unresolved calculation is to find physical support, region observables and a common limit under the same full generator. [Lieb–Robinson bounds][LR] · [Quantum cellular automata][QCA] |
+| Error correction and autonomous memory | Codes and engineered dissipation already protect information and correct declared faults. | A finite bank and backup witness models internal resource use. The joint fixed-rate protection, repair and recharge problem remains open. [Error-correction conditions][KL] · [Engineered dissipation][Autonomous-QEC] |
+| Self-assembly and stochastic thermodynamics | Physical assembly and replication already have established kinetic and energetic constraints. | GRUT tracks finite information-dependent construction and supplies matched failed controls. It does not derive an unbounded developmental regime. [Nanoscale and macroscopic assembly][Self-assembly] · [Entropy production][Seifert] · [Replication energetics][England] |
+| Gravity as thermodynamics or effective theory, and universality | Horizon and effective field methods require independent input about geometry and state. Renormalization explains insensitivity to many microscopic details within a class. | The book uses these methods as comparisons and benchmarks. It has not determined a unique microscopic law by requiring correct effective response. [Thermodynamic gravity][Jacobson] · [Gravity EFT][Donoghue] · [Renormalization group][Wilson] |
+
 ## Chapter 22. The experiment that could connect the parts
+
+The first research priority is to make the constituent and its references physical. Define two or more reference roles and a history effect in the same invariant algebra, account for their resources, and derive the actuators that make them readable. Re-run the tagged virtual-path control while changing allowed interaction terms. Require a geometry defined before the propagation test. Gauge invariance can eliminate absolute identity while preserving a shortcut between physically distinguishable roles.
+
+For extended formation, use the failed degree-two gate as a reference. A proposed successor should predeclare a larger component statistic and a persistence test for the same identified organization, with a quantitative probability and a comparison from more than one admissible initial class. A large transient component is a reason to run that test, with shared propagation and dimension still to be established.
+
 
 Freeze assembly-first and differentiation-first instances within the same provisional U₁ architecture. For an assembly-first model specify when binding becomes available and enumerate witness creation, transport, readout and storage. For a differentiation-first model declare the initially available channels and the interaction that restricts them. The formation rule and comparison state must be physical, including the initial resources. The [first finite comparison][Differentiation] uses both residual all-pair and contact-only controls. It establishes a bounded pair example and identifies collective receiver access and dilution as decisive when interpreting its performance.
 
@@ -962,7 +1120,7 @@ An interacting world can produce distinctions that stay meaningful even as its c
 
 This working picture recovers the ambition behind the earlier idea of a responsive universe. It gives responsiveness a mechanism that can be inspected and tested. It also identifies a demanding next question. If allowable interactions can change with physical organization, why do the organized parts of our world share sufficient locality and stable relational geometry to support a common spacetime? Finite capacity, closure and protection leave that question open. A successful microscopic answer would connect the physics of internal development to the architecture of the whole.
 
-The first assembly of the book therefore carries a precise standing claim. GRUT is an integrated effective framework with physical and mathematical results inside established laws. The common microscopic selection of geometry and law remains open. Candidate 1 retains its separate disposition. External replication of the program-level record remains pending. **Foundational verdict B/C.** [Controlling verdict and reopening criteria][S2-verdict] · [Independent review packet][S2-review] · [Reopening criteria][S2-reopen]
+Research Edition 1.0 carries a precise standing claim. GRUT is an integrated effective framework with physical and mathematical results inside established laws. The common microscopic selection of geometry and law remains open. Candidate 1 retains its separate disposition. External replication of the program-level record remains pending. **Foundational verdict B/C.** [Controlling verdict and reopening criteria][S2-verdict] · [Independent review packet][S2-review] · [Reopening criteria][S2-reopen]
 
 # Appendices
 
@@ -1027,7 +1185,7 @@ A document hash identifies the prose or file whose bytes were checked. A numeric
 
 | Evidence | What is pinned | Review standing |
 |---|---|---|
-| V1–V4 companion documents | Dated source titles and SHA-256 file identities below. | Figure-level provenance depends on each fixture's actual code and recorded checks. The hashes identify the archived notes. |
+| V1–V4 spin and register fixtures | Original hashed ZIP packets with code, inputs and original logs, plus new builder outputs and the V2 companion note. | Main replays rerun for this edition. Prior release-candidate and independent review status remain in the packets. [Spin archives][Spin-archive] |
 | V5 and grand parity | Original executable blocks, embedded input and controls, Node runtime, deterministic seeds, reproduced raw output, and file checksums. | Work matched the reported results and checked a second run against the archived output. Independent reviewer reproduction is pending. [Replay and verification][Parity-replays] · [Checksums][Parity-checksums] |
 | Differentiation and protected readout | Pre-execution specification, fixed Hamiltonians and input states, full-output record, replay code, dependency versions and tests of analytical bounds. | Work completed the declared tests and reproduced the raw output. Independent reviewer reproduction is pending. [Frozen test][Differentiation-spec] · [Results and proof][Differentiation] |
 | S2 and GRUT-RAI packets | Their own exact repository pins, recorded tolerances and control data. | Apply the scope and review standing in each report. [S2 replays][S2-replay] · [U₁ pinned sources][RAI-tree] |
@@ -1035,7 +1193,7 @@ A document hash identifies the prose or file whose bytes were checked. A numeric
 
 ### Companion benchmarks
 
-These dated research notes were read alongside the GitHub record. The hashes identify the precise local source documents used for this assembly. The underlying notes originate outside the pinned TestingGRUT tree. Their in-book results can be cited at the chapter and commit of this manuscript. A new replay should attach the exact benchmark inputs and code to its GitHub evidence.
+These dated research notes were read alongside the GitHub record. The hashes identify the precise local source documents used for this assembly. The underlying notes originated outside the first TestingGRUT source snapshot. Their in-book results can be cited by chapter and commit. This edition pins the original V1–V4 replay archives and the gravity note alongside the exact V5 and adaptive parity replays. [Spin archives][Spin-archive] · [Gravity derivation][Gravity-records] · [Parity archives][Parity-replays]
 
 | Benchmarks | Source filename |
 |---|---|
@@ -1232,6 +1390,8 @@ git ls-tree -r --name-only "$archive_revision" research/reality_framework
 
 ### Where to check the exact tests
 
+The Research Edition 1.0 release folder supplies a claim–evidence map and the machine-readable assumption ledger. The reproducibility package includes the named central replays with their provenance and verification standing. The full historical repository index includes wider evidence that remains available at its source revisions.
+
 The [S2 reproduction index][S2-replay] pins the C1–C4 commands, archive hashes, failed first runs and accepted verification scope. It links to the [S1 replay index][S1-replay] for the D, I and F series. For the recent relational models the [PR #11 packet][U11] specifies the two-packet replay, clock and transport controls. The [PR #12 derivations][U12-detail] give both a numerical replay and a separate rational test at the constituent result revision. Floating-point re-creation can require the recorded software and error tolerance. Preserving raw source and test definitions lets readers check any update independently of the prose.
 
 ### Turn the single Markdown source into a PDF
@@ -1254,7 +1414,7 @@ pandoc books/GRUT_WORKING_THEORY.md --from=markdown+gfm_auto_identifiers \
 
 Use a filename or metadata that records the source commit when sharing a PDF. Pagination depends on the available fonts and rendering engine. Making scientific changes in the Markdown keeps the reading and archived versions traceable. A commit-pinned PDF is an export of that version.
 
-### Primary physics references used in this first assembly
+### Primary physics references
 
 - [Hensen et al., loophole-free Bell inequality violation][Bell]. Operational quantum correlations in the reported experiment.
 - [LIGO and Virgo, gravitational waves from a binary black hole merger][LIGO]. An empirical dynamical gravity benchmark.
@@ -1305,26 +1465,26 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [Candidate1]: https://github.com/ryangrvr/TestingGRUT/blob/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_s2_final_synthesis_20261128/CANDIDATE_1_FINAL_REPORT.md
 [Formation]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_formation_review_20261025
 [Vacuum]: https://github.com/ryangrvr/TestingGRUT/tree/54ef3edfc186dcaa86307e3b91fd59220e302a0d/research/reality_framework/grut_vacuum_principle_20261021
-[U3]: https://github.com/ryangrvr/GRUT-RAI/pull/3
-[U5]: https://github.com/ryangrvr/GRUT-RAI/pull/5
-[U6]: https://github.com/ryangrvr/GRUT-RAI/pull/6
-[U7]: https://github.com/ryangrvr/GRUT-RAI/pull/7
-[U8]: https://github.com/ryangrvr/GRUT-RAI/pull/8
-[U9]: https://github.com/ryangrvr/GRUT-RAI/pull/9
-[U10]: https://github.com/ryangrvr/GRUT-RAI/pull/10
-[U11]: https://github.com/ryangrvr/GRUT-RAI/pull/11
-[U12]: https://github.com/ryangrvr/GRUT-RAI/pull/12
+[U3]: https://github.com/ryangrvr/GRUT-RAI/blob/5ae95e060b48bf508aa65cdf11121cadfaa630d5/program/acquired_routing_20261130/README.md
+[U5]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/record_locked_relations_20261130/README.md
+[U6]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/incidence_locality_20261130/README.md
+[U7]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/unmarked_differentiation_20261130/README.md
+[U8]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/u1_capacity_causality_20261130/README.md
+[U9]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/relational_establishment_20261201/README.md
+[U10]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/relational_regulation_20261201/README.md
+[U11]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/relational_renewal_20261201/README.md
+[U12]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/relational_constituents_20261201/README.md
 [U12-detail]: https://github.com/ryangrvr/GRUT-RAI/blob/f3f506c742958029deb73ef833cee569d27b1860/program/relational_constituents_20261201/EFFECTIVE_INTERACTIONS.md
 [Parity-replays]: https://github.com/ryangrvr/TestingGRUT/blob/d155fc4bc2a76a804f4ba644b47718ae846ef789/research/reality_framework/grut_developmental_parity_replays_20261201/README.md
 [Parity-checksums]: https://github.com/ryangrvr/TestingGRUT/blob/d155fc4bc2a76a804f4ba644b47718ae846ef789/research/reality_framework/grut_developmental_parity_replays_20261201/SHA256SUMS
 [Differentiation]: https://github.com/ryangrvr/TestingGRUT/blob/d155fc4bc2a76a804f4ba644b47718ae846ef789/research/reality_framework/grut_u1_differentiation_first_20261201/README.md
 [Differentiation-spec]: https://github.com/ryangrvr/TestingGRUT/blob/cc4b29a4576907fa636010cf7262214de1d49e8f/research/reality_framework/grut_u1_differentiation_first_20261201/TEST_SPEC.md
-[V1]: #companion-benchmarks
-[V2]: #companion-benchmarks
-[V3]: #companion-benchmarks
-[V4]: #companion-benchmarks
+[V1]: https://github.com/ryangrvr/TestingGRUT/blob/98614c171c78103b686e2e3558f8dcb0c2d6664c/research/reality_framework/grut_developmental_spin_archive_20261201/README.md
+[V2]: https://github.com/ryangrvr/TestingGRUT/blob/98614c171c78103b686e2e3558f8dcb0c2d6664c/research/reality_framework/grut_developmental_spin_archive_20261201/README.md
+[V3]: https://github.com/ryangrvr/TestingGRUT/blob/98614c171c78103b686e2e3558f8dcb0c2d6664c/research/reality_framework/grut_developmental_spin_archive_20261201/README.md
+[V4]: https://github.com/ryangrvr/TestingGRUT/blob/98614c171c78103b686e2e3558f8dcb0c2d6664c/research/reality_framework/grut_developmental_spin_archive_20261201/README.md
 [November]: #companion-benchmarks
-[Gravity-records]: #companion-benchmarks
+[Gravity-records]: https://github.com/ryangrvr/TestingGRUT/blob/98614c171c78103b686e2e3558f8dcb0c2d6664c/research/reality_framework/grut_edition1_controls_20261201/GRUT_Gravity_Coherence_and_Physical_Records.md
 [Architecture]: #companion-benchmarks
 [Bell]: https://arxiv.org/abs/1508.05949
 [LIGO]: https://doi.org/10.1103/PhysRevLett.116.061102
@@ -1339,3 +1499,27 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [KTM]: https://arxiv.org/abs/1401.0946
 [Graphity]: https://arxiv.org/abs/0801.0861
 [Spectral-dimension]: https://arxiv.org/abs/hep-th/0505113
+
+[Edition-controls]: https://github.com/ryangrvr/TestingGRUT/blob/98614c171c78103b686e2e3558f8dcb0c2d6664c/research/reality_framework/grut_edition1_controls_20261201/README.md
+[Edition-spec]: https://github.com/ryangrvr/TestingGRUT/blob/0b1cc3ddf60258a9a18c92217c967fa147bceb9b/research/reality_framework/grut_edition1_controls_20261201/TEST_SPEC.md
+[Spin-archive]: https://github.com/ryangrvr/TestingGRUT/blob/98614c171c78103b686e2e3558f8dcb0c2d6664c/research/reality_framework/grut_developmental_spin_archive_20261201/README.md
+[Frames]: https://arxiv.org/abs/quant-ph/0610030
+[KL]: https://arxiv.org/abs/quant-ph/9604034
+[Force-noise]: https://arxiv.org/abs/1311.4558
+[Env-correction]: https://arxiv.org/abs/quant-ph/0403092
+[Ion-gates]: https://doi.org/10.1103/PhysRevLett.82.1971
+[Multi-mass]: https://arxiv.org/abs/2210.17259
+[Linear-gravity]: https://arxiv.org/abs/2202.03368
+[Carney]: https://arxiv.org/abs/2108.06320
+[Causal-sets]: https://doi.org/10.1103/PhysRevLett.59.521
+[Spin-networks]: https://arxiv.org/abs/gr-qc/9505006
+[GFT]: https://arxiv.org/abs/0710.3276
+[Entangled-space]: https://arxiv.org/abs/1005.3035
+[QCA]: https://arxiv.org/abs/0910.3675
+[Autonomous-QEC]: https://arxiv.org/abs/1010.2901
+[Self-assembly]: https://doi.org/10.1126/science.1070821
+[Seifert]: https://arxiv.org/abs/cond-mat/0503686
+[England]: https://arxiv.org/abs/1209.1179
+[Jacobson]: https://arxiv.org/abs/gr-qc/9504004
+[Donoghue]: https://arxiv.org/abs/gr-qc/9405057
+[Wilson]: https://doi.org/10.1016/0370-1573(74)90023-4
