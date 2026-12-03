@@ -2,7 +2,7 @@
 title: Grand Responsive Universe Theory
 subtitle: A Working Framework for Physical Organization, Historical Identity, and Emergent Causal Structure
 author: D. Ryan Grover for the GRUT research program
-date: Research Edition 1.0 RC2 · 2 December 2026
+date: Living manuscript after Research Edition 1.0 RC2 · 2 December 2026
 lang: en-US
 documentclass: book
 classoption: [oneside, openany]
@@ -785,6 +785,14 @@ For $t=cR$, the continuum velocity distribution of the effective half-line walk 
 
 This joins assembly, protected classical history, paid repair and delivery inside one model. Its ideal reduced spectral structure is a physical assumption, and its limits are now testable. In particular an immediate exact stock-exhaustion effect cannot act only on a tip neighborhood when a longer partially formed system presents the same local state there. A local actuator needs a distinguishable physical record or a message arriving through an allowed channel. The next test must implement that comparator and the role of the cap without supplying the entire large-scale organization. [Preparation and interaction support][Stationary]
 
+### A readiness record written during growth
+
+The local-stock extension starts with a blank acknowledgment carrier and an actual supply of bond stock in a depot that moves with the growing tip. One stock unit becomes part of each new bond. The last attachment writes the receipt if the two occupations just before conversion are one active unit and zero parked units. It transfers the receipt to the new tip in the same move that spends the resource. Reversing that attachment withdraws its receipt and restores the unit. The existing return route carries the generated record to the cap and enables the repairs. The rule uses the active and parked occupations of the interacting depot. The total number of available vertices is absent from its receipt condition.
+
+The ideal block equals the RC2 chain, with the new receipt state at its last growth index and no additional traversal. The full labelled checks varied the authorized budget at fixed six-vertex capacity and tested both historical bits. All 24 ideal delivery probabilities reproduced the RC2 archive, including $0.7028128624$ at 2,048 links and $t=1.30R$. A parked unit, obstructed growth or an empty start forbids issuing a receipt. Cutting the return hop leaves receipt creation possible and cap activation zero. At $R=16$ and $t=1.30R$, reversible release of a parked unit gives delivery $0.142483$ and zero premature receipt. Ignoring the parked unit gives premature receipt $0.979203$ at that time.
+
+The sharply matched limit is an extra unit that is physically isolated from the accounting. An enlarged inventory containing that unit gives the same cap statistics as the visible stock alone. This is a failure of readiness as a certificate for the enlarged inventory and an exact consequence of factorized dynamics. The result supports an internally acquired record for a closed, accountable inventory. The model localizes the available stock, moves an occupation register with every bond creation, and retains the supplied graph family, normalization, return logic and prepared finite repair resources. [Local readiness proof, controls and replay][Local-readiness]
+
 ## Chapter 14. From a causal network to relativistic spacetime
 
 A stable finite-speed network is a first result. Relativity requires more. The effective theory must explain which scales and clocks define physical events, where a smooth approximation applies, how probes transform between frames and why the relevant limiting causal structure is shared. Three-dimensional volume scaling must hold over a suitable growing range and survive changes in probe and preparation in the admissible phase. Effective matter needs its own dispersion and interactions. A massive particle may travel slower than a causal limiting speed, so unequal arrival speeds do not by themselves settle whether probes share a relativistic spacetime.
@@ -926,6 +934,18 @@ $$
 =-\operatorname{Re}\frac{\langle E_{a1}|X_B^a| E_{a0}\rangle}{z_a}.
 $$
 The mixed phase rate thus contains contributions from $D$ as well as differences between branch expectations of an additive generator. A constrained auxiliary variable may yield $D\ne0$ when eliminated without supplying an independently fluctuating mediator degree of freedom. For instance eliminating $q$ from $kq^2/2-q(ag_A+bg_B)$ leaves a term $-abg_Ag_B/k$. A phase–resource test must identify that part of the generator or bound its effect. The reported bounds distinguish declared model classes. Their possible use in gravity requires independently coupled observables and a separate physical justification of the model's gauge treatment and intervention support. [Weak-field comparison][Gravity-records] · [Quantum-field mediation precedent][Linear-gravity]
+
+### A phase test with an imperfect reset
+
+For an additive linear mediator with the same starting point and commutator assumptions, open histories contribute the mixed Weyl phase
+$$
+\Phi=\int_0^T\Omega(f_A,\dot f_B)\,dt-\tfrac12\Omega(f_A(T),f_B(T)).
+$$
+In a centered Gaussian reference, the three branch coherences against the unforced branch give this lifted phase. With independently measured residual lengths $r_i=\|f_i(T)\|_\sigma$, simultaneous straight return to the origin changes no branch phase and allows the closed estimate to be applied at lengths $B_i+r_i$. A direct integral estimate gives $B_AB_B$ for arbitrary endpoints. Thus
+$$
+|\Phi|\le \min\!\left\{\frac{(B_A+r_A)(B_B+r_B)}{2},\, B_AB_B\right\}.
+$$
+Two unclosed quadrature pulses give phase $0.455$ rad at bare closed-loop budget $0.2275$ rad and saturate the actual open bound. This control shows why the experimental comparison must measure residual displacements as well as force uncertainties and phase. A separate laboratory analysis quantifies how a calibrated joint term or loss of phase contrast changes the test. The archived qubit comparator leaves $0.075555$ rad of margin under the illustrative allowances in that analysis, with apparatus characterization still pending. [Imperfect reset and laboratory comparison][Mediator-gate]
 
 ## Chapter 17. Matter and the selection of laws
 
@@ -1077,6 +1097,7 @@ A failure stays attached to the frozen specification and to the output that deci
 | A27 | Declare the physical carrier, graph-relative readout regions, one- or two-edge hop law, and both input and receiver access. | The collective-exterior bound assumes the color-blind graph law and the stated single-carrier encoding. The direct-star control replaces its support. |
 | A28 | Encode the historical bit in three sites. Supply single-active-fault dynamics, fault and work packets and clean syndrome cells. | The conservation and recovery certificates use the declared fault class. Reference coherence depends on what pointer is discarded or controlled. |
 | A29 | Supply graph-layer matrix elements, the free-stock comparison, reversible lock, return and outgoing carriers where used. Supply ordered ports and either ranks or topology-dependent amplitudes in the branching comparison. | Positive delivery and typical growth results use these declared prescriptions. The assumptions do not select dimension, replenish fuel or implement a bounded-radius stock comparison. |
+| A30 | For the local readiness arm, place one unit of actual stock in each bonded attachment and store all remaining authorized stock in the mobile active and parked modes. Supply a blank carrier and a last-unit attachment coupling. | This replaces the free-stock comparator in A29 for this arm. Accounting is closed inside the active and parked modes. The allowed single depot transfer and number of distinguishable occupations depend on the physical realization. |
 
 [Specified preparation and generator][Stationary-spec] · [Full controlled variants][Stationary-tree]
 
@@ -1093,6 +1114,7 @@ Record what an experiment is able to generate from a preparation and what the pr
 | Resource support and renewal | A bank, detuning, charged packets, reference preparations, an available reserve and sink. | A charged protective stage and observed finite renewal. |
 | Spin-backup recovery and protected readout | A prepared clique or encoded chain, surviving identified histories, a ready pointer and specified interaction support. | Recovery of the selected historical bit or readable protected memory in the declared fixture. |
 | Stationary graph, history and physical return | Blank unbound graph, prepared logical payload and initialized fuel, a cap-and-tail grammar, coherent matrix elements, stock comparator, lock and transport registers. | Formation of unmarked endpoint roles, two resourced recoveries and physical delivery of the restored history in one engineered family. |
+| Local readiness extension | Same graph and repair fixtures, localized conserved bond stock, a blank carrier, and an audited parked mode and attachment rule. | An acknowledgment created by the actual last permitted attachment, physical transport to the cap, and subsequent repair and delivery. A stock unit outside the ledger is an explicit counterexample to the broader inference. |
 | Candidate fields and cosmological examples | Initial data and background or two-source preparation where used, plus the declared action and matching. | The indicated responses, channel bounds or stability properties. |
 
 A candidate closed world may have a low-entropy initial condition. The model must disclose it, specify its role in producing useful resources, and say which observations could constrain it. An account of the arrow needs a derivation or independently justified physical boundary assumptions as well as the dynamical law. [Resources and timing](#chapter-7-resources-timing-and-solvency) · [Parity replay inputs][Parity-replays] · [Cosmological obligations](#chapter-19-cosmology-vacuum-and-the-original-response-idea)
@@ -1137,6 +1159,7 @@ An entry is demonstrated only at the scope recorded in its third column. Each op
 | Differentiation and bounded-source exterior suppression | Demonstrated | Conditioned pair, full matching changes and a size-dependent deletion rate. [Differentiation][Differentiation] |
 | Unmarked growth with full-law propagation | Demonstrated in declared path family | Two probes with a certified collective exterior and prefix cut. The grammar supplies a path. [Propagation][Stationary] |
 | Unknown classical history with paid in-line repair and delivery | Demonstrated in declared return law | Finite stores, single-active-fault class and supplied physical coordination. Strong-zero-mode memory on independently reorganizing support remains a separate test. [Coordinated replay][Stationary] |
+| Internally acquired readiness for a closed stock ledger | Demonstrated in the declared path and depot model | The last attachment generates an acknowledgment. The cut and hidden-stock controls distinguish access from depletion. Distributed verification and mature damage recovery remain open. [Local readiness][Local-readiness] |
 | Rank-free formation and typical geometry | Demonstrated in declared tree family | The weighted law yields logarithmic typical depth. A uniform cubic bound fails. [Branching and state count][Stationary] |
 | Scalable collective memory with active rewiring | Open | The encoded history observable must survive the evolving support. |
 | Scalable collective memory with resource acquisition, repair and renewal | Open | Derive common dynamics that retain the history while providing useful response and paid recovery. |
@@ -1190,7 +1213,17 @@ A positive finite result joins the mechanisms the test actually runs. A shared c
 
 ### The next decisive integration
 
-Use the return-and-release test as the established control. Replace the free-stock comparator with a message or token whose creation, mobility and reading fit the same admissible interaction rule. Equal tip neighborhoods in a complete and an incomplete system must remain indistinguishable until the relevant information reaches the tip. Keep every additional physical record on the starting-condition ledger. Match the earlier wrong-history and no-return controls. A successor should report unconditioned delivered correct-history contrast for both payloads, the error model, the earliest possible release, and the limit of support under nonuniform fixed couplings. A topology-agnostic branch needs separately defined organization statistics, along with a declared failure criterion for typical volume growth and joint exterior influence.
+Can a growing physical organization learn whether it has met the conditions for its next action? Readiness in RC2 and its successor has three operational levels.
+
+| Level | Where evidence of readiness comes from | Current standing |
+|---|---|---|
+| R0 | A completion condition is supplied to the activation mechanism. | RC2 baseline. |
+| R1 | Growth writes a physical acknowledgment that an internal interaction carries to the actuator. | Demonstrated for a localized, conserved stock ledger under the stated path and repair law. |
+| R2 | The developed organization generates, communicates and checks the evidence across distributed parts. | Open, including reliable invalidation and renewal after damage. |
+
+For completed and incomplete preparations with identical initial reductions at an actuator $A$, every local effect starts with the same statistics. The difference at time $t$ is bounded by the reduced trace distance $D_A(t)$. Correct activation at least $1-\epsilon$ and premature activation at most $\epsilon$ require $D_A(t)\ge1-2\epsilon$. If a physical support and dynamics argument gives $D_A(t)\le Ce^{-\mu(L-vt)}$, readiness requires $t\ge\max\{0,L/v-\ln[C/(1-2\epsilon)]/(\mu v)\}$. A similar argument applies after a distant change in a previously completed organization. At the same time that valid activation is at least $1-\epsilon$ in the healthy preparation, stale activation in the damaged preparation is at least $1-\epsilon-D_A(t)$. Revocation needs a channel available to carry the changed evidence or a physical interlock affected by the damage.
+
+The next distributed test should use the existing R1 run as its control. Replace the single localized ledger with physically carried obligations created when an interaction opens new growth work and discharged by return through admissible bonds. Test that delayed, obstructed and isolated obligations retain their distinct meanings. Run a mature damage comparison with a registered post-damage observation interval and give unconditioned correct delivery and stale activation for both payloads. The same law must show how a later repair restores valid evidence. Keep the initiating resource list and any preparation of the accounting domain explicit. A topology-agnostic continuation also needs predeclared volume-growth and collective exterior tests after formation. [R1 comparison and validity limits][Local-readiness]
 
 The effective memory challenge is now narrower. The three-bit repair construction keeps an unknown classical bit through two scheduled-by-state recovery opportunities. Test a larger protected encoding under the full write, repair and read Hamiltonian at fixed rates and compare against the faulty-majority and coherent-pointer controls. A result for protection under one supported fault family leaves arbitrary entangled-state recovery, fuel replenishment and unbounded development as independent tests. [Path and branch failures, criteria and replays][Stationary]
 
@@ -1219,7 +1252,7 @@ An interacting world can produce distinctions that stay meaningful even as its c
 
 This working picture recovers the ambition behind the earlier idea of a responsive universe. It gives responsiveness a mechanism that can be inspected and tested. It also identifies a demanding next question. If allowable interactions can change with physical organization, why do the organized parts of our world share sufficient locality and stable relational geometry to support a common spacetime? Finite capacity, closure and protection leave that question open. A successful microscopic answer would connect the physics of internal development to the architecture of the whole.
 
-Research Edition 1.0 RC2 carries a precise standing claim. GRUT is an integrated effective framework with physical and mathematical results inside established laws. The common microscopic selection of geometry and law remains open. Candidate 1 retains its separate disposition. External replication of the program-level record remains pending. **Foundational verdict B/C.** [Controlling verdict and reopening criteria][S2-verdict] · [Independent review packet][S2-review] · [Reopening criteria][S2-reopen]
+The living manuscript keeps RC2 as its earlier frozen comparison and includes the local readiness and imperfect-reset calculations at evidence commit ea3658abd5a36c6a44936e53f4335650df66d2be. GRUT is an integrated effective framework with physical and mathematical results inside established laws. The common microscopic selection of geometry and law remains open. Candidate 1 retains its separate disposition. External replication of the program-level record remains pending. **Foundational verdict B/C.** [Controlling verdict and reopening criteria][S2-verdict] · [Independent review packet][S2-review] · [Reopening criteria][S2-reopen]
 
 # Appendices
 
@@ -1629,6 +1662,8 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [Stationary-spec]: https://github.com/ryangrvr/TestingGRUT/blob/745c939964d6b797871aefa27e1ac1a8a245f298/research/reality_framework/grut_stationary_assembly_renewal_20261202/TEST_SPEC.md
 [Stationary]: https://github.com/ryangrvr/TestingGRUT/blob/dde22f18d850ce40a50ecb98df371ad0b0a6fd81/research/reality_framework/grut_stationary_assembly_renewal_20261202/RESULTS_AND_PROOFS.md
 [Stationary-tree]: https://github.com/ryangrvr/TestingGRUT/tree/dde22f18d850ce40a50ecb98df371ad0b0a6fd81/research/reality_framework/grut_stationary_assembly_renewal_20261202
+[Local-readiness]: ../research/reality_framework/grut_local_readiness_20261202/RESULTS_AND_PROOFS.md
+[Mediator-gate]: ../research/reality_framework/grut_mediator_gate_20261202/GATE_RESULTS.md
 [KSW]: https://doi.org/10.1109/TIT.2008.917696
 [Perfect-transfer]: https://doi.org/10.1103/PhysRevLett.92.187902
 [Tree-height]: https://doi.org/10.1145/5925.5930
