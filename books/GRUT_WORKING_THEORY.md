@@ -2,7 +2,7 @@
 title: Grand Responsive Universe Theory
 subtitle: A Working Framework for Physical Organization, Historical Identity, and Emergent Causal Structure
 author: D. Ryan Grover for the GRUT research program
-date: Living manuscript after Research Edition 1.0 RC2 · 3 December 2026
+date: Living manuscript after Research Edition 1.0-r2 · Integration and differentiation · 4 December 2026
 lang: en-US
 documentclass: book
 classoption: [oneside, openany]
@@ -89,9 +89,29 @@ The pre-spatial candidate compares assembly-first and differentiation-first rout
 4. Conditional constraints on inference from restricted response, supplied symmetries and static interactions, including a resource comparison between specified classes of additive linear and finite-level mediators.
 5. A claim-indexed research record that connects frozen assumptions, matched controls, adverse outcomes, executable replays and unresolved tests.
 
-The edition is an archival theoretical research report. Originality is assessed at the level of a particular model or derivation, under its declared assumptions. Established methods and unresolved proposals retain their own entries in the [novelty ledger](#claim-level-novelty-and-literature-comparison).
+## Index of Principal Quantitative Results
 
-The research program was directed by D. Ryan Grover. AI assistance was used for drafting, calculations, code and research audits. In-house replays, independent implementations inside the program and external reproduction have separate standing.
+**Fixed-support readout and the strong zero mode.** For parity-related histories on a prepared $M$-block Ising chain, pointer contrast $D_{\mathrm{ptr}}(t)$ with apparatus coupling $V$ restricted to the first $\ell$ blocks implies
+$$
+\|[H_{\mathrm{mem}}+V,\Gamma_M]\|\ge
+\max\!\left\{0,\frac{b\hbar D_{\mathrm{ptr}}(t)}{t}-2K\mathcal N_M r^M\right\},\qquad t>0.
+$$
+$\Gamma_M$ is the bare end mode, $0<r=h/K<1$, and $b$ is its tail coefficient. With fixed couplings, support and readout time, contrast bounded away from zero rules out exponential suppression of the bare-mode commutator as $M$ grows. [Chapter 11](#protection-when-a-record-is-actually-read)
+
+**Scheduled pivot depth.** On a prepared length-$L$ path, let $D_Q(L)$ be the minimum number of vertex-disjoint pivot layers needed to make the original endpoints adjacent under degree cap $Q$. Then
+$$
+D_2(L)=\infty\ (L\ge4),\qquad D_3(L)=\Theta(\sqrt L),\qquad D_Q(L)=\Theta(\log L)\ (Q\ge4).
+$$
+The depth counts layers of externally scheduled pivots. [Chapter 11](#incidence-gating-and-what-survives-it)
+
+**Open and closed mediator phase bounds.** For an additive linear mediator with a central commutator and paths starting at the origin, let $B_i$ be the path length and $r_i$ the residual displacement in the covariance seminorm. The lifted mixed phase obeys
+$$
+|\Phi|\le\min\!\left\{\tfrac12(B_A+r_A)(B_B+r_B),\,B_AB_B\right\},\qquad
+|\Phi|\le\tfrac12B_AB_B\ \text{at exact reset}.
+$$
+The open-path coherence readout uses a centered Gaussian reference. [Chapter 16](#a-phase-test-with-an-imperfect-reset)
+
+**Prepared finite integration.** On a four-site cycle an ordered physical clock gives a whole-window joint probability of at least $0.9999231163912$ for memory, readout, both paid repairs and recharge. Uniformly mixing the initial excitation over the 1,024-cell equal-rate track caps joint success at $4/1024$ at every time. [Historical repair and prepared integration](#joint-memory-readout-repair-and-recharge)
 
 # Preface
 
@@ -103,6 +123,10 @@ This book develops a **working theory of physical organization**, then states th
 
 ### How to read this book
 
+The edition is an archival theoretical research report. Originality is assessed at the level of a particular model or derivation, under its declared assumptions. Established methods and unresolved proposals retain their own entries in the [novelty ledger](#claim-level-novelty-and-literature-comparison).
+
+The research program was directed by D. Ryan Grover. AI assistance was used for drafting, calculations, code and research audits. In-house replays, independent implementations inside the program and external reproduction have separate standing.
+
 Parts I and II build the affirmative account of identity, access, memory and development. Part III asks what would make many such structures inhabit a shared causal world. Part IV connects that question to the actual empirical domains of gravity, matter and the universe's history. Part V holds the assumptions, vulnerable claims and tests so this document can evolve with the research. The appendices give the main mathematical links, the archived sources and the PDF export.
 
 Status attaches to a claim and its premises. **Adopted** means a rule or fact used as input. **Derived** means a conclusion follows within a specified mathematical domain. **Demonstrated** means a scoped construction or numerical witness was executed. **Closed** records the outcome of a specific attempted inference or tested route. **Hypothesis** and **open** mark physical content still to be established. A computation can be internally replayed and await external replication. A model consequence can be testable while being fully consistent with established physics. A **distinctive prediction** requires a measurable difference from a matched competing description.
@@ -113,8 +137,11 @@ The first scientific review adds two physical routes through U₁, a common larg
 
 Research Edition 1.0 RC2 preserves the [previous frozen manuscript][Edition1-original] and extends its rooted-organization, finite repair and full-generator causal tests. The tests start from unassigned roles in an unbound graph. They use supplied growth, signaling and resource registers. The strongest end-to-end result is a finite physical construction with a specified large-size limit. All unsuccessful controls use their original criteria and are part of the evidence. [Stationary growth, causal access and repair][Stationary]
 
+The [Research Edition 1.0-r2 deposit][Published-R2] fixes the archival baseline. The living record carries the later timing and encoded-identity checks, the prepared-device integration, and the differentiation test with active rewiring. The post-publication proofs, tests and replay outputs are pinned to their evidence commit. [Historical identity][Identity-companion] · [Finite integration][Finite-integration] · [Differentiation pilot][Differentiation-pilot] · [Post-publication audits][Post-audits]
+
 ### Contents
 
+- [Index of Principal Quantitative Results](#index-of-principal-quantitative-results)
 - [Part I. One world and its observable parts](#part-i-one-world-and-its-observable-parts)
   - [Chapter 1. The proposition](#chapter-1-the-proposition)
   - [Chapter 2. The mathematical world](#chapter-2-the-mathematical-world)
@@ -490,6 +517,12 @@ $$
 $$
 relates classical access to retained logical coherence in this pure conditional model. The reference test of the repair device gives $D=1$ for its coupled pointer and Bell fidelity $1/2$ after discarding it. The reader-disabled control and a coherent inverse with the full pointer each give fidelity one. The result is an application of the established information–disturbance trade-off with explicitly modeled access to the pointer. It makes the task of keeping a recoverable classical history distinct from keeping an unknown quantum state while broadcasting its value. [Reader and reference controls][Stationary] · [Information and disturbance][KSW]
 
+### Joint memory, readout, repair and recharge
+
+One post-publication construction modifies the prepared device and implements all four tasks under the same time-independent Hamiltonian. Four sites on a supplied cycle encode $|0000\rangle$ and $|1111\rangle$. A physical track carries one clock excitation through local exchanges. Prepared fault-source bits permit up to one internal bit flip in each of two rounds. The repair sees its two neighboring data bits and local work registers. It spends a battery quantum, writes the round's audit, and sends the spent quantum to waste. A later exchange refills that battery from its local reserve. In the two-fault arms the total battery, reserve and waste occupations move from $(4,8,0)$ to $(4,6,2)$. The sum stays fixed. Each exchange has its Hermitian reverse. [Finite integration and resource ledger][Finite-integration]
+
+With the excitation initially in cell zero and the engineered 31-cell rates, every ordered pair of fault sites meets the joint effect with probability at least $0.9999231163912$ throughout the specified window. Cutting repair, recharge or pointer write eliminates joint success in the matched case. The equal-rate 31-cell control misses the same sampled target. The prospectively specified 1,024-cell equal-rate extension certifies $0.9938271604938$ over its later window. Its uniformly mixed initial clock position permits at most four of 1,024 eligible device sectors, giving an all-time joint ceiling of $0.00390625$. The prepared clock order and its excitation placement are physical resources. The encoded Bell effect includes the pointer. At the exact terminal transfer time, tracing out that pointer gives memory-only Bell fidelity $1/2$. [Timing, preparation and coherent readout tests][Finite-integration]
+
 ### What a developmental theory must explain together
 
 The current results support protection, access, memory, repair, development and inheritance as physical effects within declared models. The replayed adaptive parity construction joins several under one stationary effective rule. Coupling a pointer to the encoded chain gives a separate prepared example of joint protection and readout. A viable developing organization also needs a joint window for retaining history, performing the relevant response, repairing a declared class of faults and renewing resources. Define those times with task-specific effects and report the probability of completing them in the same trajectory and resource account. The [integration matrix](#mechanisms-tested-under-the-same-dynamics) tracks which interfaces the evidence currently joins.
@@ -673,6 +706,8 @@ Declare a family of physical state spaces and preparations, one prescription for
 
 The order of limits matters. Vanishing contrast at fixed time for an increasing exterior is an autonomy statement of finite horizon. It may leave open what happens on a time scale growing with the system or a region whose own size grows. In PR #11 the prepared-cycle example changes both the exterior size and erasure rate. In the matching control the vacuum and one-probe sector has $\|H_N\|\le N+2$ under the declared normalization. The number of labelled perfect matchings is $(N-1)!!$ for even $N$. Stirling's formula gives $\ln[(N-1)!!]=\tfrac N2\ln N-\tfrac N2+\tfrac12\ln 2+O(N^{-1})$. The logarithmic capacity of that labelled sector per vertex diverges. The pure preparation has zero von Neumann entropy. The distinction is why the storage model, the physical status of labels and the admissible state ensemble count alongside the energy norm. [Operational autonomy][U11] · [Energy, storage and cut bounds][Differentiation]
 
+In the labelled degree-six sector, a radius $R_N=\lfloor N^{1/6}\rfloor$ cubic upper volume bound at all but $o(N)$ sites is already an entropy constraint. The thin-shell partition cuts $o(N)$ edges to make blocks of at most $O(\sqrt N)$ sites. Counting graph configurations by these blocks shows that the qualifying graphs occupy at most $\exp[-N\log N+o(N\log N)]$ of the regular sector. For a near-uniform graph mixture prepared independently of at most a fixed-dimensional extra register per vertex, preservation of the spectrum gives the same leading suppression at every time under closed unitary evolution. This result assumes the occupied-graph metric, physical labels, a specified degree sector and the declared initial entropy class. It gives the candidate a concrete test of preparation and state counting. [Thin-shell count and unitary bound][Geometry-count]
+
 ### What if permutations are gauge?
 
 One can retain physical labels, restrict to permutation-invariant effects while keeping all representation sectors, or impose a strict model in which the state vectors themselves are permutation invariant. The answer about information depends on which of these physical assumptions is made.
@@ -745,6 +780,14 @@ $$
 
 The fixed pair deletion is the only coupling out of the reference tag sector. Its amplitude is $\kappa_N=1/\sqrt{N-1}$ in the declared size prescription. This shows finite history-dependent restriction of an initially open channel and uniform-in-exterior bounds for a bounded source at fixed horizon. The guarantee draws on per-link dilution. The formation and leakage evidence concern small paired constituents, with the tag readout and probe insertion supplied. The model has no derived extended distance or independent probe geometry. [Full evolution, replay and proof][Differentiation]
 
+### Differentiation with active rebinding
+
+The finite successor raises the allowed capacity to two and three, keeps all pairwise reversible link exchanges, and couples a marked root to one internally generated fault, local reserve recharge, an audit and probe release. There is no supplied clock order in this test. On the two capacity-three sizes, $N=6,7$, the large-component probability across the registered samples and preparations is at least $0.645562$. The joint probability of a recharged and audited device with a probe delivered inside the large source component ranges from $0.022584$ to $0.098092$, below the $0.15$ gate. Capacity two misses both gates. Large components, resource service and transport remain independently measurable. [Formation, service and readout controls][Differentiation-pilot]
+
+In the prepared two-cycle stress test at $N=8$ and $t=4$, the single-edge probe gives an exterior carrier probability of $0.217259$ under screening and $0.213318$ when weak hops are cut with graph exchange still active. Cutting both cross-region edge exchanges and weak hops gives zero exterior arrival. The full-law signal can therefore use newly formed strong connections after old bonds release. The separate receiver that uses only exterior graph registers and the exterior carrier gives trace distance $0.219392$ in the screened arm. Slowing both directions of fully saturated bond exchanges by a factor of four lowers that exterior contrast to $0.008394$ on the prepared test and reduces the worst capacity-three large-component probability to $0.507201$ from the unstructured preparations. Granting the receiver all graph registers detects changes in coherences inside the sender region even in a frozen-graph arm. The location of the receiver's physical access matters to the causal inference. [Prepared screening and receiver comparisons][Differentiation-pilot]
+
+A hard saturation guard makes the sector of a specified fully saturated isolated component invariant, which also prevents entry from its complement in a closed Hermitian model. Finite slowing permits both directions. A different comparison protects a known arc around a localized sender and bounds collective exterior contrast under the full generator. With the inherited $g_N=(N-1)^{-1/2}$ and a prepared cycle of length proportional to $N$, the bound tends to zero at $T=N^\alpha$ for fixed $0<\alpha<1/3$. The arc is a preparation premise. The growth law has yet to deliver such organization with high joint service and propagation yield. [Bond release and full-generator arc bound][Differentiation-proof]
+
 ### Test the actual microscopic law
 
 Use successive sizes drawn from one declared family of unmarked preparations and one rule for couplings and resources. Establish the raw yield, concentration and retention of protected constituents and the physical cost of reading the information that identifies them. Assign candidate distances using a declared physical record before sending any probe used for the propagation comparison. If the readout selects a branch, measure before signal release and report the probability of that branch. A rare prepared success can demonstrate a possibility. A scaling claim about typical organization needs a probability statement for that extended property.
@@ -800,6 +843,8 @@ The R2 comparison gives each unclaimed site one unit of bond stock. Its actual a
 The local moves preserve the rooted-tree and receipt implications in both directions. A root receipt certifies the current seated condition throughout the attached tree, with every port resolved. The existence of a host edge to an unclaimed site would give an unresolved port, so the certificate extends through the root's connected host component. Isolated resources lie outside that component's accounting. Exact reachable-state checks find no simultaneous actuation and unfinished accountable work. A permanently parked stock unit or a cut acknowledgment prevents actuation. Cutting acknowledgment can still allow the whole host component to attach.
 
 Reachability differs from reliable operation. The four-site diamond supports eight different actuating trees, and the six-site ladder supports fifteen. The original separate-work design misses the registered actuation target on every tested host of four or more sites. One diagnostic combines seating and acknowledgment into the same local exchange and uses an explicit output carrier. On a path it has an exact unweighted chain of $3N$ states and gives carrier delivery $0.704200$ at $N=2048$ and $t=1.30N$. The finite diamond and ladder give $0.362417$ and $0.238000$ at the same scaled time. A common branching-family timing window remains open. The path and the carrier are material physical inputs. This is a readiness-gated actuation carrier, with the two historical-bit delivery tests retained in R1 and RC2. [Distributed proof and comparison][Distributed-readiness]
+
+A subsequent spectral diagnostic uses the unchanged finite R2 Hamiltonians. At the later sampled ratios $t/N=(2.07,2.32,2.57)$, all six nominal co-transition carrier hosts of size at least four clear 0.10 actuation. A retrospective integer-arithmetic certificate with an intersample derivative bound gives at least $0.104740019$ throughout $2.07\le t/N\le2.57$ on those six hosts. The original registered window still fails. On the extended scan, diamond and ladder terminal delivery peak at $0.477290$ and $0.244744$. The binary host delivers $0.674476$ at $0.79N$ and $0.027275$ at $1.30N$. The spectral analysis finds no appreciable invariant dark weight in the seed, with an exact zero-energy check on the three named branching hosts. A common high-yield delivery regime across a growing branching family remains open. [R2 spectral diagnostic][R2-spectrum] · [Continuous actuation certificate][R2-continuous]
 
 ## Chapter 14. From a causal network to relativistic spacetime
 
@@ -1054,6 +1099,8 @@ A failure stays attached to the frozen specification and to the output that deci
 
 ### Common physical commitments
 
+A01 and A02 give the physical starting assumptions of the closed quantum branch. A03–A07 specify what every model must report. A08–A34 record inputs and checks for particular domains and experiments.
+
 | ID | Input and use | Scope or dependency |
 |---|---|---|
 | A01 | Treat the modeled world as one closed physical system. Count instruments, fuel, clocks and sinks in its inventory where closure is claimed. | Starting commitment. A finite model's closure is a calculational assumption about its scope. |
@@ -1108,6 +1155,8 @@ A failure stays attached to the frozen specification and to the output that deci
 | A30 | For the local readiness arm, place one unit of actual stock in each bonded attachment and store all remaining authorized stock in the mobile active and parked modes. Supply a blank carrier and a last-unit attachment coupling. | This replaces the free-stock comparator in A29 for this arm. Accounting is closed inside the active and parked modes. The allowed single depot transfer and number of distinguishable occupations depend on the physical realization. |
 | A31 | For R2, specify a bounded-degree encounter host, attached root seed, one distributed stock unit per nonroot site, seated-work modes and local receipt guards. | The occupied accounting tree is formed by attachment. The possible encounters, connected accounting domain and resonant resource modes are inputs. |
 | A32 | Where tested, supply a preloaded output carrier or a mature service preparation and a finite local work audit. | The outlet and service arm have separate autonomous evolutions. Preparation and observation of the audit are part of its scope. |
+| A33 | Supply the four-site code, local fault-source flags, fuel and audit slots, ordered physical track and initial excitation for the integration test. | Gives a joint finite operating window. The uniform-position control changes the preparation measure under the same equal-rate law. [Finite integration][Finite-integration] |
+| A34 | Supply the degree capacity, size-scaled edge exchanges, marked reversible root device and probe effects for differentiation. The screening stress test starts from two tagged prepared cycles. | Growth and joint service are measured from unstructured graphs. The prepared screening and all-graph receiver are separate scopes. [Differentiation pilot][Differentiation-pilot] |
 
 [Specified preparation and generator][Stationary-spec] · [Full controlled variants][Stationary-tree]
 
@@ -1126,6 +1175,8 @@ Record what an experiment is able to generate from a preparation and what the pr
 | Stationary graph, history and physical return | Blank unbound graph, prepared logical payload and initialized fuel, a cap-and-tail grammar, coherent matrix elements, stock comparator, lock and transport registers. | Formation of unmarked endpoint roles, two resourced recoveries and physical delivery of the restored history in one engineered family. |
 | Local readiness extension | Same graph and repair fixtures, localized conserved bond stock, a blank carrier, and an audited parked mode and attachment rule. | An acknowledgment created by the actual last permitted attachment, physical transport to the cap, and subsequent repair and delivery. A stock unit outside the ledger is an explicit counterexample to the broader inference. |
 | Distributed readiness and commitment | A bounded-degree encounter host, local unspent units, a root seed and physical work and receipt modes. The service comparison starts already committed with one finite audit. | Many occupied trees can form on one host. Acknowledgment certifies the accountable condition while actuating. The service comparison uses release before restoring and re-certifying the same work packet. |
+| Prepared finite integration | Four-site code, ordered clock and its initialized excitation, two finite fault opportunities, battery, reserve, waste and audit registers. | Two paid repairs, audit, pointer write and recharge in a joint window. [Finite integration][Finite-integration] |
+| Differentiation with reversible root service | Capacity, size-scaled link rates and one marked finite root device. Prepared cycles for the boundary control. | Large components in the capacity-three pilot. The joint growth gate fails. Slowing saturated bonds shields the tested prepared regions. [Differentiation pilot][Differentiation-pilot] |
 | Candidate fields and cosmological examples | Initial data and background or two-source preparation where used, plus the declared action and matching. | The indicated responses, channel bounds or stability properties. |
 
 A candidate closed world may have a low-entropy initial condition. The model must disclose it, specify its role in producing useful resources, and say which observations could constrain it. An account of the arrow needs a derivation or independently justified physical boundary assumptions as well as the dynamical law. [Resources and timing](#chapter-7-resources-timing-and-solvency) · [Parity replay inputs][Parity-replays] · [Cosmological obligations](#chapter-19-cosmology-vacuum-and-the-original-response-idea)
@@ -1174,6 +1225,8 @@ An entry is demonstrated only at the scope recorded in its third column. Each op
 | Distributed commitment and endogenous attachment ancestry | Exact invariant on the declared bounded-degree hosts | Positive finite formation and actuation coexist, with the registered early-window yield missed. The co-transition carrier meets the ideal path delivery gate. [Distributed readiness][Distributed-readiness] |
 | Controlled release and renewal | One reversible service cycle from a mature path | A finite work audit records re-seating and renewed actuation. Full-state recovery after an external breach of the invariant is excluded under the same Hamiltonian. [Service and breach controls][Distributed-readiness] |
 | Rank-free formation and typical geometry | Demonstrated in declared tree family | The weighted law yields logarithmic typical depth. A uniform cubic bound fails. [Branching and state count][Stationary] |
+| Memory, readout, two paid repairs and battery recharge | Demonstrated on a prepared four-site device | Both fault rounds and recharges succeed jointly in the declared window. Clock and fuel resources are supplied and scored. [Finite integration][Finite-integration] |
+| Differentiation with growth, root service and active reconfiguration | Joint gates failed | Capacity-three formation clears its finite threshold. The prepared-region controls identify new cross links and receiver access as separate sources of contrast. [Differentiation pilot][Differentiation-pilot] |
 | Scalable collective memory with active rewiring | Open | The encoded history observable must survive the evolving support. |
 | Scalable collective memory with resource acquisition, repair and renewal | Open | Derive common dynamics that retain the history while providing useful response and paid recovery. |
 | Spontaneous constituent formation with extended locality | Open | A typical extended phase and compatible full-Hamiltonian propagation in one size prescription. |
@@ -1240,7 +1293,17 @@ For ordinary local evolution, R2's invariance blocks stale permission. Removing 
 
 If an external fault directly breaks an already accepted interlock, invariance imposes a different constraint. For a finite Hermitian generator, invariance of the certified sector $Q$ implies $(I-Q)HQ=QH(I-Q)=0$. A state prepared entirely outside that sector cannot return to it under the same law. The breached preparation initially gives the root the same local data as the healthy one. A broader repair model needs a physically accessible channel for breach evidence and a place to retain the changed fault or reservoir record. The next formation test should preserve the exact commitment check while justifying the bounded encounter support and finding a useful timing window across more than one geometry. Later geometry tests still require predeclared volume growth and collective exterior influence. [R1 comparison][Local-readiness] · [R2 support and fault comparison][Distributed-readiness]
 
-The effective memory challenge is now narrower. The three-bit repair construction keeps an unknown classical bit through two scheduled-by-state recovery opportunities. Test a larger protected encoding under the full write, repair and read Hamiltonian at fixed rates and compare against the faulty-majority and coherent-pointer controls. A result for protection under one supported fault family leaves arbitrary entangled-state recovery, fuel replenishment and unbounded development as independent tests. [Path and branch failures, criteria and replays][Stationary]
+The three-bit return device and the four-site integration give two scoped joint tests. The return device preserves an unknown classical bit under its declared fault law. The four-site device gives joint reference coherence with the informative pointer included, paid recovery and finite recharge under a supplied track. The remaining integration target is protection, record access and repair on support that is itself forming and rewiring, with readiness evidence accessible through the same physical law. [Path and branch controls][Stationary] · [Prepared finite integration][Finite-integration]
+
+### Recoverable historical identity
+
+For orthogonal fault inputs that closed dynamics restore to the same pure organizational state, the fault distinction survives in the rest of the physical state. If an audit space of dimension $D$ supports successful restoration for each of $K$ orthogonal inputs with probability at least $1-\epsilon$, then $D\ge\lceil K(1-\epsilon)\rceil$. The bound is the trace inequality for a rank-$D$ target projector acting on orthogonal unitary images. It includes a blank audit outcome for the no-fault input when that input is counted.
+
+The follow-up supplies a redundant quantum encoding and a bounded local audit on a cycle. One translation-invariant stationary Hamiltonian preserves the logical identity across healthy, damaged and repairing configurations. For an unknown one-site bit flip it restores the logical state, including entanglement with an independent reference, and records the fault location without recording the logical value. The engineered local rates give exact transfer at the calibrated time and terminal audit probability $0.928367$ to six places at both sampled 10% timing offsets. The on-site phase, double-flip and spent-audit controls expose the declared fault and resource limits. The encoding, possible encounters and calibrated rate ratios are supplied. Combining this recovery with R2's commitment under one law and replenishing the audit stay open. [Identity and audit proof][Historical-identity]
+
+### Formation with reversible bond protection
+
+The current differentiation pilot leaves a specific candidate problem. An extended component must acquire a stable boundary through actual writing and release terms. The rooted service and both probe effects then test whether those terms can jointly maintain the boundary while allowing the needed traffic. Compare the cost of forming the component, the retention of a tagged region and exterior contrast when new cross-region links are allowed. The hard-saturation obstruction is a control for exact lock proposals. Any mediator that licenses a new contact belongs in the full-law exterior test. [Differentiation pilot][Differentiation-pilot] · [Reversible release proof][Differentiation-proof]
 
 ### A test that comes from this book
 
@@ -1267,7 +1330,7 @@ An interacting world can produce distinctions that stay meaningful even as its c
 
 This working picture recovers the ambition behind the earlier idea of a responsive universe. It gives responsiveness a mechanism that can be inspected and tested. It also identifies a demanding next question. If allowable interactions can change with physical organization, why do the organized parts of our world share sufficient locality and stable relational geometry to support a common spacetime? Finite capacity, closure and protection leave that question open. A successful microscopic answer would connect the physics of internal development to the architecture of the whole.
 
-The living manuscript carries the frozen RC2 comparison, the local readiness and imperfect-reset evidence at ea3658abd5a36c6a44936e53f4335650df66d2be, and the distributed commitment evidence at 7a61885ed67f0250d44961ad46a1542e85dc01a0. GRUT is an integrated effective framework with physical and mathematical results inside established laws. The common microscopic selection of geometry and law remains open. Candidate 1 retains its separate disposition. External replication of the program-level record remains pending. **Foundational verdict B/C.** [Controlling verdict and reopening criteria][S2-verdict] · [Independent review packet][S2-review] · [Reopening criteria][S2-reopen]
+The living manuscript links the published R2 baseline to the later repair, integration and differentiation work. Prepared finite integration demonstrates that several physical functions can coexist when their support and resources are specified. The differentiation results sharpen the remaining problem of forming that support while controlling reattachment and exterior access. GRUT remains an integrated effective framework with unresolved microscopic selection of geometry and law. Candidate 1 retains its separate disposition. External replication of the new record is pending. **Foundational verdict B/C.** [Post-publication audits][Post-audits] · [Controlling verdict and reopening criteria][S2-verdict] · [Independent review packet][S2-review]
 
 # Appendices
 
@@ -1338,6 +1401,8 @@ A document hash identifies the prose or file whose bytes were checked. A numeric
 | Differentiation and protected readout | Pre-execution specification, fixed Hamiltonians and input states, full-output record, replay code, dependency versions and tests of analytical bounds. | Work completed the declared tests and reproduced the raw output. Independent reviewer reproduction is pending. [Frozen test][Differentiation-spec] · [Results and proof][Differentiation] |
 | Stationary formation, propagation and historical repair | Five fixed test specifications, nine runnable result files, two independent numerical methods for selected states, a labelled state-space check, pinned dependencies and a manifest. | Current builder replays and proofs. Independent reproduction is pending. [Evidence and readout scopes][Stationary-tree] |
 | Distributed certification, physical outlet and finite service | Two fixed tests, explicit local exchange terms, a full two-site tensor comparison, a sine-basis path check, adverse controls and a manifest. | In-house replays and proofs. The baseline yield failure and the external breach are preserved. Independent reproduction is pending. [Distributed readiness][Distributed-readiness] |
+| R2 timing and recoverable historical identity | Follow-up specification, numerical energy projectors, exact zero-energy checks, a full three-site tensor comparison, explicit adverse fault controls and raw outputs. | In-house proof and numerical checks. The shifted actuation test measures finite hosts and the identity construction uses a prepared code. Independent reproduction is pending. [Timing][R2-spectrum] · [Identity][Historical-identity] |
+| Post-publication integration, differentiation and audits | Original local pre-execution specifications and provenance, code, raw probabilities, exact interval certificate and graph counting argument. | In-house independent matrix checks and fresh replays of the declared finite work. The original thresholds and adverse arms remain in the evidence. [Integration][Finite-integration] · [Differentiation][Differentiation-pilot] · [Audits][Post-audits] |
 | S2 and GRUT-RAI packets | Their own exact repository pins, recorded tolerances and control data. | Apply the scope and review standing in each report. [S2 replays][S2-replay] · [U₁ pinned sources][RAI-tree] |
 
 
@@ -1371,7 +1436,7 @@ ca337def768ecb4fbc17d1117f054d8bfb90c9fad673e48b08d32840e7d8c691  V4
 
 ### Inventory at the source revision
 
-This snapshot contains **8,134 tracked paths** and **1,734 Markdown files**. The research directory contains **6,339 tracked paths** in **106 campaign directories**. The fixed source tree makes all paths discoverable, including numerical artifacts and notes outside the main scientific narrative.
+The archived TestingGRUT source snapshot pinned at `54ef3ed` contains **8,134 tracked paths** and **1,734 Markdown files**. The research directory in that snapshot contains **6,339 tracked paths** in **106 campaign directories**. The fixed source tree makes paths discoverable, including numerical artifacts and notes outside the main scientific narrative. Later work is indexed in the [historical-identity companion packet][Identity-companion] and the [post-publication record][Post-audits].
 
 | Repository area | Tracked paths at the source revision |
 |---|---:|
@@ -1678,12 +1743,22 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [Stationary-spec]: https://github.com/ryangrvr/TestingGRUT/blob/745c939964d6b797871aefa27e1ac1a8a245f298/research/reality_framework/grut_stationary_assembly_renewal_20261202/TEST_SPEC.md
 [Stationary]: https://github.com/ryangrvr/TestingGRUT/blob/dde22f18d850ce40a50ecb98df371ad0b0a6fd81/research/reality_framework/grut_stationary_assembly_renewal_20261202/RESULTS_AND_PROOFS.md
 [Stationary-tree]: https://github.com/ryangrvr/TestingGRUT/tree/dde22f18d850ce40a50ecb98df371ad0b0a6fd81/research/reality_framework/grut_stationary_assembly_renewal_20261202
-[Local-readiness]: ../research/reality_framework/grut_local_readiness_20261202/RESULTS_AND_PROOFS.md
-[Distributed-readiness]: ../research/reality_framework/grut_distributed_readiness_20261203/RESULTS_AND_PROOFS.md
-[Mediator-gate]: ../research/reality_framework/grut_mediator_gate_20261202/GATE_RESULTS.md
+[Local-readiness]: https://github.com/ryangrvr/TestingGRUT/blob/ee949af84826b5c25af1334f2edd8a53b5311ce5/research/reality_framework/grut_local_readiness_20261202/RESULTS_AND_PROOFS.md
+[Distributed-readiness]: https://github.com/ryangrvr/TestingGRUT/blob/3fe0aec4c457d72b89bfc41b3672cfa789c0a486/research/reality_framework/grut_distributed_readiness_20261203/RESULTS_AND_PROOFS.md
+[Mediator-gate]: https://github.com/ryangrvr/TestingGRUT/blob/ee949af84826b5c25af1334f2edd8a53b5311ce5/research/reality_framework/grut_mediator_gate_20261202/GATE_RESULTS.md
+[R2-spectrum]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_historical_identity_20261203/R2_TIMING.md
+[Historical-identity]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_historical_identity_20261203/IDENTITY_AND_REPAIR.md
+[Identity-companion]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_historical_identity_20261203/README.md
 [KSW]: https://doi.org/10.1109/TIT.2008.917696
 [Perfect-transfer]: https://doi.org/10.1103/PhysRevLett.92.187902
 [Tree-height]: https://doi.org/10.1145/5925.5930
 [Feynman-clock]: https://doi.org/10.1007/BF01886518
 [Walk-limit]: https://arxiv.org/abs/quant-ph/0409042
 [SSH]: https://doi.org/10.1103/PhysRevLett.42.1698
+[R2-continuous]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_post_publication_audits_20261204/README.md#continuous-actuation-on-the-later-r2-interval
+[Geometry-count]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_post_publication_audits_20261204/README.md#thin-shells-and-the-entropy-required-for-a-graph-geometry
+[Post-audits]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_post_publication_audits_20261204/README.md
+[Finite-integration]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_finite_integration_20261203/README.md
+[Differentiation-pilot]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_u1_differentiation_pilot_20261204/README.md
+[Differentiation-proof]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_u1_differentiation_pilot_20261204/ANALYTICAL_RESULTS.md
+[Published-R2]: https://zenodo.org/records/23069654
