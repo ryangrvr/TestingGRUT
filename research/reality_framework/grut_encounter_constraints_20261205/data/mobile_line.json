@@ -1,0 +1,1665 @@
+{
+  "audit": {
+    "dressed_zero_mode_error": 2.033551745706012e-16,
+    "marker_support_error": 0.0,
+    "mesh_absolute_difference": 5.895942903080097e-15,
+    "mutually_exclusive_weighted_access_error": 0.0,
+    "sparse_dense_vector_difference": 6.7878890537576365e-15
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "records": [
+    {
+      "compensated": true,
+      "dimension": 120,
+      "dressed_zero_mode_error": 2.033551745706012e-16,
+      "free_dimension": 90,
+      "length": 6,
+      "mobile": true,
+      "peers": 2,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 9.992007221626409e-16,
+          "phase_integral": 2.8665021406635076,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.06574541672562936,
+                0.009216586616604362
+              ],
+              "correct_mean": 0.03748100167111686,
+              "gauge_distance_squared_sum": 0.09036246693497016,
+              "integrated_reference_access_each": [
+                0.12283654783960743,
+                0.019201699929250703
+              ],
+              "phase_weighted_reference_integrals": [
+                0.48959086301107896,
+                0.16555745622965795
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0030506434131760546,
+                0.001118475680053797
+              ],
+              "reference_total_docks": 0.004169119093229852,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.06667183426815672,
+                0.012269264506976924
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.3692927705420957,
+                0.36929277054209547
+              ],
+              "correct_mean": 0.3692927705420956,
+              "gauge_distance_squared_sum": 1.2414747727517064,
+              "integrated_reference_access_each": [
+                0.3761204135860494,
+                0.37612041358604925
+              ],
+              "phase_weighted_reference_integrals": [
+                1.174615386829821,
+                1.174615386829821
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.005853439845205319,
+                0.005853439845205319
+              ],
+              "reference_total_docks": 0.011706879690410638,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.37459754570921655,
+                0.3745975457092163
+              ]
+            }
+          },
+          "time": 2.2325210463845857
+        },
+        "linear_time": {
+          "max_norm_error": 2.19824158875781e-14,
+          "phase_integral": 5.036767175274643,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.10973097300998655,
+                0.16622242591594472
+              ],
+              "correct_mean": 0.13797669946296565,
+              "gauge_distance_squared_sum": 0.708339187033945,
+              "integrated_reference_access_each": [
+                0.4091596904954762,
+                0.44163481918966074
+              ],
+              "phase_weighted_reference_integrals": [
+                1.3567283665875232,
+                1.2117738864261831
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0014370447464600966,
+                0.0034397798344844867
+              ],
+              "reference_total_docks": 0.004876824580944583,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.1119139402757325,
+                0.16736693500852853
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.41675315251380696,
+                0.41675315251380696
+              ],
+              "correct_mean": 0.41675315251380696,
+              "gauge_distance_squared_sum": 2.6907597874383518,
+              "integrated_reference_access_each": [
+                0.6747201428070312,
+                0.6747201428070311
+              ],
+              "phase_weighted_reference_integrals": [
+                2.0669707926031844,
+                2.0669707926031844
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.006357032064653834,
+                0.00635703206465383
+              ],
+              "reference_total_docks": 0.012714064129307664,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.4206276633667002,
+                0.4206276633667003
+              ]
+            }
+          },
+          "time": 4.0
+        }
+      }
+    },
+    {
+      "compensated": false,
+      "dimension": 120,
+      "dressed_zero_mode_error": null,
+      "free_dimension": 90,
+      "length": 6,
+      "mobile": true,
+      "peers": 2,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 4.440892098500626e-16,
+          "phase_integral": 2.8665021406635076,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.06728930795162041,
+                0.009304131345766915
+              ],
+              "correct_mean": 0.03829671964869366,
+              "gauge_distance_squared_sum": 0.09270757468788779,
+              "integrated_reference_access_each": [
+                0.12451929511491668,
+                0.019177395609903062
+              ],
+              "phase_weighted_reference_integrals": [
+                0.49261254494189066,
+                0.16545862468856254
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0030958620814883773,
+                0.0011090974089233126
+              ],
+              "reference_total_docks": 0.00420495949041169,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.06820973690855885,
+                0.012398752737644073
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.3809670095370567,
+                0.38096700953705687
+              ],
+              "correct_mean": 0.38096700953705676,
+              "gauge_distance_squared_sum": 1.2998645193557279,
+              "integrated_reference_access_each": [
+                0.3935124531063807,
+                0.3935124531063805
+              ],
+              "phase_weighted_reference_integrals": [
+                1.2016233997406813,
+                1.2016233997406809
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.005763423265221774,
+                0.0057634232652217735
+              ],
+              "reference_total_docks": 0.011526846530443547,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.386224210636965,
+                0.38622421063696516
+              ]
+            }
+          },
+          "time": 2.2325210463845857
+        },
+        "linear_time": {
+          "max_norm_error": 1.7430501486614958e-14,
+          "phase_integral": 5.036767175274643,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.11198387190491423,
+                0.17154637866554207
+              ],
+              "correct_mean": 0.14176512528522814,
+              "gauge_distance_squared_sum": 0.7317206229819548,
+              "integrated_reference_access_each": [
+                0.42389707831183593,
+                0.4351373390927423
+              ],
+              "phase_weighted_reference_integrals": [
+                1.380635785837598,
+                1.204354230597012
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0015150879917372447,
+                0.00330115808476912
+              ],
+              "reference_total_docks": 0.004816246076506364,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.11407465316430206,
+                0.17269945894909122
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.4202654776051066,
+                0.4202654776051066
+              ],
+              "correct_mean": 0.4202654776051066,
+              "gauge_distance_squared_sum": 2.8673326544527633,
+              "integrated_reference_access_each": [
+                0.7176539344733365,
+                0.7176539344733365
+              ],
+              "phase_weighted_reference_integrals": [
+                2.131577136431189,
+                2.131577136431188
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.006620689566091601,
+                0.00662068956609163
+              ],
+              "reference_total_docks": 0.01324137913218323,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.42434025132536646,
+                0.4243402513253664
+              ]
+            }
+          },
+          "time": 4.0
+        }
+      }
+    },
+    {
+      "compensated": true,
+      "dimension": 616,
+      "dressed_zero_mode_error": 2.5867164367159755e-16,
+      "free_dimension": 448,
+      "length": 8,
+      "mobile": true,
+      "peers": 3,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 4.107825191113079e-15,
+          "phase_integral": 3.4203365397574417,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.06564081332511958,
+                0.010041563677875731,
+                0.0012005580686347394
+              ],
+              "correct_mean": 0.025627645023876683,
+              "gauge_distance_squared_sum": 0.07673719660244557,
+              "integrated_reference_access_each": [
+                0.12840805342221281,
+                0.020764570470561444,
+                0.0025491656358692
+              ],
+              "phase_weighted_reference_integrals": [
+                0.496560087005609,
+                0.15966875929120958,
+                0.049597273821114375
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.00262630184698593,
+                0.0010066562344182056,
+                0.00017033343185579158
+              ],
+              "reference_total_docks": 0.003803291513259927,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.06659684557945254,
+                0.012847976888091433,
+                0.004834467005185971
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.3077270673907494,
+                0.36917392867216653,
+                0.30772706739074834
+              ],
+              "correct_mean": 0.3282093544845548,
+              "gauge_distance_squared_sum": 1.7978246438513334,
+              "integrated_reference_access_each": [
+                0.3454154006420763,
+                0.3450872580974913,
+                0.3454154006420762
+              ],
+              "phase_weighted_reference_integrals": [
+                1.214499950104551,
+                1.213806485995369,
+                1.2144999501045501
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.004515828049430816,
+                0.00452968802569458,
+                0.004515828049430818
+              ],
+              "reference_total_docks": 0.013561344124556214,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.3153894986268175,
+                0.37533990630751063,
+                0.3153894986268164
+              ]
+            }
+          },
+          "time": 2.734268701833305
+        },
+        "linear_time": {
+          "max_norm_error": 3.4638958368304884e-14,
+          "phase_integral": 6.785254985873481,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.1129697332588786,
+                0.05563450824743661,
+                0.16506889501611993
+              ],
+              "correct_mean": 0.11122437884081171,
+              "gauge_distance_squared_sum": 1.1822140545372055,
+              "integrated_reference_access_each": [
+                0.4689231987153501,
+                0.37628952718601594,
+                0.5008693144339431
+              ],
+              "phase_weighted_reference_integrals": [
+                1.708200188155956,
+                1.3860438794928251,
+                1.4176287297963837
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.001425209135899769,
+                0.001785441076342404,
+                0.0032718092019798153
+              ],
+              "reference_total_docks": 0.006482459414221989,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.11701143740184618,
+                0.05951929213781772,
+                0.1673146697768037
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.2099927811162356,
+                0.3281062502325272,
+                0.20999278111623612
+              ],
+              "correct_mean": 0.24936393748833297,
+              "gauge_distance_squared_sum": 3.953589195725674,
+              "integrated_reference_access_each": [
+                0.6744360852183066,
+                0.6738701253418538,
+                0.6744360852183053
+              ],
+              "phase_weighted_reference_integrals": [
+                2.4115112315040497,
+                2.410338683239828,
+                2.4115112315040466
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.00442993928764548,
+                0.004395786418792012,
+                0.004429939287645432
+              ],
+              "reference_total_docks": 0.013255664994082924,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.21793463642195687,
+                0.33420871099462635,
+                0.21793463642195723
+              ]
+            }
+          },
+          "time": 5.333333333333333
+        }
+      }
+    },
+    {
+      "compensated": false,
+      "dimension": 616,
+      "dressed_zero_mode_error": null,
+      "free_dimension": 448,
+      "length": 8,
+      "mobile": true,
+      "peers": 3,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 7.216449660063518e-15,
+          "phase_integral": 3.4203365397574417,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.06715081399415004,
+                0.010268753453046365,
+                0.0012093389183703018
+              ],
+              "correct_mean": 0.026209635455188906,
+              "gauge_distance_squared_sum": 0.0786844499453184,
+              "integrated_reference_access_each": [
+                0.12993055141957105,
+                0.021014934372421048,
+                0.0025394256022409885
+              ],
+              "phase_weighted_reference_integrals": [
+                0.49918677351213764,
+                0.16050069614435042,
+                0.04951157827745872
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.002654448473526988,
+                0.001015170794892891,
+                0.00016834523093665576
+              ],
+              "reference_total_docks": 0.003837964499356535,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.06811548722554168,
+                0.013097546750867562,
+                0.0048794972734525184
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.3149200856584863,
+                0.3810553021945884,
+                0.31492008565848606
+              ],
+              "correct_mean": 0.3369651578371869,
+              "gauge_distance_squared_sum": 1.8820179612538512,
+              "integrated_reference_access_each": [
+                0.3620052155732323,
+                0.3601958347599259,
+                0.36200521557323245
+              ],
+              "phase_weighted_reference_integrals": [
+                1.243093581697655,
+                1.239828186260652,
+                1.2430935816976554
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.004766225492825499,
+                0.004794192691897736,
+                0.004766225492825505
+              ],
+              "reference_total_docks": 0.01432664367754874,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.3230378146921396,
+                0.38756973165506303,
+                0.3230378146921393
+              ]
+            }
+          },
+          "time": 2.734268701833305
+        },
+        "linear_time": {
+          "max_norm_error": 4.030109579389318e-14,
+          "phase_integral": 6.785254985873481,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.11693907620641382,
+                0.05889135979290501,
+                0.17171791465753697
+              ],
+              "correct_mean": 0.11584945021895193,
+              "gauge_distance_squared_sum": 1.2270540099688272,
+              "integrated_reference_access_each": [
+                0.46906417636057834,
+                0.39827274404165736,
+                0.49058043768599435
+              ],
+              "phase_weighted_reference_integrals": [
+                1.7074226948902655,
+                1.4246474754778529,
+                1.4047055048881887
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0014690195895280672,
+                0.0018465398274006499,
+                0.003138410902473152
+              ],
+              "reference_total_docks": 0.006453970319401869,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.12103109121951537,
+                0.06273101240152583,
+                0.173961439737992
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.20909628874513636,
+                0.34258592978841895,
+                0.20909628874513622
+              ],
+              "correct_mean": 0.2535928357595638,
+              "gauge_distance_squared_sum": 4.289542009357735,
+              "integrated_reference_access_each": [
+                0.7205304923774482,
+                0.721066372850008,
+                0.7205304923774466
+              ],
+              "phase_weighted_reference_integrals": [
+                2.492655714045665,
+                2.493370021649175,
+                2.4926557140456627
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0042584172393308065,
+                0.004199589178089682,
+                0.004258417239330782
+              ],
+              "reference_total_docks": 0.012716423656751269,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.21706252923376462,
+                0.349056743987023,
+                0.21706252923376448
+              ]
+            }
+          },
+          "time": 5.333333333333333
+        }
+      }
+    },
+    {
+      "compensated": true,
+      "dimension": 2940,
+      "dressed_zero_mode_error": 2.7185945195240165e-16,
+      "free_dimension": 2100,
+      "length": 10,
+      "mobile": true,
+      "peers": 4,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 2.919886554764162e-14,
+          "phase_integral": 4.001226942574062,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.05747532727608475,
+                0.009530999344983705,
+                0.0009980732584037226,
+                0.0001111554483766474
+              ],
+              "correct_mean": 0.017028888831962203,
+              "gauge_distance_squared_sum": 0.11603972624960475,
+              "integrated_reference_access_each": [
+                0.11836282839858021,
+                0.019749610204288278,
+                0.0021839103748058715,
+                0.00024001495972747824
+              ],
+              "phase_weighted_reference_integrals": [
+                0.512991353944694,
+                0.16800360253079052,
+                0.049197280989814476,
+                0.014971182038327988
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0022635487587616557,
+                0.0008926816994812511,
+                0.00013744011781983664,
+                1.727625966197672e-05
+              ],
+              "reference_total_docks": 0.0033109468357247203,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.05831389087944634,
+                0.011961027700328478,
+                0.004174437271914802,
+                0.003405020983673658
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.2482341688466198,
+                0.32071962297373324,
+                0.3207196229737334,
+                0.24823416884662
+              ],
+              "correct_mean": 0.28447689591017666,
+              "gauge_distance_squared_sum": 2.5653418933833216,
+              "integrated_reference_access_each": [
+                0.3190975263815781,
+                0.3188247005240516,
+                0.31882470052405176,
+                0.3190975263815778
+              ],
+              "phase_weighted_reference_integrals": [
+                1.2708585285104208,
+                1.2702556911522656,
+                1.2702556911522662,
+                1.2708585285104206
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.00031105101295753236,
+                0.00031508786456731463,
+                0.00031508786456731105,
+                0.0003110510129575336
+              ],
+              "reference_total_docks": 0.0012522777550496916,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.24910040391379076,
+                0.3215852523422531,
+                0.32158525234225344,
+                0.24910040391379087
+              ]
+            }
+          },
+          "time": 3.1572615420804544
+        },
+        "linear_time": {
+          "max_norm_error": 4.618527782440651e-14,
+          "phase_integral": 8.535884724961429,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.08209847588441595,
+                0.09588404633221662,
+                0.037136545915628996,
+                0.15472871040311018
+              ],
+              "correct_mean": 0.09246194463384294,
+              "gauge_distance_squared_sum": 1.7083939099570733,
+              "integrated_reference_access_each": [
+                0.4582003927058838,
+                0.47250617407955176,
+                0.37113158572222515,
+                0.5411193538134643
+              ],
+              "phase_weighted_reference_integrals": [
+                1.8973466006774227,
+                1.7879869463201434,
+                1.46990753717585,
+                1.5998325552875994
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0007706431815179173,
+                0.0020940666013181813,
+                0.0020244814411140436,
+                0.002513619945720299
+              ],
+              "reference_total_docks": 0.007402811169670441,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.08710481042167312,
+                0.10073340285992564,
+                0.04206273449521769,
+                0.158229748416001
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.10697695882600287,
+                0.16330161418534933,
+                0.16330161418534886,
+                0.10697695882600328
+              ],
+              "correct_mean": 0.13513928650567608,
+              "gauge_distance_squared_sum": 4.536178255696672,
+              "integrated_reference_access_each": [
+                0.6738508788436506,
+                0.6733176844508978,
+                0.6733176844508975,
+                0.6738508788436499
+              ],
+              "phase_weighted_reference_integrals": [
+                2.712790211680671,
+                2.7115796769020517,
+                2.7115796769020526,
+                2.7127902116806712
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0019414364043231001,
+                0.0019088638655081673,
+                0.0019088638655081792,
+                0.0019414364043230917
+              ],
+              "reference_total_docks": 0.007700600539662539,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.11459213019946678,
+                0.17183427337034565,
+                0.1718342733703455,
+                0.11459213019946717
+              ]
+            }
+          },
+          "time": 6.666666666666667
+        }
+      }
+    },
+    {
+      "compensated": false,
+      "dimension": 2940,
+      "dressed_zero_mode_error": null,
+      "free_dimension": 2100,
+      "length": 10,
+      "mobile": true,
+      "peers": 4,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 2.353672812205332e-14,
+          "phase_integral": 4.001226942574062,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.05879023320710751,
+                0.009731448370725784,
+                0.001017661614270893,
+                0.0001118733058106242
+              ],
+              "correct_mean": 0.017412804124478702,
+              "gauge_distance_squared_sum": 0.11833751866366418,
+              "integrated_reference_access_each": [
+                0.11968531318295421,
+                0.019947062294734603,
+                0.002204095412338334,
+                0.00023892234922204608
+              ],
+              "phase_weighted_reference_integrals": [
+                0.5156088903029108,
+                0.16875595171597063,
+                0.04939190232578663,
+                0.014941221874790493
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0022859414930647254,
+                0.0008980681321142732,
+                0.00013794370031123914,
+                1.7051899764662224e-05
+              ],
+              "reference_total_docks": 0.0033390052252549,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.059636970022455035,
+                0.012179704034833042,
+                0.004221295963586471,
+                0.0034339776053666756
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.2525197313839137,
+                0.33083910486410384,
+                0.3308391048641037,
+                0.2525197313839137
+              ],
+              "correct_mean": 0.29167941812400877,
+              "gauge_distance_squared_sum": 2.684066801831233,
+              "integrated_reference_access_each": [
+                0.335039934256114,
+                0.3332492365888658,
+                0.3332492365888656,
+                0.3350399342561141
+              ],
+              "phase_weighted_reference_integrals": [
+                1.3021975168903763,
+                1.2986724246250545,
+                1.2986724246250543,
+                1.3021975168903765
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0004904943336770813,
+                0.0005107454749932635,
+                0.0005107454749932675,
+                0.000490494333677075
+              ],
+              "reference_total_docks": 0.0020024796173406874,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.2537645062944625,
+                0.331911763226206,
+                0.33191176322620614,
+                0.2537645062944627
+              ]
+            }
+          },
+          "time": 3.1572615420804544
+        },
+        "linear_time": {
+          "max_norm_error": 4.851674617611934e-14,
+          "phase_integral": 8.535884724961429,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.08317960455084011,
+                0.10525313906412379,
+                0.03894000031297664,
+                0.16256787609975237
+              ],
+              "correct_mean": 0.09748515500692323,
+              "gauge_distance_squared_sum": 1.774114455457899,
+              "integrated_reference_access_each": [
+                0.46031579095536657,
+                0.47164887105833503,
+                0.3964361574525279,
+                0.5289214863203558
+              ],
+              "phase_weighted_reference_integrals": [
+                1.9002249676993732,
+                1.7854523916134428,
+                1.5161036963428587,
+                1.5833154227338349
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0007137605557509697,
+                0.002242819781493192,
+                0.002008733305905374,
+                0.00242679907263362
+              ],
+              "reference_total_docks": 0.007392112715783156,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.088271751625146,
+                0.11006751571132121,
+                0.04385651654144074,
+                0.1660383741672237
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.11052095434126322,
+                0.17426147948495765,
+                0.17426147948495735,
+                0.11052095434126186
+              ],
+              "correct_mean": 0.14239121691311002,
+              "gauge_distance_squared_sum": 5.0341910725622805,
+              "integrated_reference_access_each": [
+                0.7207908376213655,
+                0.7216198807585297,
+                0.7216198807585299,
+                0.7207908376213669
+              ],
+              "phase_weighted_reference_integrals": [
+                2.806238321772559,
+                2.807825614494535,
+                2.807825614494537,
+                2.8062383217725606
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0014267018727852398,
+                0.0013638148289247302,
+                0.0013638148289247098,
+                0.0014267018727852562
+              ],
+              "reference_total_docks": 0.0055810334034199355,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.11696267007920472,
+                0.18229982424599464,
+                0.18229982424599472,
+                0.11696267007920316
+              ]
+            }
+          },
+          "time": 6.666666666666667
+        }
+      }
+    },
+    {
+      "compensated": true,
+      "dimension": 13464,
+      "dressed_zero_mode_error": 4.047722701676914e-16,
+      "free_dimension": 9504,
+      "length": 12,
+      "mobile": true,
+      "peers": 5,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 1.1879386363489175e-14,
+          "phase_integral": 4.5449701885351015,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.04804107488531813,
+                0.007679299015867508,
+                0.0008058777741189398,
+                7.353177511286096e-05,
+                7.707348755042885e-06
+              ],
+              "correct_mean": 0.011321498159834496,
+              "gauge_distance_squared_sum": 0.08362924492568823,
+              "integrated_reference_access_each": [
+                0.1033388421182944,
+                0.016063177901395328,
+                0.0017608979234289227,
+                0.00016612642789223244,
+                1.707751337356131e-05
+              ],
+              "phase_weighted_reference_integrals": [
+                0.5153883922478831,
+                0.1726975597933811,
+                0.05279528577366423,
+                0.015530286975346374,
+                0.004808793460802589
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0019637038145133797,
+                0.0007074435316208693,
+                0.00010797128409599472,
+                1.1860467186056442e-05,
+                1.305008474999131e-06
+              ],
+              "reference_total_docks": 0.002792284105891299,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.0487027817503829,
+                0.009774687906264977,
+                0.0034922874318522724,
+                0.002854391416981744,
+                0.0027987016292677133
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.1989126460206875,
+                0.2752951889549292,
+                0.2761234097874089,
+                0.2752951889549297,
+                0.1989126460206877
+              ],
+              "correct_mean": 0.24490781594772856,
+              "gauge_distance_squared_sum": 3.0842977271636873,
+              "integrated_reference_access_each": [
+                0.29713258351499244,
+                0.2968401897596881,
+                0.29681453539942226,
+                0.2968401897596882,
+                0.29713258351499255
+              ],
+              "phase_weighted_reference_integrals": [
+                1.3171316554053911,
+                1.316420959227765,
+                1.316373964797881,
+                1.316420959227765,
+                1.3171316554053916
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0022080657871278923,
+                0.002190996792727232,
+                0.0021921488849949923,
+                0.002190996792727237,
+                0.0022080657871278936
+              ],
+              "reference_total_docks": 0.010990274044705248,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.20775186815360158,
+                0.2836779040215487,
+                0.284642267447014,
+                0.2836779040215476,
+                0.20775186815360236
+              ]
+            }
+          },
+          "time": 3.529925715418855
+        },
+        "linear_time": {
+          "max_norm_error": 5.3179682879545e-14,
+          "phase_integral": 10.266775224660906,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.06166126525874532,
+                0.0777655524605228,
+                0.08582797996936165,
+                0.030796382488636188,
+                0.1358083100796805
+              ],
+              "correct_mean": 0.07837189805138929,
+              "gauge_distance_squared_sum": 2.2397132003277402,
+              "integrated_reference_access_each": [
+                0.4690223425248467,
+                0.4268430414173227,
+                0.5005938084585271,
+                0.3762946883314248,
+                0.5612399651904209
+              ],
+              "phase_weighted_reference_integrals": [
+                2.104265478138409,
+                1.8774715347496487,
+                1.9197233983928634,
+                1.5650703576186282,
+                1.739547628827626
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.000542329245717949,
+                0.0011110831964653196,
+                0.0024593207468713834,
+                0.002068939822991358,
+                0.001674563940386071
+              ],
+              "reference_total_docks": 0.007856236952432082,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.06699230224962482,
+                0.08337233434200944,
+                0.09112307896245198,
+                0.03628596572882069,
+                0.14057249911395409
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.07222198118349982,
+                0.07113964007989003,
+                0.0836077008397809,
+                0.07113964007988996,
+                0.07222198118349961
+              ],
+              "correct_mean": 0.07406618867331206,
+              "gauge_distance_squared_sum": 4.419653440043268,
+              "integrated_reference_access_each": [
+                0.6741255145522128,
+                0.6736110224541706,
+                0.6734199939898884,
+                0.6736110224541706,
+                0.6741255145522125
+              ],
+              "phase_weighted_reference_integrals": [
+                2.979880516011876,
+                2.97862412690988,
+                2.9782112526387206,
+                2.9786241269098794,
+                2.9798805160118733
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.00033279470130120935,
+                0.0003123845371192545,
+                0.0003136992747296294,
+                0.00031238453711925307,
+                0.00033279470130120865
+              ],
+              "reference_total_docks": 0.001604057751570555,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.07549052473875222,
+                0.07635979717205711,
+                0.08951086081749215,
+                0.0763597971720569,
+                0.07549052473875227
+              ]
+            }
+          },
+          "time": 8.0
+        }
+      }
+    },
+    {
+      "compensated": false,
+      "dimension": 13464,
+      "dressed_zero_mode_error": null,
+      "free_dimension": 9504,
+      "length": 12,
+      "mobile": true,
+      "peers": 5,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 1.4876988529977098e-14,
+          "phase_integral": 4.5449701885351015,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.04911343334233971,
+                0.00783844972835367,
+                0.0008199335306939863,
+                7.47949137853198e-05,
+                7.75581275624151e-06
+              ],
+              "correct_mean": 0.011570873465585784,
+              "gauge_distance_squared_sum": 0.08579483782406253,
+              "integrated_reference_access_each": [
+                0.1044085521292402,
+                0.016220706099687447,
+                0.0017733010491651903,
+                0.00016729958364963642,
+                1.7004405950055684e-05
+              ],
+              "phase_weighted_reference_integrals": [
+                0.5178552489225192,
+                0.1734902030716762,
+                0.05296965695647883,
+                0.015581589510313734,
+                0.004799146252081652
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0019814401729468935,
+                0.0007118763786560028,
+                0.00010812333773886469,
+                1.1865967608321642e-05,
+                1.2879546244708562e-06
+              ],
+              "reference_total_docks": 0.002814593811574554,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.0497820574946587,
+                0.009947784453946115,
+                0.003528225251641145,
+                0.002877934147368431,
+                0.002821074572578338
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.20108804326039684,
+                0.28467687773341516,
+                0.28410956635747237,
+                0.2846768777334153,
+                0.20108804326039692
+              ],
+              "correct_mean": 0.25112788166901934,
+              "gauge_distance_squared_sum": 3.261652914312065,
+              "integrated_reference_access_each": [
+                0.312353207774197,
+                0.31082755624406044,
+                0.31006497673553157,
+                0.3108275562440606,
+                0.3123532077741969
+              ],
+              "phase_weighted_reference_integrals": [
+                1.3506828576096486,
+                1.347375318216346,
+                1.3457213439767524,
+                1.3473753182163457,
+                1.3506828576096486
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0019932475373979934,
+                0.0019475423629548205,
+                0.0019405686531555068,
+                0.001947542362954823,
+                0.0019932475373979986
+              ],
+              "reference_total_docks": 0.009822148453861142,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.2091103979073734,
+                0.29239140683600656,
+                0.2919594698349937,
+                0.2923914068360087,
+                0.2091103979073737
+              ]
+            }
+          },
+          "time": 3.529925715418855
+        },
+        "linear_time": {
+          "max_norm_error": 5.728750807065808e-14,
+          "phase_integral": 10.266775224660906,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.06408729451724,
+                0.07945496228285098,
+                0.09811915291025895,
+                0.03123747153045739,
+                0.14432445239908143
+              ],
+              "correct_mean": 0.08344466672797775,
+              "gauge_distance_squared_sum": 2.328988626796525,
+              "integrated_reference_access_each": [
+                0.47520627576758845,
+                0.42391682744119147,
+                0.5020743422950208,
+                0.4025723392930731,
+                0.5484646718254518
+              ],
+              "phase_weighted_reference_integrals": [
+                2.1202131906437285,
+                1.8687155503853552,
+                1.9205371849255903,
+                1.6141017516787244,
+                1.7211634847378001
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0005810314842962402,
+                0.0009696879058898252,
+                0.0027231255490009656,
+                0.001993308259785164,
+                0.0016346972370090526
+              ],
+              "reference_total_docks": 0.007901850435981248,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.06950034757648461,
+                0.0852409491447182,
+                0.10326281577081162,
+                0.03677765584224219,
+                0.14905507770352183
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.07819891185247788,
+                0.07724129038482463,
+                0.0976750464193167,
+                0.07724129038482455,
+                0.07819891185247779
+              ],
+              "correct_mean": 0.08171109017878432,
+              "gauge_distance_squared_sum": 5.0127105823943845,
+              "integrated_reference_access_each": [
+                0.7236945733482496,
+                0.7262863938058454,
+                0.7219754932852056,
+                0.7262863938058448,
+                0.7236945733482492
+              ],
+              "phase_weighted_reference_integrals": [
+                3.0880942506789095,
+                3.0937127642310585,
+                3.084566441687171,
+                3.0937127642310585,
+                3.088094250678909
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                8.654483586961786e-05,
+                6.555457210263713e-05,
+                6.294677608739254e-05,
+                6.555457210263557e-05,
+                8.654483586961608e-05
+              ],
+              "reference_total_docks": 0.0003671455920318992,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.08020211894056495,
+                0.08134564759936663,
+                0.1022054113487483,
+                0.08134564759936644,
+                0.08020211894056477
+              ]
+            }
+          },
+          "time": 8.0
+        }
+      }
+    },
+    {
+      "compensated": true,
+      "dimension": 616,
+      "dressed_zero_mode_error": 1.0055412576335686e-16,
+      "free_dimension": 448,
+      "length": 8,
+      "mobile": false,
+      "peers": 3,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 1.2878587085651816e-14,
+          "phase_integral": 3.4203365397574417,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.02723192252903954,
+                0.005616373932166701,
+                0.001036621113382929
+              ],
+              "correct_mean": 0.011294972524863056,
+              "gauge_distance_squared_sum": 0.027477592101911048,
+              "integrated_reference_access_each": [
+                0.05397169373964773,
+                0.0115328747423127,
+                0.002071261918385671
+              ],
+              "phase_weighted_reference_integrals": [
+                0.2845350268711247,
+                0.11791555548592769,
+                0.045134055085503416
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0019987802226181977,
+                0.000589052848720324,
+                0.0001274761759136324
+              ],
+              "reference_total_docks": 0.002715309247252154,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.027826859694374508,
+                0.007803277476286187,
+                0.003625243957653282
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.2652645578159524,
+                0.325535722729714,
+                0.2652645578159525
+              ],
+              "correct_mean": 0.28535494612053963,
+              "gauge_distance_squared_sum": 1.7125433140049986,
+              "integrated_reference_access_each": [
+                0.34522120590627875,
+                0.3449720745172128,
+                0.3452212059062786
+              ],
+              "phase_weighted_reference_integrals": [
+                1.2147363839933198,
+                1.214265710867606,
+                1.2147363839933194
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.004476482428144266,
+                0.004476304466996987,
+                0.0044764824281442964
+              ],
+              "reference_total_docks": 0.01342926932328555,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.2729751872173231,
+                0.3319048880942102,
+                0.2729751872173234
+              ]
+            }
+          },
+          "time": 2.734268701833305
+        },
+        "linear_time": {
+          "max_norm_error": 2.3314683517128287e-14,
+          "phase_integral": 6.785254985873481,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.10088399812453566,
+                0.007507182164046689,
+                0.22281565047276486
+              ],
+              "correct_mean": 0.11040227692044907,
+              "gauge_distance_squared_sum": 1.157915905459562,
+              "integrated_reference_access_each": [
+                0.5260254641239533,
+                0.32467883400278247,
+                0.5991215961547111
+              ],
+              "phase_weighted_reference_integrals": [
+                1.7057691846518024,
+                1.244987376275716,
+                1.5056698259706636
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0028765637935004537,
+                0.0013553344792133367,
+                0.004353567225603889
+              ],
+              "reference_total_docks": 0.00858546549831768,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.10562191237527885,
+                0.012497219097361378,
+                0.22436998675185338
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.1568240342273196,
+                0.24913315656888727,
+                0.1568240342273197
+              ],
+              "correct_mean": 0.18759374167450885,
+              "gauge_distance_squared_sum": 3.502412645841348,
+              "integrated_reference_access_each": [
+                0.6739766311970993,
+                0.6733022362758412,
+                0.6739766311970997
+              ],
+              "phase_weighted_reference_integrals": [
+                2.411795872034885,
+                2.410560172892434,
+                2.4117958720348853
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.004538787784188734,
+                0.0045299900370167024,
+                0.0045387877841886505
+              ],
+              "reference_total_docks": 0.013607565605394088,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.16535401584535564,
+                0.2559355717262881,
+                0.16535401584535575
+              ]
+            }
+          },
+          "time": 5.333333333333333
+        }
+      }
+    },
+    {
+      "compensated": true,
+      "dimension": 13464,
+      "dressed_zero_mode_error": 5.45817999219887e-17,
+      "free_dimension": 9504,
+      "length": 12,
+      "mobile": false,
+      "peers": 5,
+      "samples": {
+        "hub_time": {
+          "max_norm_error": 1.454392162258955e-14,
+          "phase_integral": 4.5449701885351015,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.013686543212913295,
+                0.0030059781907979585,
+                0.0004944774044029642,
+                6.259741937734445e-05,
+                7.507005976964674e-06
+              ],
+              "correct_mean": 0.003451420646693705,
+              "gauge_distance_squared_sum": 0.02591141548033319,
+              "integrated_reference_access_each": [
+                0.02862576935879177,
+                0.0062725201701417325,
+                0.0010505381728521837,
+                0.00013826067660798315,
+                1.645141777258385e-05
+              ],
+              "phase_weighted_reference_integrals": [
+                0.2408013872452508,
+                0.10578058922536504,
+                0.04108049944099399,
+                0.014267196021459101,
+                0.004728461688478739
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0011236643094354654,
+                0.00031249339528463137,
+                6.233437908166069e-05,
+                9.469731455568405e-06,
+                1.2326954571067291e-06
+              ],
+              "reference_total_docks": 0.0015091945107144327,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.014004283291782492,
+                0.004238003324460351,
+                0.0019435143892105806,
+                0.0015628674294717727,
+                0.0015154828113119513
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.17307737421341343,
+                0.23920680470919053,
+                0.241573675966324,
+                0.23920680470919065,
+                0.17307737421341352
+              ],
+              "correct_mean": 0.21322840676230642,
+              "gauge_distance_squared_sum": 2.883704320301338,
+              "integrated_reference_access_each": [
+                0.2970207265586847,
+                0.29672996898001364,
+                0.2967334583642898,
+                0.2967299689800136,
+                0.2970207265586847
+              ],
+              "phase_weighted_reference_integrals": [
+                1.3174604545656075,
+                1.316793426227041,
+                1.3168048546233275,
+                1.3167934262270407,
+                1.317460454565607
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.002298059039785641,
+                0.0022903800517432844,
+                0.0022907267679617284,
+                0.002290380051743289,
+                0.002298059039785649
+              ],
+              "reference_total_docks": 0.011467604951019592,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.18234208128967816,
+                0.24805497616535363,
+                0.2505317010978871,
+                0.24805497616535402,
+                0.18234208128967735
+              ]
+            }
+          },
+          "time": 3.529925715418855
+        },
+        "linear_time": {
+          "max_norm_error": 3.885780586188048e-14,
+          "phase_integral": 10.266775224660906,
+          "preparations": {
+            "separated": {
+              "correct_each": [
+                0.019181578955796547,
+                0.10462626852544865,
+                0.07230408603393917,
+                0.012997483916389276,
+                0.15863332179822254
+              ],
+              "correct_mean": 0.07354854784595924,
+              "gauge_distance_squared_sum": 2.1503066177070176,
+              "integrated_reference_access_each": [
+                0.42609815556905645,
+                0.47147494780256244,
+                0.5517476478552658,
+                0.3367025934543004,
+                0.6133897109688965
+              ],
+              "phase_weighted_reference_integrals": [
+                1.8039453817516518,
+                1.8697597341316925,
+                1.974734580783496,
+                1.461063693878737,
+                1.796622514425478
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.000386861678077803,
+                0.0023641963284053596,
+                0.0030108800483549347,
+                0.0017374755231741779,
+                0.0016772450880937952
+              ],
+              "reference_total_docks": 0.00917665866610607,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.024838862675364073,
+                0.11005616742079356,
+                0.07918623095418259,
+                0.02054941163656184,
+                0.16362403470471643
+              ]
+            },
+            "uniform": {
+              "correct_each": [
+                0.04823009932868673,
+                0.05404766968930125,
+                0.05704328077193083,
+                0.05404766968930125,
+                0.04823009932868675
+              ],
+              "correct_mean": 0.05231976376158136,
+              "gauge_distance_squared_sum": 3.578578316041396,
+              "integrated_reference_access_each": [
+                0.6738519566458907,
+                0.6733252741476379,
+                0.6731850570328094,
+                0.673325274147636,
+                0.6738519566458887
+              ],
+              "phase_weighted_reference_integrals": [
+                2.9803376683614715,
+                2.979119578663307,
+                2.9787975828293334,
+                2.9791195786633056,
+                2.9803376683614684
+              ],
+              "proven_mean_upper": 1.0,
+              "reference_each_dock": [
+                0.0004465417855394718,
+                0.000442028877526769,
+                0.0004415366870381974,
+                0.00044202887752681203,
+                0.0004465417855394286
+              ],
+              "reference_total_docks": 0.002218678013170679,
+              "registered_pass": false,
+              "total_dock_weight_each": [
+                0.05213491095832049,
+                0.05952044557822986,
+                0.06333095837259387,
+                0.05952044557822971,
+                0.052134910958320534
+              ]
+            }
+          },
+          "time": 8.0
+        }
+      }
+    }
+  ],
+  "scipy": "1.17.0",
+  "spec_sha256": "edf87eb21f22d1a11b096f1f82aeaa9c46111173415155f2c0fa74c885c354c8"
+}
