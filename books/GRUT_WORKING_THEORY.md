@@ -2,7 +2,7 @@
 title: Grand Responsive Universe Theory
 subtitle: A Working Framework for Physical Organization, Historical Identity, and Emergent Causal Structure
 author: D. Ryan Grover for the GRUT research program
-date: Living manuscript after Research Edition 1.0-r2 · Integration and differentiation · 4 December 2026
+date: Living manuscript after Research Edition 1.0-r2 · Research path · 4 December 2026
 lang: en-US
 documentclass: book
 classoption: [oneside, openany]
@@ -138,6 +138,8 @@ The first scientific review adds two physical routes through U₁, a common larg
 Research Edition 1.0 RC2 preserves the [previous frozen manuscript][Edition1-original] and extends its rooted-organization, finite repair and full-generator causal tests. The tests start from unassigned roles in an unbound graph. They use supplied growth, signaling and resource registers. The strongest end-to-end result is a finite physical construction with a specified large-size limit. All unsuccessful controls use their original criteria and are part of the evidence. [Stationary growth, causal access and repair][Stationary]
 
 The [Research Edition 1.0-r2 deposit][Published-R2] fixes the archival baseline. The living record carries the later timing and encoded-identity checks, the prepared-device integration, and the differentiation test with active rewiring. The post-publication proofs, tests and replay outputs are pinned to their evidence commit. [Historical identity][Identity-companion] · [Finite integration][Finite-integration] · [Differentiation pilot][Differentiation-pilot] · [Post-publication audits][Post-audits]
+
+The [research path][Research-path] brings the post-publication results into one sequence of tests. It follows the same candidate from formation and selective access to operational geometry, a controlled continuum comparison and a held-out observation. The first calculation and the conditions that decide the next step are linked in Chapter 22.
 
 ### Contents
 
@@ -1099,7 +1101,7 @@ A failure stays attached to the frozen specification and to the output that deci
 
 ### Common physical commitments
 
-A01 and A02 give the physical starting assumptions of the closed quantum branch. A03–A07 specify what every model must report. A08–A34 record inputs and checks for particular domains and experiments.
+A01 and A02 give the physical starting assumptions of the closed quantum branch. A03–A07 specify what every model must report. A08–A35 record inputs and checks for particular domains and experiments.
 
 | ID | Input and use | Scope or dependency |
 |---|---|---|
@@ -1157,6 +1159,7 @@ A01 and A02 give the physical starting assumptions of the closed quantum branch.
 | A32 | Where tested, supply a preloaded output carrier or a mature service preparation and a finite local work audit. | The outlet and service arm have separate autonomous evolutions. Preparation and observation of the audit are part of its scope. |
 | A33 | Supply the four-site code, local fault-source flags, fuel and audit slots, ordered physical track and initial excitation for the integration test. | Gives a joint finite operating window. The uniform-position control changes the preparation measure under the same equal-rate law. [Finite integration][Finite-integration] |
 | A34 | Supply the degree capacity, size-scaled edge exchanges, marked reversible root device and probe effects for differentiation. The screening stress test starts from two tagged prepared cycles. | Growth and joint service are measured from unstructured graphs. The prepared screening and all-graph receiver are separate scopes. [Differentiation pilot][Differentiation-pilot] |
+| A35 | For the contact-writing reference, supply one eligible pair, or a set of equivalent candidates, with a finite internal record register and one prepared excitation. | The test establishes a finite operating window for a supplied contact. Admission, probe back-action and the record inventory of a growing graph remain separate tests. [Contact calculation][Contact-writing] |
 
 [Specified preparation and generator][Stationary-spec] · [Full controlled variants][Stationary-tree]
 
@@ -1227,6 +1230,7 @@ An entry is demonstrated only at the scope recorded in its third column. Each op
 | Rank-free formation and typical geometry | Demonstrated in declared tree family | The weighted law yields logarithmic typical depth. A uniform cubic bound fails. [Branching and state count][Stationary] |
 | Memory, readout, two paid repairs and battery recharge | Demonstrated on a prepared four-site device | Both fault rounds and recharges succeed jointly in the declared window. Clock and fuel resources are supplied and scored. [Finite integration][Finite-integration] |
 | Differentiation with growth, root service and active reconfiguration | Joint gates failed | Capacity-three formation clears its finite threshold. The prepared-region controls identify new cross links and receiver access as separate sources of contrast. [Differentiation pilot][Differentiation-pilot] |
+| Reversible bond writing and delayed return | Demonstrated for a supplied contact | One excitation moves away from the return mode. A transport cut removes that effect, and equivalent contacts share its weight equally. [Contact reference][Contact-writing] |
 | Scalable collective memory with active rewiring | Open | The encoded history observable must survive the evolving support. |
 | Scalable collective memory with resource acquisition, repair and renewal | Open | Derive common dynamics that retain the history while providing useful response and paid recovery. |
 | Spontaneous constituent formation with extended locality | Open | A typical extended phase and compatible full-Hamiltonian propagation in one size prescription. |
@@ -1303,7 +1307,9 @@ The follow-up supplies a redundant quantum encoding and a bounded local audit on
 
 ### Formation with reversible bond protection
 
-The current differentiation pilot leaves a specific candidate problem. An extended component must acquire a stable boundary through actual writing and release terms. The rooted service and both probe effects then test whether those terms can jointly maintain the boundary while allowing the needed traffic. Compare the cost of forming the component, the retention of a tagged region and exterior contrast when new cross-region links are allowed. The hard-saturation obstruction is a control for exact lock proposals. Any mediator that licenses a new contact belongs in the full-law exterior test. [Differentiation pilot][Differentiation-pilot] · [Reversible release proof][Differentiation-proof]
+An extended component must acquire a stable boundary through actual writing and release terms. The first contact-level check transfers a finite record excitation into internal modes under one stationary generator. For one supplied eligible pair, the probability of a written bond with an empty return mode exceeds $0.9687$ throughout each declared window for $R=64,128,256$ modes. Cutting record transport gives zero weight in that effect with the same allocated modes. Equivalent candidate contacts share the total probability equally. Thus the write-and-return mechanism can supply a finite lifetime under its stated resources. The contact-selection rule, graph formation and active probe back-action have their own comparison. [Contact proof and controls][Contact-writing]
+
+The working research sequence makes formation and causal access the first joint decision. Test a direct encounter restricted to a free singleton, with a written two-link witness for other new reservations. Keep the graph-changing terms, the written records and the physical carrier active during both probe comparisons. Count formation and tagged retention under the same preparation. If the resulting phase passes, test whether the independent probes recover cubic volume growth and a shared limiting front, then close one continuum correspondence and one held-out empirical comparison. Each claim uses the same law and a consistent resource and scaling prescription. [Research path and decision criteria][Research-path] · [Differentiation and reversible release][Differentiation-pilot]
 
 ### A test that comes from this book
 
@@ -1762,3 +1768,5 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [Differentiation-pilot]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_u1_differentiation_pilot_20261204/README.md
 [Differentiation-proof]: https://github.com/ryangrvr/TestingGRUT/blob/c49b38bc4f88b0f19b454ae6ed36c2290019ffca/research/reality_framework/grut_u1_differentiation_pilot_20261204/ANALYTICAL_RESULTS.md
 [Published-R2]: https://zenodo.org/records/23069654
+[Research-path]: https://github.com/ryangrvr/TestingGRUT/blob/14643a1cc99e0901415fcda56e4562adf7e81f43/research/reality_framework/grut_working_theory_path_20261204/README.md
+[Contact-writing]: https://github.com/ryangrvr/TestingGRUT/blob/14643a1cc99e0901415fcda56e4562adf7e81f43/research/reality_framework/grut_working_theory_path_20261204/CONTACT_RESULTS.md
