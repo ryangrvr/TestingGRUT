@@ -1,0 +1,31 @@
+# Deriving a record phase from a fermion exchange
+
+5 December 2026. Frozen before propagation. The [receiver reopening test](https://github.com/ryangrvr/TestingGRUT/blob/f40ad999d2105d6b0f9744415aa030ff37cf2c5f/research/reality_framework/grut_encounter_constraints_20261205/REOPENING_TEST.md) leaves a physically significant relative phase free. Use identical spin-polarized fermions so that the exchange part of this phase follows from anticommutation. Compare two occupation preparations and one physical readout under the same stationary Hamiltonian. This is an extension of the earlier work-bank idea with explicit new microscopic matter and support.
+
+## Physical modes and the stationary law
+
+Take four orbital ports $0,1,2,3$ on a square, and two parking orbitals $4,5$ without hopping. The square has the topology of the union of the old and new clasps in the [selective-contact exchange](https://github.com/ryangrvr/TestingGRUT/blob/17684f331a1d5baee49091040f304ddb10cadcd4/research/reality_framework/grut_selective_contact_20261205/ANALYSIS.md), in port order $(1,2,4,5)$ of that construction. Here the square and the corresponding allowed material interactions are supplied. There are two identical fermions and one neutral work excitation. Use flat on-site energies for matter and fix the external loop and receiver phases to zero by the declared real couplings. Matter modes satisfy canonical anticommutation. The initial work excitation is localized at $s$.
+
+For each adjacent pair use the physical orbital permutation
+
+$$
+U_{ij}=e^{-i\pi f_-^\dagger f_-}
+=I-n_i-n_j+c_i^\dagger c_j+c_j^\dagger c_i,\qquad
+f_-=(c_i-c_j)/\sqrt2 .
+$$
+
+The projector $f_-^\dagger f_-$ has eigenvalues zero and one, so the equality follows without introducing a fitted matter phase. $U_{ij}$ lifts the positive real single-particle mode exchange to the fermion Fock space and leaves vacuum unchanged. Each work hop across a specified adjacent pair uses the Hermitian term $J_k(|w'\rangle\langle w|+|w\rangle\langle w'|)\otimes U_{ij}$. This specifies correlated mode exchange in a closed time-independent Hamiltonian. No gate is applied at an externally scheduled time. The local interaction form and work routes are inputs.
+
+Two work routes run from $s$ through four distinct addresses, with endpoints $q_A,q_B$. When the work excitation takes a step it applies that edge's orbital exchange. The reference route uses $(01),(23),(23),(01)$. The exchange route uses $(01),(23),(12),(30)$. The downstream detector $d$ couples with equal positive amplitudes to $q_A$ and $q_B$ and acts as identity on matter. If the detector is cut, measure the effect for $r=(q_A+q_B)/\sqrt2$ on the two record modes. The receiver phase is fixed for both preparations.
+
+With $J=\hbar=1$, use path rates $w_k=\sqrt{k(6-k)}$ for $k=1,2,3,4,5$. The source couples to the two first addresses with $w_1/\sqrt2$ each, internal exchanges use $w_2,w_3,w_4$ on both routes, and the detector couples with $w_5/\sqrt2$ to each endpoint. All detector couplings stay active in a main run. The detector cut changes only those terms and retains all other rates and modes.
+
+## Frozen comparisons
+
+- **Main preparations.** The active pair occupies orbitals $(0,2)$, or as a second active preparation $(1,3)$. The parked-pair control occupies $(4,5)$. Each is a single Fock configuration. The reference route returns the particles to themselves. The exchange route permutes the two occupied active orbits when both are present and leaves the parked pair untouched. The only preparations are occupations and the localized work excitation. Require the fixed detector at least 0.85 for parked and at most $10^{-10}$ for both active preparations at the five samples $t/(\pi/2)=0.90,0.95,1,1.05,1.10$. The cut detector must have zero population.
+- **Matched histories.** With the detector cut, compare the complete source return and both individual record populations from the active and parked states, and the three retained source resolvents sampled at $z=0.7+0.2i,-1+0.3i,2+1.1i$. Verify the whole invariant-space inclusion separately. Compute the phase-sensitive occupation and normalized off-diagonal of the record pair at the declared time $t=\pi/2$. The initial pair $(0,1)$ gives a control with distinguishable final orbital occupations on the two routes.
+- **Origin of the sign.** Compare the formal positive permutation of hard-core bosonic occupations on the same arms. Rebuild each fermionic step independently as an exterior power of the single-particle permutation. Verify that changing the signed orbital basis leaves the physical receiver unchanged. In a control set the two-occupied block of each elementary exchange to zero, retaining the empty and single-occupied actions. This cut cannot change the main active or parked calculations if neither route acts on two-occupied inputs at any step.
+- **Robustness.** Distort both path rates by the same factors $(1.12,0.83,1.05,1.20,0.94)$ and give corresponding stages equal energies $(0.17,-0.12,0.23,-0.31,0.11,0.24)$. Test exact destructive interference in the active preparation with this paired change. With the primary rates unaltered, add bare matter hopping $0.005$ on each side of the square. Use the constant bound $\|V\|\le0.02$ and check the ideal-time robustness of both detector populations.
+- **Strong matched alternative.** Add $e^{i\pi n_2(n_0+n_1)}$ to the first exchange-route step only. It commutes with that step, acts trivially in the zero- and one-fermion sectors, and gives an extra physical phase when the other occupied particle is at port 2. Compare the two-particle detector under the same occupation and the passive readout cut. This tests the residual freedom from many-body dynamical phases after exchange statistics are fixed.
+
+Record both matter and work resource counts, the raw trajectories from $0$ to $2t_*$ with $t_*=\pi/2$, all matched and adverse arms, and the continuous ideal result separately. The new comparison derives a phase from composition under the declared microscopic interactions, with the exchange geometry and reference readout supplied. The independence test is the constraint remaining after the strongest conventional completion is allowed.
