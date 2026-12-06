@@ -1413,6 +1413,12 @@ This working picture recovers the ambition behind the earlier idea of a responsi
 
 The living manuscript links the published R2 baseline to later repair, integration, differentiation and contact work. Finite composition connects protected information to a new joint function. The search comparison gives a constraint on achieving that function across physical encounters, and the response comparison shows why an effective generator alone leaves access underdetermined. The open foundational question is which microscopic premise would determine both the effective dynamics and the physical distinctions available inside them. GRUT remains an integrated effective framework with unresolved microscopic selection of geometry and law. Candidate 1 retains its separate disposition. External replication of the new record is pending. **Foundational verdict B/C.** [Post-publication audits][Post-audits] · [Encounter constraints][Encounter-constraints] · [Controlling verdict and reopening criteria][S2-verdict] · [Independent review packet][S2-review]
 
+### What would connect GRUT to measured spacetime
+
+A41 is the checkpoint for the finite record experiments. They explain changes in operational access under specified laws. A claim about spacetime needs a common metric tied to physical clock readings, light propagation and freely falling probes, together with a law for its response. Even exact continuum light cones leave the conformal scale open. Extending the apparatus assumptions leaves this inference in the same position.
+
+Gravitational-wave displacement memory provides a concrete benchmark. General relativity relates a permanent relative displacement of freely falling probes to the angular distribution of energy carried by a burst. Published GWTC-5 memory constraints allow both the predicted normalization and zero. A foundational proposal needs independent grounds for the metric and its response, or a distinctive prediction that observations can resolve against the accepted law. The finite constructions retain their effective scope. [Spacetime reassessment and data scope](https://github.com/ryangrvr/TestingGRUT/blob/d120f26f2d673fe86ca05b3e2ce56e687debf27a/research/reality_framework/grut_spacetime_checkpoint_20261206/README.md) · [Reopening criteria][Encounter-status]
+
 # Appendices
 
 ## Appendix A. Four reusable derivations
