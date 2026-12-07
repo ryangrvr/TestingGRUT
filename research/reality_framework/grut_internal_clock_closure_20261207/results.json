@@ -1,0 +1,241 @@
+{
+  "gravity_bracket_order": [
+    "canonical",
+    "relabeling_with_factor_ab",
+    "difference"
+  ],
+  "gravity_brackets": {
+    "longitudinal": [
+      "-a*b*w*(d - 1)",
+      "-a*b",
+      "-a*b*(d*w - w - 1)"
+    ],
+    "transverse": [
+      "-a*b*(d*w - w - 1)",
+      "0",
+      "-a*b*(d*w - w - 1)"
+    ]
+  },
+  "matter_clock_brackets": {
+    "kinetic": [
+      [
+        "1",
+        "2/5"
+      ],
+      [
+        "2/5",
+        "1"
+      ]
+    ],
+    "matched_gradient": [
+      [
+        "25/21",
+        "-10/21"
+      ],
+      [
+        "-10/21",
+        "25/21"
+      ]
+    ],
+    "kinetic_times_matched_gradient": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "kinetic_times_unit_gradient": [
+      [
+        "1",
+        "2/5"
+      ],
+      [
+        "2/5",
+        "1"
+      ]
+    ],
+    "unit_gradient_speeds_squared": [
+      "3/5",
+      "7/5"
+    ],
+    "covariant_nonlinear_matter_bracket_residual": "0"
+  },
+  "coupled_history": {
+    "ricci_mixed_diagonal": [
+      "2*r*(r - 1)/t**2",
+      "2*r/t**2",
+      "2*r**2/t**2",
+      "2*r**2/t**2"
+    ],
+    "einstein_residual": [
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "scalar_residuals": [
+      "0",
+      "0"
+    ],
+    "on_orthogonal_background": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "parallel_determinant_and_linear_variation": [
+      "0",
+      "0"
+    ]
+  },
+  "coupled_history_parameters": {
+    "r": 0.5,
+    "eta": 8,
+    "test_time": 1
+  },
+  "characteristics": {
+    "principal_matrix": [
+      [
+        "-7*k_x**2/8 - k_y**2 + omega**2",
+        "sqrt(2)*k_x*omega/8"
+      ],
+      [
+        "sqrt(2)*k_x*omega/8",
+        "-k_x**2 - k_y**2 + 5*omega**2/4"
+      ]
+    ],
+    "characteristic_polynomial": "(k_x**2 + k_y**2 - omega**2)*(7*k_x**2 + 8*k_y**2 - 10*omega**2)/8",
+    "transverse_speeds_squared": [
+      "4/5",
+      "1"
+    ],
+    "longitudinal_speeds_squared": [
+      "7/10",
+      "1"
+    ],
+    "time_kinetic": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "5/4"
+      ]
+    ],
+    "longitudinal_spatial_stiffness": [
+      [
+        "7/8",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "signal_arrivals": {
+    "emission_proper_time": 1.0,
+    "receiver_comoving_position": 0.6931471805599453,
+    "metric_arrival_proper_time": 2.0,
+    "modified_scalar_arrival_proper_time": 2.035204279146395,
+    "proper_time_delay": 0.03520427914639512
+  },
+  "finite_records": [
+    {
+      "samples": 32,
+      "smooth_bracket_density_rms_defect": 0.7361679918038785,
+      "direct_canonical_bracket_error": 0.0,
+      "sharp_record_normalized_product_defect": 2.0
+    },
+    {
+      "samples": 64,
+      "smooth_bracket_density_rms_defect": 0.2011144724983586,
+      "direct_canonical_bracket_error": 4.440892098500626e-16,
+      "sharp_record_normalized_product_defect": 2.0
+    },
+    {
+      "samples": 128,
+      "smooth_bracket_density_rms_defect": 0.051397225281717945,
+      "direct_canonical_bracket_error": 4.440892098500626e-16,
+      "sharp_record_normalized_product_defect": 2.0
+    },
+    {
+      "samples": 256,
+      "smooth_bracket_density_rms_defect": 0.01292004860226623,
+      "direct_canonical_bracket_error": 0.0,
+      "sharp_record_normalized_product_defect": 2.0
+    },
+    {
+      "samples": 512,
+      "smooth_bracket_density_rms_defect": 0.003234446594850889,
+      "direct_canonical_bracket_error": 2.220446049250313e-16,
+      "sharp_record_normalized_product_defect": 2.0
+    }
+  ],
+  "quantum_relabeling": [
+    {
+      "size": 4,
+      "operation_time": 2,
+      "full_top_level_closure_defect": -16.0,
+      "restricted_closure_defect": 0.0,
+      "translation_lowering_bracket_defect": 0.0,
+      "state_vector_error": 0.41509430219764115,
+      "state_vector_error_bound": 1.6821488219304124,
+      "infinite_state_tail_probability": 0.11318498636487496
+    },
+    {
+      "size": 8,
+      "operation_time": 2,
+      "full_top_level_closure_defect": -64.0,
+      "restricted_closure_defect": 0.0,
+      "translation_lowering_bracket_defect": 0.0,
+      "state_vector_error": 0.14115257822740737,
+      "state_vector_error_bound": 1.0186648772838747,
+      "infinite_state_tail_probability": 0.012810841138416932
+    },
+    {
+      "size": 16,
+      "operation_time": 2,
+      "full_top_level_closure_defect": -256.0,
+      "restricted_closure_defect": 0.0,
+      "translation_lowering_bracket_defect": 0.0,
+      "state_vector_error": 0.016039987876819876,
+      "state_vector_error_bound": 0.21778429935308782,
+      "infinite_state_tail_probability": 0.0001641176506737556
+    },
+    {
+      "size": 32,
+      "operation_time": 2,
+      "full_top_level_closure_defect": -1024.0,
+      "restricted_closure_defect": 0.0,
+      "translation_lowering_bracket_defect": 0.0,
+      "state_vector_error": 0.00020589309765929077,
+      "state_vector_error_bound": 0.005415882472233935,
+      "infinite_state_tail_probability": 2.6934603262672873e-08
+    }
+  ]
+}
