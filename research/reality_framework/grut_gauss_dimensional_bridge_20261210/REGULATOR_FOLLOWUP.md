@@ -1,0 +1,5 @@
+# Frozen numerical regulator follow-up
+
+10 December 2026. The compact comparison at cutoffs 8,12,16 failed its 12-to-16 convergence gate in two rank-two histories (d=2 trial 0 and d=4 trial 0, max difference about 2.34e-4 at K=256). All nine displayed strong-loop static-distance gates passed. Preserve both outcomes exactly.
+
+Rebuild all nine trial-zero-to-two grown six-record graphs and the same charges, and repeat the same compact law and K values at regulator cutoffs 20 and 24. Include the original cutoff-16 result in the comparison with no parameter or shape change. Require maximum absolute charge-energy difference between 20 and 24 <=1e-6; record the worst difference to original cutoff 16. This is a separate numerical convergence diagnostic; it cannot retrospectively pass the original failed gate. Include an explicit cycle-free d=1, N=6, trial-zero control at both cutoffs with the same choice of endpoints (the seed and its most distant vertex) and all K. No thermodynamic-limit inference follows.
