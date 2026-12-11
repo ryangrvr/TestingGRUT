@@ -1,0 +1,263 @@
+{
+  "audit": {
+    "fixed_and_live_probabilities": {
+      "fermions": {
+        "fixed_formula_error": 1.3322676295501878e-15,
+        "fixed_return": 0.9999999999999996,
+        "fixed_return_interval_max": 0.9999999999999996,
+        "fixed_return_interval_min": 0.9606931417815011,
+        "joined": 0.3460923205394605,
+        "joined_and_apices": 0.147774395529058,
+        "return_given_joined": 0.4269797009616374
+      },
+      "hard_core_bosons": {
+        "fixed_formula_error": 4.5102810375396984e-17,
+        "fixed_return": 0.0043041668429933235,
+        "fixed_return_interval_max": 0.008206750031842236,
+        "fixed_return_interval_min": 0.001406286570202583,
+        "joined": 0.5298264052322896,
+        "joined_and_apices": 0.13693249649770162,
+        "return_given_joined": 0.2584478522501476
+      }
+    },
+    "live_contrast_t8_coefficient": 0.07619047619047616,
+    "live_moment_seven_boost": [
+      135.7645019878173,
+      135.76450198781686
+    ],
+    "maximum_live_contrast": 0.040526852318042705,
+    "minimum_live_contrast": -0.0212325237328303,
+    "reflection_selection_rule": {
+      "commutator_max_error": 0.0,
+      "input_parity": 1,
+      "midpoint_parity": -1
+    },
+    "twisted_flux_match_error": 0.0,
+    "weighted_fixed_moment_six_actual": 54.488762065754486,
+    "weighted_fixed_moment_six_predicted": 54.48876206575457,
+    "zero_flux_open_control_error": 0.0
+  },
+  "closure_histories": {
+    "any_single_graph_matter_prediction_worst_error_at_least": 0.10059980512321987,
+    "branch_time": 0.3,
+    "continuation_time": 0.19634954084936207,
+    "histories": {
+      "1": {
+        "conditioning_probability": 0.08438301814466181,
+        "energy_variance": 132.0,
+        "later_unjoined_probability": 0.20274293365442692,
+        "mean_energy": 0.0,
+        "short_time_coefficient": 511.9999999999999,
+        "short_time_power": 4
+      },
+      "4": {
+        "conditioning_probability": 0.02665520027604209,
+        "energy_variance": 132.0,
+        "later_unjoined_probability": 0.001543323407987183,
+        "mean_energy": 0.0,
+        "short_time_coefficient": 37282.70222222221,
+        "short_time_power": 10
+      }
+    },
+    "matched_state_output_gap": 0.20119961024643973
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "readout": {
+    "contemporaneous_affirmative_joint": {
+      "fermions": {
+        "adjusted_minimum": 0.2005716914765597,
+        "interval_allowance": 0.0065000009999992845,
+        "sample_maximum": 0.3185061189481342,
+        "sample_minimum": 0.207071692476559
+      },
+      "hard_core_bosons": {
+        "adjusted_minimum": -0.00632691370010092,
+        "interval_allowance": 0.0065000009999992845,
+        "sample_maximum": 0.00030541861031036367,
+        "sample_minimum": 0.00017308729989836465
+      }
+    },
+    "gap": {
+      "adjusted_minimum": 0.19376627286625006,
+      "interval_allowance": 0.013000000999998568,
+      "sample_maximum": 0.31830591535246394,
+      "sample_minimum": 0.20676627386624863
+    },
+    "pass": false,
+    "ready": {
+      "fermions": {
+        "adjusted_minimum": 0.28018345929297045,
+        "interval_allowance": 0.004500000999999505,
+        "sample_maximum": 0.6228637914929221,
+        "sample_minimum": 0.28468346029297
+      },
+      "hard_core_bosons": {
+        "adjusted_minimum": 0.2848734294846994,
+        "interval_allowance": 0.004500000999999505,
+        "sample_maximum": 0.6279653800793524,
+        "sample_minimum": 0.28937343048469893
+      }
+    }
+  },
+  "scipy": "1.17.0",
+  "spec_sha256": "998715afc0d0c6d84dddb1cd41636678c55edf46f631487cecb91dc1e3d6082d",
+  "storage_comparisons": {
+    "contact_cut": {
+      "away": {
+        "fermions": {
+          "adjusted_minimum": -0.004500000999999505,
+          "interval_allowance": 0.004500000999999505,
+          "sample_maximum": 0.0,
+          "sample_minimum": 0.0
+        },
+        "hard_core_bosons": {
+          "adjusted_minimum": -0.004500000999999505,
+          "interval_allowance": 0.004500000999999505,
+          "sample_maximum": 0.0,
+          "sample_minimum": 0.0
+        }
+      },
+      "central_joined": {
+        "fermions": 0.0,
+        "hard_core_bosons": 0.0
+      },
+      "central_joint": {
+        "fermions": 0.0,
+        "hard_core_bosons": 0.0
+      },
+      "gap": {
+        "adjusted_minimum": -0.013000000999998568,
+        "interval_allowance": 0.013000000999998568,
+        "sample_maximum": 0.0,
+        "sample_minimum": 0.0
+      },
+      "joint_effect": "away_record_and_apices"
+    },
+    "low_exchange": {
+      "away": {
+        "fermions": {
+          "adjusted_minimum": 0.36987902845884035,
+          "interval_allowance": 0.004500000999999505,
+          "sample_maximum": 0.4052437610976058,
+          "sample_minimum": 0.3743790294588399
+        },
+        "hard_core_bosons": {
+          "adjusted_minimum": 0.36953117770717603,
+          "interval_allowance": 0.004500000999999505,
+          "sample_maximum": 0.40480633962706536,
+          "sample_minimum": 0.37403117870717556
+        }
+      },
+      "central_joined": {
+        "fermions": 0.39956690665351224,
+        "hard_core_bosons": 0.39915347686009667
+      },
+      "central_joint": {
+        "fermions": 0.32907733425211405,
+        "hard_core_bosons": 0.14184455484011604
+      },
+      "gap": {
+        "adjusted_minimum": 0.1553388363903906,
+        "interval_allowance": 0.013000000999998568,
+        "sample_maximum": 0.1916657427293974,
+        "sample_minimum": 0.16833883739038916
+      },
+      "joint_effect": "away_record_and_apices"
+    },
+    "matched_storage_cut": {
+      "away": {
+        "fermions": {
+          "adjusted_minimum": -0.000500000999999945,
+          "interval_allowance": 0.000500000999999945,
+          "sample_maximum": 0.0,
+          "sample_minimum": 0.0
+        },
+        "hard_core_bosons": {
+          "adjusted_minimum": -0.000500000999999945,
+          "interval_allowance": 0.000500000999999945,
+          "sample_maximum": 0.0,
+          "sample_minimum": 0.0
+        }
+      },
+      "central_joined": {
+        "fermions": 0.8081679094233881,
+        "hard_core_bosons": 0.8335257230416213
+      },
+      "central_joint": {
+        "fermions": 0.780860674041115,
+        "hard_core_bosons": 0.32069949014914356
+      },
+      "gap": {
+        "adjusted_minimum": 0.038010908870798985,
+        "interval_allowance": 0.012000000999998678,
+        "sample_maximum": 0.5915570247652623,
+        "sample_minimum": 0.05001090987079766
+      },
+      "joint_effect": "joined_and_apices"
+    },
+    "original": {
+      "away": {
+        "fermions": {
+          "adjusted_minimum": -0.000500000999999945,
+          "interval_allowance": 0.000500000999999945,
+          "sample_maximum": 0.0,
+          "sample_minimum": 0.0
+        },
+        "hard_core_bosons": {
+          "adjusted_minimum": -0.000500000999999945,
+          "interval_allowance": 0.000500000999999945,
+          "sample_maximum": 0.0,
+          "sample_minimum": 0.0
+        }
+      },
+      "central_joined": {
+        "fermions": 0.34609232053946043,
+        "hard_core_bosons": 0.5298264052322901
+      },
+      "central_joint": {
+        "fermions": 0.14777439552905772,
+        "hard_core_bosons": 0.13693249649770173
+      },
+      "gap": {
+        "adjusted_minimum": -0.026232524732829304,
+        "interval_allowance": 0.00500000099999945,
+        "sample_maximum": 0.04052685231804251,
+        "sample_minimum": -0.021232523732829856
+      },
+      "joint_effect": "joined_and_apices"
+    },
+    "primary": {
+      "away": {
+        "fermions": {
+          "adjusted_minimum": 0.9951764470956734,
+          "interval_allowance": 0.004500000999999505,
+          "sample_maximum": 0.9999296233050938,
+          "sample_minimum": 0.9996764480956729
+        },
+        "hard_core_bosons": {
+          "adjusted_minimum": 0.9953514218633827,
+          "interval_allowance": 0.004500000999999505,
+          "sample_maximum": 0.9999718459679524,
+          "sample_minimum": 0.9998514228633821
+        }
+      },
+      "central_joined": {
+        "fermions": 0.9999342234493012,
+        "hard_core_bosons": 0.9999812255860452
+      },
+      "central_joint": {
+        "fermions": 0.9991235150055291,
+        "hard_core_bosons": 0.005137502087055416
+      },
+      "gap": {
+        "adjusted_minimum": 0.9359077254230324,
+        "interval_allowance": 0.013000000999998568,
+        "sample_maximum": 0.9941512247089074,
+        "sample_minimum": 0.9489077264230309
+      },
+      "joint_effect": "away_record_and_apices"
+    }
+  },
+  "storage_gate_pass": true
+}

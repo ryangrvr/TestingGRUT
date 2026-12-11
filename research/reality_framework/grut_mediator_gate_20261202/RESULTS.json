@@ -1,0 +1,103 @@
+{
+  "asymmetric_open": {
+    "adjusted_bound": 1.0987999999999998,
+    "bare_closed_loop_bound": 0.8539999999999998,
+    "budgets": [
+      0.9899494936611664,
+      1.7253405460951758
+    ],
+    "endpoints": [
+      0.1697056274847714,
+      0.1697056274847714
+    ],
+    "fringe_phase_residual": 0.0,
+    "mixed_phase": 0.7163999999999999,
+    "open_phase_identity_residual": 1.1102230246251565e-16,
+    "phase_over_adjusted_bound": 0.6519839825263924,
+    "radial_closure_residual": 0.0
+  },
+  "closed_rectangle": {
+    "adjusted_bound": 0.9099999999999998,
+    "bare_closed_loop_bound": 0.9099999999999998,
+    "budgets": [
+      0.9899494936611664,
+      1.8384776310850235
+    ],
+    "endpoints": [
+      0.0,
+      0.0
+    ],
+    "fringe_phase_residual": 0.0,
+    "mixed_phase": 0.9099999999999999,
+    "open_phase_identity_residual": 0.0,
+    "phase_over_adjusted_bound": 1.0000000000000002,
+    "radial_closure_residual": 0.0
+  },
+  "matched_qubit": {
+    "bare_margin_radians": 0.22473051777248443,
+    "budgets": [
+      1.282549830161864,
+      1.282549830161864
+    ],
+    "controlled_phase_abs": 1.0471975511965976,
+    "illustrative_adjusted_bound": 0.9416425065672672,
+    "illustrative_margin_before_other_systematics_radians": 0.07555504462933038,
+    "ray_nonreturn_error": 0.0,
+    "same_budget_linear_bound": 0.8224670334241132
+  },
+  "open_path_checks": [
+    {
+      "max_fringe_phase_residual": 2.220446049250313e-16,
+      "max_open_phase_identity_residual": 7.771561172376096e-16,
+      "max_phase_over_adjusted_bound": 0.24068571919536588,
+      "max_radial_closure_residual": 8.881784197001252e-16,
+      "samples": 128,
+      "squeeze": 1.0
+    },
+    {
+      "max_fringe_phase_residual": 2.220446049250313e-16,
+      "max_open_phase_identity_residual": 7.771561172376096e-16,
+      "max_phase_over_adjusted_bound": 0.19835536681077617,
+      "max_radial_closure_residual": 8.881784197001252e-16,
+      "samples": 128,
+      "squeeze": 1.6
+    },
+    {
+      "max_fringe_phase_residual": 2.220446049250313e-16,
+      "max_open_phase_identity_residual": 7.771561172376096e-16,
+      "max_phase_over_adjusted_bound": 0.19589035206885508,
+      "max_radial_closure_residual": 8.881784197001252e-16,
+      "samples": 128,
+      "squeeze": 0.7
+    }
+  ],
+  "seed": 20261202,
+  "two_open_pulse_diagnostic": {
+    "adjusted_bound": 0.9099999999999998,
+    "bare_closed_loop_bound": 0.22749999999999995,
+    "budgets": [
+      0.4949747468305832,
+      0.9192388155425117
+    ],
+    "endpoints": [
+      0.4949747468305832,
+      0.9192388155425117
+    ],
+    "fringe_phase_residual": 5.551115123125783e-17,
+    "mixed_phase": 0.45499999999999996,
+    "open_phase_identity_residual": 0.0,
+    "phase_over_adjusted_bound": 0.5000000000000001,
+    "radial_closure_residual": 0.0,
+    "truncated_fock_checks": [
+      {
+        "cutoff": 24,
+        "max_complex_overlap_difference": 1.1102230246251565e-16
+      },
+      {
+        "cutoff": 48,
+        "max_complex_overlap_difference": 1.2412670766236366e-16
+      }
+    ],
+    "universal_open_bound": 0.4549999999999999
+  }
+}

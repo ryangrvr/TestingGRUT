@@ -1,0 +1,345 @@
+{
+  "illustrative_inputs": {
+    "stiffness": 1.0,
+    "common_boundary": 1.0,
+    "relative_boundary": 3.0,
+    "common_continuum_gap": 8.0,
+    "gamma": 0.3333333333333333
+  },
+  "spacelike_probes": [
+    {
+      "q_over_gamma": 0.05,
+      "common": 0.9411765306611576,
+      "relative": 0.015873015873015872,
+      "same_sector": 0.47852477326708676,
+      "mixed_sector": 0.46265175739407083,
+      "same_sector_slow_force": 0.48117028592474315,
+      "same_sector_light_response": 0.47852477326708676,
+      "scalar_relative_completion_same_sector_slow_per_gr": 1.0317460317460316,
+      "scalar_relative_completion_mixed_sector_slow_per_gr": 0.9682539682539683,
+      "scalar_relative_completion_light_per_gr": 1.0
+    },
+    {
+      "q_over_gamma": 0.3333333333333333,
+      "common": 0.9411791402516053,
+      "relative": 0.08333333333333333,
+      "same_sector": 0.5122562367924693,
+      "mixed_sector": 0.428922903459136,
+      "same_sector_slow_force": 0.5261455706252532,
+      "same_sector_light_response": 0.5122562367924693,
+      "scalar_relative_completion_same_sector_slow_per_gr": 1.1666666666666667,
+      "scalar_relative_completion_mixed_sector_slow_per_gr": 0.8333333333333334,
+      "scalar_relative_completion_light_per_gr": 1.0
+    },
+    {
+      "q_over_gamma": 1.0,
+      "common": 0.9412004795841176,
+      "relative": 0.16666666666666666,
+      "same_sector": 0.5539335731253922,
+      "mixed_sector": 0.38726690645872547,
+      "same_sector_slow_force": 0.5817153524024836,
+      "same_sector_light_response": 0.5539335731253922,
+      "scalar_relative_completion_same_sector_slow_per_gr": 1.3333333333333333,
+      "scalar_relative_completion_mixed_sector_slow_per_gr": 0.6666666666666667,
+      "scalar_relative_completion_light_per_gr": 1.0
+    },
+    {
+      "q_over_gamma": 3.0,
+      "common": 0.9413911092686594,
+      "relative": 0.25,
+      "same_sector": 0.5956955546343297,
+      "mixed_sector": 0.3456955546343297,
+      "same_sector_slow_force": 0.6373979944144004,
+      "same_sector_light_response": 0.5956955546343297,
+      "scalar_relative_completion_same_sector_slow_per_gr": 1.5,
+      "scalar_relative_completion_mixed_sector_slow_per_gr": 0.5,
+      "scalar_relative_completion_light_per_gr": 1.0
+    },
+    {
+      "q_over_gamma": 4.0,
+      "common": 0.9415558420699172,
+      "relative": 0.2666666666666667,
+      "same_sector": 0.6041112543682919,
+      "mixed_sector": 0.3374445877016252,
+      "same_sector_slow_force": 0.6486189273930167,
+      "same_sector_light_response": 0.6041112543682919,
+      "scalar_relative_completion_same_sector_slow_per_gr": 1.5333333333333334,
+      "scalar_relative_completion_mixed_sector_slow_per_gr": 0.46666666666666656,
+      "scalar_relative_completion_light_per_gr": 1.0
+    }
+  ],
+  "matched_band_delta": {
+    "same_sector": 0.12558648110120518,
+    "mixed_sector": -0.1252071696924456,
+    "cauchy_schwarz_slack": 9.512889299049393e-05,
+    "rank_one_relative_control_slack": 0.0,
+    "same_sector_slow_force": 0.16744864146827357,
+    "same_sector_light_response": 0.12558648110120518
+  },
+  "common_pole": 0.9411764705882353,
+  "common_relative_matching": {
+    "from_common": 1.0,
+    "from_relative": 1.0
+  },
+  "finite_pole_checks": [
+    {
+      "length": 6,
+      "common_pole": 0.9608009442244289,
+      "relative_pole": 0.1111111111111111,
+      "both_uniform_relative_to_common_pole": 0.14285714285714285,
+      "relative_pole_with_localization": 0.328861008757952
+    },
+    {
+      "length": 60,
+      "common_pole": 0.9608009442244289,
+      "relative_pole": 0.015873015873015872,
+      "both_uniform_relative_to_common_pole": 0.01639344262295082,
+      "relative_pole_with_localization": 0.328861008757952
+    },
+    {
+      "length": 600,
+      "common_pole": 0.9608009442244289,
+      "relative_pole": 0.001658374792703151,
+      "both_uniform_relative_to_common_pole": 0.0016638935108153079,
+      "relative_pole_with_localization": 0.328861008757952
+    }
+  ],
+  "continuum_convergence": [
+    {
+      "spacing": 0.1,
+      "length": 600,
+      "links": 6000,
+      "max_common_response_error": 0.034421633009250274,
+      "max_relative_response_error": 0.003482049902470641,
+      "common_pole": 0.9753271157175792,
+      "relative_pole": 0.001658374792703151
+    },
+    {
+      "spacing": 0.05,
+      "length": 600,
+      "links": 12000,
+      "max_common_response_error": 0.019785978379084912,
+      "max_relative_response_error": 0.0017596921882136463,
+      "common_pole": 0.9608009442244289,
+      "relative_pole": 0.001658374792703151
+    },
+    {
+      "spacing": 0.025,
+      "length": 600,
+      "links": 24000,
+      "max_common_response_error": 0.010534795539537511,
+      "max_relative_response_error": 0.0008844054488599262,
+      "common_pole": 0.9516276986875876,
+      "relative_pole": 0.001658374792703151
+    },
+    {
+      "spacing": 0.0125,
+      "length": 600,
+      "links": 48000,
+      "max_common_response_error": 0.005424515811452313,
+      "max_relative_response_error": 0.00044332842684874363,
+      "common_pole": 0.9465589884517721,
+      "relative_pole": 0.001658374792703151
+    }
+  ],
+  "spectral_checks": [
+    {
+      "channel": "common",
+      "pole": 0.9411764705882353,
+      "continuum_weight": 0.058823529411764656,
+      "spectral_total": 0.9999999999999999,
+      "expected_total": 1.0,
+      "max_response_reconstruction_error": 1.1102230246251565e-16
+    },
+    {
+      "channel": "relative",
+      "pole": 0.0,
+      "continuum_weight": 0.3333333333333333,
+      "spectral_total": 0.3333333333333333,
+      "expected_total": 0.3333333333333333,
+      "max_response_reconstruction_error": 5.551115123125783e-17
+    }
+  ],
+  "one_pole_comparison": {
+    "q_over_gamma": [
+      0.3333333333333333,
+      1.0,
+      3.0
+    ],
+    "relative_continuum": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "calibrated_one_pole": [
+      0.09999999999999999,
+      0.5,
+      0.9
+    ],
+    "best_one_pole": [
+      0.19577379737113249,
+      0.5542262026288676,
+      0.6957737973711325
+    ],
+    "best_amplitude_per_relative_uv_amplitude": 0.7187186005773178,
+    "best_gap_over_gamma": 0.5447903279641578,
+    "certified_minimax_error": 0.05422620262886748,
+    "numerical_minimax_error": 0.05422616915946055
+  },
+  "closed_relative_step": {
+    "gamma_time": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      6.0
+    ],
+    "continuum": [
+      0.0,
+      0.3934693402873666,
+      0.6321205588285577,
+      0.8646647167633873,
+      0.9816843611112658,
+      0.9975212478233336
+    ],
+    "finite_chains_length_24": [
+      {
+        "spacing": 0.1,
+        "max_step_error": 0.0051434326916705575,
+        "minimum_mass_squared": 3.107632873952944e-14,
+        "spectral_sum": 0.33333333333333326,
+        "values": [
+          0.0,
+          0.388325907595696,
+          0.6321061998905257,
+          0.866960706039865,
+          0.9825984422429013,
+          0.9977225596931534
+        ]
+      },
+      {
+        "spacing": 0.05,
+        "max_step_error": 0.0025718009168795297,
+        "minimum_mass_squared": 1.1951602837939208e-13,
+        "spectral_sum": 0.33333333333333337,
+        "values": [
+          0.0,
+          0.39089753937048705,
+          0.6321215552249373,
+          0.8658012359623998,
+          0.9821415991526352,
+          0.9976235884964969
+        ]
+      },
+      {
+        "spacing": 0.025,
+        "max_step_error": 0.0012724088009030132,
+        "minimum_mass_squared": 5.175803783646776e-13,
+        "spectral_sum": 0.3333333333333331,
+        "values": [
+          0.0,
+          0.39219693148646356,
+          0.6321201771856538,
+          0.8652306598613408,
+          0.9819134012220305,
+          0.9975726508165146
+        ]
+      }
+    ]
+  },
+  "subgap_vacuum_noise_over_hbar": {
+    "p_over_gamma": [
+      0.3333333333333333,
+      1.0,
+      3.0
+    ],
+    "same_sector": [
+      4.050000000003099,
+      0.7500000000000415,
+      0.05000000000000061
+    ],
+    "mixed_sector": [
+      -4.049999999996924,
+      -0.7499999999999654,
+      -0.04999999999999967
+    ],
+    "max_relative_imaginary_response_error": 2.3092638912203256e-14
+  },
+  "point_source_potential": {
+    "short_distance_constant_ppn_gamma_minus_one": -0.17857142857142858,
+    "distance_dependent": [
+      {
+        "radius_times_gamma": 0.01,
+        "same_sector_continuum_residue": 0.1749787246122367,
+        "slow_potential_fractional_change": 0.495773053068004,
+        "light_to_slow_ratio": 0.9171376546644032
+      },
+      {
+        "radius_times_gamma": 1.0,
+        "same_sector_continuum_residue": 0.06593785305316481,
+        "slow_potential_fractional_change": 0.18682391698396697,
+        "light_to_slow_ratio": 0.9606462436612468
+      },
+      {
+        "radius_times_gamma": 10.0,
+        "same_sector_continuum_residue": 0.010418392392785292,
+        "slow_potential_fractional_change": 0.029518778446224997,
+        "light_to_slow_ratio": 0.9928318989744958
+      },
+      {
+        "radius_times_gamma": 100.0,
+        "same_sector_continuum_residue": 0.0010608210012433854,
+        "slow_potential_fractional_change": 0.0030056595035229255,
+        "light_to_slow_ratio": 0.9992508368534504
+      }
+    ]
+  },
+  "scalar_relative_short_distance_ppn_gamma_minus_one": -0.8,
+  "coherent_history_record": {
+    "overlap_exponent": 0.07066381054538412,
+    "trace_distance_with_complete_mode_access": 0.36303605483910156,
+    "relative_energy_per_history": 0.013108267254190425
+  },
+  "direct_de_sitter_lift": [
+    {
+      "hubble_over_gamma": 0.0,
+      "relative_weight_below_higuchi_bound": 0.0
+    },
+    {
+      "hubble_over_gamma": 0.01,
+      "relative_weight_below_higuchi_bound": 0.009002563022708642
+    },
+    {
+      "hubble_over_gamma": 0.1,
+      "relative_weight_below_higuchi_bound": 0.08943852195031554
+    },
+    {
+      "hubble_over_gamma": 1.0,
+      "relative_weight_below_higuchi_bound": 0.6081734479693928
+    }
+  ],
+  "scalar_de_sitter_superhorizon_variance": {
+    "hubble_over_gamma": 1.0,
+    "light_mass_cutoff_over_hubble": 0.1,
+    "normalization": "M_P**2 / H**2 times the dimensionless boundary variance",
+    "asymptotic_variance_per_sqrt_efolds": 0.011668625388646157,
+    "finite_duration": [
+      {
+        "efolds": 100,
+        "light_sector_variance": 0.048268559566505026,
+        "leading_variance": 0.11668625388646157
+      },
+      {
+        "efolds": 10000,
+        "light_sector_variance": 1.0850951124413888,
+        "leading_variance": 1.1668625388646157
+      },
+      {
+        "efolds": 1000000,
+        "light_sector_variance": 11.586727772918453,
+        "leading_variance": 11.668625388646158
+      }
+    ]
+  }
+}

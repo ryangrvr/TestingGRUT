@@ -1,0 +1,82 @@
+{
+  "controls": {
+    "adjacent_bit_flips_five_cycle_success": 0.0,
+    "logical_leak_control": {
+      "bell_fidelity_after_tracing_leaked_label": 0.5,
+      "restored_for_both_classical_labels": [
+        1.0,
+        1.0
+      ]
+    },
+    "no_audit_control": {
+      "probability_at_first_peak": 0.33333333333333354,
+      "seed_dark_weight": 0.6666666666666666,
+      "three_cycle_single_fault_healthy_probability_ceiling": 0.3333333333333333
+    },
+    "same_site_second_fault_without_reset_success": 0.0,
+    "undetected_phase_fault_bell_fidelity": 0.0
+  },
+  "full_tensor_oracle": {
+    "bell_and_audit_fidelity_at_transfer": 0.9999999999999991,
+    "compared_physical_columns": 26,
+    "full_dimension": 512,
+    "maximum_column_error": 0.0
+  },
+  "healthy_configuration_to_damaged_matrix_element": 2.0,
+  "local_sector_checks": [
+    {
+      "all_checked_local_columns": 26,
+      "identity_sector_dim_per_label": 13,
+      "sites": 3,
+      "starting_one_fault_placements": 3
+    },
+    {
+      "all_checked_local_columns": 42,
+      "identity_sector_dim_per_label": 21,
+      "sites": 5,
+      "starting_one_fault_placements": 5
+    },
+    {
+      "all_checked_local_columns": 74,
+      "identity_sector_dim_per_label": 37,
+      "sites": 9,
+      "starting_one_fault_placements": 9
+    },
+    {
+      "all_checked_local_columns": 266,
+      "identity_sector_dim_per_label": 133,
+      "sites": 33,
+      "starting_one_fault_placements": 33
+    },
+    {
+      "all_checked_local_columns": 1034,
+      "identity_sector_dim_per_label": 517,
+      "sites": 129,
+      "starting_one_fault_placements": 129
+    }
+  ],
+  "scheduled_readouts": [
+    {
+      "analytic_terminal_probability": 0.9283667175927959,
+      "audit_and_action_probability": 0.9283667175927957,
+      "healed_probability": 0.9982327121477443,
+      "t_over_transfer_time": 0.9,
+      "terminal_probability_uniform_couplings": 0.11999548048744632
+    },
+    {
+      "analytic_terminal_probability": 1.0,
+      "audit_and_action_probability": 1.0,
+      "healed_probability": 1.0,
+      "t_over_transfer_time": 1.0,
+      "terminal_probability_uniform_couplings": 0.19462300399325122
+    },
+    {
+      "analytic_terminal_probability": 0.9283667175927953,
+      "audit_and_action_probability": 0.9283667175927952,
+      "healed_probability": 0.998232712147744,
+      "t_over_transfer_time": 1.1,
+      "terminal_probability_uniform_couplings": 0.291946918763837
+    }
+  ],
+  "transfer_time": 1.5707963267948966
+}

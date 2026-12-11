@@ -1,0 +1,381 @@
+{
+  "coordinate_free_graph_calibration": {
+    "maximum_common_position_covariance_error": 5.734301922188934e-14,
+    "maximum_common_momentum_covariance_error": 1.5987211554602254e-14,
+    "maximum_graph_operator_reconstruction_error": 3.6685728927193274e-14,
+    "recovered_edges": 6,
+    "kinetic_up_to_one_unit_reconstruction_error": 5.551115123125783e-17,
+    "independent_record_unit_control_error": 1.1102230246251565e-16,
+    "maximum_frequency_difference": 1.58894557981677
+  },
+  "static_record_ambiguity_and_stress": [
+    {
+      "sites": 32,
+      "regulator_mass": 0.0009765625,
+      "frequency_ratio_mode_two_to_one_A": 1.990350991050179,
+      "frequency_ratio_mode_two_to_one_B": 7.884769614489145,
+      "vacuum_bond_force_A": -0.3180540453700911,
+      "vacuum_bond_force_B": -1.2732406469915756,
+      "bond_force_ratio_B_to_A": 4.003221042228906,
+      "on_site_impulse_A": 1.0,
+      "on_site_impulse_B": 1.0
+    },
+    {
+      "sites": 128,
+      "regulator_mass": 6.103515625e-05,
+      "frequency_ratio_mode_two_to_one_A": 1.999396478214279,
+      "frequency_ratio_mode_two_to_one_B": 7.992759923782797,
+      "vacuum_bond_force_A": -0.31829390631901033,
+      "vacuum_bond_force_B": -1.2732395490290698,
+      "bond_force_ratio_B_to_A": 4.000200832475142,
+      "on_site_impulse_A": 1.0,
+      "on_site_impulse_B": 1.0
+    },
+    {
+      "sites": 512,
+      "regulator_mass": 3.814697265625e-06,
+      "frequency_ratio_mode_two_to_one_A": 1.9999622780960145,
+      "frequency_ratio_mode_two_to_one_B": 7.999547345689772,
+      "vacuum_bond_force_A": -0.3183088874940705,
+      "vacuum_bond_force_B": -1.2732395447519327,
+      "bond_force_ratio_B_to_A": 4.000012549997212,
+      "on_site_impulse_A": 1.0,
+      "on_site_impulse_B": 1.0
+    },
+    {
+      "sites": 2048,
+      "regulator_mass": 2.384185791015625e-07,
+      "frequency_ratio_mode_two_to_one_A": 1.9999976423739994,
+      "frequency_ratio_mode_two_to_one_B": 7.999971708521342,
+      "vacuum_bond_force_A": -0.31830982376593264,
+      "vacuum_bond_force_B": -1.273239544735228,
+      "bond_force_ratio_B_to_A": 4.000000784366296,
+      "on_site_impulse_A": 1.0,
+      "on_site_impulse_B": 1.0
+    }
+  ],
+  "geometry_recovery_from_restricted_momentum_records": [
+    {
+      "radius": 2,
+      "neighbor_geometry_estimate": -1.0025329053220267,
+      "maximum_two_site_geometry_error": 0.0028744617066931433,
+      "analytic_tail_bound": 0.015010545724790783
+    },
+    {
+      "radius": 4,
+      "neighbor_geometry_estimate": -1.0005426387769463,
+      "maximum_two_site_geometry_error": 0.0005687770714288831,
+      "analytic_tail_bound": 0.0018763182155988479
+    },
+    {
+      "radius": 8,
+      "neighbor_geometry_estimate": -1.0000927737063068,
+      "maximum_two_site_geometry_error": 9.41495162274375e-05,
+      "analytic_tail_bound": 0.00023453977694985599
+    },
+    {
+      "radius": 16,
+      "neighbor_geometry_estimate": -1.0000137534952604,
+      "maximum_two_site_geometry_error": 1.3810618895826465e-05,
+      "analytic_tail_bound": 2.9317472118731998e-05
+    },
+    {
+      "radius": 32,
+      "neighbor_geometry_estimate": -1.000001879780312,
+      "maximum_two_site_geometry_error": 1.8818518447982768e-06,
+      "analytic_tail_bound": 3.6646840148414998e-06
+    }
+  ],
+  "autonomous_triangle": [
+    {
+      "case": "A",
+      "ground_state_family": "common",
+      "fraction": 0.0,
+      "extra_coupling": 0.0,
+      "calibration": {
+        "relative_impulse_readings": [
+          {
+            "mean_pointer_record": 0.0,
+            "tangent_record": 6.022901133163414e-16,
+            "relative_position_slope": 8.326672684688681e-16
+          },
+          {
+            "mean_pointer_record": -0.25,
+            "tangent_record": -0.20405426571519408,
+            "relative_position_slope": 1.3877787807814457e-16
+          },
+          {
+            "mean_pointer_record": 0.25,
+            "tangent_record": 0.20405426571519553,
+            "relative_position_slope": 1.17961196366423e-15
+          }
+        ],
+        "inferred_fraction": -1.8735013540549532e-15,
+        "inferred_extra_coupling": -6.384694395821158e-15,
+        "held_out_positive_offset_impulse_prediction": 1.5265566588595973e-15,
+        "held_out_positive_offset_impulse_error": 3.4694469519536734e-16,
+        "predicted_frequency_gradient_at_center": 0.13867504905629488,
+        "predicted_difference_in_bond_acceleration_one_quantum_minus_vacuum": -0.05730634467687582
+      },
+      "autonomous_replay": {
+        "pointer_levels": 22,
+        "field_levels": 12,
+        "vacuum_bond_acceleration_at_preparation": -0.028653172358603804,
+        "excited_bond_acceleration_at_preparation": -0.08595951707581095,
+        "acceleration_difference": -0.05730634471720715,
+        "joint_mean_record_curve": [
+          {
+            "reference_oscillator_mean_displacement": 0.0012497396050337173,
+            "vacuum_bond_mean_displacement": -3.580900440225427e-05,
+            "one_quantum_bond_mean_displacement": -0.00010742701299978347,
+            "bond_difference_per_reference_displacement": -0.05730634470498115
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.007802332770670994,
+            "vacuum_bond_mean_displacement": -0.0002235616091177319,
+            "one_quantum_bond_mean_displacement": -0.0006706847776988609,
+            "bond_difference_per_reference_displacement": -0.05730634436176153
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.031087578289355267,
+            "vacuum_bond_mean_displacement": -0.0008907592437603097,
+            "one_quantum_bond_mean_displacement": -0.002672274733731953,
+            "bond_difference_per_reference_displacement": -0.057306345106387845
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.12241743810962724,
+            "vacuum_bond_mean_displacement": -0.0035077437375821757,
+            "one_quantum_bond_mean_displacement": -0.010523078961279044,
+            "bond_difference_per_reference_displacement": -0.05730666588051366
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.45969769413186023,
+            "vacuum_bond_mean_displacement": -0.013176889091585745,
+            "one_quantum_bond_mean_displacement": -0.039526729760423554,
+            "bond_difference_per_reference_displacement": -0.057319932218932536
+          }
+        ]
+      },
+      "maximum_bond_mean_cutoff_difference": 7.215430287976776e-09
+    },
+    {
+      "case": "B",
+      "ground_state_family": "common",
+      "fraction": 1.0,
+      "extra_coupling": 0.0,
+      "calibration": {
+        "relative_impulse_readings": [
+          {
+            "mean_pointer_record": 0.0,
+            "tangent_record": 6.022901133163414e-16,
+            "relative_position_slope": -0.4444444444444436
+          },
+          {
+            "mean_pointer_record": -0.25,
+            "tangent_record": -0.20405426571519408,
+            "relative_position_slope": -0.43155629297358894
+          },
+          {
+            "mean_pointer_record": 0.25,
+            "tangent_record": 0.20405426571519553,
+            "relative_position_slope": -0.4567611342074715
+          }
+        ],
+        "inferred_fraction": 0.9999999999999981,
+        "inferred_extra_coupling": -9.880984919163893e-15,
+        "held_out_positive_offset_impulse_prediction": -0.4567611342074708,
+        "held_out_positive_offset_impulse_error": 7.216449660063518e-16,
+        "predicted_frequency_gradient_at_center": 0.6009252125773129,
+        "predicted_difference_in_bond_acceleration_one_quantum_minus_vacuum": -0.24832749359980974
+      },
+      "autonomous_replay": {
+        "pointer_levels": 22,
+        "field_levels": 12,
+        "vacuum_bond_acceleration_at_preparation": -0.12416374688728776,
+        "excited_bond_acceleration_at_preparation": -0.3724912406618621,
+        "acceleration_difference": -0.24832749377457436,
+        "joint_mean_record_curve": [
+          {
+            "reference_oscillator_mean_displacement": 0.0012497396050337173,
+            "vacuum_bond_mean_displacement": -0.00015517064560955596,
+            "one_quantum_bond_mean_displacement": -0.00046551070803024384,
+            "bond_difference_per_reference_displacement": -0.2483237797463537
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.007802332770670994,
+            "vacuum_bond_mean_displacement": -0.0009687015722479109,
+            "one_quantum_bond_mean_displacement": -0.002906055500626347,
+            "bond_difference_per_reference_displacement": -0.24830444756995737
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.031087578289355267,
+            "vacuum_bond_mean_displacement": -0.003858979875580964,
+            "one_quantum_bond_mean_displacement": -0.011576086672936997,
+            "bond_difference_per_reference_displacement": -0.2482376312984938
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.12241743810962724,
+            "vacuum_bond_mean_displacement": -0.01518832522654434,
+            "one_quantum_bond_mean_displacement": -0.0455479218686656,
+            "bond_difference_per_reference_displacement": -0.24800058807744074
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.45969769413186023,
+            "vacuum_bond_mean_displacement": -0.05701821921545823,
+            "one_quantum_bond_mean_displacement": -0.17065006559404244,
+            "bond_difference_per_reference_displacement": -0.24718820178808623
+          }
+        ]
+      },
+      "maximum_bond_mean_cutoff_difference": 1.3306084165054521e-08
+    },
+    {
+      "case": "withheld_baseline",
+      "ground_state_family": "common",
+      "fraction": 0.375,
+      "extra_coupling": 0.0,
+      "calibration": {
+        "relative_impulse_readings": [
+          {
+            "mean_pointer_record": 0.0,
+            "tangent_record": 6.022901133163414e-16,
+            "relative_position_slope": -0.1666666666666656
+          },
+          {
+            "mean_pointer_record": -0.25,
+            "tangent_record": -0.20405426571519408,
+            "relative_position_slope": -0.1595206921662986
+          },
+          {
+            "mean_pointer_record": 0.25,
+            "tangent_record": 0.20405426571519553,
+            "relative_position_slope": -0.1736921517181593
+          }
+        ],
+        "inferred_fraction": 0.3749999999999976,
+        "inferred_extra_coupling": -5.578870698741412e-15,
+        "held_out_positive_offset_impulse_prediction": -0.17369215171815902,
+        "held_out_positive_offset_impulse_error": 2.7755575615628914e-16,
+        "predicted_frequency_gradient_at_center": 0.31201886037668025,
+        "predicted_difference_in_bond_acceleration_one_quantum_minus_vacuum": -0.12893927552297754
+      },
+      "autonomous_replay": {
+        "pointer_levels": 22,
+        "field_levels": 12,
+        "vacuum_bond_acceleration_at_preparation": -0.06446963780686044,
+        "excited_bond_acceleration_at_preparation": -0.1934089134205801,
+        "acceleration_difference": -0.12893927561371965,
+        "joint_mean_record_curve": [
+          {
+            "reference_oscillator_mean_displacement": 0.0012497396050337173,
+            "vacuum_bond_mean_displacement": -8.056984470467386e-05,
+            "one_quantum_bond_mean_displacement": -0.00024170929492644148,
+            "bond_difference_per_reference_displacement": -0.12893842010985973
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.007802332770670994,
+            "vacuum_bond_mean_displacement": -0.0005029976028719914,
+            "one_quantum_bond_mean_displacement": -0.0015089832436823141,
+            "bond_difference_per_reference_displacement": -0.1289339573661646
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.031087578289355267,
+            "vacuum_bond_mean_displacement": -0.00200396320267958,
+            "one_quantum_bond_mean_displacement": -0.006011724696221379,
+            "bond_difference_per_reference_displacement": -0.1289184206064099
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.12241743810962724,
+            "vacuum_bond_mean_displacement": -0.007889142998217325,
+            "one_quantum_bond_mean_displacement": -0.023664195429628606,
+            "bond_difference_per_reference_displacement": -0.12886278846388213
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.45969769413186023,
+            "vacuum_bond_mean_displacement": -0.029620548291581228,
+            "one_quantum_bond_mean_displacement": -0.08879309478168115,
+            "bond_difference_per_reference_displacement": -0.1287205640694965
+          }
+        ]
+      },
+      "maximum_bond_mean_cutoff_difference": 1.601475797807783e-08
+    },
+    {
+      "case": "withheld_matched_inertia_control",
+      "ground_state_family": "common",
+      "fraction": 0.375,
+      "extra_coupling": 0.25,
+      "calibration": {
+        "relative_impulse_readings": [
+          {
+            "mean_pointer_record": 0.0,
+            "tangent_record": 6.022901133163414e-16,
+            "relative_position_slope": -0.16666666666666607
+          },
+          {
+            "mean_pointer_record": -0.25,
+            "tangent_record": -0.20405426571519408,
+            "relative_position_slope": -0.13732801699238484
+          },
+          {
+            "mean_pointer_record": 0.25,
+            "tangent_record": 0.20405426571519553,
+            "relative_position_slope": -0.19407539233965565
+          }
+        ],
+        "inferred_fraction": 0.37499999999999867,
+        "inferred_extra_coupling": 0.24999999999999672,
+        "held_out_positive_offset_impulse_prediction": -0.19407539233965554,
+        "held_out_positive_offset_impulse_error": 1.1102230246251565e-16,
+        "predicted_frequency_gradient_at_center": 0.7627127698096835,
+        "predicted_difference_in_bond_acceleration_one_quantum_minus_vacuum": -0.3151848957228425
+      },
+      "autonomous_replay": {
+        "pointer_levels": 22,
+        "field_levels": 12,
+        "vacuum_bond_acceleration_at_preparation": -0.15759244797232808,
+        "excited_bond_acceleration_at_preparation": -0.4727773439169831,
+        "acceleration_difference": -0.31518489594465504,
+        "joint_mean_record_curve": [
+          {
+            "reference_oscillator_mean_displacement": 0.0012497396050337173,
+            "vacuum_bond_mean_displacement": -0.0001969476233530214,
+            "one_quantum_bond_mean_displacement": -0.0005908405318122889,
+            "bond_difference_per_reference_displacement": -0.31517998379241613
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.007802332770670994,
+            "vacuum_bond_mean_displacement": -0.0012295153265283261,
+            "one_quantum_bond_mean_displacement": -0.003688452551916241,
+            "bond_difference_per_reference_displacement": -0.31515410809329636
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.031087578289355267,
+            "vacuum_bond_mean_displacement": -0.004898039849489388,
+            "one_quantum_bond_mean_displacement": -0.014692508955346925,
+            "bond_difference_per_reference_displacement": -0.3150605368708077
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.12241743810962724,
+            "vacuum_bond_mean_displacement": -0.019276697941371105,
+            "one_quantum_bond_mean_displacement": -0.05779769750508338,
+            "bond_difference_per_reference_displacement": -0.31466921836099815
+          },
+          {
+            "reference_oscillator_mean_displacement": 0.45969769413186023,
+            "vacuum_bond_mean_displacement": -0.0723038848656928,
+            "one_quantum_bond_mean_displacement": -0.21608790778009324,
+            "bond_difference_per_reference_displacement": -0.31277951738682697
+          }
+        ]
+      },
+      "maximum_bond_mean_cutoff_difference": 1.7481498262861273e-08
+    }
+  ],
+  "geometry_only_force_control": {
+    "geometry_only_bias": 0.3,
+    "shift_in_vacuum_acceleration": -0.12397257857239119,
+    "shift_in_one_quantum_minus_vacuum_acceleration": 3.3306690738754696e-16,
+    "predicted_shift": -0.12397257848514424
+  }
+}

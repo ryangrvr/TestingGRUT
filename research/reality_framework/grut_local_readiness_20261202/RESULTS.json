@@ -1,0 +1,617 @@
+{
+  "controls": {
+    "cut_return": {
+      "samples": [
+        {
+          "cap_activation": 0.0,
+          "delivery": 0.0,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9696246613683691,
+          "t_over_R": 1.3
+        },
+        {
+          "cap_activation": 0.0,
+          "delivery": 0.0,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.17578243513694025,
+          "t_over_R": 2.6
+        }
+      ],
+      "support": {
+        "cap_activation": false,
+        "delivery": false,
+        "premature_receipt": false,
+        "receipt_outstanding_or_used": true
+      }
+    },
+    "delayed": {
+      "samples": [
+        {
+          "cap_activation": 0.5512609517564591,
+          "delivery": 0.1424831266707927,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.8241086105346301,
+          "t_over_R": 1.3
+        },
+        {
+          "cap_activation": 0.5610974149647854,
+          "delivery": 0.38466622145516516,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9160786357321804,
+          "t_over_R": 2.6
+        }
+      ],
+      "support": {
+        "cap_activation": true,
+        "delivery": true,
+        "premature_receipt": false,
+        "receipt_outstanding_or_used": true
+      }
+    },
+    "empty": {
+      "samples": [
+        {
+          "cap_activation": 0.0,
+          "delivery": 0.0,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.0,
+          "t_over_R": 1.3
+        },
+        {
+          "cap_activation": 0.0,
+          "delivery": 0.0,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.0,
+          "t_over_R": 2.6
+        }
+      ],
+      "support": {
+        "cap_activation": false,
+        "delivery": false,
+        "premature_receipt": false,
+        "receipt_outstanding_or_used": false
+      }
+    },
+    "faulty_active_only": {
+      "samples": [
+        {
+          "cap_activation": 0.7885251186965262,
+          "delivery": 0.44970191265857645,
+          "premature_receipt": 0.9792031141351456,
+          "receipt_outstanding_or_used": 0.9792031141351456,
+          "t_over_R": 1.3
+        },
+        {
+          "cap_activation": 0.4423502412034412,
+          "delivery": 0.25105474777475684,
+          "premature_receipt": 0.996009104608662,
+          "receipt_outstanding_or_used": 0.996009104608662,
+          "t_over_R": 2.6
+        }
+      ],
+      "support": {
+        "cap_activation": true,
+        "delivery": true,
+        "premature_receipt": true,
+        "receipt_outstanding_or_used": true
+      }
+    },
+    "isolated_extra_stock": {
+      "accounted_stock": 15,
+      "cap_activation_matches_visible_exactly": true,
+      "extra_isolated_stock": 1,
+      "false_against_enlarged_inventory": 0.7885251186965225,
+      "observed_replay_difference": 8.659739592076221e-15,
+      "visible_outputs": {
+        "cap_activation": 0.7885251186965139,
+        "delivery": 0.4497019126585695,
+        "premature_receipt": 0.0,
+        "receipt_outstanding_or_used": 0.979203114135121
+      }
+    },
+    "obstructed_growth": {
+      "samples": [
+        {
+          "cap_activation": 0.0,
+          "delivery": 0.0,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.0,
+          "t_over_R": 1.3
+        },
+        {
+          "cap_activation": 0.0,
+          "delivery": 0.0,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.0,
+          "t_over_R": 2.6
+        }
+      ],
+      "support": {
+        "cap_activation": false,
+        "delivery": false,
+        "premature_receipt": false,
+        "receipt_outstanding_or_used": false
+      }
+    },
+    "parked": {
+      "samples": [
+        {
+          "cap_activation": 0.0,
+          "delivery": 0.0,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.0,
+          "t_over_R": 1.3
+        },
+        {
+          "cap_activation": 0.0,
+          "delivery": 0.0,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.0,
+          "t_over_R": 2.6
+        }
+      ],
+      "support": {
+        "cap_activation": false,
+        "delivery": false,
+        "premature_receipt": false,
+        "receipt_outstanding_or_used": false
+      }
+    }
+  },
+  "ideal": [
+    {
+      "R": 16,
+      "inverse_terminal_move": true,
+      "old_chain_exact": true,
+      "samples": [
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.6578799686398377,
+          "delivery": 0.07294500493184682,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9714791881450086,
+          "t_over_R": 1.25
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.6830481268594804,
+          "delivery": 0.195302380655163,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.969424971310249,
+          "t_over_R": 1.3
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7625636290221414,
+          "delivery": 0.3865407151273093,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9777619179459471,
+          "t_over_R": 1.35
+        }
+      ],
+      "states": 55
+    },
+    {
+      "R": 32,
+      "inverse_terminal_move": true,
+      "old_chain_exact": true,
+      "samples": [
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.6789962193105067,
+          "delivery": 0.4915372152914549,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9708696136061901,
+          "t_over_R": 1.25
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7442649253806742,
+          "delivery": 0.5355901081616197,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9736821000315524,
+          "t_over_R": 1.3
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7596032715493432,
+          "delivery": 0.6248339121603835,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9761380782476925,
+          "t_over_R": 1.35
+        }
+      ],
+      "states": 103
+    },
+    {
+      "R": 64,
+      "inverse_terminal_move": true,
+      "old_chain_exact": true,
+      "samples": [
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.694853677898194,
+          "delivery": 0.5615304724660348,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9701650443927814,
+          "t_over_R": 1.25
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7440758919511151,
+          "delivery": 0.62954280388482,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9740864036407868,
+          "t_over_R": 1.3
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7806208835977534,
+          "delivery": 0.6811121271359748,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9773386217101381,
+          "t_over_R": 1.35
+        }
+      ],
+      "states": 199
+    },
+    {
+      "R": 128,
+      "inverse_terminal_move": true,
+      "old_chain_exact": true,
+      "samples": [
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7113086443753267,
+          "delivery": 0.6129253508324359,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9707079428921237,
+          "t_over_R": 1.25
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7468386925235204,
+          "delivery": 0.673397599966616,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9745183515936895,
+          "t_over_R": 1.3
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7834654000873253,
+          "delivery": 0.7219725138777423,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9774883938006831,
+          "t_over_R": 1.35
+        }
+      ],
+      "states": 391
+    },
+    {
+      "R": 256,
+      "inverse_terminal_move": true,
+      "old_chain_exact": true,
+      "samples": [
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7103308376806864,
+          "delivery": 0.6354099019543791,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9710577834264766,
+          "t_over_R": 1.25
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.750278433682585,
+          "delivery": 0.6908117184580551,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9746913532948753,
+          "t_over_R": 1.3
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7844037512819981,
+          "delivery": 0.732905897891872,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9772213292536848,
+          "t_over_R": 1.35
+        }
+      ],
+      "states": 775
+    },
+    {
+      "R": 512,
+      "inverse_terminal_move": true,
+      "old_chain_exact": true,
+      "samples": [
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7143869212393509,
+          "delivery": 0.6468975593231124,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9713536046642072,
+          "t_over_R": 1.25
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7535526579078544,
+          "delivery": 0.6976197054548808,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9746324289037196,
+          "t_over_R": 1.3
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7842993080517926,
+          "delivery": 0.7379298603694009,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.977464788733261,
+          "t_over_R": 1.35
+        }
+      ],
+      "states": 1543
+    },
+    {
+      "R": 1024,
+      "inverse_terminal_move": true,
+      "old_chain_exact": true,
+      "samples": [
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7141209098489734,
+          "delivery": 0.6507607115207239,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9713528890347125,
+          "t_over_R": 1.25
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.753644292269084,
+          "delivery": 0.7011345928293804,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9746427009592055,
+          "t_over_R": 1.3
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7853279157283978,
+          "delivery": 0.7410255612526819,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9774094021064266,
+          "t_over_R": 1.35
+        }
+      ],
+      "states": 3079
+    },
+    {
+      "R": 2048,
+      "inverse_terminal_move": true,
+      "old_chain_exact": true,
+      "samples": [
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.715057357336782,
+          "delivery": 0.652820771165606,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9713841980517768,
+          "t_over_R": 1.25
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.753692830578694,
+          "delivery": 0.7028128624488085,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9746700291325527,
+          "t_over_R": 1.3
+        },
+        {
+          "archive_difference": 0.0,
+          "cap_activation": 0.7855259171744062,
+          "delivery": 0.7425666758318358,
+          "premature_receipt": 0.0,
+          "receipt_outstanding_or_used": 0.9774467182318844,
+          "t_over_R": 1.35
+        }
+      ],
+      "states": 6151
+    }
+  ],
+  "illustrative_5_percent_locality_time": 127.20149230378223,
+  "labelled": [
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.0,
+      "history": 0,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 6661,
+      "propagation_norm_residual": 5.824900277784335e-16,
+      "receipt_extents": [
+        1
+      ],
+      "reduced_states": 10,
+      "starting_parked": 0,
+      "starting_stock": 1,
+      "wrong_history_support": false
+    },
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.0,
+      "history": 1,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 6661,
+      "propagation_norm_residual": 5.824900277784335e-16,
+      "receipt_extents": [
+        1
+      ],
+      "reduced_states": 10,
+      "starting_parked": 0,
+      "starting_stock": 1,
+      "wrong_history_support": false
+    },
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.0,
+      "history": 0,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 17101,
+      "propagation_norm_residual": 8.773074825193034e-16,
+      "receipt_extents": [
+        2
+      ],
+      "reduced_states": 13,
+      "starting_parked": 0,
+      "starting_stock": 2,
+      "wrong_history_support": false
+    },
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.0,
+      "history": 1,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 17101,
+      "propagation_norm_residual": 8.773074825193034e-16,
+      "receipt_extents": [
+        2
+      ],
+      "reduced_states": 13,
+      "starting_parked": 0,
+      "starting_stock": 2,
+      "wrong_history_support": false
+    },
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.0,
+      "history": 0,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 21061,
+      "propagation_norm_residual": 6.4012260298659654e-15,
+      "receipt_extents": [
+        3
+      ],
+      "reduced_states": 16,
+      "starting_parked": 0,
+      "starting_stock": 3,
+      "wrong_history_support": false
+    },
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.0,
+      "history": 1,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 21061,
+      "propagation_norm_residual": 6.4012260298659654e-15,
+      "receipt_extents": [
+        3
+      ],
+      "reduced_states": 16,
+      "starting_parked": 0,
+      "starting_stock": 3,
+      "wrong_history_support": false
+    },
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.0,
+      "history": 0,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 541,
+      "propagation_norm_residual": 2.253955257719609e-15,
+      "receipt_extents": [],
+      "reduced_states": 3,
+      "starting_parked": 1,
+      "starting_stock": 3,
+      "wrong_history_support": false
+    },
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.0,
+      "history": 1,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 541,
+      "propagation_norm_residual": 2.253955257719609e-15,
+      "receipt_extents": [],
+      "reduced_states": 3,
+      "starting_parked": 1,
+      "starting_stock": 3,
+      "wrong_history_support": false
+    },
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.125,
+      "history": 0,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 21602,
+      "propagation_norm_residual": 4.428539218228783e-15,
+      "receipt_extents": [
+        3
+      ],
+      "reduced_states": 19,
+      "starting_parked": 1,
+      "starting_stock": 3,
+      "wrong_history_support": false
+    },
+    {
+      "eligible_extent": 3,
+      "exchange_rate": 0.125,
+      "history": 1,
+      "intertwining_max_residual": 2.55351295663786e-15,
+      "labelled_states": 21602,
+      "propagation_norm_residual": 4.428539218228783e-15,
+      "receipt_extents": [
+        3
+      ],
+      "reduced_states": 19,
+      "starting_parked": 1,
+      "starting_stock": 3,
+      "wrong_history_support": false
+    }
+  ],
+  "paired_activation": {
+    "R": 16,
+    "minimum_transition_order_to_cap": 17,
+    "same_stationary_operator": true,
+    "samples": [
+      {
+        "bound": 0.0,
+        "complete_activation": 0.0,
+        "local_activation_effect_contrast": 0.0,
+        "stalled_activation": 0.0,
+        "t_over_R": 0.0
+      },
+      {
+        "bound": 3.6207184242187366e-08,
+        "complete_activation": 3.9886084347059707e-10,
+        "local_activation_effect_contrast": 3.9886084347059707e-10,
+        "stalled_activation": 0.0,
+        "t_over_R": 0.25
+      },
+      {
+        "bound": 0.6250360390708454,
+        "complete_activation": 0.019317596435819716,
+        "local_activation_effect_contrast": 0.019317596435819716,
+        "stalled_activation": 0.0,
+        "t_over_R": 0.5
+      },
+      {
+        "bound": 1.0,
+        "complete_activation": 0.330369987492843,
+        "local_activation_effect_contrast": 0.330369987492843,
+        "stalled_activation": 0.0,
+        "t_over_R": 1.0
+      },
+      {
+        "bound": 1.0,
+        "complete_activation": 0.3657802723020703,
+        "local_activation_effect_contrast": 0.3657802723020703,
+        "stalled_activation": 0.0,
+        "t_over_R": 1.3
+      },
+      {
+        "bound": 1.0,
+        "complete_activation": 0.5290022073411429,
+        "local_activation_effect_contrast": 0.5290022073411429,
+        "stalled_activation": 0.0,
+        "t_over_R": 2.6
+      }
+    ]
+  }
+}
