@@ -180,6 +180,7 @@ The [research path][Research-path] brings the post-publication results into one 
   - [Chapter 23. The view of reality we can defend](#chapter-23-the-view-of-reality-we-can-defend)
     - [Working theory of records and shared geometry](#working-theory-of-records-and-shared-geometry)
     - [Covariant organization and strain records](#covariant-organization-and-strain-records)
+    - [Strain records under dilution](#strain-records-under-dilution)
 - [Appendices](#appendices)
   - [Appendix A. Four reusable derivations](#appendix-a-four-reusable-derivations)
   - [Appendix B. TestingGRUT research index](#appendix-b-testinggrut-research-index)
@@ -1588,6 +1589,16 @@ $
 =\frac{2\Omega^2}{M^2}(G_\infty-G_0).
 $
 Once the shear sector and $M$ are calibrated this relation uses no additional tensor coupling. At the declared frozen crossing the frequencies are $2.30658843$ and $2.31217234$, with equal metric weights. An instantaneous law matched to the relaxed shear strength has one pole at $2.30937307$. A conventional material theory with the same dynamical record obeys the same relation. On the expanding background the frequency separation is below the corresponding Hubble rate and the verified finite-time metric difference is small. Fundamental law selection and an empirical discriminator remain open. **B/C retained at the foundational level.** [Action, derivation and verification](https://github.com/ryangrvr/TestingGRUT/blob/fb05ac4d3dae65263ebec22d31910e5af45e4c87/research/reality_framework/grut_covariant_organization_20261212/REPORT.md)
+
+### Strain records under dilution
+
+The independent continuum audit holds the frozen susceptibility fixed and varies the transport of its normalized shear record $R$ as density changes. On the same evolving background, an instantaneous comparator matched to the static shear response at the same physical wave number gives a maximum difference of $2.08119\times10^{-4}$ of the initial tensor amplitude. The correspondence between frozen shear and tensor poles leaves an additional constitutive question. Which operation carries the internal record across a physical change in material density? [Derivation and dilution comparisons](https://github.com/ryangrvr/TestingGRUT/blob/74e9f939d9fd3e0f492858dc2d5c5d4bf105f360/research/reality_framework/grut_record_dilution_20261212/REPORT.md)
+
+For one protected compact square with fixed canonical rotor mass $m$, matching the continuum kinetic coefficient $I\propto b^{1+w}$ makes its angular readout scale as $\ell(b)=\sqrt{I/(bm)}$. On a dilute cell write $x=\log(b/b_\ast)$. A microscopic term coupling volume and loop momentum gives harmonic kinetic energy proportional to $[\dot R+(w/2+\alpha)\dot x R]^2$. Its audit exponent is $\eta=-w/2-\alpha$. Independently moving volume and loop coordinates therefore predict $\eta=-1/16$ for the registered material. A closed model sharing its frozen spectrum has $\eta=0$ when $\alpha=-1/16$. Opposite volume kicks at fixed loop phase and flux measure the coefficient $w/2+\alpha\cos\theta$ before fitting a full stress history.
+
+The classical controls start at equal energy and give a 1.323 percent peak stress separation during an eightfold dilution. The refined quantum comparison gives 1.327 percent, with a recorded small initial energy difference and a separate cutoff verification. On the registered cosmological expansion, the independent-loop exponent changes the released stress record by $3.04\times10^{-4}$ and the tensor by $4.41\times10^{-8}$ of its initial amplitude. The original coarse quantum convergence gate failed. The higher-cutoff comparison passed under the same physical controls. [Replay results](https://github.com/ryangrvr/TestingGRUT/blob/74e9f939d9fd3e0f492858dc2d5c5d4bf105f360/research/reality_framework/grut_record_dilution_20261212/results.json)
+
+The native CP-12 switches act nontrivially on an unprotected square's Wilson record. In the explicit comparison where a present square carries nonzero flux throughout the scored shift, rewiring of a fifth link has nonzero action and commutes with that shift. The overlapping harmonic gauge squares have transverse trial frequencies bounded by $O(1/R)$ on a complete interior of lattice radius $R$. They do not supply the isolated record gap by assigning one independent oscillator to each face. A separate local square sharing only one vertex with the backbone can carry a gapped oscillator, and its controlled coupling to neighboring record cells gives a gapped band. Formation and operational protection of that extra loop structure, and its response to a native physical dilation, remain necessary for selecting the constitutive law. **Foundational verdict B/C.** [Derivation and dilution comparisons](https://github.com/ryangrvr/TestingGRUT/blob/74e9f939d9fd3e0f492858dc2d5c5d4bf105f360/research/reality_framework/grut_record_dilution_20261212/REPORT.md)
 
 # Appendices
 
