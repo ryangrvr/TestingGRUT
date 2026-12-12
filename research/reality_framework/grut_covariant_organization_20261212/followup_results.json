@@ -1,0 +1,73 @@
+{
+  "followup_sha256": "af23ca631b20980057ff5d662d8a389fe86ba78174f2cbc2a532e3bfdc426b1e",
+  "boosted_probe": {
+    "drift": 0.3,
+    "measured_speeds": [
+      -0.6430920982127746,
+      0.881502694239265
+    ],
+    "predicted_speeds": [
+      -0.643092098212775,
+      0.8815026942392649
+    ],
+    "measured_gap_squared": 0.9642384105960058,
+    "predicted_gap_squared": 0.9642384105960266
+  },
+  "tensor_action_variation": {
+    "direct_action_hessian": [
+      [
+        0.000263294941404979,
+        0.012895369494447806
+      ],
+      [
+        0.012895369494447806,
+        3.9999999978945766
+      ]
+    ],
+    "predicted_matrix": [
+      [
+        0.0002632933722077366,
+        0.01289536935756569
+      ],
+      [
+        0.01289536935756569,
+        4.0
+      ]
+    ],
+    "maximum_relative_error": 5.959881288530499e-06
+  },
+  "seed_modes": [
+    {
+      "comoving_k": 0.0,
+      "minimum_frequency_squared": -6.365339578454334,
+      "maximum_relative_amplitude": 27825599225770.6,
+      "final_relative_amplitude": -27825599225770.6
+    },
+    {
+      "comoving_k": 1.0,
+      "minimum_frequency_squared": -6.056697603145692,
+      "maximum_relative_amplitude": 2830995062988.4995,
+      "final_relative_amplitude": 2830995062988.4995
+    },
+    {
+      "comoving_k": 3.0,
+      "minimum_frequency_squared": -3.587561800676556,
+      "maximum_relative_amplitude": 26772.644436723218,
+      "final_relative_amplitude": -26772.644436723218
+    },
+    {
+      "comoving_k": 6.0,
+      "minimum_frequency_squared": 4.745771532656777,
+      "maximum_relative_amplitude": 1.0,
+      "final_relative_amplitude": 0.016536923237635295
+    }
+  ],
+  "record_transport": {
+    "section_length": 80.0,
+    "grid_points": 2048,
+    "time": 24.0,
+    "initial_core_fraction": 0.9999733134294914,
+    "final_core_fraction": 7.107246692102305e-22,
+    "relative_global_energy_error": 0.0
+  }
+}
