@@ -1,0 +1,149 @@
+{
+  "scored_run": {
+    "figure_pdf_sha256": "a83e2d49859c43d6e43fab548fb6ee0d6067036d44c158c9d5d6007341eee242",
+    "reference_anchors": {
+      "bob_upper_bounds": [
+        0.2758317789785192,
+        0.26573114830861083,
+        0.3185653606668667,
+        0.2853068390043583
+      ],
+      "bob_upper_bounds_exact": [
+        "330998134774223/1200000000000000",
+        "318877377970333/1200000000000000",
+        "4778480410003/15000000000000",
+        "34236820680523/120000000000000"
+      ],
+      "collision_probability_upper_bound_exact": "196875492801570389431507719239/720000000000000000000000000000",
+      "traceless_receiver_upper_bound": 7.2456974414994795,
+      "fixed_two_real_levels_upper_bound": 7.656854249492381
+    },
+    "wide_anchor_control": {
+      "bob_upper_bounds": [
+        0.27706900909783333,
+        0.26715579078333335,
+        0.32027038287733334,
+        0.28546306233333335
+      ],
+      "bob_upper_bounds_exact": [
+        "1662414054587/6000000000000",
+        "16029347447/60000000000",
+        "120101393579/375000000000",
+        "856389187/3000000000"
+      ],
+      "collision_probability_upper_bound_exact": "1647388671742108326883411/6000000000000000000000000",
+      "traceless_receiver_upper_bound": 7.260608617447127,
+      "fixed_two_real_levels_upper_bound": 7.656854249492381
+    }
+  },
+  "preparation": {
+    "jt": 1,
+    "failure_bound": 0.01,
+    "design_score_floor": 8.06,
+    "17_link_drift_exact": "4/2835",
+    "13_link_all_cells_drift_exact": "16384/2027025",
+    "caps": {
+      "17_links_cut_distance_0_01": 7.863649984096379,
+      "17_links_one_half_recorded": 7.701857726787878,
+      "13_links_all_cells_recorded": 7.813950469454743
+    },
+    "mixing_angle_threshold_coherent_flags": 0.07658003364430888,
+    "mixing_angle_threshold_dephased_flags": 0.14527124916796647,
+    "17_link_theta_0_075_coherent_cap": 8.050599593278527,
+    "17_link_theta_0_14_dephased_cap": 8.03448075665803,
+    "17_link_flag_coverage": [
+      {
+        "complete_cells_checked_at_one_end": 6,
+        "cap_preserved_flags": 8.424929407745214,
+        "cap_coherent_theta_0_05": 8.485281374238571
+      },
+      {
+        "complete_cells_checked_at_one_end": 7,
+        "cap_preserved_flags": 7.891928029570821,
+        "cap_coherent_theta_0_05": 8.103209403795658
+      },
+      {
+        "complete_cells_checked_at_one_end": 8,
+        "cap_preserved_flags": 7.733859359399292,
+        "cap_coherent_theta_0_05": 7.945140733624129
+      },
+      {
+        "complete_cells_checked_at_one_end": 9,
+        "cap_preserved_flags": 7.701857726787878,
+        "cap_coherent_theta_0_05": 7.913139101012715
+      }
+    ]
+  },
+  "flag_mixing_controls": {
+    "unit_score_rotation_controls": {
+      "coherent": [
+        [
+          0.01,
+          0.004175677890503562,
+          0.00417994974842648
+        ],
+        [
+          0.05,
+          0.024762517100939654,
+          0.024899748742132403
+        ],
+        [
+          0.075,
+          0.04074215650985967,
+          0.0410996231131986
+        ],
+        [
+          0.14,
+          0.09315975015439364,
+          0.09491929647797073
+        ]
+      ],
+      "dephased": [
+        [
+          0.01,
+          0.00019599346675373656,
+          0.0002
+        ],
+        [
+          0.05,
+          0.00489591802753464,
+          0.005000000000000001
+        ],
+        [
+          0.075,
+          0.011004343622678443,
+          0.01125
+        ],
+        [
+          0.14,
+          0.038165670455444604,
+          0.039200000000000006
+        ]
+      ],
+      "certain_pass": [
+        [
+          0.01,
+          0.00019999333342223262,
+          0.0002
+        ],
+        [
+          0.05,
+          0.004995834721974152,
+          0.005000000000000001
+        ],
+        [
+          0.075,
+          0.011228922063957569,
+          0.01125
+        ],
+        [
+          0.14,
+          0.03894456168922915,
+          0.039200000000000006
+        ]
+      ]
+    },
+    "random_cases": 100,
+    "largest_drift_to_bound": 0.4803619026510238
+  }
+}
