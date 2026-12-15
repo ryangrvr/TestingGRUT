@@ -74,7 +74,7 @@ class ArrayRoute:
         return NonlinearGraph.rhs(self.graph, state)
 
 
-def run(smoke, cxx):
+def run(smoke, cxx, check_only):
     with tempfile.TemporaryDirectory() as compiled:
         binary = Path(compiled) / "graph_kernel.so"
         source = Path(__file__).with_name("graph_kernel.cpp")
@@ -84,6 +84,8 @@ def run(smoke, cxx):
         mesh = seam.grow(4096 if smoke else 262144)
         graph = FusedGraph(Cubes.formed(mesh), library)
         residuals = validate_generators(graph)
+        if check_only:
+            return {"growth": mesh.growth, "rhs_comparison": residuals}
         duration = .24 if smoke else 4.8
         count = max(16, math.ceil(duration/(.12*mesh.h)))
         q, primary = replay(graph, duration, count, "Compiled coarse")
@@ -99,8 +101,9 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--cxx", default="g++")
     parser.add_argument("--smoke", action="store_true")
+    parser.add_argument("--check-only", action="store_true", help="Compare generators and the first 16 steps.")
     args = parser.parse_args()
-    args.output.write_text(json.dumps(run(args.smoke, args.cxx), indent=2) + "\n")
+    args.output.write_text(json.dumps(run(args.smoke, args.cxx, args.check_only), indent=2) + "\n")
 
 
 if __name__ == "__main__":
