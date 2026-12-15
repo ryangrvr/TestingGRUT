@@ -1,0 +1,5 @@
+# Generate record inertia from two opposite calibration orientations
+
+Use two positive determinant-one responses with opposite symplectic area forms of equal strength. Penalize their hyperbolic separation by $K(\cosh d-1)$ and hold $I=\kappa^2/K=1$. Use the fixed timelike source $(1.30,0.22,0.12)$ and the declared initial midpoint and tangent momentum. Evolve both witnesses through time 16 with $\kappa=0.7,1.4,2.8,5.6,11.2$.
+
+One source reads the normalized common midpoint. A second source reads their raw average. Compare the individual first-order equations with an independent canonical calculation in midpoint and momentum variables. Require componentwise agreement, conserved energy and the unit-determinant constraints within $10^{-9}$. For the raw average, check the predicted convergence proportional to $\kappa^{-2}$ toward the normalized model. The Gaussian comparison is a variational realization of the symplectic shapes and energy terms. The replay itself solves the two classical response orbits.

@@ -133,7 +133,7 @@ def rk4(task, state, step):
     return state+step*(s1+2*s2+2*s3+s4)/6
 
 
-def replay(task, duration, slots, label):
+def replay(task, duration, slots, label, checkpoint=None):
     q = task.initial()
     e0 = float(task.energies(q).sum())
     secant_step = 2.**-16
@@ -146,7 +146,17 @@ def replay(task, duration, slots, label):
     unit = duration/slots
     sampled = set(np.linspace(0, slots, 25,dtype=int))
     before = None
-    for i in range(slots+1):
+    first = 0
+    if checkpoint is not None and checkpoint.exists():
+        with np.load(checkpoint,allow_pickle=False) as saved:
+            assert int(saved['slots']) == slots and float(saved['duration']) == duration
+            q = saved['state']
+            prior = saved['before']
+            before = prior if prior.size else None
+            output = json.loads(str(saved['readouts']))
+            first = int(saved['next_step'])
+        print(f'{label} resumed at step {first}/{slots}',file=sys.stderr,flush=True)
+    for i in range(first,slots+1):
         if i in sampled:
             energy = task.energies(q)
             P, r, chi = task.split(q)[1:4]
@@ -165,6 +175,13 @@ def replay(task, duration, slots, label):
             before = q.copy()
         if i < slots:
             q = rk4(task, q, unit)
+            if checkpoint is not None and (i+1) % max(1,slots//8) == 0:
+                temporary = checkpoint.with_suffix('.tmp')
+                with temporary.open('wb') as stream:
+                    np.savez(stream,slots=slots,duration=duration,state=q,
+                             before=np.empty(0) if before is None else before,
+                             readouts=json.dumps(output),next_step=i+1)
+                temporary.replace(checkpoint)
     undo = q.copy()
     for _ in range(8):
         undo = rk4(task, undo, -unit)
