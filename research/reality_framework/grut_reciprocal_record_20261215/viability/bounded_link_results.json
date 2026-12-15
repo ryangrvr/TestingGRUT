@@ -1,0 +1,323 @@
+{
+  "two_plaquette_integer_flux": [
+    {
+      "spin_or_rotor_cutoff": 1,
+      "bare_coupling_squared": 0.35,
+      "rotor": false,
+      "neutral_states": 7,
+      "integer_gauss_preserving_raises": 8,
+      "gap": 1.8605648744285146,
+      "second_gap": 3.7134351003209973,
+      "ground_state_energy": 2.7008506139647173
+    },
+    {
+      "spin_or_rotor_cutoff": 2,
+      "bare_coupling_squared": 0.35,
+      "rotor": false,
+      "neutral_states": 19,
+      "integer_gauss_preserving_raises": 28,
+      "gap": 1.927473678394179,
+      "second_gap": 2.7477200372059887,
+      "ground_state_energy": 2.371558156209878
+    },
+    {
+      "spin_or_rotor_cutoff": 4,
+      "bare_coupling_squared": 0.35,
+      "rotor": false,
+      "neutral_states": 61,
+      "integer_gauss_preserving_raises": 104,
+      "gap": 1.72284327756015,
+      "second_gap": 2.3261811663056227,
+      "ground_state_energy": 2.100500128566499
+    },
+    {
+      "spin_or_rotor_cutoff": 8,
+      "bare_coupling_squared": 0.35,
+      "rotor": false,
+      "neutral_states": 217,
+      "integer_gauss_preserving_raises": 400,
+      "gap": 1.617532547745698,
+      "second_gap": 2.1201659521405407,
+      "ground_state_energy": 1.9606816791943158
+    },
+    {
+      "spin_or_rotor_cutoff": 12,
+      "bare_coupling_squared": 0.35,
+      "rotor": true,
+      "neutral_states": 469,
+      "integer_gauss_preserving_raises": 888,
+      "gap": 1.567687819513099,
+      "second_gap": 2.0217042796687914,
+      "ground_state_energy": 1.893460114671317
+    },
+    {
+      "spin_or_rotor_cutoff": 16,
+      "bare_coupling_squared": 0.35,
+      "rotor": true,
+      "neutral_states": 817,
+      "integer_gauss_preserving_raises": 1568,
+      "gap": 1.5676878195130786,
+      "second_gap": 2.0217042796687044,
+      "ground_state_energy": 1.893460114671368
+    },
+    {
+      "spin_or_rotor_cutoff": 1,
+      "bare_coupling_squared": 1.2,
+      "rotor": false,
+      "neutral_states": 7,
+      "integer_gauss_preserving_raises": 8,
+      "gap": 2.428253800118867,
+      "second_gap": 2.669218854221723,
+      "ground_state_energy": 1.3974478124449417
+    },
+    {
+      "spin_or_rotor_cutoff": 2,
+      "bare_coupling_squared": 1.2,
+      "rotor": false,
+      "neutral_states": 19,
+      "integer_gauss_preserving_raises": 28,
+      "gap": 2.425937780191721,
+      "second_gap": 2.6052652769949263,
+      "ground_state_energy": 1.3935613761697048
+    },
+    {
+      "spin_or_rotor_cutoff": 4,
+      "bare_coupling_squared": 1.2,
+      "rotor": false,
+      "neutral_states": 61,
+      "integer_gauss_preserving_raises": 104,
+      "gap": 2.415334485235797,
+      "second_gap": 2.5745881244847038,
+      "ground_state_energy": 1.3914518427775175
+    },
+    {
+      "spin_or_rotor_cutoff": 8,
+      "bare_coupling_squared": 1.2,
+      "rotor": false,
+      "neutral_states": 217,
+      "integer_gauss_preserving_raises": 400,
+      "gap": 2.4098132667154104,
+      "second_gap": 2.5629056212308905,
+      "ground_state_energy": 1.3906113117074512
+    },
+    {
+      "spin_or_rotor_cutoff": 12,
+      "bare_coupling_squared": 1.2,
+      "rotor": true,
+      "neutral_states": 469,
+      "integer_gauss_preserving_raises": 888,
+      "gap": 2.4073356950247438,
+      "second_gap": 2.558052412476117,
+      "ground_state_energy": 1.3902572082925473
+    },
+    {
+      "spin_or_rotor_cutoff": 16,
+      "bare_coupling_squared": 1.2,
+      "rotor": true,
+      "neutral_states": 817,
+      "integer_gauss_preserving_raises": 1568,
+      "gap": 2.4073356950246794,
+      "second_gap": 2.5580524124758575,
+      "ground_state_energy": 1.3902572082926032
+    }
+  ],
+  "bounded_carrier_routing": [
+    {
+      "records": 4096,
+      "bank": 32,
+      "connected_components": 2,
+      "crossings": 256,
+      "total_endpoint_demand": 647680,
+      "components_requiring_stock": 2,
+      "min_surplus_over_components_with_demand": -215082,
+      "can_fund_all_endpoints_with_bounded_local_moves": false,
+      "mobile_tick_capacity_at_each_vertex": 78,
+      "mobile_counter_bits": 7,
+      "reserve_counter_bits_at_endpoint": 11
+    },
+    {
+      "records": 4096,
+      "bank": 96,
+      "connected_components": 2,
+      "crossings": 256,
+      "total_endpoint_demand": 647680,
+      "components_requiring_stock": 2,
+      "min_surplus_over_components_with_demand": 320342,
+      "can_fund_all_endpoints_with_bounded_local_moves": true,
+      "mobile_tick_capacity_at_each_vertex": 462,
+      "mobile_counter_bits": 9,
+      "reserve_counter_bits_at_endpoint": 11
+    },
+    {
+      "records": 32768,
+      "bank": 32,
+      "connected_components": 2,
+      "crossings": 997,
+      "total_endpoint_demand": 2522410,
+      "components_requiring_stock": 2,
+      "min_surplus_over_components_with_demand": -283137,
+      "can_fund_all_endpoints_with_bounded_local_moves": false,
+      "mobile_tick_capacity_at_each_vertex": 78,
+      "mobile_counter_bits": 7,
+      "reserve_counter_bits_at_endpoint": 11
+    },
+    {
+      "records": 32768,
+      "bank": 96,
+      "connected_components": 2,
+      "crossings": 997,
+      "total_endpoint_demand": 2522410,
+      "components_requiring_stock": 2,
+      "min_surplus_over_components_with_demand": 4531967,
+      "can_fund_all_endpoints_with_bounded_local_moves": true,
+      "mobile_tick_capacity_at_each_vertex": 462,
+      "mobile_counter_bits": 9,
+      "reserve_counter_bits_at_endpoint": 11
+    },
+    {
+      "records": 262144,
+      "bank": 32,
+      "connected_components": 2,
+      "crossings": 3928,
+      "total_endpoint_demand": 9937840,
+      "components_requiring_stock": 2,
+      "min_surplus_over_components_with_demand": 3814764,
+      "can_fund_all_endpoints_with_bounded_local_moves": true,
+      "mobile_tick_capacity_at_each_vertex": 78,
+      "mobile_counter_bits": 7,
+      "reserve_counter_bits_at_endpoint": 11
+    },
+    {
+      "records": 262144,
+      "bank": 96,
+      "connected_components": 2,
+      "crossings": 3928,
+      "total_endpoint_demand": 9937840,
+      "components_requiring_stock": 2,
+      "min_surplus_over_components_with_demand": 47057516,
+      "can_fund_all_endpoints_with_bounded_local_moves": true,
+      "mobile_tick_capacity_at_each_vertex": 462,
+      "mobile_counter_bits": 9,
+      "reserve_counter_bits_at_endpoint": 11
+    }
+  ],
+  "fermion_reference": {
+    "mass_at_origin": 0.17,
+    "wilson_coefficient": 0.8,
+    "net_weyl_chirality": 0,
+    "corners": [
+      {
+        "corner_over_pi": [
+          0,
+          0,
+          0
+        ],
+        "single_weyl_chirality": 1,
+        "massive_wilson_dirac_energies_at_unit_spacing": [
+          -0.17,
+          -0.17,
+          0.17,
+          0.17
+        ]
+      },
+      {
+        "corner_over_pi": [
+          0,
+          0,
+          1
+        ],
+        "single_weyl_chirality": -1,
+        "massive_wilson_dirac_energies_at_unit_spacing": [
+          -1.77,
+          -1.77,
+          1.77,
+          1.77
+        ]
+      },
+      {
+        "corner_over_pi": [
+          0,
+          1,
+          0
+        ],
+        "single_weyl_chirality": -1,
+        "massive_wilson_dirac_energies_at_unit_spacing": [
+          -1.77,
+          -1.77,
+          1.77,
+          1.77
+        ]
+      },
+      {
+        "corner_over_pi": [
+          0,
+          1,
+          1
+        ],
+        "single_weyl_chirality": 1,
+        "massive_wilson_dirac_energies_at_unit_spacing": [
+          -3.37,
+          -3.37,
+          3.37,
+          3.370000000000001
+        ]
+      },
+      {
+        "corner_over_pi": [
+          1,
+          0,
+          0
+        ],
+        "single_weyl_chirality": -1,
+        "massive_wilson_dirac_energies_at_unit_spacing": [
+          -1.77,
+          -1.77,
+          1.77,
+          1.77
+        ]
+      },
+      {
+        "corner_over_pi": [
+          1,
+          0,
+          1
+        ],
+        "single_weyl_chirality": 1,
+        "massive_wilson_dirac_energies_at_unit_spacing": [
+          -3.370000000000002,
+          -3.3699999999999997,
+          3.37,
+          3.37
+        ]
+      },
+      {
+        "corner_over_pi": [
+          1,
+          1,
+          0
+        ],
+        "single_weyl_chirality": 1,
+        "massive_wilson_dirac_energies_at_unit_spacing": [
+          -3.37,
+          -3.37,
+          3.37,
+          3.370000000000001
+        ]
+      },
+      {
+        "corner_over_pi": [
+          1,
+          1,
+          1
+        ],
+        "single_weyl_chirality": -1,
+        "massive_wilson_dirac_energies_at_unit_spacing": [
+          -4.970000000000001,
+          -4.970000000000001,
+          4.970000000000001,
+          4.9700000000000015
+        ]
+      }
+    ]
+  }
+}
