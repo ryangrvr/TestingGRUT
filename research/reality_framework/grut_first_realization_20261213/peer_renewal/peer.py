@@ -90,6 +90,56 @@ def stage_budget(protocol, n, gamma, one_minus_beta):
     return np.ceil(math.log(tolerance) / np.log1p(-minimum_hazard))
 
 
+def matched_budget_walk(first, rng):
+    """Share both arms' larger adaptive budget at every stage."""
+    count = len(first)
+    initial = np.concatenate([first, first])
+    records = np.column_stack([np.full(len(initial), 2.0), initial])
+    directions = initial.copy()
+    chain = radii(1.0, ADAPTIVE_STAGES)
+    spent = np.zeros(count // 2)
+    checkpoints = []
+    for n in range(1, ADAPTIVE_STAGES):
+        frames = records / chain[n]
+        peers, gamma, _, velocity, gap, throttle = relative_state(frames)
+        ticks = stage_budget("adaptive_two", n, gamma, gap)
+        shared = np.max(ticks.reshape(2, -1, 2), axis=(0, 2))
+        per_endpoint = np.repeat(shared, 2)
+        assert np.all(per_endpoint < 2**53)
+        spent += shared
+        local_labels = direction_of(boost(null_directions(directions), peers * REVERSE_SPACE))
+        for arm in range(2):
+            part = slice(arm * count, (arm + 1) * count)
+            factors = np.ones(count) if arm == 0 else throttle[part]
+            selected, refreshed = finite_renewal(
+                rng, local_labels[part], velocity[part], per_endpoint, 2 - arm, factors
+            )
+            view = directions[part]
+            view[refreshed] = direction_of(boost(null_directions(selected[refreshed]), peers[part][refreshed]))
+        rays = null_directions(directions)
+        cost = lorentz_product(frames, rays)
+        assert np.all(cost > 0)
+        records += rays / cost[:, None]
+
+        if n + 1 in CHECKPOINTS:
+            pairs = records.reshape(2, -1, 2, 4) / chain[n + 1]
+            relative = np.maximum(lorentz_product(pairs[:, :, 0, :], pairs[:, :, 1, :]), 1)
+            error = float(np.max(np.abs(lorentz_product(records, records) / chain[n + 1]**2 - 1)))
+            assert error < 2e-8
+            checkpoints.append({
+                "stage": n + 1,
+                "mean_shared_ticks_this_stage": float(shared.mean()),
+                "max_shared_ticks_this_stage": int(shared.max()),
+                "mean_cumulative_carriers_per_pair_in_each_arm": float(4 * spent.mean()),
+                "two_probe_median_relative_rapidity": float(np.median(np.arccosh(relative[0]))),
+                "copied_median_relative_rapidity": float(np.median(np.arccosh(relative[1]))),
+                "two_probe_mean_relative_gamma": float(relative[0].mean()),
+                "copied_mean_relative_gamma": float(relative[1].mean()),
+            })
+    return {"independent_pair_comparisons": count // 2, "stages": ADAPTIVE_STAGES,
+            "matched_ticks_per_stage": True, "checkpoints": checkpoints}
+
+
 def walk(protocol, initial, end, rng):
     samples = len(initial)
     paired = samples // 2
@@ -213,8 +263,14 @@ def main():
         length = ADAPTIVE_STAGES if protocol.startswith("adaptive") else STAGES
         source = initial[:2 * ADAPTIVE_PAIRS] if protocol.startswith("adaptive") else initial
         rows.append(walk(protocol, source, length, np.random.default_rng(SEED + i + 1)))
-    data = {"seed": SEED, "matched_initial_directions": True, "opposite_ray_certificate": opposite_lock(),
-            "conditional_checks": conditional_checks(), "walks": rows}
+    data = {
+        "seed": SEED,
+        "matched_initial_directions": True,
+        "opposite_ray_certificate": opposite_lock(),
+        "conditional_checks": conditional_checks(),
+        "walks": rows,
+        "shared_budget_followup": matched_budget_walk(initial[:256], np.random.default_rng(SEED + 21)),
+    }
     args.output.write_text(json.dumps(data, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 

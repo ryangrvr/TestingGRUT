@@ -8,3 +8,7 @@ Save stages 2, 16, 32, 64 and 128 where present. Score relative rapidity, excess
 
 These are response-model comparisons on a supplied pair. Testing an endogenous contact graph and identifying the response metric with physical spacetime require separate constructions.
 
+## Matched-budget follow-up
+
+After the first replay and before the follow-up, fix 128 comparisons through stage 64 using the first 128 original pairs and follow-up seed 2026121428. Each comparison contains an independent-probe pair and a copied-flag pair with identical initial directions. At every stage both arms use the larger of their two adaptive budgets, with the same rate-matching function at any given state. The copied arm allocates the second prepared carrier to the same tick and uses its copied result for the decision. Count two carriers per endpoint per tick in both arms, excluding the preparation of the first marks. This matches the clock and carrier budgets in each comparison. Score stage 2, 16, 32 and 64 median relative rapidities and clock costs. The first replay remains the prespecified comparison of separately adaptive devices. This later comparison tests a common realized budget.
+
