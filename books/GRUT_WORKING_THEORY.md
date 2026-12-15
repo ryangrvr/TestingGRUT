@@ -2,7 +2,7 @@
 title: Grand Responsive Universe Theory
 subtitle: A Working Framework for Physical Organization, Historical Identity, and Emergent Causal Structure
 author: D. Ryan Grover for the GRUT research program
-date: Living manuscript after Research Edition 1.0-r2 · Research path · 4 December 2026
+date: Living manuscript after Research Edition 1.0-r2 · 15 December 2026
 lang: en-US
 documentclass: book
 classoption: [oneside, openany]
@@ -81,10 +81,42 @@ The Grand Responsive Universe Theory (GRUT) investigates how one closed physical
 
 A closed physical account charges the preparation, clocks, comparisons and recoverable records to processes inside the world under study. GRUT treats that requirement as a way to test how the premises of a physical description can arise and continue to hold. One result may recover a familiar equation. Another may show that an assumed record, geometry or source of order could not have become available under the declared law and stock. The scientific claim is assessed at each transition. An open foundational seam is a missing physical construction or selection argument. [Closed access example](https://github.com/ryangrvr/TestingGRUT/blob/7a061531d9cf1e49b9b17cc203aba319f2edceb0/research/reality_framework/grut_first_realization_20261213/link_access/REPORT.md)
 
-The pre-spatial candidate compares assembly-first and differentiation-first routes under declared laws and initial states. Two probes on a forming-and-reversing path have common graph-relative support and certified collective exterior bounds. The growth grammar supplies the path shape. A matched branching law has logarithmic depth and violates a uniform cubic volume bound. It keeps extended locality, dimensional selection, relativistic dynamics, matter, gravity, and microscopic law selection as independent obligations. Continuum results use established quantum mechanics, general relativity and effective field theory in their specified domains. The program has established **zero new fundamental physical laws** and **no distinctive empirically confirmed prediction**. The program-level verdict is **B/C**, an integrated effective framework with unresolved foundational selection.
+The pre-spatial candidate compares assembly-first and differentiation-first routes under declared laws and initial states. Two probes on a forming-and-reversing path have common graph-relative support and certified collective exterior bounds. The growth grammar supplies the path shape. A matched branching law has logarithmic depth and violates a uniform cubic volume bound. It keeps extended locality, dimensional selection, relativistic dynamics, matter, gravity, and microscopic law selection as independent obligations. Continuum results use established quantum mechanics, general relativity and effective field theory in their specified domains. The earlier program-level **B/C** verdict concerns the foundational selection of a microscopic world. The material model in this revision selects a definite constitutive law in its declared class and computes an independently calibrated finite-frequency prediction. This prediction is prospective. The Einstein coupling, reference geometry and established quantum rules enter as premises.
 
 
 A covariant continuum candidate now puts organization, a retained strain record and geometric response in one action. Its density-driven transition develops finite shear stiffness. A coupled Legendre map makes matter and moving rulers carry the same normal energy current required by the spacetime constraint algebra. The action fixes a relation between independently readable shear moduli and a pair of tensor poles in a frozen regime. The graph replay tests coarse local response on already formed supports. The material constitutive law and the microscopic origin of the continuum remain distinct questions. [Action, derivation and verification](https://github.com/ryangrvr/TestingGRUT/blob/fb05ac4d3dae65263ebec22d31910e5af45e4c87/research/reality_framework/grut_covariant_organization_20261212/REPORT.md)
+
+## The working reciprocal record model
+
+A distinction becomes dynamical when a relationship retains a response that changes a later interaction. The working model gives two local responses equal and opposite symplectic orientation. Their unique symmetric, calibration-covariant readout of unit phase area is the normalized common shape $R$. Their difference is the canonical momentum of that shape. A positive separation energy $K(\cosh d-1)$ yields the exact inertia $I=\kappa^2/K$, where $\kappa$ measures the conjugate phase area of either response. This is a construction for the material era in which gauge links, curl faces and oriented comparisons are available. A prepared pair of Gaussian covariance shapes provides a variational realization of the response variables. [Two-response reduction][Reciprocal-record]
+
+### One law for carriers and rulers
+
+In a normal frame the energy of electric displacement $D$ and magnetic induction $B$ is $\tfrac12[(D,B)^TR(D,B)]$. The record has trace cost $b^2(\operatorname{tr}R-2)/2$ and inertia $I$ in the interval $\tfrac12\operatorname{tr}[(R^{-1}dR)^2]$. It evolves alongside the carriers. Within this class, common long-wavelength speeds for both physical polarizations through a continuous range of homogeneous flux forces a linear trace cost. Invariance of the inertia under area-preserving changes of calibration fixes its metric up to one scale. A positive nonlinear trace control develops a split at unit flux. A trace-dependent kinetic control also splits the finite-frequency response while matching the static response and the vacuum calibration.
+
+For a frozen state let $W=1+b^{-2}\operatorname{Gram}(D,B)$. The unique equilibrium is $R_*=(\det W)^{1/2}W^{-1}$. The resulting static energy is Born–Infeld. The independent neutral ruler couples to the material stress in the covariant action. It gives the same low-frequency optical tensor as the carrier equations. An axial flux gives one unaltered direction. A tilted flux produces mixed shear. The local record is live in the parent action, so a varying field also changes its stress and phase. [Action and selection proof][Reciprocal-record]
+
+### An observable fixed by the same state
+
+Calibrate the field scale $b$ from the neutral ruler and the vacuum gap $\Omega=b/\sqrt I$ independently of the scored pulse. At $B_0=b$ and transverse $k=\Omega$, both polarizations have angular frequencies $0.78001453\Omega$ and $1.67504952\Omega$. The upper pole carries $17.8203\%$ and $50.0000\%$ of the two normalized impulse responses. The gap can be measured by a record probe or extrapolated from weak nonzero flux. It is dark in the empty electromagnetic response. For each pole, the ratio of the in-plane to perpendicular residue is $\omega_j^2/k^2$. The pole positions also predict the independently measured static ruler. These relations fix held-out observations after the two scale calibrations.
+
+The two-response construction gives its own matched control. Reading the raw average of the two shapes leaves the same frozen response and can be made to match the vacuum gap. At unit nonzero flux the calibrated homogeneous gaps are $1.18920712$ for the normalized common readout and $1.24926385$ for the raw average in the registered $\kappa=1$ case. This is a way to distinguish which physical relationship the carrier reads. [Vacuum-matched record comparison][Reciprocal-record]
+
+The full classical pulse writes the record from its unexcited state and recovers the initial impulse from complete later data. The calculation agrees with the matched quantum small-oscillation spectrum. On the formed 262,144-record graph, the flux-derived carrier turns by $-0.00598322$ radians and the neutral ruler by $-0.00603954$. The finest error is $0.93\%$. The coarsest marker turns in the wrong direction. At $k=0.025$, both carrier polarizations give the held-out diagonal difference in squared speed $-0.24996614$, consistent with the neutral asymptotic prediction $-0.25$. The optical tensor is a response of the flux preparation on the formed graph. [Closed response and graph evidence][Reciprocal-record]
+
+A separate nonlinear replay evolves every gauge and record variable on that same support. The first pair of step sizes misses the $10^{-3}$ endpoint criterion. The two finer runs agree within $7.22\times10^{-5}$ in the registered state norm. At the finest step the maximum relative energy error is $1.85\times10^{-7}$ and the Gauss residual stays below $4.44\times10^{-15}$. [Nonlinear conservation and convergence][Reciprocal-record]
+
+### Geometry that responds to the record
+
+The Einstein coupling uses the stress of the same carrier and record action. The regular Legendre branch obeys the continuum clock constraints, with a positive hyperbolic domain for the ruler. A shared magnetic flux drives the live record and the relative expansion of the two spatial directions. At one mean e-fold in the registered $b=I=1$, $M=2$ example, the live theory shifts $\log(a_\perp/a_\parallel)$ by $-0.17532630$ compared with the instantaneous control at the same initial stress and flux. A separate static cylindrical solution derives both metric functions from its conserved flux and regular axis data. These calculations adopt the Einstein term and measure the consequences of the selected matter law. [Gravity and ruler calculations][Reciprocal-record]
+
+A shear at fixed volume changes the area of a formed flux face. The resulting force writes the same gapped record that carries the optical response. Two closed states with opposite initial shears and identical initial mean expansion write opposite cubic contributions with the coefficient fixed by their flux. A chamber driven at half the calibrated gap also writes a phase-even second harmonic whose growth is fixed by the record equation. The original linear gain comparison misses this part of the response. [Strain writing and second-harmonic test][Reciprocal-record]
+
+The material clock has its own finite charge and stress. In an expanding branch with positive $\Lambda$, its reading can approach a finite limit while proper time is unbounded. In the registered sample it reads $0.3480235548$ after six mean e-folds, with remaining advance at most $7.18\times10^{-9}$. The calculation agrees when the material field's reading is used as the integration clock. This realizes an era-clock distinction as a physical property of a specific recording process. [Backreacting clock calculation][Reciprocal-record]
+
+The finite gauge graph has a positive self-adjoint quantum Hamiltonian under an explicit invariant ordering. In an isolated cell, quantizing the full record before eliminating it changes the ground energy and induces a small polarization split. The common cone is the classical result. The harmonic quantum calculation and isolated-cell correction have their own regimes. [Finite quantum construction and limits][Reciprocal-record]
+
+The model selects a material law under stated symmetry and response requirements. Its parameters and measurements are explicit. Its classical conclusions apply on the declared support and initial-value domain. The role of primordial realization, the origin of the reference metric and the relation to the pre-spatial CP-12 program retain the scope of their archived investigations. The finite-frequency prediction is prospective.
 
 ## Scientific contributions
 
@@ -94,6 +126,7 @@ A covariant continuum candidate now puts organization, a retained strain record 
 4. Conditional constraints on inference from restricted response, supplied symmetries and static interactions, including a resource comparison between specified classes of additive linear and finite-level mediators.
 5. A claim-indexed research record that connects frozen assumptions, matched controls, adverse outcomes, executable replays and unresolved tests.
 6. A conditional recovery of the Einstein generator from agreement between local clock descriptions, with a coupled counterexample to unique matter propagation and a finite quantum obstruction to exact relabeling. [Internal clock comparison](https://github.com/ryangrvr/TestingGRUT/blob/fc0d74500bf36d2ea2e882880daa4bc6e7dde5f0/research/reality_framework/grut_internal_clock_closure_20261207/REPORT.md)
+7. A working reciprocal-record dynamics that derives common carrier and ruler geometry from magnetic flux, writes a recoverable gapped phase, and fixes a polarization-resolved impulse relation. [Selected material theory][Reciprocal-record]
 
 ## Index of Principal Quantitative Results
 
@@ -125,7 +158,7 @@ What could one physical world become through its own interactions? It could cont
 
 The **Grand Responsive Universe Theory**, or **GRUT**, takes this question as its starting point. The original work asked whether reality itself has a constitutive response and whether one principle can account for geometry, matter, time, memory and observation. Subsequent calculations moved the strongest affirmative result to a setting where the physical book could be kept: specify the world, specify the interactions, include the observer and its resources, and compute what can actually happen. A relationship can carry a record. A record can alter a later response. That response can support the organization that made it possible. Each of those statements now has a bounded mathematical realization.
 
-This book develops a **working theory of physical organization**, then states the candidate that would connect it to a deeper account of reality. The finite models use ordinary quantum mechanics or a declared classical limit. Some of their processes join up under one fixed law. The proposed pre-spatial law remains under development. The continuum work adopts measured and tested physics wherever the calculation uses it. The program has established **zero new fundamental physical laws**. Its current overall verdict is **B/C**. B recognizes the integrated effective framework and its demonstrated mechanisms. C records the residual freedom in the proposed fundamental selections. [S2 verdict][S2-verdict] · [November working manuscript][November] · [U₁ collective constituents][U12]
+This book develops a **working theory of physical organization** with a declared physical law for its reciprocal carrier, record and ruler sector. The finite and continuum models specify what can form, which distinctions can be read and how the response changes later evolution. The [working reciprocal record model](#the-working-reciprocal-record-model) is the selected classical material candidate. The earlier **B/C** classification and its precise foundational obligations remain in the historical assessment. [S2 verdict][S2-verdict] · [November working manuscript][November] · [U₁ collective constituents][U12]
 
 ### How to read this book
 
@@ -151,6 +184,7 @@ The [research path][Research-path] brings the post-publication results into one 
 
 ### Contents
 
+- [The working reciprocal record model](#the-working-reciprocal-record-model)
 - [Index of Principal Quantitative Results](#index-of-principal-quantitative-results)
 - [Part I. One world and its observable parts](#part-i-one-world-and-its-observable-parts)
   - [Chapter 1. The proposition](#chapter-1-the-proposition)
@@ -260,6 +294,8 @@ A spatial marker can also be built from the antisymmetric scalar excitations at 
 The separate $xy$-shear check matches all three axial ruler rates. The axial link model gives equal squared frequencies to opposite diagonal probes, at $5.73454922$ on the finest support. The prescribed full ruler tensor gives $4.61186213$ and $6.85723631$ at the same wave number and axial calibration. Even a free rotation of the calibrated diagonal tensor gives at most $0.0125$ for the mixed $xy$ coefficient. The ruler requires $-0.125$. Transferring the ruler's measured off-diagonal slope into the earlier normal–shift test accounts for the order-one discrepancy and leaves the finite-mesh residual $0.00300316$. This is a constitutive control on the bracket, within the prepared ruler model. A native theory must produce both the transverse connection and the symmetric shear response in one physical dictionary. **Foundational B/C.** [Held-out shear and bracket control](https://github.com/ryangrvr/TestingGRUT/blob/0139f85099f28e8e704db057f09ae89eec2baf0a/research/reality_framework/grut_first_realization_20261213/native_marker/REPORT.md#4-held-out-shear-comparison)
 
 ### A metric-weighted one-form on the formed graph
+
+This archived calibration supplied the ruler metric. The [reciprocal record calculation](#the-working-reciprocal-record-model) repeats the carrier–ruler comparison with the optical coefficients determined by the computed response to flux.
 
 The formed links and oriented plaquettes support a common-metric wave equation. Supply the ruler coframe $J$ and the independently calibrated optical coefficient $a$. Put $q=a^{-1}J^TJ$, with electric edge weights $\sqrt{\det q}\,q^{-1}$ and dual-area magnetic face weights $q/\sqrt{\det q}$. The edge curl annihilates a gradient exactly. The discrete Gauss constraint is preserved. Both sets of weights use the same $q$. The orthonormal polarization connection is read from the skew derivative term of the resulting Hodge wave operator. [Construction and gauge test](https://github.com/ryangrvr/TestingGRUT/blob/754bc4db0f23016bffdae6a4f8333847843732fe/research/reality_framework/grut_first_realization_20261213/metric_one_form/REPORT.md#1-one-metric-and-an-exact-gauge-complex)
 
@@ -2163,3 +2199,5 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [Live-contact-record]: https://github.com/ryangrvr/TestingGRUT/blob/dd2507d43818205e4be72a5a3b173eee3799480c/research/reality_framework/grut_record_served_contact_20261206/README.md
 [Live-contact-closure]: https://github.com/ryangrvr/TestingGRUT/blob/dd2507d43818205e4be72a5a3b173eee3799480c/research/reality_framework/grut_record_served_contact_20261206/ANALYSIS.md
 [Live-contact-spec]: https://github.com/ryangrvr/TestingGRUT/blob/9ef256ae6a4cb61b919599c0e0db69b4ca484da6/research/reality_framework/grut_record_served_contact_20261206/TEST_SPEC.md
+
+[Reciprocal-record]: https://github.com/ryangrvr/TestingGRUT/blob/4f9d213b21c55e4882d74c26d1399545555f597b/research/reality_framework/grut_reciprocal_record_20261215/WORKING_MODEL.md
