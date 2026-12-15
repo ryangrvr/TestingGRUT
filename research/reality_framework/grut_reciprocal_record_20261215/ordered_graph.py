@@ -11,7 +11,7 @@ from time import perf_counter
 
 import numpy as np
 
-from compiled_graph import FusedGraph
+from compiled_graph import ArrayRoute, FusedGraph
 from nonlinear_graph import Cubes, NonlinearGraph, replay, rk4, seam
 
 
@@ -68,13 +68,9 @@ class OrderedGraph:
                                             -self.rhs(s[self.order])[self.inverse]))) for s in check_states]
         native = initial
         ordered = initial[self.order]
-
-        class ArrayRoute:
-            def rhs(_,state):
-                return NonlinearGraph.rhs(self.original,state)
-
+        reference = ArrayRoute(self.original)
         for _ in range(16):
-            native = rk4(ArrayRoute(),native,.12*self.mesh.h)
+            native = rk4(reference,native,.12*self.mesh.h)
             ordered = rk4(self,ordered,.12*self.mesh.h)
         difference = float(np.linalg.norm(native-ordered[self.inverse])/np.linalg.norm(native))
         assert max(differences) < 2e-11 and difference < 5e-13
@@ -82,7 +78,9 @@ class OrderedGraph:
 
 
 def write_json(path,data):
-    path.write_text(json.dumps(data,indent=2)+'\n')
+    temporary = path.with_name(path.name+'.tmp')
+    temporary.write_text(json.dumps(data,indent=2)+'\n')
+    temporary.replace(path)
 
 
 def run(args):
@@ -105,18 +103,26 @@ def run(args):
             return {'growth':mesh.growth,'spatial_order_check':check}
         duration = .24 if args.smoke else 4.8
         slots = max(16,math.ceil(duration/(.12*mesh.h)))
-        coarse_checkpoint = refined_checkpoint = None
+        checkpoints = [None,None,None]
         if args.checkpoint_dir is not None:
             args.checkpoint_dir.mkdir(parents=True,exist_ok=True)
             count = 4096 if args.smoke else 262144
-            coarse_checkpoint = args.checkpoint_dir/f'ordered-{count}-coarse.npz'
-            refined_checkpoint = args.checkpoint_dir/f'ordered-{count}-refined.npz'
-        q,coarse = replay(task,duration,slots,'Ordered coarse',coarse_checkpoint)
-        q2,refined = replay(task,duration,2*slots,'Ordered refined',refined_checkpoint)
+            checkpoints = [args.checkpoint_dir/f'ordered-{count}-{arm}.npz'
+                           for arm in ('coarse','refined','confirmation')]
+        q,coarse = replay(task,duration,slots,'Ordered coarse',checkpoints[0])
+        q2,refined = replay(task,duration,2*slots,'Ordered refined',checkpoints[1])
         error = float(np.linalg.norm(q2-q)/np.linalg.norm(q2))
-        assert error < 1e-3 and refined['max_relative_energy_error'] < 2e-4
-        return {'growth':mesh.growth,'spatial_order_check':check,'coarse':coarse,'refined':refined,
-                'relative_final_state_difference':error}
+        result = {'growth':mesh.growth,'spatial_order_check':check,'coarse':coarse,'refined':refined,
+                  'relative_final_state_difference':error,
+                  'registered_endpoint_gate':bool(error < 1e-3 and refined['max_relative_energy_error'] < 2e-4)}
+        write_json(args.output,result)
+        if args.confirm_refinement:
+            q3,confirmation = replay(task,duration,4*slots,'Ordered confirmation',checkpoints[2])
+            error_fine = float(np.linalg.norm(q3-q2)/np.linalg.norm(q3))
+            result.update(confirmation=confirmation,relative_fine_pair_final_state_difference=error_fine,
+                          fine_pair_gate=bool(error_fine < 1e-3 and error_fine < error/4
+                                              and confirmation['max_relative_energy_error'] < 2e-4))
+        return result
 
 
 def main():
@@ -126,6 +132,7 @@ def main():
     parser.add_argument('--smoke',action='store_true')
     parser.add_argument('--check-only',action='store_true')
     parser.add_argument('--checkpoint-dir',type=Path)
+    parser.add_argument('--confirm-refinement',action='store_true',help='Add a step at half the refined time step.')
     args = parser.parse_args()
     write_json(args.output,run(args))
 
