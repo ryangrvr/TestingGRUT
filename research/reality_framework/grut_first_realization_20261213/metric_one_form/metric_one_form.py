@@ -101,7 +101,7 @@ class Cubes:
         return cls(
             mesh, edge_id, face_id, axis, np.concatenate(normals), np.concatenate(starts),
             (mesh.x[origin] + mesh.x[end]) / 2, corners, cube_edges, cube_faces,
-            d0, d1, (c10.count_nonzero(), c21.count_nonzero()),
+            d0, d1, (int(c10.count_nonzero()), int(c21.count_nonzero())),
         )
 
 
@@ -440,7 +440,7 @@ def acceptance(fine):
     tests["flat_orientation"] = abs(s["flat_central_turn"]) < 1e-10
     tests["scalar_normal_shift"] = abs(fine["recorded_scalar_normal_shift"]["corrected_residual"]) < .02
     tests["magnetic_normal_shift"] = abs(fine["one_form_magnetic_normal_shift"]["carried_coframe"]) < .02
-    return tests
+    return {name: bool(passed) for name, passed in tests.items()}
 
 
 def main():
