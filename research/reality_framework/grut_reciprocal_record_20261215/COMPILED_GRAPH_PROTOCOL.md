@@ -1,0 +1,5 @@
+# Independent incidence assembly for the finite nonlinear graph
+
+Evaluate the Hamiltonian forces by accumulating the three edge–face responses at each corner, then the scalar forces along each edge. Use a fused C++17 implementation of the same initial data, quadrature and RK4 stages. Check the two right-hand sides on the full initial state and on a perturbed state with every conjugate field active. Require a maximum absolute difference below $2\times10^{-11}$ and a relative trajectory difference below $5\times10^{-13}$ after the first 16 steps. The perturbed state is a derivative test, separate from the constrained evolution. Verify that the two complete smoke replays agree in their sampled ledgers. The compiled replay keeps the original full-trajectory gates and adds a separate evaluation of the same frozen discrete law.
+
+Use a C++ compiler supporting C++17 and ordinary IEEE double arithmetic. The build disables multiply-add contraction. The Python replay uses the same Hamiltonian energy readouts and boundary conventions in both cases.
