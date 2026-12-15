@@ -41,16 +41,16 @@ def canonical(pair,kappa):
     return x,p
 
 
-def witness_rhs(_time,flat,kappa,normalized):
+def witness_rhs(_time,flat,kappa,normalized,source=SOURCE,inertia=INERTIA):
     pair = flat.reshape(2,3)
     x,_ = canonical(pair,kappa)
     difference = pair[0]-pair[1]
-    separation_gradient = kappa**2/INERTIA*difference
+    separation_gradient = kappa**2/inertia*difference
     if normalized:
         middle = (pair[0]+pair[1])/2
-        source_gradient = tangent(x,-SOURCE)/(2*np.sqrt(-dot(middle,middle)))
+        source_gradient = tangent(x,-source)/(2*np.sqrt(-dot(middle,middle)))
     else:
-        source_gradient = -SOURCE/2
+        source_gradient = -source/2
     return np.r_[cross(separation_gradient+source_gradient,pair[0]),
                  -cross(-separation_gradient+source_gradient,pair[1])]/kappa
 
