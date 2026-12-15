@@ -116,6 +116,14 @@ The material clock has its own finite charge and stress. In an expanding branch 
 
 The finite gauge graph has a positive self-adjoint quantum Hamiltonian under an explicit invariant ordering. In an isolated cell, quantizing the full record before eliminating it changes the ground energy and induces a small polarization split. The common cone is the classical result. The harmonic quantum calculation and isolated-cell correction have their own regimes. [Finite quantum construction and limits][Reciprocal-record]
 
+### Causality and the three foundational bridges
+
+The principal form gives causal fronts and positive physical kinetic energy at every finite stationary Born–Infeld flux, including with dynamical neutral rulers and gravity. The full pressure domain matters during record motion. A smooth expanding zero-flux solution crosses the ruler hyperbolicity boundary at $t\Omega=0.81732693$. For the homogeneous fixed-field preparation the excess-energy margin falls as $b^2/[2(B/b)^3]$ at high magnetic flux. Seven formed graph sizes show decreasing turn error against the smooth connection, reaching 1.67% at 262,144 records. The prospective photon interpretation requires a finite-gap propagator when the collision energy approaches $\Omega$. [Causal proof, mesh convergence and photon regimes][Reciprocal-viability]
+
+Two finite coherent populations supply a physical value of $\kappa=\hbar(s+1)/2$ from the seed occupation $s$. The local separation stiffness $K$ gives the common record inertia $I=\kappa^2/K$. The existing two-probe receipt and routing rule funds these banks on all 3,928 seam links of the largest graph. Equal-count preparations with opposite phase show what the coherent preparation contributes. Bounded occupation counters suffice to route the stock for a single preparation. Finite spin links also give exact integer Gauss sectors. The thermodynamic Coulomb limit with live records, sustained carrier reuse, and chiral charged matter remain open. [Finite carrier and flux evidence][Reciprocal-viability]
+
+With the Einstein term removed, the unfluxed vacuum has two transverse gauge modes, the gapped record scalars and any neutral rulers. The optical metric variation starts at quadratic order in their perturbations. The independent massless tensor and its coupling enter through the Einstein term. These results establish a material milestone and define the conditions for changing the program-level B/C verdict. [Three-bridge checklist][Reciprocal-bridges]
+
 The model selects a material law under stated symmetry and response requirements. Its parameters and measurements are explicit. Its classical conclusions apply on the declared support and initial-value domain. The role of primordial realization, the origin of the reference metric and the relation to the pre-spatial CP-12 program retain the scope of their archived investigations. The finite-frequency prediction is prospective.
 
 ## Scientific contributions
@@ -2201,3 +2209,5 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [Live-contact-spec]: https://github.com/ryangrvr/TestingGRUT/blob/9ef256ae6a4cb61b919599c0e0db69b4ca484da6/research/reality_framework/grut_record_served_contact_20261206/TEST_SPEC.md
 
 [Reciprocal-record]: https://github.com/ryangrvr/TestingGRUT/blob/4f9d213b21c55e4882d74c26d1399545555f597b/research/reality_framework/grut_reciprocal_record_20261215/WORKING_MODEL.md
+[Reciprocal-viability]: https://github.com/ryangrvr/TestingGRUT/blob/1addc86097ff9a1866de845c49009e0bc0aae1c4/research/reality_framework/grut_reciprocal_record_20261215/viability/REPORT.md
+[Reciprocal-bridges]: https://github.com/ryangrvr/TestingGRUT/blob/1addc86097ff9a1866de845c49009e0bc0aae1c4/research/reality_framework/grut_reciprocal_record_20261215/viability/CHECKLIST.md

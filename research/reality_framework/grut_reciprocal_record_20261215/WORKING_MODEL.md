@@ -4,6 +4,8 @@ The model makes one physical choice. A retained distinction changes a shared res
 
 This is a classical working theory of gauge carriers, a reversible record and neutral rulers, with a covariant gravitational coupling. It starts with an oriented vacuum, a Lorentzian reference metric and canonical fields. A pair of local calibration responses supplies the two parts of the record. Their common shape and relative tilt become its position and momentum. The field scale $b$ and its inertia $I$ are calibrated. The Einstein coupling brings scales $M,\Lambda$. The results apply to the material regime in which the gauge links, response pair and comparison geometry exist.
 
+The companion [viability report](viability/REPORT.md) derives the full principal form, tests the live ruler pressure boundary and gives a finite carrier realization. The [three-bridge checklist](viability/CHECKLIST.md) tracks what each calculation establishes.
+
 ## 1. State and evolution
 
 A reader uses one gauge connection with local potential $A$, field strength $F=dA$ and real electric displacement and magnetic induction components $(D,B)$ in an oriented rest frame. A periodic sample can carry fixed harmonic flux in addition to the curl of its fluctuating potential. A positive symmetric record matrix with fixed phase area takes the form
