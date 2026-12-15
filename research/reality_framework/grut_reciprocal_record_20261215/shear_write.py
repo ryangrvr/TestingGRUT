@@ -20,28 +20,50 @@ def frozen(amp):
     gain = 4*MAGNETIC/(I*(GAP**2-frequency**2))
     stress_gain = -8*MAGNETIC+2*MAGNETIC*gain
 
-    def rhs(t,y):
-        r,v = y
-        strain = amp*np.cos(frequency*t)
-        magnetic = .5*np.exp(r-4*strain)
-        return np.array([v,-(magnetic+np.sinh(r))/I])
-
     cycle = 2*np.pi/frequency
     time = np.linspace(0,4*cycle,801)
-    steady = solve_ivp(rhs,(0,time[-1]),[R0+amp*gain,0.],method='DOP853',
-                       atol=3e-15,rtol=3e-13,max_step=.12,t_eval=time)
-    assert steady.success
     phase = np.cos(frequency*time)
-    signal = steady.y[0]-R0
-    magnetic = .5*np.exp(steady.y[0]-4*amp*phase)
+
+    def driven(amplitude):
+        def rhs(t,y):
+            r,v = y
+            strain = amplitude*np.cos(frequency*t)
+            magnetic = .5*np.exp(r-4*strain)
+            return np.array([v,-(magnetic+np.sinh(r))/I])
+
+        sol = solve_ivp(rhs,(0,time[-1]),[R0+amplitude*gain,0.],method='DOP853',
+                        atol=3e-15,rtol=3e-13,max_step=.12,t_eval=time)
+        assert sol.success
+        return sol.y[0]
+
+    driven_plus,driven_minus = driven(amp),driven(-amp)
+    signal = driven_plus-R0
+    magnetic = .5*np.exp(driven_plus-4*amp*phase)
     pressure = 2*(magnetic-MAGNETIC)
     normal = np.trapezoid(phase**2,time)*amp
     measured = np.trapezoid(signal*phase,time)/normal
     stress = np.trapezoid(pressure*phase,time)/normal
-    assert max(abs(measured-gain),abs(stress-stress_gain))<1e-5
+    linear_error = max(abs(measured-gain),abs(stress-stress_gain))
+
+    forcing = 2*MAGNETIC*(gain-2)/I
+    secular = time*np.sin(GAP*time)
+    bounded = forcing*(1-np.cos(GAP*time))/GAP**2
+    second = bounded+forcing*secular/(2*GAP)
+    second_pressure = 2*MAGNETIC*(second+.5*((gain-4)*phase)**2)
+    even_signal = .5*(driven_plus+driven_minus)-R0
+    even_error = np.linalg.norm(even_signal-amp**2*second)/np.linalg.norm(amp**2*second)
+    slope = np.dot(secular,even_signal/amp**2-bounded)/np.dot(secular,secular)
+    chamber_fit = measured-gain-amp*np.trapezoid(second*phase,time)/np.trapezoid(phase**2,time)
+    pressure_fit = stress-stress_gain-amp*np.trapezoid(second_pressure*phase,time)/np.trapezoid(phase**2,time)
+    assert even_error<.003 and max(abs(chamber_fit),abs(pressure_fit))<3e-6
     return {'strain_amplitude':amp,'scored_omega':float(frequency),
             'log_record_gain':float(measured),'log_record_prediction':float(gain),
-            'stress_difference_gain':float(stress),'stress_difference_prediction':float(stress_gain)}
+            'stress_difference_gain':float(stress),'stress_difference_prediction':float(stress_gain),
+            'original_linear_only_gate':bool(linear_error<1e-5),'largest_linear_only_error':float(linear_error),
+            'max_second_order_gain_error':float(max(abs(chamber_fit),abs(pressure_fit))),
+            'relative_even_record_waveform_error':float(even_error),
+            'measured_scaled_resonant_slope':float(slope),'predicted_scaled_resonant_slope':float(forcing/(2*GAP)),
+            'peak_even_record':float(np.max(np.abs(even_signal)))}
 
 
 def closed(shear):
