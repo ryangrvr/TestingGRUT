@@ -1,5 +1,0 @@
-# Selection tests for the reciprocal record energy and inertia
-
-Keep one positive two-channel response of unit determinant. Consider a smooth rotationally invariant potential F(tr R). Keep the invariant record kinetic metric. Compare the linear trace potential with a positive nonlinear trace potential that agrees to quadratic order about the zero-field vacuum. Prepare their respective equilibrium backgrounds at the same unit flux. Independently compute the two long-wavelength speeds from the full linearized Hamiltonian at wave numbers .04, .02 and .01, then transfer to k = 1. Verify the difference predicted from F double-prime.
-
-Also test a common field-dependent scalar multiplier of the invariant kinetic metric. It is one at the vacuum and does not alter the adiabatic constitutive branch. It is constant in the linear perturbation about each tested homogeneous equilibrium. Verify that it changes the common gap without creating a polarization split. This separates the law selected by the no-split condition from the additional common gap prediction.

@@ -1,7 +1,0 @@
-# Closed homogeneous geometry replay
-
-Couple the live reciprocal record to the Einstein metric by the declared covariant action, with no cosmological constant for this test. Set b = I = 1. Begin with unit scale factors, zero shear, and unit magnetic flux through the transverse two-torus. The flux is conserved. The live scalar starts at its static minimum with zero velocity. Use Einstein normalization M = 2, 5, 10 and 30. The instantaneous control eliminates the record and has identical initial energy and directional stresses.
-
-Score the proper time, log directional scale factors, shear, native field and record values at mean expansion N = 0.25, 0.5, 0.75 and 1. Compare held-out values at equal N, determined by the volume of the same material coordinate cell. Evolve the mean Hubble rate and shear independently of the Einstein constraint. Reproduce them using the two directional Ricci equations. Check the constraint, conservation identity and the signed pressure coefficients of the independent scalar ruler. The latter depend on the live stress and are not supplied as an optical metric.
-
-Score the instantaneous limit through increasing M after fixing the material scale. Preserve any overshoot or oscillatory lag. Independently compute the ruler pressure boundary at the prepared unit-flux point and test velocities 1.0 and 1.3. These are tests of the declared classical domain. The Einstein action is an input, and gravity itself is not deduced from the electromagnetic record.

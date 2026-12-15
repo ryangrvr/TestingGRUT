@@ -1,5 +1,0 @@
-# Long-wavelength wave follow-up
-
-Use the same period-8 media, including the two binary deletion patterns, as the periodic corrector tests. Independently assemble the phased vertex/edge and edge/face incidence maps for actual Bloch propagation. The only complex phases arise from translation by one recorded port. Project the electric amplitudes off the Bloch gradient in the electric norm. Preserve and report extra zero modes after this operation. Do not select only positive branches to hide a topological null space.
-
-Use wave vectors in the oblique-normal, in-plane transverse and vertical directions at magnitudes 0.03, 0.015 and 0.0075 per link. Compare the two lowest nongradient squared speeds with the static electric/magnetic prediction, and record the first positive pair and extra zero count separately. Require the full undeleted media to agree with the static tensor prediction to within 1% at the finest wave number. The two deletion patterns are diagnostic and retain whatever constraints and null spaces their link/face topology produces. The periodic test supplies the layer or deletion pattern. It is not a test of its formation by CP-12.
