@@ -1,0 +1,68 @@
+{
+  "growth": {
+    "n": 262144,
+    "trial": 0,
+    "seed": 154183,
+    "center_label": 14103,
+    "complete": true,
+    "radius": 27,
+    "h": 0.037037037037037035,
+    "ticks": 430320152,
+    "tape_capacity": 277832485386012,
+    "edges": 767318,
+    "six_neighbor_fraction": 0.8882217407226562,
+    "ball_count": 27775
+  },
+  "local_electric_matrix_entries": 2761382,
+  "combined_optical_shear": {
+    "recovered_loop_angle": 0.010297713905399642,
+    "same_operator_center_Bxy": -0.12461235416766166,
+    "center_Bxy_ruler": -0.12500000000000014,
+    "discrete_ruler_angle": 0.010280673542981341,
+    "smooth_ruler_angle": 0.01016850816108875,
+    "coexact_Gauss_readout": 4.1506350138734574e-14
+  },
+  "diagonal_plus": {
+    "transverse_omega_squared": [
+      4.611862128783003,
+      4.611862128783068
+    ],
+    "continuum_omega_squared": 4.612500000000004,
+    "max_relative_error": 0.00013829186276448358,
+    "Gauss_defect": 1.3256779774268175e-16,
+    "null_eigenvalue": 4.440892098500626e-16
+  },
+  "diagonal_minus": {
+    "transverse_omega_squared": [
+      6.857236307868528,
+      6.8572363078685825
+    ],
+    "continuum_omega_squared": 6.862500000000007,
+    "max_relative_error": 0.0007670225328202385,
+    "Gauss_defect": 5.033997430877873e-16,
+    "null_eigenvalue": -4.440892098500626e-16
+  },
+  "classical_compact_evolution": [
+    {
+      "steps": 64,
+      "step_over_h": 0.04,
+      "max_sampled_relative_energy_error": 0.0016705435013320002,
+      "max_sampled_relative_Gauss_error": 1.8210008975993606e-15,
+      "largest_plaquette_angle": 0.3
+    },
+    {
+      "steps": 128,
+      "step_over_h": 0.02,
+      "max_sampled_relative_energy_error": 0.000417609126927565,
+      "max_sampled_relative_Gauss_error": 1.9237158173437093e-15,
+      "largest_plaquette_angle": 0.3
+    }
+  ],
+  "gates": {
+    "combined_orientation_within_five_percent": true,
+    "combined_mixed_metric_within_five_percent": true,
+    "split_and_two_percent_dispersion": true,
+    "constraint_preserved": true,
+    "quadratic_step_refinement": true
+  }
+}
