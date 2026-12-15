@@ -7,6 +7,7 @@ from pathlib import Path
 import sys
 
 import numpy as np
+from scipy.sparse import diags
 from scipy.sparse.linalg import LinearOperator, cg
 
 HERE = Path(__file__).resolve().parent
@@ -69,7 +70,7 @@ def wave_spectrum(electric, magnetic):
     ratio, axes = np.linalg.eigh(whitened)
     assert ratio[0] > -1e-11
     eigenvalue_ratio = None if ratio[0] <= 1e-10 else float(ratio[-1] / ratio[0])
-    circle = eps_half @ axes[:, 1]
+    circle = electric_inverse_half @ axes[:, 1]
     circle /= np.linalg.norm(circle)
 
     def at(k):
