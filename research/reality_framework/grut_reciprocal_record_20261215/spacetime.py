@@ -117,7 +117,7 @@ def compare(mass):
 
         _, x, z, h, s, r, v = live(n)
         density_, _, _, mb, _, _ = stress(x, r, v, False)
-        derivative = (density(n+step)-density(n-step))/(2*step)
+        derivative = (-density(n+2*step)+8*density(n+step)-8*density(n-step)+density(n-2*step))/(12*step)
         expected = -(4*(h+s/3)*mb+3*h*v**2)/h
         conservation_error = max(conservation_error, abs(derivative-expected)/density_)
     assert constraints < 2e-9 and volume_error < 2e-10
