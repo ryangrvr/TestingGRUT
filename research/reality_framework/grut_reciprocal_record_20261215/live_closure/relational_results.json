@@ -1,0 +1,135 @@
+{
+  "two_alternatives_and_a_receiver": {
+    "minimal_closed_write_dimension": 3,
+    "legal_three_state_protocols_with_labels": 12,
+    "source_witness_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "write_probabilities_from_the_two_ready_states": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        9.979126484556734e-31
+      ],
+      [
+        0.0,
+        1.0000000000000004
+      ]
+    ],
+    "independent_receiver_flip_on_all_labels": false
+  },
+  "bounded_internal_parity_and_autonomous_receipt": {
+    "single_contact_trace_distances": [
+      5.037759814996263e-15,
+      4.893061873189713e-15
+    ],
+    "completed_readouts": [
+      {
+        "logical_parity": 0,
+        "initial_witness": 0,
+        "probability_of_internal_clock_completion_and_correct_witness": 0.9999999999999999
+      },
+      {
+        "logical_parity": 1,
+        "initial_witness": 0,
+        "probability_of_internal_clock_completion_and_correct_witness": 1.0000000000000002
+      },
+      {
+        "logical_parity": 0,
+        "initial_witness": 1,
+        "probability_of_internal_clock_completion_and_correct_witness": 0.9999999999999993
+      },
+      {
+        "logical_parity": 1,
+        "initial_witness": 1,
+        "probability_of_internal_clock_completion_and_correct_witness": 0.9999999999999998
+      }
+    ],
+    "relative_readout_time": 2.221441469079183,
+    "max_witness_reset_and_internal_trajectory_error_through_64_cycles": 2.898856428212266e-13,
+    "fixed_parity_pure_internal_state_transfer_error": 6.835612382220802e-15
+  },
+  "autonomous_formation_read_and_release": [
+    {
+      "receipt": "unit formed and source available",
+      "clock_position": 4,
+      "model_time": 1.5707963267948968,
+      "per_input": [
+        {
+          "source_before_formation": 0,
+          "clock_probability": 0.2734374999999989,
+          "correct_joint_record_given_clock": 1.0,
+          "maximum_single_port_distance_from_mixed": 1.4428206568754564e-15
+        },
+        {
+          "source_before_formation": 1,
+          "clock_probability": 0.2734375,
+          "correct_joint_record_given_clock": 1.0,
+          "maximum_single_port_distance_from_mixed": 8.313127389126813e-16
+        }
+      ]
+    },
+    {
+      "receipt": "joint content read",
+      "clock_position": 6,
+      "model_time": 2.0943951023931953,
+      "per_input": [
+        {
+          "source_before_formation": 0,
+          "clock_probability": 0.3114624023437499,
+          "correct_joint_record_given_clock": 1.0,
+          "maximum_single_port_distance_from_mixed": 1.3420068977876298e-15
+        },
+        {
+          "source_before_formation": 1,
+          "clock_probability": 0.3114624023437499,
+          "correct_joint_record_given_clock": 1.0,
+          "maximum_single_port_distance_from_mixed": 2.2035864419938363e-15
+        }
+      ]
+    },
+    {
+      "receipt": "source blank and unit retained",
+      "clock_position": 8,
+      "model_time": 3.141592653589793,
+      "per_input": [
+        {
+          "source_before_formation": 0,
+          "clock_probability": 0.9999999999999986,
+          "correct_joint_record_given_clock": 1.0,
+          "maximum_single_port_distance_from_mixed": 3.670870084302054e-15
+        },
+        {
+          "source_before_formation": 1,
+          "clock_probability": 0.9999999999999996,
+          "correct_joint_record_given_clock": 1.0,
+          "maximum_single_port_distance_from_mixed": 2.022720102037667e-16
+        }
+      ]
+    }
+  ],
+  "independent_updates_and_first_ordering_loop": {
+    "ordering_phase_radians": 0.73,
+    "same_endpoint_probability_each_order": [
+      1.0,
+      1.0
+    ],
+    "even_internal_comparator_probability": 0.8725872011724352,
+    "signed_internal_comparator_signal": 0.6668696350036979,
+    "phase_defect_under_vertex_rephasing": 4.002966042486721e-16
+  }
+}
