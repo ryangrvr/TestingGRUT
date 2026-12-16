@@ -178,7 +178,9 @@ struct Field {
         }
     }
 
-    void sweep(const Mesh& mesh, const Tables& table, double softness, Random& rng) {
+    void sweep(const Mesh& mesh, const Tables& table, double softness, Random& rng,
+               std::vector<int>* line_phases = nullptr, double* line_weight = nullptr,
+               double line_coupling = 0.) {
         constexpr std::array<int, 8> shifts = {-3, -2, -1, 0, 0, 1, 2, 3};
         for (int link = 0; link < static_cast<int>(links.size()); ++link) {
             const int jump = shifts[rng.next() & 7];
@@ -197,12 +199,26 @@ struct Field {
                 seam_difference += mesh.seam[tile] ? delta : 0.;
             }
             difference -= (1. - softness) * seam_difference;
+            const bool track = line_phases != nullptr && link % 4 == 0;
+            const int line = link / (4 * mesh.side);
+            int changed_line = 0;
+            double line_difference = 0.;
+            if (track) {
+                const int before = (*line_phases)[line];
+                changed_line = wrap(before + jump);
+                line_difference = table.cosine[changed_line] - table.cosine[before];
+                difference += line_coupling * line_difference;
+            }
             if (difference >= 0. || rng.uniform() < std::exp(difference)) {
                 links[link] = wrap(links[link] + jump);
                 for (int j = 0; j < 6; ++j) {
                     plaquettes[std::abs(mesh.incident[link][j]) - 1] = next[j];
                 }
                 seam_weight += seam_difference;
+                if (track) {
+                    (*line_phases)[line] = changed_line;
+                    *line_weight += line_difference;
+                }
             }
         }
     }
@@ -265,6 +281,7 @@ struct Field {
 
 } // namespace
 
+#ifndef GRUT_FLUX_EXCHANGE_LIBRARY
 int main(int argc, char** argv) {
     if (argc != 10 && argc != 11) {
         std::cerr << "Usage: flux_exchange L time beta replicas burn samples stride hot output [open_replica]\n";
@@ -344,3 +361,4 @@ int main(int argc, char** argv) {
     }
     out << '\n';
 }
+#endif
