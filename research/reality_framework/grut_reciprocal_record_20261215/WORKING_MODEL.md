@@ -8,6 +8,8 @@ The companion [viability report](viability/REPORT.md) derives the full principal
 
 A [follow-up](live_closure/REPORT.md) tests a matched saturation of the record kinetics, obtains an angular lock from native hopping, and diagnoses the compact-flux comparison. The [first-write theorem](live_closure/FOUNDATION.md) gives the finite developmental construction for an internal witness and a bounded joint unit.
 
+The [magnetic pressure and native flux tests](microscopic_closure/REPORT.md) give a determinant completion with a common matter characteristic cone on its regular branch and an exact static Born–Infeld rematch. The original ruler and photon calibration changes in that action. The calibrated split law below retains its pressure domain. The same report contains the strong-electric CP-12 calculation, unfiltered modular winding test and stationary parity writes on the grown graph and in the coupled native CP-12 graph and witness model.
+
 ## 1. State and evolution
 
 A reader uses one gauge connection with local potential $A$, field strength $F=dA$ and real electric displacement and magnetic induction components $(D,B)$ in an oriented rest frame. A periodic sample can carry fixed harmonic flux in addition to the curl of its fluctuating potential. A positive symmetric record matrix with fixed phase area takes the form
