@@ -25,3 +25,9 @@ Use the same three equal paths between opposite vertices of a held cube. Work in
 ## Autonomous completion and scaling
 
 State the assumptions of each finite closure result. In particular test whether a permanent completion sector can ever receive amplitude from outside under a fixed finite Hermitian generator. A stationary internal receipt can qualify an observed completion after it forms. A durable attractor requires additional physical dynamics or a stated limit. Keep this issue distinct from the tensor-mode and fixed-integer-gauge thermodynamic requirements.
+
+## Additional derived tests
+
+For the strong-electric limit count the shortest legal Wilson paths before evaluating their electric denominators. Verify path signs directly against the pinned fermion hop, including both orientations of the held square and of the six-edge path pair.
+
+Use the native CP-12 graphs as a live quantum support for the parity writer. Prepare the marked root without incident edges. Let a neutral witness move only on present links and let leaving the root apply the encoder reversibly. Measure completion and root attachment with the witness present and attachment under CP-12 alone. Compare the exact two-interaction short-time coefficient, the full explicit dressed calculation on four records, and linked replays on five records with electric cutoffs one through four. The native graph rates are held fixed and the witness hopping is set to the same magnitude as native matter hopping.
