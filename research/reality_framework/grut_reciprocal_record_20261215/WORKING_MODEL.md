@@ -10,6 +10,8 @@ A [follow-up](live_closure/REPORT.md) tests a matched saturation of the record k
 
 The [magnetic pressure and native flux tests](microscopic_closure/REPORT.md) give a determinant completion with a common matter characteristic cone on its regular branch and an exact static Born–Infeld rematch. The original ruler and photon calibration changes in that action. The calibrated split law below retains its pressure domain. The same report contains the strong-electric CP-12 calculation, unfiltered modular winding test and stationary parity writes on the grown graph and in the coupled native CP-12 graph and witness model.
 
+The [determinant optical and photon tests](observational_checks/REPORT.md) resolve the earlier ambiguity in that alternative. Its clamped carrier and neutral ruler share the front geometry. Its relaxed carrier and independent ruler separate on the formed graph, and its finite-frequency polarization poles split. The vacuum comparison still assigns half the two-photon pole residue at matched static scale and gap, with evaluated CMS and Belle II windows and an independent off-pole shape. The same report contains the original-group winding recovery and a reversible parity-witness comparison.
+
 ## 1. State and evolution
 
 A reader uses one gauge connection with local potential $A$, field strength $F=dA$ and real electric displacement and magnetic induction components $(D,B)$ in an oriented rest frame. A periodic sample can carry fixed harmonic flux in addition to the curl of its fluctuating potential. A positive symmetric record matrix with fixed phase area takes the form
