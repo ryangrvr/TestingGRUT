@@ -1,0 +1,3439 @@
+{
+  "coarse_theta_bounds": [
+    {
+      "capacity": 16,
+      "spatial_size": 4,
+      "zero_source_theta_error": 1.5322859269035997e-05,
+      "source_numerator_correction": 0.00021959456513538376,
+      "sector_distribution_total_variation_bound": 1.5323094062649887e-05,
+      "unit_polyakov_pair_absolute_error_bound": 0.00025024411812886075
+    },
+    {
+      "capacity": 16,
+      "spatial_size": 6,
+      "zero_source_theta_error": 6.956003462980225e-05,
+      "source_numerator_correction": 0.0010144620117201967,
+      "sector_distribution_total_variation_bound": 6.956487356481643e-05,
+      "unit_polyakov_pair_absolute_error_bound": 0.001153662329771411
+    },
+    {
+      "capacity": 16,
+      "spatial_size": 8,
+      "zero_source_theta_error": 0.0002198605800342259,
+      "source_numerator_correction": 0.003209715882472625,
+      "sector_distribution_total_variation_bound": 0.00021990892933898505,
+      "unit_polyakov_pair_absolute_error_bound": 0.003650239586333792
+    },
+    {
+      "capacity": 16,
+      "spatial_size": 10,
+      "zero_source_theta_error": 0.0005368540502808859,
+      "source_numerator_correction": 0.007854356127783249,
+      "sector_distribution_total_variation_bound": 0.000537142417363225,
+      "unit_polyakov_pair_absolute_error_bound": 0.00893285987034701
+    },
+    {
+      "capacity": 32,
+      "spatial_size": 8,
+      "zero_source_theta_error": 1.774241108307571e-30,
+      "source_numerator_correction": 2.6332072789360677e-28,
+      "sector_distribution_total_variation_bound": 1.774241108307571e-30,
+      "unit_polyakov_pair_absolute_error_bound": 2.668692101102219e-28
+    },
+    {
+      "capacity": 64,
+      "spatial_size": 8,
+      "zero_source_theta_error": 1.0431265050588127e-134,
+      "source_numerator_correction": 2.297639028333422e-130,
+      "sector_distribution_total_variation_bound": 1.0431265050588127e-134,
+      "unit_polyakov_pair_absolute_error_bound": 2.2978476536344337e-130
+    }
+  ],
+  "fine_reference_transfer": {
+    "fine_reference_capacity": 1152,
+    "ref_data_path": "microscopic_closure/confirmed_winding_results.json",
+    "fine_reference_helicity": 1.5999738737315337,
+    "coarse_helicity_interval_at_fixed_fine_mean": [
+      1.5999738622407342,
+      1.5999738852172816
+    ],
+    "fit_transfer_using_fine_reference_mean_and_error_sensitivity": [
+      {
+        "blocked_errors_added": 0,
+        "rms_potential_change_bound": 0.0019012530989397157,
+        "periodic_coulomb_rms_upper": 0.0019793263169831272,
+        "linear_rms_lower": 0.0041780935441301965
+      },
+      {
+        "blocked_errors_added": 1,
+        "rms_potential_change_bound": 0.002136669404556277,
+        "periodic_coulomb_rms_upper": 0.0022147426225996884,
+        "linear_rms_lower": 0.0039426772385136345
+      },
+      {
+        "blocked_errors_added": 4,
+        "rms_potential_change_bound": 0.002851066357875979,
+        "periodic_coulomb_rms_upper": 0.0029291395759193906,
+        "linear_rms_lower": 0.0032282802851939327
+      }
+    ]
+  },
+  "periodic_trials": [
+    {
+      "capacity": 16,
+      "L": 8,
+      "twist": 0.0,
+      "cycle": 2,
+      "runs": [
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "cold",
+          "seed": 1710,
+          "initial_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 1500,
+          "first_scored_sweep": 1503,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "813856353a21229fa59031662275f1f62a27eced1dbd2ce31ed43bac495219de",
+          "mean_helicity": 1.5999384063577349,
+          "blocked_helicity_error": 2.381536580168201e-05,
+          "helicity_by_orientation": [
+            1.5998972258902973,
+            1.5999794725936398,
+            1.5999383492419685,
+            1.6000000000000156,
+            1.5999386233976463,
+            1.5998767670228409
+          ],
+          "monopole_free_fraction": 0.97,
+          "first_scored_sweep_without_monopoles": 1503,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9666666666666667,
+            0.9583333333333334,
+            0.9916666666666667,
+            0.9333333333333333,
+            1.0
+          ],
+          "rms_winding": [
+            0.000713180413418185,
+            0.000318943976924893,
+            0.0011048543456039805,
+            0.0,
+            0.0011048543456039805,
+            0.0015625
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7864043695704197,
+          "blocked_gap_error": 0.016319937925212864,
+          "magnetic_correlations": [
+            0.1661448568664644,
+            0.07671462063481042,
+            0.03494415195009562,
+            0.014900059611125886
+          ],
+          "blocked_magnetic_errors": [
+            0.0013076056467815087,
+            0.0010891721088698483,
+            0.0007669686448712677,
+            0.0010494930660262518
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 21171,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            10,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              2242,
+              3756
+            ],
+            [
+              0,
+              2452,
+              4153
+            ],
+            [
+              0,
+              1684,
+              2840
+            ],
+            [
+              0,
+              2654,
+              4463
+            ],
+            [
+              0,
+              1138,
+              1993
+            ],
+            [
+              0,
+              2292,
+              3966
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.18957808639718088,
+            0.12456262477555793,
+            0.10904337113673876,
+            0.1068920047299615,
+            0.13991014015894168,
+            0.12522715528559125,
+            0.1165039466427377,
+            0.10882320484924012
+          ],
+          "blocked_correlator_errors": [
+            0.000890813307063534,
+            0.0010630065262984037,
+            0.0013810796556034664,
+            0.0017093254028035098,
+            0.0008510790004549085,
+            0.0009105009929074655,
+            0.000992597374315513,
+            0.0009057717556284382
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6189788782940193,
+            "coulomb_coefficient_block_error": 0.01064292303885,
+            "linear_coefficient": 0.010225666413022876,
+            "linear_coefficient_block_error": 0.000271811913496873,
+            "coulomb_rms_residual": 0.00021178861910547248,
+            "linear_rms_residual": 0.006178119392830996
+          }
+        },
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "random",
+          "seed": 1711,
+          "initial_winding": [
+            -2.2734375,
+            -2.09375,
+            -4.953125,
+            -2.1328125,
+            -4.03125,
+            -4.75
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 30000,
+          "first_scored_sweep": 31551,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "572be445c1f118b0b5704faa447f08276d58f66d996571c761929c1fc171df7a",
+          "mean_helicity": 1.5999794725936398,
+          "blocked_helicity_error": 9.13220947343372e-06,
+          "helicity_by_orientation": [
+            1.6000000000000156,
+            1.5999590137261832,
+            1.5999794725936398,
+            1.5999588766483444,
+            1.6000000000000156,
+            1.5999794725936398
+          ],
+          "monopole_free_fraction": 0.99,
+          "first_scored_sweep_without_monopoles": 31551,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9916666666666667,
+            0.975,
+            1.0,
+            0.9833333333333333,
+            1.0
+          ],
+          "rms_winding": [
+            0.0,
+            0.00045105489780439517,
+            0.000637887953849786,
+            0.00045105489780439517,
+            0.0,
+            0.000637887953849786
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.6886957100641935,
+          "blocked_gap_error": 0.012491769288062504,
+          "magnetic_correlations": [
+            0.16938609726477782,
+            0.08015690105104871,
+            0.040265008351244524,
+            0.021129084457008285
+          ],
+          "blocked_magnetic_errors": [
+            0.0013008474629625142,
+            0.0007941425149057074,
+            0.0006833446124516758,
+            0.000653842270677976
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 53081,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            1258,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              6866,
+              11492
+            ],
+            [
+              0,
+              6382,
+              10694
+            ],
+            [
+              2,
+              3796,
+              6550
+            ],
+            [
+              0,
+              5434,
+              9145
+            ],
+            [
+              2,
+              4048,
+              6937
+            ],
+            [
+              2,
+              4688,
+              8263
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.18772722184093266,
+            0.12487369066879585,
+            0.1094784357877572,
+            0.10675453746270099,
+            0.1390409574498639,
+            0.12366770077013378,
+            0.11634945014779982,
+            0.10880761941943597
+          ],
+          "blocked_correlator_errors": [
+            0.0010039214827162668,
+            0.0011796220680618179,
+            0.0013988384390037903,
+            0.0014296093117968488,
+            0.0009141274257756747,
+            0.0020062326695929633,
+            0.0013900564161079835,
+            0.0014394456270378343
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6069751898563803,
+            "coulomb_coefficient_block_error": 0.011343287784128728,
+            "linear_coefficient": 0.009990179188739005,
+            "linear_coefficient_block_error": 0.00024534986283060976,
+            "coulomb_rms_residual": 0.00024362531132800735,
+            "linear_rms_residual": 0.006109695127638454
+          }
+        },
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "temporal winding",
+          "seed": 1712,
+          "initial_winding": [
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 4000,
+          "first_scored_sweep": 5195,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "12c3059180fd65e816d7746245c1d29c706237776614fd9dd6be1a62ed9e390c",
+          "mean_helicity": 1.5999659133107416,
+          "blocked_helicity_error": 1.599332447011324e-05,
+          "helicity_by_orientation": [
+            1.5999794725936398,
+            1.6000000000000156,
+            1.5998980483573306,
+            1.5999590137261832,
+            1.5999794725936398,
+            1.5999794725936398
+          ],
+          "monopole_free_fraction": 0.985,
+          "first_scored_sweep_without_monopoles": 5195,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9916666666666667,
+            1.0,
+            0.975,
+            1.0,
+            0.9583333333333334
+          ],
+          "rms_winding": [
+            0.000318943976924893,
+            0.0,
+            0.00142636082683637,
+            0.00045105489780439517,
+            0.000637887953849786,
+            0.000637887953849786
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7454877048336851,
+          "blocked_gap_error": 0.018748558367137878,
+          "magnetic_correlations": [
+            0.16650204138858024,
+            0.07725327052813533,
+            0.03666059539171136,
+            0.01694239860396308
+          ],
+          "blocked_magnetic_errors": [
+            0.0014283528524138992,
+            0.0012715650869290695,
+            0.0011442409711764758,
+            0.0009439497492563828
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 30085,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            14,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              1710,
+              2888
+            ],
+            [
+              0,
+              2816,
+              4658
+            ],
+            [
+              2,
+              3328,
+              5744
+            ],
+            [
+              0,
+              4400,
+              7328
+            ],
+            [
+              0,
+              2876,
+              5060
+            ],
+            [
+              0,
+              2600,
+              4407
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.1900512402458711,
+            0.12559193970755006,
+            0.1095540697382395,
+            0.10422892816872593,
+            0.14051881974391267,
+            0.12650714311542793,
+            0.11671338085103403,
+            0.10789201973862458
+          ],
+          "blocked_correlator_errors": [
+            0.0009358345899414168,
+            0.0009837907738917031,
+            0.0006615736680433993,
+            0.0015407114006919136,
+            0.0011201368669214234,
+            0.001734903116274815,
+            0.001024661245787459,
+            0.0006986545856170442
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.633917437493177,
+            "coulomb_coefficient_block_error": 0.00939182696822499,
+            "linear_coefficient": 0.010795244276429297,
+            "linear_coefficient_block_error": 0.00030284997146872344,
+            "coulomb_rms_residual": 0.0004664567736162357,
+            "linear_rms_residual": 0.005881070165146135
+          }
+        },
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "spatial winding",
+          "seed": 1777,
+          "initial_winding": [
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 4000,
+          "first_scored_sweep": 4696,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "eaf4ae56de3b3bb73ab8a5b2a72b1dd29074d917685d41552dc4ef8bc22a18de",
+          "mean_helicity": 1.5999555696454808,
+          "blocked_helicity_error": 1.3509901155613583e-05,
+          "helicity_by_orientation": [
+            1.5998767670228409,
+            1.5999588766483444,
+            1.5999794725936398,
+            1.599918301608029,
+            1.6000000000000156,
+            1.6000000000000156
+          ],
+          "monopole_free_fraction": 0.9783333333333334,
+          "first_scored_sweep_without_monopoles": 4696,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9916666666666667,
+            0.9833333333333333,
+            0.9583333333333334,
+            1.0,
+            0.9583333333333334
+          ],
+          "rms_winding": [
+            0.00078125,
+            0.00045105489780439517,
+            0.000637887953849786,
+            0.000637887953849786,
+            0.0,
+            0.0
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7236570028953734,
+          "blocked_gap_error": 0.025299851124585892,
+          "magnetic_correlations": [
+            0.16828709409506182,
+            0.07902847979435888,
+            0.038331834897827,
+            0.01785260199510846
+          ],
+          "blocked_magnetic_errors": [
+            0.0017424806437707598,
+            0.0014928599393202028,
+            0.0015504879549923256,
+            0.0015557937428550572
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 37354,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            18,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              2,
+              4024,
+              6692
+            ],
+            [
+              0,
+              4460,
+              7359
+            ],
+            [
+              0,
+              3286,
+              5487
+            ],
+            [
+              0,
+              6100,
+              10115
+            ],
+            [
+              0,
+              1810,
+              3157
+            ],
+            [
+              0,
+              2662,
+              4544
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.1909134328233174,
+            0.12698407492560626,
+            0.11076121708134243,
+            0.10722445749219242,
+            0.14175426934086227,
+            0.12601315509482602,
+            0.11761745284921644,
+            0.10911212699729307
+          ],
+          "blocked_correlator_errors": [
+            0.0013883574521135788,
+            0.0012919521493419612,
+            0.0013403819366452465,
+            0.00162046771547649,
+            0.0010502254898569136,
+            0.0014158978864738476,
+            0.001080477123204981,
+            0.0013268498808318638
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6203185100045802,
+            "coulomb_coefficient_block_error": 0.009310037525709216,
+            "linear_coefficient": 0.010332883858576973,
+            "linear_coefficient_block_error": 0.00020141200390064135,
+            "coulomb_rms_residual": 0.00024984490860524463,
+            "linear_rms_residual": 0.006076105123655202
+          }
+        },
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "random",
+          "seed": 1781,
+          "initial_winding": [
+            -2.40625,
+            -2.015625,
+            -4.203125,
+            -2.4296875,
+            -3.84375,
+            -4.046875
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 45000,
+          "first_scored_sweep": 45175,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "c79617355948b1f509552532b7fc050a396ac0c862be03c13f8e2bce3852726f",
+          "mean_helicity": 1.5999727443563803,
+          "blocked_helicity_error": 1.6634302441362712e-05,
+          "helicity_by_orientation": [
+            1.5998980483573306,
+            1.6000000000000156,
+            1.6000000000000156,
+            1.5999794725936398,
+            1.5999794725936398,
+            1.5999794725936398
+          ],
+          "monopole_free_fraction": 0.9866666666666667,
+          "first_scored_sweep_without_monopoles": 45175,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9916666666666667,
+            0.9583333333333334,
+            0.9916666666666667,
+            1.0,
+            0.9916666666666667
+          ],
+          "rms_winding": [
+            0.000713180413418185,
+            0.0,
+            0.0,
+            0.000318943976924893,
+            0.000637887953849786,
+            0.000637887953849786
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7385942871418849,
+          "blocked_gap_error": 0.018753083262965202,
+          "magnetic_correlations": [
+            0.17052357607162627,
+            0.08003283823808502,
+            0.03824267119031524,
+            0.018412067336270776
+          ],
+          "blocked_magnetic_errors": [
+            0.0020271766625601572,
+            0.0016392725217461888,
+            0.0011984030656292004,
+            0.0010634363197612462
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 66541,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            1138,
+            2
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              8458,
+              14304
+            ],
+            [
+              0,
+              10498,
+              17603
+            ],
+            [
+              2,
+              5784,
+              10039
+            ],
+            [
+              1,
+              5346,
+              9034
+            ],
+            [
+              2,
+              5066,
+              8743
+            ],
+            [
+              1,
+              3996,
+              6818
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.1899752176026495,
+            0.12368727771609075,
+            0.10846572995502984,
+            0.10368379562945618,
+            0.13978525853795687,
+            0.12597657487465308,
+            0.11573882888542142,
+            0.10702268544120071
+          ],
+          "blocked_correlator_errors": [
+            0.0007301500252602238,
+            0.001239628500968799,
+            0.0012906685593254133,
+            0.0013885400807578429,
+            0.001095662284041819,
+            0.0016764336330507628,
+            0.0006963360342467776,
+            0.0010907958160741498
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6419969813487708,
+            "coulomb_coefficient_block_error": 0.010118453007772605,
+            "linear_coefficient": 0.01087982385439007,
+            "linear_coefficient_block_error": 0.0002650717047618814,
+            "coulomb_rms_residual": 0.00042232918622084694,
+            "linear_rms_residual": 0.0060312186457463215
+          }
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": {
+        "seeds": [
+          1710,
+          1711
+        ],
+        "difference_in_blocked_errors": 4.754216767025115
+      },
+      "largest_charge_start_disagreement": {
+        "seeds": [
+          1711,
+          1781
+        ],
+        "difference_in_blocked_errors": 2.3039990694003314
+      },
+      "free_photon_gap": 0.7478194015888059,
+      "all_target_samples": {
+        "helicity": 1.5999623166166945,
+        "helicity_error": 7.408069887293644e-06,
+        "gap": 0.7355937922973647,
+        "gap_error": 0.009222538048334474,
+        "combined_coulomb_and_linear_fit": {
+          "coulomb_coefficient": 0.6169156108883944,
+          "linear_term": 0.00017740246014540193,
+          "coulomb_blocked_error": 0.006231550245877879,
+          "linear_blocked_error": 0.0001880744559659233
+        },
+        "polyakov_pair_correlators": [
+          0.1896490397819904,
+          0.12513992155872,
+          0.10946056473982149,
+          0.10575674469660759,
+          0.14020188904630723,
+          0.12547834582812686,
+          0.11658461187524165,
+          0.10833153128915891
+        ],
+        "blocked_correlator_errors": [
+          0.0004598398232096656,
+          0.0005205018680978867,
+          0.0005448940538301012,
+          0.0006943206045494154,
+          0.00045256581047747006,
+          0.0006970661896236434,
+          0.00046263779808108875,
+          0.0004947156475783769
+        ],
+        "finite_box_fit": {
+          "charge_distance_offsets": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ]
+          ],
+          "periodic_green_function": [
+            0.0582644795569437,
+            0.016175943033463376,
+            0.0030222213633437716,
+            -0.00023622667312892236,
+            0.027689608479480522,
+            0.016350387811374573,
+            0.009430520570123217,
+            0.0023095950829928403
+          ],
+          "coulomb_coefficient": 0.6243983778724317,
+          "coulomb_coefficient_block_error": 0.004706080405286412,
+          "linear_coefficient": 0.010443457744870438,
+          "linear_coefficient_block_error": 0.00012130489723388408,
+          "coulomb_rms_residual": 0.00013766649636089818,
+          "linear_rms_residual": 0.006052699631944891
+        }
+      }
+    },
+    {
+      "capacity": 32,
+      "L": 8,
+      "twist": 0.0,
+      "cycle": 2,
+      "runs": [
+        {
+          "capacity": 32,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "cold",
+          "seed": 3310,
+          "initial_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 1500,
+          "first_scored_sweep": 1511,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "1932daaf1cffc5850a9edbff1eeabf4cb43fa7010257f568d6ed46f61322f34e",
+          "mean_helicity": 1.5999555582223275,
+          "blocked_helicity_error": 1.1465925853788775e-05,
+          "helicity_by_orientation": [
+            1.5998972258902973,
+            1.5999794725936398,
+            1.5999386233976463,
+            1.6000000000000156,
+            1.5999590137261832,
+            1.5999590137261832
+          ],
+          "monopole_free_fraction": 0.9783333333333334,
+          "first_scored_sweep_without_monopoles": 1511,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9833333333333333,
+            0.9833333333333333,
+            0.9666666666666667,
+            0.9666666666666667,
+            0.9916666666666667
+          ],
+          "rms_winding": [
+            0.000713180413418185,
+            0.000318943976924893,
+            0.0011048543456039805,
+            0.0,
+            0.0009021097956087903,
+            0.0009021097956087903
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7427649569633913,
+          "blocked_gap_error": 0.014304099440163464,
+          "magnetic_correlations": [
+            0.16537121686775919,
+            0.07646812912697316,
+            0.03638705964392754,
+            0.01788183598399921
+          ],
+          "blocked_magnetic_errors": [
+            0.001481107934157171,
+            0.0015839600234748322,
+            0.0011525200457992062,
+            0.0011290239726989549
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 19391,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            7,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              2280,
+              3734
+            ],
+            [
+              0,
+              2416,
+              4050
+            ],
+            [
+              0,
+              1722,
+              2944
+            ],
+            [
+              0,
+              2200,
+              3715
+            ],
+            [
+              0,
+              1524,
+              2732
+            ],
+            [
+              0,
+              1270,
+              2216
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.19082609035222567,
+            0.12400224098307161,
+            0.10912909145719064,
+            0.10546328824711892,
+            0.14018832931578767,
+            0.12469747267963678,
+            0.11601196949275962,
+            0.1081254426256114
+          ],
+          "blocked_correlator_errors": [
+            0.0013525789261862728,
+            0.0013134731730585706,
+            0.0010755714485617249,
+            0.0015422232455702342,
+            0.0014354371517690417,
+            0.0016213571701672105,
+            0.0011011047221053034,
+            0.0011975584149648603
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6343978393967835,
+            "coulomb_coefficient_block_error": 0.010275260402164574,
+            "linear_coefficient": 0.010536350538153978,
+            "linear_coefficient_block_error": 0.0002558916466896332,
+            "coulomb_rms_residual": 0.000114165039782809,
+            "linear_rms_residual": 0.006252842181161378
+          }
+        },
+        {
+          "capacity": 32,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "random",
+          "seed": 3311,
+          "initial_winding": [
+            -1.0078125,
+            -0.8984375,
+            -2.0,
+            -0.875,
+            -3.015625,
+            -2.28125
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 30000,
+          "first_scored_sweep": 30118,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "9cc15916fe20d99ff625b2762e1cb50fd64969c324e013779f751155e1e27dd0",
+          "mean_helicity": 1.599969174620992,
+          "blocked_helicity_error": 1.0772793731006468e-05,
+          "helicity_by_orientation": [
+            1.6000000000000156,
+            1.6000000000000156,
+            1.5999794725936398,
+            1.5999588766483444,
+            1.5999383492419685,
+            1.5999383492419685
+          ],
+          "monopole_free_fraction": 0.985,
+          "first_scored_sweep_without_monopoles": 30118,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9833333333333333,
+            0.9916666666666667,
+            1.0,
+            0.9583333333333334,
+            0.9916666666666667
+          ],
+          "rms_winding": [
+            0.0,
+            0.0,
+            0.000637887953849786,
+            0.00045105489780439517,
+            0.0011048543456039805,
+            0.0011048543456039805
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7077908895644971,
+          "blocked_gap_error": 0.012457237498115203,
+          "magnetic_correlations": [
+            0.16821477967263698,
+            0.07885396781340508,
+            0.038859858376042083,
+            0.02016178568298676
+          ],
+          "blocked_magnetic_errors": [
+            0.0014705276964620104,
+            0.0013085125289090142,
+            0.0009615493335024128,
+            0.0006470420315070141
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 44654,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            1622,
+            1
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              3,
+              5185,
+              8668
+            ],
+            [
+              0,
+              4450,
+              7575
+            ],
+            [
+              0,
+              4238,
+              7416
+            ],
+            [
+              0,
+              4032,
+              6956
+            ],
+            [
+              0,
+              4086,
+              7036
+            ],
+            [
+              0,
+              4092,
+              7003
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.19048636224645069,
+            0.12371899680593569,
+            0.10859030665044128,
+            0.10705613308477752,
+            0.1396556083968143,
+            0.12345658141875551,
+            0.11574000661722904,
+            0.1069918915671993
+          ],
+          "blocked_correlator_errors": [
+            0.0008762490164880846,
+            0.0007811747279126925,
+            0.0007792873724941634,
+            0.0004719550524637089,
+            0.0010060182710135083,
+            0.000960435006012327,
+            0.0006069298587127358,
+            0.0010022090994340027
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6312467152218194,
+            "coulomb_coefficient_block_error": 0.008283081574849336,
+            "linear_coefficient": 0.010267438437661482,
+            "linear_coefficient_block_error": 0.00018333453367703123,
+            "coulomb_rms_residual": 0.0004782957393870071,
+            "linear_rms_residual": 0.006527167795078212
+          }
+        },
+        {
+          "capacity": 32,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "temporal winding",
+          "seed": 3312,
+          "initial_winding": [
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 4000,
+          "first_scored_sweep": 4110,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "65910e0b4b83e62bdf21e2bb5d4f6a98a3a4a38795914bf9a59a9bc5b858a537",
+          "mean_helicity": 1.5999726187016945,
+          "blocked_helicity_error": 1.1180332874882563e-05,
+          "helicity_by_orientation": [
+            1.5999794725936398,
+            1.6000000000000156,
+            1.6000000000000156,
+            1.5999794725936398,
+            1.5999588766483444,
+            1.5999178903745122
+          ],
+          "monopole_free_fraction": 0.9866666666666667,
+          "first_scored_sweep_without_monopoles": 4110,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9833333333333333,
+            0.9916666666666667,
+            0.9666666666666667,
+            1.0,
+            0.9916666666666667
+          ],
+          "rms_winding": [
+            0.000318943976924893,
+            0.0,
+            0.0,
+            0.000318943976924893,
+            0.0009021097956087903,
+            0.001275775907699572
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7432383702641658,
+          "blocked_gap_error": 0.01623374876462817,
+          "magnetic_correlations": [
+            0.16734718112857475,
+            0.07716569395958996,
+            0.03670159339687436,
+            0.01720925665431001
+          ],
+          "blocked_magnetic_errors": [
+            0.0011693313970458886,
+            0.0009312065544910977,
+            0.0007569885549213562,
+            0.0006476480505257157
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 16570,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            2,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              1300,
+              2206
+            ],
+            [
+              0,
+              1386,
+              2401
+            ],
+            [
+              2,
+              1444,
+              2629
+            ],
+            [
+              0,
+              2352,
+              4023
+            ],
+            [
+              0,
+              2068,
+              3548
+            ],
+            [
+              0,
+              986,
+              1763
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.18861518067834937,
+            0.12351270278127936,
+            0.10821890480846943,
+            0.10679789236635824,
+            0.13997596284935465,
+            0.12392751480433968,
+            0.1172021585378417,
+            0.10910788833349057
+          ],
+          "blocked_correlator_errors": [
+            0.0012682801934366167,
+            0.0014226400760987568,
+            0.001465140231765009,
+            0.0018029641715136486,
+            0.00131047572534476,
+            0.0013475615444394243,
+            0.0014107589383489222,
+            0.001522151179893509
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6150476897508291,
+            "coulomb_coefficient_block_error": 0.012520615907606707,
+            "linear_coefficient": 0.010146395964171979,
+            "linear_coefficient_block_error": 0.0002887448581829694,
+            "coulomb_rms_residual": 0.0004171192913237974,
+            "linear_rms_residual": 0.006168761760932327
+          }
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": {
+        "seeds": [
+          3310,
+          3311
+        ],
+        "difference_in_blocked_errors": 1.8438329945662375
+      },
+      "largest_charge_start_disagreement": {
+        "seeds": [
+          3310,
+          3312
+        ],
+        "difference_in_blocked_errors": 1.1946658329921558
+      },
+      "free_photon_gap": 0.7478194015888059,
+      "all_target_samples": {
+        "helicity": 1.5999657584634848,
+        "helicity_error": 6.352994571399397e-06,
+        "gap": 0.7309178509159509,
+        "gap_error": 0.008585643397735016,
+        "combined_coulomb_and_linear_fit": {
+          "coulomb_coefficient": 0.6432426745936323,
+          "linear_term": -0.00038777520107614714,
+          "coulomb_blocked_error": 0.006300015491281998,
+          "linear_blocked_error": 0.00018276841441896012
+        },
+        "polyakov_pair_correlators": [
+          0.18997587775900848,
+          0.12374464685676238,
+          0.10864610097203385,
+          0.1064391045660848,
+          0.13993996685398538,
+          0.12402718963424383,
+          0.11631804488260987,
+          0.10807507417543374
+        ],
+        "blocked_correlator_errors": [
+          0.0006838641313819681,
+          0.0006725741028705501,
+          0.000639826639728708,
+          0.0007887756815661877,
+          0.0007050958376317099,
+          0.0007511616863687084,
+          0.0006191279883374663,
+          0.0007195316778699633
+        ],
+        "finite_box_fit": {
+          "charge_distance_offsets": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ]
+          ],
+          "periodic_green_function": [
+            0.0582644795569437,
+            0.016175943033463376,
+            0.0030222213633437716,
+            -0.00023622667312892236,
+            0.027689608479480522,
+            0.016350387811374573,
+            0.009430520570123217,
+            0.0023095950829928403
+          ],
+          "coulomb_coefficient": 0.6268864669657155,
+          "coulomb_coefficient_block_error": 0.006069225940793192,
+          "linear_coefficient": 0.010316387154878887,
+          "linear_coefficient_block_error": 0.00014079181162674666,
+          "coulomb_rms_residual": 0.00026747712493345704,
+          "linear_rms_residual": 0.006312791363116588
+        }
+      }
+    },
+    {
+      "capacity": 64,
+      "L": 8,
+      "twist": 0.0,
+      "cycle": 2,
+      "runs": [
+        {
+          "capacity": 64,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "cold",
+          "seed": 6510,
+          "initial_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 1500,
+          "first_scored_sweep": 1515,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "b666d94ae38509a8c02262e43ef00dceda34dee2609190050a5a97e9510a454e",
+          "mean_helicity": 1.599986383601351,
+          "blocked_helicity_error": 1.3606244750485885e-05,
+          "helicity_by_orientation": [
+            1.6000000000000156,
+            1.599918301608029,
+            1.6000000000000156,
+            1.6000000000000156,
+            1.6000000000000156,
+            1.6000000000000156
+          ],
+          "monopole_free_fraction": 0.9933333333333333,
+          "first_scored_sweep_without_monopoles": 1515,
+          "monopole_free_fraction_by_five_blocks": [
+            1.0,
+            1.0,
+            1.0,
+            0.9666666666666667,
+            1.0
+          ],
+          "rms_winding": [
+            0.0,
+            0.000637887953849786,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7342156620137361,
+          "blocked_gap_error": 0.015403418200417197,
+          "magnetic_correlations": [
+            0.16747265409305262,
+            0.07789968780083635,
+            0.037386926032267946,
+            0.0182419728986549
+          ],
+          "blocked_magnetic_errors": [
+            0.0015119541655261401,
+            0.001149744159515479,
+            0.0008945273633230608,
+            0.000979775653962113
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 6303,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            1,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              270,
+              270
+            ],
+            [
+              0,
+              261,
+              261
+            ],
+            [
+              0,
+              1118,
+              2118
+            ],
+            [
+              0,
+              269,
+              269
+            ],
+            [
+              0,
+              1006,
+              1825
+            ],
+            [
+              0,
+              868,
+              1560
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.18955899865530562,
+            0.12377276968940785,
+            0.10606029234432707,
+            0.10340876849890732,
+            0.1392434596714182,
+            0.12463637984501043,
+            0.11592267276286738,
+            0.10709422060048683
+          ],
+          "blocked_correlator_errors": [
+            0.0009389127539287031,
+            0.001251066335035558,
+            0.0011370437028180116,
+            0.0014521729839989895,
+            0.001097455197782915,
+            0.0016099488826915402,
+            0.0009079367062934846,
+            0.0010782982888446076
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6467699465488732,
+            "coulomb_coefficient_block_error": 0.010252191484142602,
+            "linear_coefficient": 0.010963121201081968,
+            "linear_coefficient_block_error": 0.0003004485476079295,
+            "coulomb_rms_residual": 0.00046910009449270106,
+            "linear_rms_residual": 0.006075711314561182
+          }
+        },
+        {
+          "capacity": 64,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "random",
+          "seed": 6511,
+          "initial_winding": [
+            -0.6328125,
+            -0.8515625,
+            -1.609375,
+            -0.5859375,
+            -0.703125,
+            -0.984375
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 30000,
+          "first_scored_sweep": 30030,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "1feaf347d3008771b2cb3304ed4475e466d03223f5e2d41fdc27537c31993844",
+          "mean_helicity": 1.5999659018875885,
+          "blocked_helicity_error": 1.6050097830852388e-05,
+          "helicity_by_orientation": [
+            1.5999794725936398,
+            1.5999590137261832,
+            1.6000000000000156,
+            1.599918301608029,
+            1.6000000000000156,
+            1.5999386233976463
+          ],
+          "monopole_free_fraction": 0.9833333333333333,
+          "first_scored_sweep_without_monopoles": 30030,
+          "monopole_free_fraction_by_five_blocks": [
+            1.0,
+            0.9916666666666667,
+            1.0,
+            0.95,
+            0.975
+          ],
+          "rms_winding": [
+            0.000318943976924893,
+            0.00045105489780439517,
+            0.0,
+            0.000637887953849786,
+            0.0,
+            0.0011048543456039805
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7524108561871636,
+          "blocked_gap_error": 0.022616385495804296,
+          "magnetic_correlations": [
+            0.1668943424746295,
+            0.0771342790268544,
+            0.036351308174505347,
+            0.016551384438329264
+          ],
+          "blocked_magnetic_errors": [
+            0.0014017164060331733,
+            0.0013564503984250143,
+            0.0013583871875024812,
+            0.001287745795572914
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 35594,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            1499,
+            2
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              1339,
+              1339
+            ],
+            [
+              0,
+              1332,
+              1332
+            ],
+            [
+              5,
+              5647,
+              10300
+            ],
+            [
+              0,
+              1345,
+              1345
+            ],
+            [
+              4,
+              6466,
+              11863
+            ],
+            [
+              4,
+              5116,
+              9415
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.1893546077811158,
+            0.1248386152750182,
+            0.10975638453062189,
+            0.10583427363438559,
+            0.1404355821529462,
+            0.12327846834912078,
+            0.11601786778705407,
+            0.10960562115982268
+          ],
+          "blocked_correlator_errors": [
+            0.0007901355573066947,
+            0.001053822406199587,
+            0.0011083831603060192,
+            0.0017701776201151786,
+            0.0009790300631540303,
+            0.0016436835631842646,
+            0.0007267156822540248,
+            0.001144115567318301
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6190328197755202,
+            "coulomb_coefficient_block_error": 0.012279220164515135,
+            "linear_coefficient": 0.010245740494853604,
+            "linear_coefficient_block_error": 0.0003022629569212872,
+            "coulomb_rms_residual": 0.0003861439280830235,
+            "linear_rms_residual": 0.006161064277325988
+          }
+        },
+        {
+          "capacity": 64,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "temporal winding",
+          "seed": 6512,
+          "initial_winding": [
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 4000,
+          "first_scored_sweep": 4000,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "e981d268c0487d4ccf09594535f659d54a35671e1672cdb7a134bc6a62633e73",
+          "mean_helicity": 1.5999897362968278,
+          "blocked_helicity_error": 5.225052465569908e-06,
+          "helicity_by_orientation": [
+            1.5999794725936398,
+            1.5999794725936398,
+            1.6000000000000156,
+            1.6000000000000156,
+            1.6000000000000156,
+            1.5999794725936398
+          ],
+          "monopole_free_fraction": 0.995,
+          "first_scored_sweep_without_monopoles": 4000,
+          "monopole_free_fraction_by_five_blocks": [
+            1.0,
+            0.9916666666666667,
+            1.0,
+            0.9916666666666667,
+            0.9916666666666667
+          ],
+          "rms_winding": [
+            0.000318943976924893,
+            0.000318943976924893,
+            0.0,
+            0.0,
+            0.0,
+            0.000637887953849786
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.734777878277376,
+          "blocked_gap_error": 0.013607793167690596,
+          "magnetic_correlations": [
+            0.16584378694312937,
+            0.07655047514389217,
+            0.036718712634892445,
+            0.017399606653138527
+          ],
+          "blocked_magnetic_errors": [
+            0.0012772757610005556,
+            0.0015539549280671695,
+            0.0011726205214460305,
+            0.001329634270495705
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 9756,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            6,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              378,
+              378
+            ],
+            [
+              0,
+              346,
+              346
+            ],
+            [
+              2,
+              1580,
+              2979
+            ],
+            [
+              0,
+              343,
+              343
+            ],
+            [
+              0,
+              1212,
+              2215
+            ],
+            [
+              0,
+              1934,
+              3495
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.18746468427236182,
+            0.12404161387381173,
+            0.10867689402008052,
+            0.10404917407247882,
+            0.13676413829809914,
+            0.12388248442465925,
+            0.1152143841567913,
+            0.10810693604565538
+          ],
+          "blocked_correlator_errors": [
+            0.001241654799400417,
+            0.0007532396615155038,
+            0.0008576451598300898,
+            0.0012660844310508515,
+            0.0009498060549183424,
+            0.002158600549916443,
+            0.000971457659992729,
+            0.0014653685409430277
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.6180446478320396,
+            "coulomb_coefficient_block_error": 0.007636105959618214,
+            "linear_coefficient": 0.010332080951258054,
+            "linear_coefficient_block_error": 0.00018655480588810862,
+            "coulomb_rms_residual": 0.00035592779459636475,
+            "linear_rms_residual": 0.006007317867534407
+          }
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": {
+        "seeds": [
+          6511,
+          6512
+        ],
+        "difference_in_blocked_errors": 0.6680534269994057
+      },
+      "largest_charge_start_disagreement": {
+        "seeds": [
+          6510,
+          6512
+        ],
+        "difference_in_blocked_errors": 2.247062817426204
+      },
+      "free_photon_gap": 0.7478194015888059,
+      "all_target_samples": {
+        "helicity": 1.599980619351233,
+        "helicity_error": 7.268716050377539e-06,
+        "gap": 0.7404256833251441,
+        "gap_error": 0.009878528807060622,
+        "combined_coulomb_and_linear_fit": {
+          "coulomb_coefficient": 0.618900772963036,
+          "linear_term": 0.00021353671794717665,
+          "coulomb_blocked_error": 0.009168939690836696,
+          "linear_blocked_error": 0.0002628477504666452
+        },
+        "polyakov_pair_correlators": [
+          0.18879276356959407,
+          0.12421766627941253,
+          0.10816452363167661,
+          0.104430738735257,
+          0.13881439337415438,
+          0.12393244420626323,
+          0.11571830823557107,
+          0.10826892593532185
+        ],
+        "blocked_correlator_errors": [
+          0.0005881471171995189,
+          0.0005852812735317397,
+          0.0006480453841981153,
+          0.0008628186213932977,
+          0.000630646909970017,
+          0.0010199413569954852,
+          0.0004919021587337598,
+          0.000717308353181021
+        ],
+        "finite_box_fit": {
+          "charge_distance_offsets": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ]
+          ],
+          "periodic_green_function": [
+            0.0582644795569437,
+            0.016175943033463376,
+            0.0030222213633437716,
+            -0.00023622667312892236,
+            0.027689608479480522,
+            0.016350387811374573,
+            0.009430520570123217,
+            0.0023095950829928403
+          ],
+          "coulomb_coefficient": 0.6279076689306865,
+          "coulomb_coefficient_block_error": 0.006228581045720507,
+          "linear_coefficient": 0.010512626964420171,
+          "linear_coefficient_block_error": 0.00016128724063421297,
+          "coulomb_rms_residual": 0.00019401202524762484,
+          "linear_rms_residual": 0.006073425546495065
+        }
+      }
+    },
+    {
+      "capacity": 16,
+      "L": 8,
+      "twist": 0.5,
+      "cycle": 2,
+      "runs": [
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "cold",
+          "seed": 1760,
+          "initial_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 2400,
+          "first_scored_sweep": 3230,
+          "target_visits_stride": 2,
+          "measurements": 1600,
+          "target_chains_sha256": "4556d332ab050b6548af22fa9affa1e2d1ec0fd488715cb68ef84208244e4338",
+          "mean_helicity": -0.4726233312791208,
+          "blocked_helicity_error": 0.05154574409800843,
+          "helicity_by_orientation": [
+            1.5999691574861985,
+            1.599961490230045,
+            -10.835593577297868,
+            1.599984578743075,
+            1.599961490230045,
+            1.5999768729337798
+          ],
+          "monopole_free_fraction": 0.986875,
+          "first_scored_sweep_without_monopoles": 3230,
+          "monopole_free_fraction_by_five_blocks": [
+            0.984375,
+            0.996875,
+            0.9875,
+            0.98125,
+            0.984375
+          ],
+          "rms_winding": [
+            0.000390625,
+            0.00043673202685542766,
+            0.6614232940604536,
+            0.0002762135864009951,
+            0.0008734640537108553,
+            0.0006765823467065927
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            900,
+            700,
+            0,
+            34,
+            35
+          ],
+          "sector_effective_sample_count": 81.26591003912131,
+          "effective_photon_gap": 0.741724054381348,
+          "blocked_gap_error": 0.0110899623009427,
+          "magnetic_correlations": [
+            0.16731702064575482,
+            0.07766435113008612,
+            0.03699481114298038,
+            0.0175100669991501
+          ],
+          "blocked_magnetic_errors": [
+            0.0008530084537606598,
+            0.0006388912646264354,
+            0.0006657105885458957,
+            0.0007170463463105525
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 50267,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            21,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              73,
+              30786,
+              50267
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "temporal winding",
+          "seed": 1762,
+          "initial_winding": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 2400,
+          "first_scored_sweep": 2498,
+          "target_visits_stride": 2,
+          "measurements": 1600,
+          "target_chains_sha256": "bfa99bc2f5457f3f22d60e301e414ddfb0f81bd55755a3ecc64015ca4ee4ab91",
+          "mean_helicity": -0.5007135329986939,
+          "blocked_helicity_error": 0.020042697120659703,
+          "helicity_by_orientation": [
+            1.599969234592483,
+            1.599938488461585,
+            -11.004096422419684,
+            1.5999460304200264,
+            1.5999691767627695,
+            1.5999922941906564
+          ],
+          "monopole_free_fraction": 0.983125,
+          "first_scored_sweep_without_monopoles": 2498,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9875,
+            0.971875,
+            0.9875,
+            0.984375,
+            0.984375
+          ],
+          "rms_winding": [
+            0.000390625,
+            0.0005524271728019902,
+            0.7237060575701104,
+            0.0005167483029423029,
+            0.00078125,
+            0.000390625
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            762,
+            838,
+            0,
+            38,
+            38
+          ],
+          "sector_effective_sample_count": 85.46897829861163,
+          "effective_photon_gap": 0.7715265937744906,
+          "blocked_gap_error": 0.01437937263445626,
+          "magnetic_correlations": [
+            0.16675122344859056,
+            0.07653545931104631,
+            0.03538551301844537,
+            0.016582853131537303
+          ],
+          "blocked_magnetic_errors": [
+            0.0007962664617435695,
+            0.0007112790060223772,
+            0.0008275262740696682,
+            0.0008945069661869696
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 59964,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            28,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              81,
+              36780,
+              59964
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": {
+        "seeds": [
+          1760,
+          1762
+        ],
+        "difference_in_blocked_errors": 1.6411885711163623
+      },
+      "largest_charge_start_disagreement": null,
+      "free_photon_gap": 0.7478194015888059,
+      "both_sector_directions_sampled_in_every_start": true
+    },
+    {
+      "capacity": 32,
+      "L": 8,
+      "twist": 0.5,
+      "cycle": 2,
+      "runs": [
+        {
+          "capacity": 32,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "cold",
+          "seed": 3360,
+          "initial_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 2400,
+          "first_scored_sweep": 2400,
+          "target_visits_stride": 2,
+          "measurements": 1600,
+          "target_chains_sha256": "9b5b3d2b4d75f30570a628c782e3983da7ab08d3c6269552dd6b94a81cb8d895",
+          "mean_helicity": -0.5049184655846453,
+          "blocked_helicity_error": 0.005509769741820213,
+          "helicity_by_orientation": [
+            1.5999769114869218,
+            1.5999769114869218,
+            -11.029379881494176,
+            1.599999999999952,
+            1.5999538133356062,
+            1.599961451676903
+          ],
+          "monopole_free_fraction": 0.985,
+          "first_scored_sweep_without_monopoles": 2400,
+          "monopole_free_fraction_by_five_blocks": [
+            0.990625,
+            0.99375,
+            0.98125,
+            0.978125,
+            0.98125
+          ],
+          "rms_winding": [
+            0.00033829117335329635,
+            0.00033829117335329635,
+            0.708817990118221,
+            0.0,
+            0.0009568319307746789,
+            0.0008734640537108553
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            796,
+            804,
+            0,
+            69,
+            68
+          ],
+          "sector_effective_sample_count": 162.8090866277293,
+          "effective_photon_gap": 0.760266323003927,
+          "blocked_gap_error": 0.0069251864066447255,
+          "magnetic_correlations": [
+            0.1672111672557057,
+            0.077713349656162,
+            0.03633734425019986,
+            0.01637831789712214
+          ],
+          "blocked_magnetic_errors": [
+            0.0008135482794867957,
+            0.0007345882206841571,
+            0.0005757798280804625,
+            0.0004321050902555939
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 36982,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            17,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              154,
+              22664,
+              36982
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "capacity": 32,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "temporal winding",
+          "seed": 3362,
+          "initial_winding": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 2400,
+          "first_scored_sweep": 2423,
+          "target_visits_stride": 2,
+          "measurements": 1600,
+          "target_chains_sha256": "7bc36a028bb6173d1a36833d5ecbb3682e6b9287ae3f7765df36b2e8f55cb108",
+          "mean_helicity": -0.4868326902107869,
+          "blocked_helicity_error": 0.030047103651284917,
+          "helicity_by_orientation": [
+            1.599915419225126,
+            1.5999922941906564,
+            -10.92084989473872,
+            1.5999768729337798,
+            1.5999768729337798,
+            1.5999922941906564
+          ],
+          "monopole_free_fraction": 0.985,
+          "first_scored_sweep_without_monopoles": 2423,
+          "monopole_free_fraction_by_five_blocks": [
+            0.978125,
+            0.99375,
+            0.98125,
+            0.9875,
+            0.984375
+          ],
+          "rms_winding": [
+            0.000647778279366289,
+            0.0001953125,
+            0.7394576647377814,
+            0.00033829117335329635,
+            0.0006765823467065927,
+            0.000390625
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            725,
+            875,
+            0,
+            66,
+            67
+          ],
+          "sector_effective_sample_count": 161.5512300313192,
+          "effective_photon_gap": 0.7676488519671907,
+          "blocked_gap_error": 0.006730630753133016,
+          "magnetic_correlations": [
+            0.16446984768617118,
+            0.07529740215505416,
+            0.034948485172620274,
+            0.01586298125817184
+          ],
+          "blocked_magnetic_errors": [
+            0.0008290093247015096,
+            0.0006124975192648024,
+            0.00043539108319293207,
+            0.00043064776728908566
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 34045,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            24,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              150,
+              20916,
+              34045
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": {
+        "seeds": [
+          3360,
+          3362
+        ],
+        "difference_in_blocked_errors": 0.7644663825158076
+      },
+      "largest_charge_start_disagreement": null,
+      "free_photon_gap": 0.7478194015888059,
+      "both_sector_directions_sampled_in_every_start": true
+    },
+    {
+      "capacity": 64,
+      "L": 8,
+      "twist": 0.5,
+      "cycle": 2,
+      "runs": [
+        {
+          "capacity": 64,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "cold",
+          "seed": 6560,
+          "initial_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 2400,
+          "first_scored_sweep": 2403,
+          "target_visits_stride": 2,
+          "measurements": 1600,
+          "target_chains_sha256": "75e75f4fb542bd9e2fc3a1332fd36c198c8223a085cfd16024e1be375c016b2a",
+          "mean_helicity": -0.5018112517971772,
+          "blocked_helicity_error": 0.011897119703143753,
+          "helicity_by_orientation": [
+            1.5999768729337798,
+            1.5999768729337798,
+            -11.010728758024074,
+            1.5999537555058927,
+            1.599961451676903,
+            1.5999922941906564
+          ],
+          "monopole_free_fraction": 0.986875,
+          "first_scored_sweep_without_monopoles": 2415,
+          "monopole_free_fraction_by_five_blocks": [
+            0.990625,
+            0.98125,
+            0.98125,
+            0.9875,
+            0.99375
+          ],
+          "rms_winding": [
+            0.00033829117335329635,
+            0.00033829117335329635,
+            0.7220038228871589,
+            0.00047841596538733945,
+            0.0008734640537108553,
+            0.000390625
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            766,
+            834,
+            0,
+            125,
+            125
+          ],
+          "sector_effective_sample_count": 346.5798150614687,
+          "effective_photon_gap": 0.7583473720948214,
+          "blocked_gap_error": 0.007920031482981753,
+          "magnetic_correlations": [
+            0.16803001803534057,
+            0.07759944893390966,
+            0.03635384935692479,
+            0.01688948728502237
+          ],
+          "blocked_magnetic_errors": [
+            0.0007634935298330993,
+            0.0006335381756432584,
+            0.00043970657200612014,
+            0.0004274793845246352
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 22965,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            11,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              296,
+              14256,
+              22965
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "capacity": 64,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "temporal winding",
+          "seed": 6562,
+          "initial_winding": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 2,
+          "burn_minimum_sweeps": 2400,
+          "first_scored_sweep": 2401,
+          "target_visits_stride": 2,
+          "measurements": 1600,
+          "target_chains_sha256": "d5e0dee8a478687bf88ffb9fd5f34e7218a6fdccd35ee4eaaab5b72a7c930f63",
+          "mean_helicity": -0.5023861417961125,
+          "blocked_helicity_error": 0.00999464751359517,
+          "helicity_by_orientation": [
+            1.5999537555058927,
+            1.5999922941906564,
+            -11.014139674992348,
+            1.5999615673363294,
+            1.5999229129921393,
+            1.5999922941906564
+          ],
+          "monopole_free_fraction": 0.984375,
+          "first_scored_sweep_without_monopoles": 2401,
+          "monopole_free_fraction_by_five_blocks": [
+            0.984375,
+            0.98125,
+            0.99375,
+            0.978125,
+            0.984375
+          ],
+          "rms_winding": [
+            0.00047841596538733945,
+            0.0001953125,
+            0.7206769769985588,
+            0.00043673202685542766,
+            0.0012352647110032732,
+            0.000390625
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            769,
+            831,
+            0,
+            140,
+            139
+          ],
+          "sector_effective_sample_count": 297.4886695582595,
+          "effective_photon_gap": 0.7571908999082432,
+          "blocked_gap_error": 0.012015768456444023,
+          "magnetic_correlations": [
+            0.1679721763849447,
+            0.07805352322727348,
+            0.03660892959017327,
+            0.01747363806293011
+          ],
+          "blocked_magnetic_errors": [
+            0.0006824458671677674,
+            0.0007753542225893591,
+            0.0007397309838335211,
+            0.0006064028381698933
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 23819,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            13,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              349,
+              14879,
+              23819
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": {
+        "seeds": [
+          6560,
+          6562
+        ],
+        "difference_in_blocked_errors": 0.08035988035763278
+      },
+      "largest_charge_start_disagreement": null,
+      "free_photon_gap": 0.7478194015888059,
+      "both_sector_directions_sampled_in_every_start": true
+    },
+    {
+      "capacity": 16,
+      "L": 8,
+      "twist": 0.5,
+      "cycle": 0,
+      "runs": [
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "cold",
+          "seed": 1900,
+          "initial_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 0,
+          "burn_minimum_sweeps": 2400,
+          "first_scored_sweep": 2400,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "c9cfaea64cac903b8fc0a877b917614f0cabedd65723cdfb78e3d1c1a0da17a8",
+          "mean_helicity": 1.5999931689543467,
+          "blocked_helicity_error": 4.5438765121197384e-06,
+          "helicity_by_orientation": [
+            1.6000000000000156,
+            1.6000000000000156,
+            1.5999999999998344,
+            1.6000000000000156,
+            1.5999590137261832,
+            1.6000000000000156
+          ],
+          "monopole_free_fraction": 0.9966666666666667,
+          "first_scored_sweep_without_monopoles": 2400,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9916666666666667,
+            1.0,
+            1.0,
+            0.9916666666666667,
+            1.0
+          ],
+          "rms_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0009021097956087903,
+            0.0
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.735616918948868,
+          "blocked_gap_error": 0.018886165618569893,
+          "magnetic_correlations": [
+            0.170129657686518,
+            0.0802033767132087,
+            0.038438580976913925,
+            0.017791845973419217
+          ],
+          "blocked_magnetic_errors": [
+            0.0022807595579607508,
+            0.002079168451547736,
+            0.001558980479246588,
+            0.001093861050405829
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 3598,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            1,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "temporal winding",
+          "seed": 1902,
+          "initial_winding": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 0,
+          "burn_minimum_sweeps": 2400,
+          "first_scored_sweep": 2400,
+          "target_visits_stride": 2,
+          "measurements": 600,
+          "target_chains_sha256": "d2f41462984b611a41229915cecca82964fbf2bf2797156c5d057edd9a51ad96",
+          "mean_helicity": 1.599986292216095,
+          "blocked_helicity_error": 5.606542634325218e-06,
+          "helicity_by_orientation": [
+            1.6000000000000156,
+            1.6000000000000156,
+            1.599958876648163,
+            1.6000000000000156,
+            1.5999588766483444,
+            1.6000000000000156
+          ],
+          "monopole_free_fraction": 0.9933333333333333,
+          "first_scored_sweep_without_monopoles": 2400,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9916666666666667,
+            0.9916666666666667,
+            0.9916666666666667,
+            0.9916666666666667,
+            1.0
+          ],
+          "rms_winding": [
+            0.0,
+            0.0,
+            1.000000406900959,
+            0.0,
+            0.0009021097956087903,
+            0.0
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            0,
+            600,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.725473742554939,
+          "blocked_gap_error": 0.02207265849245731,
+          "magnetic_correlations": [
+            0.16891417064234276,
+            0.07966042280387725,
+            0.038568117108995145,
+            0.018888930347315914
+          ],
+          "blocked_magnetic_errors": [
+            0.00228981143185396,
+            0.0019149601341148762,
+            0.0015435346318532868,
+            0.0015547113543100018
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 3598,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            1,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": {
+        "seeds": [
+          1900,
+          1902
+        ],
+        "difference_in_blocked_errors": 0.34916538700551986
+      },
+      "largest_charge_start_disagreement": null,
+      "free_photon_gap": 0.7478194015888059,
+      "both_sector_directions_sampled_in_every_start": false
+    }
+  ]
+}

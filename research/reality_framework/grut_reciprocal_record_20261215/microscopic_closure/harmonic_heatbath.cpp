@@ -6,8 +6,11 @@
 
 namespace {
 
-// This single capacity is divisible by every oriented area in the registered boxes.
-constexpr int capacity = 1152;
+// The default capacity is divisible by every oriented area in the registered boxes.
+#ifndef GRUT_VILLAIN_CAPACITY
+#define GRUT_VILLAIN_CAPACITY 1152
+#endif
+constexpr int capacity = GRUT_VILLAIN_CAPACITY;
 constexpr double quantum = 2*pi/capacity;
 constexpr std::array<std::array<int, 6>, 4> cubes =
     {{{0, 1, 2, 0, 1, 3}, {0, 1, 3, 0, 2, 4}, {0, 2, 3, 1, 2, 5}, {1, 2, 3, 3, 4, 5}}};
@@ -204,6 +207,9 @@ struct LiftedField {
     double beta, twist, sigma;
     int temporal_plane = 2;
     std::array<std::vector<std::array<int, 2>>, 6> shift_chart;
+    std::array<std::vector<int>, 6> shift_faces;
+    int auxiliary_plane = -1;
+    std::vector<double> auxiliary_exact_form;
 
     LiftedField(const Mesh& mesh, double beta_value, double theta, int start, Noise& rng)
         : links(4*mesh.volume), lifts(6*mesh.volume), beta(beta_value), twist(theta),
@@ -222,15 +228,22 @@ struct LiftedField {
         }
         for (int p = 0; p < 6; ++p) {
             const int nx = mesh.side, ny = pairs[p][1] == 3 ? mesh.time : mesh.side;
-            assert(capacity % (nx * ny) == 0);
-            const int q = capacity/(nx * ny);
             auto& correction = shift_chart[p];
+            auto& gain = shift_faces[p];
             correction.resize(nx*ny);
+            gain.resize(nx*ny);
+            int rows = 0;
             for (int y = 0; y < ny; ++y) {
+                int prefix = 0;
                 for (int x = 0; x < nx; ++x) {
-                    correction[y*nx+x] = {(x == nx-1) ? -nx*q*y : 0, q*x};
+                    const int j = y*nx+x;
+                    gain[j] = (j+1)*capacity/(nx*ny) - j*capacity/(nx*ny);
+                    correction[j] = {(x == nx-1) ? -rows : 0, prefix};
+                    prefix += gain[j];
                 }
+                rows += prefix;
             }
+            assert(rows == capacity);
         }
         if (start == 2) {
             shift(mesh, temporal_plane, 2);
@@ -252,6 +265,10 @@ struct LiftedField {
         return p == temporal_plane ? twist * capacity / area(mesh, p) : 0.;
     }
 
+    double auxiliary_offset(int tile) const {
+        return tile%6 == auxiliary_plane ? auxiliary_exact_form[tile/6] : 0.;
+    }
+
     void check(const Mesh& mesh) const {
         std::array<long, 6> direct{};
         for (int x = 0; x < mesh.volume; ++x) {
@@ -270,7 +287,8 @@ struct LiftedField {
             for (int encoded : mesh.incident[link]) {
                 const int tile = std::abs(encoded)-1;
                 linear += (encoded > 0 ? 1. : -1.)
-                          * (lifts[tile] + (tile%6 == temporal_plane ? offset_t : 0.));
+                          * (lifts[tile] + (tile%6 == temporal_plane ? offset_t : 0.)
+                             + auxiliary_offset(tile));
             }
             const int move = draw_discrete_normal(-linear/6, sigma, rng);
             links[link] = canonical(links[link] + move);
@@ -284,7 +302,8 @@ struct LiftedField {
             for (int x = 0; x < mesh.volume; ++x) {
                 const int tile = 6*x+p;
                 const int change = rng.integer() & 1 ? capacity : -capacity;
-                const double delta = beta*quantum*quantum * change * (lifts[tile] + ext + .5*change);
+                const double delta = beta*quantum*quantum * change
+                                    * (lifts[tile] + ext + auxiliary_offset(tile) + .5*change);
                 if (delta <= 0. || rng.uniform() < std::exp(-delta)) {
                     lifts[tile] += change;
                     sum[p] += change;
@@ -305,7 +324,8 @@ struct LiftedField {
             const auto [node, plane, value] = item;
             const int gain = sign*value;
             const int flat = 6*translate(mesh, x, node)+plane;
-            difference += gain * (lifts[flat] + (plane==temporal_plane ? ext : 0.) + .5*gain);
+            difference += gain * (lifts[flat] + (plane==temporal_plane ? ext : 0.)
+                                  + auxiliary_offset(flat) + .5*gain);
         }
         const double change = -beta*quantum*quantum*difference+currents.log_reverse_ratio(x,p,sign);
         if (change < 0. && rng.uniform() >= std::exp(change)) {
@@ -415,7 +435,8 @@ struct LiftedField {
         const double ext = offset(mesh, temporal_plane);
         for (int tile = 0; tile < static_cast<int>(lifts.size()); ++tile) {
             const int gain = delta_faces[tile];
-            difference += gain*(lifts[tile]+(tile%6 == temporal_plane ? ext : 0.)+.5*gain);
+            difference += gain*(lifts[tile]+(tile%6 == temporal_plane ? ext : 0.)
+                                + auxiliary_offset(tile)+.5*gain);
         }
         const double change = -beta*quantum*quantum*difference+log_ratio;
         if (change < 0. && rng.uniform() >= std::exp(change)) {
@@ -440,14 +461,14 @@ struct LiftedField {
             return;
         }
         const auto [a, b] = pairs[p];
-        const int gain = capacity*m/area(mesh, p);
         for (int x = 0; x < mesh.volume; ++x) {
-            const auto [da, db] = shift_chart[p][mesh.coord[x][a]+mesh.side*mesh.coord[x][b]];
+            const int loc = mesh.coord[x][a]+mesh.side*mesh.coord[x][b];
+            const auto [da, db] = shift_chart[p][loc];
             links[4*x+a] = canonical(links[4*x+a]+m*da);
             links[4*x+b] = canonical(links[4*x+b]+m*db);
-            lifts[6*x+p] += gain;
+            lifts[6*x+p] += m*shift_faces[p][loc];
         }
-        sum[p] += static_cast<long>(gain) * mesh.volume;
+        sum[p] += static_cast<long>(capacity)*m*(mesh.volume/area(mesh, p));
     }
 
     double winding(const Mesh& mesh, int p) const {
@@ -455,6 +476,7 @@ struct LiftedField {
     }
 
     int harmonic_heatbath(const Mesh& mesh, int p, Noise& rng) {
+        assert(capacity % area(mesh,p) == 0 && auxiliary_plane < 0);
         const double center = -winding(mesh, p) - (p == temporal_plane ? twist : 0.);
         const double area_factor = static_cast<double>(mesh.volume)/std::pow(area(mesh, p), 2);
         const double stiffness = 2*pi*pi*beta*area_factor;
@@ -540,6 +562,7 @@ struct LiftedField {
 
 } // namespace
 
+#ifndef GRUT_HARMONIC_LIBRARY
 int main(int argc, char** argv) {
     if (argc < 9 || argc > 12) {
         std::cerr << "Usage: harmonic_heatbath L beta burn samples stride start twist_quanta output [projected_sheets [ribbons [seed_offset]]]\n";
@@ -621,3 +644,4 @@ int main(int argc, char** argv) {
         out << "Q " << ribbon_accepted << ' ' << ribbon_attempts << '\n';
     }
 }
+#endif

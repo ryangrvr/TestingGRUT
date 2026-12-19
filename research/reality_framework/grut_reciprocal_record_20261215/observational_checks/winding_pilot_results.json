@@ -1,0 +1,1315 @@
+{
+  "coarse_theta_bounds": [
+    {
+      "capacity": 16,
+      "spatial_size": 4,
+      "zero_source_theta_error": 1.5322859269035997e-05,
+      "source_numerator_correction": 0.00021959456513538376,
+      "sector_distribution_total_variation_bound": 1.5323094062649887e-05,
+      "unit_polyakov_pair_absolute_error_bound": 0.00025024411812886075
+    },
+    {
+      "capacity": 16,
+      "spatial_size": 6,
+      "zero_source_theta_error": 6.956003462980225e-05,
+      "source_numerator_correction": 0.0010144620117201967,
+      "sector_distribution_total_variation_bound": 6.956487356481643e-05,
+      "unit_polyakov_pair_absolute_error_bound": 0.001153662329771411
+    },
+    {
+      "capacity": 16,
+      "spatial_size": 8,
+      "zero_source_theta_error": 0.0002198605800342259,
+      "source_numerator_correction": 0.003209715882472625,
+      "sector_distribution_total_variation_bound": 0.00021990892933898505,
+      "unit_polyakov_pair_absolute_error_bound": 0.003650239586333792
+    },
+    {
+      "capacity": 16,
+      "spatial_size": 10,
+      "zero_source_theta_error": 0.0005368540502808859,
+      "source_numerator_correction": 0.007854356127783249,
+      "sector_distribution_total_variation_bound": 0.000537142417363225,
+      "unit_polyakov_pair_absolute_error_bound": 0.00893285987034701
+    },
+    {
+      "capacity": 32,
+      "spatial_size": 8,
+      "zero_source_theta_error": 1.774241108307571e-30,
+      "source_numerator_correction": 2.6332072789360677e-28,
+      "sector_distribution_total_variation_bound": 1.774241108307571e-30,
+      "unit_polyakov_pair_absolute_error_bound": 2.668692101102219e-28
+    },
+    {
+      "capacity": 64,
+      "spatial_size": 8,
+      "zero_source_theta_error": 1.0431265050588127e-134,
+      "source_numerator_correction": 2.297639028333422e-130,
+      "sector_distribution_total_variation_bound": 1.0431265050588127e-134,
+      "unit_polyakov_pair_absolute_error_bound": 2.2978476536344337e-130
+    }
+  ],
+  "fine_reference_transfer": {
+    "fine_reference_capacity": 1152,
+    "ref_data_path": "microscopic_closure/confirmed_winding_results.json",
+    "fine_reference_helicity": 1.5999738737315337,
+    "coarse_helicity_interval_at_fixed_fine_mean": [
+      1.5999738622407342,
+      1.5999738852172816
+    ],
+    "fit_transfer_using_fine_reference_mean_and_error_sensitivity": [
+      {
+        "blocked_errors_added": 0,
+        "rms_potential_change_bound": 0.0019012530989397157,
+        "periodic_coulomb_rms_upper": 0.0019793263169831272,
+        "linear_rms_lower": 0.0041780935441301965
+      },
+      {
+        "blocked_errors_added": 1,
+        "rms_potential_change_bound": 0.002136669404556277,
+        "periodic_coulomb_rms_upper": 0.0022147426225996884,
+        "linear_rms_lower": 0.0039426772385136345
+      },
+      {
+        "blocked_errors_added": 4,
+        "rms_potential_change_bound": 0.002851066357875979,
+        "periodic_coulomb_rms_upper": 0.0029291395759193906,
+        "linear_rms_lower": 0.0032282802851939327
+      }
+    ]
+  },
+  "periodic_trials": [
+    {
+      "capacity": 16,
+      "L": 8,
+      "twist": 0.5,
+      "cycle": 1,
+      "runs": [
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "cold",
+          "seed": 1001,
+          "initial_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 1,
+          "burn_minimum_sweeps": 800,
+          "first_scored_sweep": 852,
+          "target_visits_stride": 1,
+          "measurements": 240,
+          "target_chains_sha256": "72262ac6f393ac2ef4c20f4702ed41f2a4c23ae6c571281a4c1c186668859844",
+          "mean_helicity": 0.2736294404642941,
+          "blocked_helicity_error": 0.7409969828099907,
+          "helicity_by_orientation": [
+            1.6000000000000048,
+            1.599748333655142,
+            -6.357971690869396,
+            1.6000000000000048,
+            1.6000000000000048,
+            1.6000000000000048
+          ],
+          "monopole_free_fraction": 0.9791666666666666,
+          "first_scored_sweep_without_monopoles": 852,
+          "monopole_free_fraction_by_five_blocks": [
+            1.0,
+            0.9166666666666666,
+            1.0,
+            0.9791666666666666,
+            1.0
+          ],
+          "rms_winding": [
+            0.0,
+            0.0011276372445109878,
+            0.4425306015783918,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            193,
+            47,
+            0,
+            0,
+            1
+          ],
+          "sector_effective_sample_count": 5.349587392701523,
+          "effective_photon_gap": 0.7098536610226163,
+          "blocked_gap_error": 0.02130853318160406,
+          "magnetic_correlations": [
+            0.16648833473463295,
+            0.07705605439659029,
+            0.03789544575765757,
+            0.01887191859844376
+          ],
+          "blocked_magnetic_errors": [
+            0.00181269398181889,
+            0.0016100552706686765,
+            0.001437340449508516,
+            0.0018379702141908332
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 6602,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            5,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              4154,
+              6602
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "temporal winding",
+          "seed": 1002,
+          "initial_winding": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 1,
+          "burn_minimum_sweeps": 800,
+          "first_scored_sweep": 822,
+          "target_visits_stride": 1,
+          "measurements": 240,
+          "target_chains_sha256": "8d5379ce33c5e0594dbe34c18b2ce949ca4609c1fa8a196ec717ee6b1112797a",
+          "mean_helicity": -0.4145900544556347,
+          "blocked_helicity_error": 0.260036808542596,
+          "helicity_by_orientation": [
+            1.5999488099945391,
+            1.6000000000000048,
+            -10.4874379467229,
+            1.6000000000000048,
+            1.6000000000000048,
+            1.5999488099945391
+          ],
+          "monopole_free_fraction": 0.9875,
+          "first_scored_sweep_without_monopoles": 822,
+          "monopole_free_fraction_by_five_blocks": [
+            0.9791666666666666,
+            1.0,
+            0.9791666666666666,
+            0.9791666666666666,
+            1.0
+          ],
+          "rms_winding": [
+            0.000504294706537424,
+            0.0,
+            0.6291536780357702,
+            0.0,
+            0.0,
+            0.001008589413074848
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            145,
+            95,
+            0,
+            2,
+            2
+          ],
+          "sector_effective_sample_count": 6.644636238323901,
+          "effective_photon_gap": 0.6729249328803629,
+          "blocked_gap_error": 0.02940082402070353,
+          "magnetic_correlations": [
+            0.1667486656688949,
+            0.07887061081189026,
+            0.04025015590238627,
+            0.021065271769704137
+          ],
+          "blocked_magnetic_errors": [
+            0.0018030062437162312,
+            0.0019272254683794854,
+            0.0019348517726461183,
+            0.0019412275235624128
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 4914,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            3,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              3042,
+              4914
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": {
+        "seeds": [
+          1001,
+          1002
+        ],
+        "difference_in_blocked_errors": 1.0170224395196834
+      },
+      "largest_charge_start_disagreement": null,
+      "free_photon_gap": 0.7478194015888059,
+      "both_sector_directions_sampled_in_every_start": false
+    },
+    {
+      "capacity": 16,
+      "L": 8,
+      "twist": 0.5,
+      "cycle": 0,
+      "runs": [
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.5,
+          "start": "cold",
+          "seed": 1003,
+          "initial_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cycle": 0,
+          "burn_minimum_sweeps": 800,
+          "first_scored_sweep": 800,
+          "target_visits_stride": 1,
+          "measurements": 240,
+          "target_chains_sha256": "d7cb2f37d18f1188b05a31b751d5f835d5ecf401eba049b3c445591d3c0d17dd",
+          "mean_helicity": 1.5999663016979657,
+          "blocked_helicity_error": 3.363484010130425e-05,
+          "helicity_by_orientation": [
+            1.6000000000000048,
+            1.6000000000000048,
+            1.6000000000001542,
+            1.5997978101876213,
+            1.6000000000000048,
+            1.6000000000000048
+          ],
+          "monopole_free_fraction": 0.9833333333333333,
+          "first_scored_sweep_without_monopoles": 800,
+          "monopole_free_fraction_by_five_blocks": [
+            1.0,
+            1.0,
+            1.0,
+            0.9166666666666666,
+            1.0
+          ],
+          "rms_winding": [
+            0.0,
+            0.0,
+            0.0,
+            0.001008589413074848,
+            0.0,
+            0.0
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            240,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.7506740204593313,
+          "blocked_gap_error": 0.040145993119520884,
+          "magnetic_correlations": [
+            0.1615507853223582,
+            0.07491546389609131,
+            0.035367079860509576,
+            0.017786667111104347
+          ],
+          "blocked_magnetic_errors": [
+            0.0035018357423224995,
+            0.003030720690710501,
+            0.002422260560121793,
+            0.0016701411249450048
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 1039,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            0,
+            0
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": null,
+      "largest_charge_start_disagreement": null,
+      "free_photon_gap": 0.7478194015888059,
+      "both_sector_directions_sampled_in_every_start": false
+    },
+    {
+      "capacity": 16,
+      "L": 8,
+      "twist": 0.0,
+      "cycle": 1,
+      "runs": [
+        {
+          "capacity": 16,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "random",
+          "seed": 16114,
+          "initial_winding": [
+            -1.7421875,
+            -1.7109375,
+            -4.765625,
+            -2.046875,
+            -3.796875,
+            -4.296875
+          ],
+          "cycle": 1,
+          "burn_minimum_sweeps": 9000,
+          "first_scored_sweep": 9099,
+          "target_visits_stride": 2,
+          "measurements": 520,
+          "target_chains_sha256": "139bf61cfbe00ad0c85c441ba9da2150227b2be9d95c9a679397826b131f6712",
+          "mean_helicity": 0.14998909923929613,
+          "blocked_helicity_error": 0.7261826499247226,
+          "helicity_by_orientation": [
+            1.277304086102297,
+            -5.817980615352455,
+            1.0378505199493053,
+            1.3049616540604583,
+            1.5837871033953015,
+            1.5140118472808692
+          ],
+          "monopole_free_fraction": 0.7480769230769231,
+          "first_scored_sweep_without_monopoles": 15537,
+          "monopole_free_fraction_by_five_blocks": [
+            0.0,
+            0.7596153846153846,
+            0.9903846153846154,
+            1.0,
+            0.9903846153846154
+          ],
+          "rms_winding": [
+            0.04270845547981282,
+            0.21989793664121202,
+            0.11445327882964196,
+            0.04082128294070975,
+            0.018827464180072764,
+            0.04486370083535498
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            520,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.8043482599473438,
+          "blocked_gap_error": 0.04111382570443756,
+          "magnetic_correlations": [
+            0.17612936162998186,
+            0.08035870654905249,
+            0.03595267897663995,
+            0.015813268717625045
+          ],
+          "blocked_magnetic_errors": [
+            0.00537455573065154,
+            0.0020653701927437866,
+            0.001575273936095119,
+            0.0015779245025490042
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 33179,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            1198,
+            1
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              3452,
+              5799
+            ],
+            [
+              2,
+              4966,
+              8333
+            ],
+            [
+              1,
+              4032,
+              6781
+            ],
+            [
+              1,
+              2203,
+              3667
+            ],
+            [
+              0,
+              1834,
+              3174
+            ],
+            [
+              1,
+              3244,
+              5425
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.1844308218989332,
+            0.11717501795577046,
+            0.10017287849020753,
+            0.09570229212803438,
+            0.13403149511542536,
+            0.11645488806688395,
+            0.10792825436288399,
+            0.09799152768490678
+          ],
+          "blocked_correlator_errors": [
+            0.002938676423827024,
+            0.004258627518327166,
+            0.004973047888376778,
+            0.005354505015503527,
+            0.0035138567326777046,
+            0.0046489409443540184,
+            0.004898662902512897,
+            0.005673232289351742
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.7035919425208,
+            "coulomb_coefficient_block_error": 0.044562187848607354,
+            "linear_coefficient": 0.011927401193322262,
+            "linear_coefficient_block_error": 0.0008584781698170338,
+            "coulomb_rms_residual": 0.0005684024267801913,
+            "linear_rms_residual": 0.006612586972125414
+          }
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": null,
+      "largest_charge_start_disagreement": null,
+      "free_photon_gap": 0.7478194015888059,
+      "all_target_samples": {
+        "helicity": 0.14998909923929613,
+        "helicity_error": 0.7261826499247226,
+        "gap": 0.8043482599473438,
+        "gap_error": 0.04111382570443756,
+        "combined_coulomb_and_linear_fit": {
+          "coulomb_coefficient": 0.6726079005946297,
+          "linear_term": 0.0007345738915400437,
+          "coulomb_blocked_error": 0.03261964868827117,
+          "linear_blocked_error": 0.0005137453374677845
+        },
+        "polyakov_pair_correlators": [
+          0.1844308218989332,
+          0.11717501795577046,
+          0.10017287849020753,
+          0.09570229212803438,
+          0.13403149511542536,
+          0.11645488806688395,
+          0.10792825436288399,
+          0.09799152768490678
+        ],
+        "blocked_correlator_errors": [
+          0.002938676423827024,
+          0.004258627518327166,
+          0.004973047888376778,
+          0.005354505015503527,
+          0.0035138567326777046,
+          0.0046489409443540184,
+          0.004898662902512897,
+          0.005673232289351742
+        ],
+        "finite_box_fit": {
+          "charge_distance_offsets": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ]
+          ],
+          "periodic_green_function": [
+            0.0582644795569437,
+            0.016175943033463376,
+            0.0030222213633437716,
+            -0.00023622667312892236,
+            0.027689608479480522,
+            0.016350387811374573,
+            0.009430520570123217,
+            0.0023095950829928403
+          ],
+          "coulomb_coefficient": 0.7035919425208,
+          "coulomb_coefficient_block_error": 0.044562187848607354,
+          "linear_coefficient": 0.011927401193322262,
+          "linear_coefficient_block_error": 0.0008584781698170338,
+          "coulomb_rms_residual": 0.0005684024267801913,
+          "linear_rms_residual": 0.006612586972125414
+        }
+      }
+    },
+    {
+      "capacity": 32,
+      "L": 8,
+      "twist": 0.0,
+      "cycle": 1,
+      "runs": [
+        {
+          "capacity": 32,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "random",
+          "seed": 32114,
+          "initial_winding": [
+            -1.015625,
+            -1.0234375,
+            -1.734375,
+            -0.8671875,
+            -1.296875,
+            -1.625
+          ],
+          "cycle": 1,
+          "burn_minimum_sweeps": 6500,
+          "first_scored_sweep": 6910,
+          "target_visits_stride": 2,
+          "measurements": 520,
+          "target_chains_sha256": "e409442c4b5fcca2a961f1497601fb7084c834085815c18cfdfb7c6f616f65a0",
+          "mean_helicity": 0.6537517540872733,
+          "blocked_helicity_error": 0.4389658553685073,
+          "helicity_by_orientation": [
+            1.5944512675257039,
+            1.595387127943026,
+            1.590618081441396,
+            -2.3257008505625754,
+            0.8029133745602923,
+            0.6648415236157967
+          ],
+          "monopole_free_fraction": 0.7653846153846153,
+          "first_scored_sweep_without_monopoles": 9145,
+          "monopole_free_fraction_by_five_blocks": [
+            0.0,
+            0.8365384615384616,
+            1.0,
+            1.0,
+            0.9903846153846154
+          ],
+          "rms_winding": [
+            0.005502983511154514,
+            0.004941058844013093,
+            0.0145836910441477,
+            0.15860455509800636,
+            0.1428345379394122,
+            0.1547509218275949
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            520,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 0.8063034964498531,
+          "blocked_gap_error": 0.040788852475929414,
+          "magnetic_correlations": [
+            0.1730295766066954,
+            0.07875590289821945,
+            0.03516671397065899,
+            0.016412530097594538
+          ],
+          "blocked_magnetic_errors": [
+            0.0038382526280193864,
+            0.0012154626612396024,
+            0.0013948056875389872,
+            0.001810556008148956
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 20421,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            880,
+            1
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              0,
+              2338,
+              3940
+            ],
+            [
+              0,
+              2842,
+              4926
+            ],
+            [
+              0,
+              744,
+              1375
+            ],
+            [
+              0,
+              3026,
+              5100
+            ],
+            [
+              2,
+              1404,
+              2450
+            ],
+            [
+              1,
+              1443,
+              2630
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.18405501126305066,
+            0.11587440635568445,
+            0.09850152633183347,
+            0.09418362140216269,
+            0.1331079287656375,
+            0.11813399553880873,
+            0.10745491932881653,
+            0.09787910476509111
+          ],
+          "blocked_correlator_errors": [
+            0.0032400608553949154,
+            0.004560082275217456,
+            0.006024690301486964,
+            0.0069933655689982405,
+            0.00378795392585383,
+            0.0041522331839928305,
+            0.0053222736967558715,
+            0.006891841154107505
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.7129410167212191,
+            "coulomb_coefficient_block_error": 0.05791998397859997,
+            "linear_coefficient": 0.012274431729242152,
+            "linear_coefficient_block_error": 0.0012640651216295098,
+            "coulomb_rms_residual": 0.0007586860972651842,
+            "linear_rms_residual": 0.006432862612873792
+          }
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": null,
+      "largest_charge_start_disagreement": null,
+      "free_photon_gap": 0.7478194015888059,
+      "all_target_samples": {
+        "helicity": 0.6537517540872733,
+        "helicity_error": 0.4389658553685073,
+        "gap": 0.8063034964498531,
+        "gap_error": 0.040788852475929414,
+        "combined_coulomb_and_linear_fit": {
+          "coulomb_coefficient": 0.6548665796958797,
+          "linear_term": 0.0013768366730960895,
+          "coulomb_blocked_error": 0.02713255042411469,
+          "linear_blocked_error": 0.0011003393646233904
+        },
+        "polyakov_pair_correlators": [
+          0.18405501126305066,
+          0.11587440635568445,
+          0.09850152633183347,
+          0.09418362140216269,
+          0.1331079287656375,
+          0.11813399553880873,
+          0.10745491932881653,
+          0.09787910476509111
+        ],
+        "blocked_correlator_errors": [
+          0.0032400608553949154,
+          0.004560082275217456,
+          0.006024690301486964,
+          0.0069933655689982405,
+          0.00378795392585383,
+          0.0041522331839928305,
+          0.0053222736967558715,
+          0.006891841154107505
+        ],
+        "finite_box_fit": {
+          "charge_distance_offsets": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ]
+          ],
+          "periodic_green_function": [
+            0.0582644795569437,
+            0.016175943033463376,
+            0.0030222213633437716,
+            -0.00023622667312892236,
+            0.027689608479480522,
+            0.016350387811374573,
+            0.009430520570123217,
+            0.0023095950829928403
+          ],
+          "coulomb_coefficient": 0.7129410167212191,
+          "coulomb_coefficient_block_error": 0.05791998397859997,
+          "linear_coefficient": 0.012274431729242152,
+          "linear_coefficient_block_error": 0.0012640651216295098,
+          "coulomb_rms_residual": 0.0007586860972651842,
+          "linear_rms_residual": 0.006432862612873792
+        }
+      }
+    },
+    {
+      "capacity": 64,
+      "L": 8,
+      "twist": 0.0,
+      "cycle": 1,
+      "runs": [
+        {
+          "capacity": 64,
+          "spatial_size": 8,
+          "twist_quanta": 0.0,
+          "start": "random",
+          "seed": 64114,
+          "initial_winding": [
+            -0.984375,
+            -0.6875,
+            -1.171875,
+            -1.0234375,
+            -0.875,
+            -0.875
+          ],
+          "cycle": 1,
+          "burn_minimum_sweeps": 6500,
+          "first_scored_sweep": 6549,
+          "target_visits_stride": 2,
+          "measurements": 520,
+          "target_chains_sha256": "6b682624660a52d439755b809a18b9dd1d4b86322824f2557fad734d35b2155d",
+          "mean_helicity": 1.5479482849139397,
+          "blocked_helicity_error": 0.010617740785941961,
+          "helicity_by_orientation": [
+            1.5834581926236906,
+            1.5999288705932964,
+            1.5843385730162147,
+            1.5882331247529056,
+            1.3483946203032413,
+            1.5833363281942903
+          ],
+          "monopole_free_fraction": 0.0,
+          "first_scored_sweep_without_monopoles": null,
+          "monopole_free_fraction_by_five_blocks": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rms_winding": [
+            0.19131976558716282,
+            0.000593401972900586,
+            0.018128729722353795,
+            0.19071758470414996,
+            0.08337526489117188,
+            0.019099801933376973
+          ],
+          "sample_sector_counts_0_minus1_other_then_minus1_to_0_and_0_to_minus1": [
+            520,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sector_effective_sample_count": 0.0,
+          "effective_photon_gap": 1.051799875419991,
+          "blocked_gap_error": 0.04092321528374346,
+          "magnetic_correlations": [
+            0.20744125097426058,
+            0.08469791294045963,
+            0.029585784205420056,
+            -0.0039937532401949916
+          ],
+          "blocked_magnetic_errors": [
+            0.002328136035284152,
+            0.0017758665188746187,
+            0.0015267197589511382,
+            0.0015936197519159571
+          ],
+          "seam_energy_check_error": 0.0,
+          "total_sweeps": 10155,
+          "accepted_monopole_elementary_and_ribbon_moves": [
+            1820,
+            1
+          ],
+          "cycle_winding_changes_accepted_attempted_by_orientation": [
+            [
+              1,
+              445,
+              445
+            ],
+            [
+              0,
+              429,
+              429
+            ],
+            [
+              0,
+              1672,
+              3072
+            ],
+            [
+              1,
+              417,
+              417
+            ],
+            [
+              1,
+              1675,
+              2974
+            ],
+            [
+              4,
+              1534,
+              2818
+            ]
+          ],
+          "polyakov_pair_correlators": [
+            0.1842981098188552,
+            0.1180815872499129,
+            0.1019819017999779,
+            0.09852952623509846,
+            0.13325907811711954,
+            0.11823845516965488,
+            0.10926308525967475,
+            0.10115625275333827
+          ],
+          "blocked_correlator_errors": [
+            0.0010111387409714647,
+            0.001448591390627079,
+            0.0013014414375192135,
+            0.0016308153634667605,
+            0.0017618300541238042,
+            0.0020580704792477864,
+            0.0014719374560806264,
+            0.0017093748813307192
+          ],
+          "finite_box_fit": {
+            "charge_distance_offsets": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ]
+            ],
+            "periodic_green_function": [
+              0.0582644795569437,
+              0.016175943033463376,
+              0.0030222213633437716,
+              -0.00023622667312892236,
+              0.027689608479480522,
+              0.016350387811374573,
+              0.009430520570123217,
+              0.0023095950829928403
+            ],
+            "coulomb_coefficient": 0.670208170415038,
+            "coulomb_coefficient_block_error": 0.011934698176231636,
+            "linear_coefficient": 0.01120476628764259,
+            "linear_coefficient_block_error": 0.0002540883271394624,
+            "coulomb_rms_residual": 0.00014606021704597757,
+            "linear_rms_residual": 0.006503622779641042
+          }
+        }
+      ],
+      "unfiltered_twist_or_monopole_start_disagreements": [],
+      "largest_spectrum_start_disagreement": null,
+      "largest_charge_start_disagreement": null,
+      "free_photon_gap": 0.7478194015888059,
+      "all_target_samples": {
+        "helicity": 1.5479482849139397,
+        "helicity_error": 0.010617740785941961,
+        "gap": 1.051799875419991,
+        "gap_error": 0.04092321528374346,
+        "combined_coulomb_and_linear_fit": {
+          "coulomb_coefficient": 0.6628682377174844,
+          "linear_term": 0.00017401612540205913,
+          "coulomb_blocked_error": 0.01857186575955148,
+          "linear_blocked_error": 0.00040514452783283367
+        },
+        "polyakov_pair_correlators": [
+          0.1842981098188552,
+          0.1180815872499129,
+          0.1019819017999779,
+          0.09852952623509846,
+          0.13325907811711954,
+          0.11823845516965488,
+          0.10926308525967475,
+          0.10115625275333827
+        ],
+        "blocked_correlator_errors": [
+          0.0010111387409714647,
+          0.001448591390627079,
+          0.0013014414375192135,
+          0.0016308153634667605,
+          0.0017618300541238042,
+          0.0020580704792477864,
+          0.0014719374560806264,
+          0.0017093748813307192
+        ],
+        "finite_box_fit": {
+          "charge_distance_offsets": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ]
+          ],
+          "periodic_green_function": [
+            0.0582644795569437,
+            0.016175943033463376,
+            0.0030222213633437716,
+            -0.00023622667312892236,
+            0.027689608479480522,
+            0.016350387811374573,
+            0.009430520570123217,
+            0.0023095950829928403
+          ],
+          "coulomb_coefficient": 0.670208170415038,
+          "coulomb_coefficient_block_error": 0.011934698176231636,
+          "linear_coefficient": 0.01120476628764259,
+          "linear_coefficient_block_error": 0.0002540883271394624,
+          "coulomb_rms_residual": 0.00014606021704597757,
+          "linear_rms_residual": 0.006503622779641042
+        }
+      }
+    }
+  ]
+}
