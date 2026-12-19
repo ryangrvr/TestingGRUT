@@ -1,0 +1,429 @@
+{
+  "record_budget": 384,
+  "local_attempt_budget": 2048,
+  "clock_gain": 12288.0,
+  "paired_ticks_per_local_attempt": 1000000000,
+  "calibrated_seam_rates": [
+    {
+      "rank": 1,
+      "alphabet": "axial",
+      "fast_pass_estimate": 0.0
+    },
+    {
+      "rank": 1,
+      "alphabet": "corners",
+      "fast_pass_estimate": 0.0
+    },
+    {
+      "rank": 1,
+      "alphabet": "radius2",
+      "fast_pass_estimate": 0.0
+    },
+    {
+      "rank": 2,
+      "alphabet": "axial",
+      "fast_pass_estimate": 0.09821200600324502
+    },
+    {
+      "rank": 2,
+      "alphabet": "corners",
+      "fast_pass_estimate": 0.10575754228323887
+    },
+    {
+      "rank": 2,
+      "alphabet": "radius2",
+      "fast_pass_estimate": 0.0
+    },
+    {
+      "rank": 3,
+      "alphabet": "axial",
+      "fast_pass_estimate": 0.16418094057915136
+    },
+    {
+      "rank": 3,
+      "alphabet": "corners",
+      "fast_pass_estimate": 0.3355482663040803
+    },
+    {
+      "rank": 3,
+      "alphabet": "radius2",
+      "fast_pass_estimate": 0.36376186080424283
+    },
+    {
+      "rank": 4,
+      "alphabet": "axial",
+      "fast_pass_estimate": 0.2639737920402981
+    },
+    {
+      "rank": 4,
+      "alphabet": "corners",
+      "fast_pass_estimate": 0.2515067693964483
+    },
+    {
+      "rank": 4,
+      "alphabet": "radius2",
+      "fast_pass_estimate": 0.10616922979700905
+    },
+    {
+      "rank": 5,
+      "alphabet": "axial",
+      "fast_pass_estimate": 0.1277383823687849
+    },
+    {
+      "rank": 5,
+      "alphabet": "corners",
+      "fast_pass_estimate": 0.012024022520892838
+    },
+    {
+      "rank": 5,
+      "alphabet": "radius2",
+      "fast_pass_estimate": 0.011146049045263572
+    },
+    {
+      "rank": 6,
+      "alphabet": "axial",
+      "fast_pass_estimate": 0.05174781736812371
+    },
+    {
+      "rank": 6,
+      "alphabet": "corners",
+      "fast_pass_estimate": 0.006922921093025916
+    },
+    {
+      "rank": 6,
+      "alphabet": "radius2",
+      "fast_pass_estimate": 0.006530410473392817
+    },
+    {
+      "rank": 7,
+      "alphabet": "axial",
+      "fast_pass_estimate": 0.021084563651490234
+    }
+  ],
+  "variable_rank_port_growth": [
+    {
+      "alphabet": "axial",
+      "seed_rank": 1,
+      "independent_attempts_per_port": 1,
+      "replays": 48,
+      "median": {
+        "records": 1.0,
+        "germs": 1.0,
+        "local_clock_attempts": 2.0,
+        "nucleations": 0.0,
+        "retirements": 0.0,
+        "largest_rank_three_germ": 0.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.0,
+        "largest_other_rank_germ": 1.0,
+        "maximum_rank_visited": 1.0
+      },
+      "grew_a_rank_three_germ": 1,
+      "formed_a_cubic_cell": 0,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 0,
+      "largest_rank_three_germ_over_replays": 1,
+      "hit_record_budget": 0,
+      "largest_other_rank_germ_over_replays": 3,
+      "largest_rank_visited": 3,
+      "largest_total_records": 5
+    },
+    {
+      "alphabet": "axial",
+      "seed_rank": 1,
+      "independent_attempts_per_port": 8,
+      "replays": 48,
+      "median": {
+        "records": 1.0,
+        "germs": 1.0,
+        "local_clock_attempts": 16.0,
+        "nucleations": 0.0,
+        "retirements": 0.0,
+        "largest_rank_three_germ": 0.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.0,
+        "largest_other_rank_germ": 1.0,
+        "maximum_rank_visited": 1.0
+      },
+      "grew_a_rank_three_germ": 18,
+      "formed_a_cubic_cell": 6,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 0,
+      "largest_rank_three_germ_over_replays": 38,
+      "hit_record_budget": 6,
+      "largest_other_rank_germ_over_replays": 112,
+      "largest_rank_visited": 7,
+      "largest_total_records": 384
+    },
+    {
+      "alphabet": "axial",
+      "seed_rank": 4,
+      "independent_attempts_per_port": 1,
+      "replays": 48,
+      "median": {
+        "records": 3.0,
+        "germs": 1.5,
+        "local_clock_attempts": 14.5,
+        "nucleations": 0.0,
+        "retirements": 0.0,
+        "largest_rank_three_germ": 0.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.0,
+        "largest_other_rank_germ": 2.0,
+        "maximum_rank_visited": 4.0
+      },
+      "grew_a_rank_three_germ": 16,
+      "formed_a_cubic_cell": 0,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 0,
+      "largest_rank_three_germ_over_replays": 3,
+      "hit_record_budget": 0,
+      "largest_other_rank_germ_over_replays": 10,
+      "largest_rank_visited": 6,
+      "largest_total_records": 45
+    },
+    {
+      "alphabet": "axial",
+      "seed_rank": 4,
+      "independent_attempts_per_port": 8,
+      "replays": 48,
+      "median": {
+        "records": 384.0,
+        "germs": 66.0,
+        "local_clock_attempts": 2042.0,
+        "nucleations": 30.0,
+        "retirements": 36.0,
+        "largest_rank_three_germ": 11.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.19519137596899225,
+        "largest_other_rank_germ": 91.0,
+        "maximum_rank_visited": 6.0
+      },
+      "grew_a_rank_three_germ": 48,
+      "formed_a_cubic_cell": 10,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 0,
+      "largest_rank_three_germ_over_replays": 26,
+      "hit_record_budget": 25,
+      "largest_other_rank_germ_over_replays": 200,
+      "largest_rank_visited": 7,
+      "largest_total_records": 384
+    },
+    {
+      "alphabet": "corners",
+      "seed_rank": 1,
+      "independent_attempts_per_port": 1,
+      "replays": 48,
+      "median": {
+        "records": 1.0,
+        "germs": 1.0,
+        "local_clock_attempts": 2.0,
+        "nucleations": 0.0,
+        "retirements": 0.0,
+        "largest_rank_three_germ": 0.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.0,
+        "largest_other_rank_germ": 1.0,
+        "maximum_rank_visited": 1.0
+      },
+      "grew_a_rank_three_germ": 2,
+      "formed_a_cubic_cell": 0,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 0,
+      "largest_rank_three_germ_over_replays": 7,
+      "hit_record_budget": 0,
+      "largest_other_rank_germ_over_replays": 7,
+      "largest_rank_visited": 5,
+      "largest_total_records": 44
+    },
+    {
+      "alphabet": "corners",
+      "seed_rank": 1,
+      "independent_attempts_per_port": 8,
+      "replays": 48,
+      "median": {
+        "records": 1.0,
+        "germs": 1.0,
+        "local_clock_attempts": 16.0,
+        "nucleations": 0.0,
+        "retirements": 0.0,
+        "largest_rank_three_germ": 0.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.0,
+        "largest_other_rank_germ": 1.0,
+        "maximum_rank_visited": 1.0
+      },
+      "grew_a_rank_three_germ": 22,
+      "formed_a_cubic_cell": 22,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 10,
+      "largest_rank_three_germ_over_replays": 158,
+      "hit_record_budget": 22,
+      "largest_other_rank_germ_over_replays": 64,
+      "largest_rank_visited": 5,
+      "largest_total_records": 384
+    },
+    {
+      "alphabet": "corners",
+      "seed_rank": 4,
+      "independent_attempts_per_port": 1,
+      "replays": 48,
+      "median": {
+        "records": 5.0,
+        "germs": 2.5,
+        "local_clock_attempts": 21.0,
+        "nucleations": 0.0,
+        "retirements": 1.0,
+        "largest_rank_three_germ": 1.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.3333333333333333,
+        "largest_other_rank_germ": 3.0,
+        "maximum_rank_visited": 4.0
+      },
+      "grew_a_rank_three_germ": 31,
+      "formed_a_cubic_cell": 0,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 0,
+      "largest_rank_three_germ_over_replays": 10,
+      "hit_record_budget": 1,
+      "largest_other_rank_germ_over_replays": 10,
+      "largest_rank_visited": 5,
+      "largest_total_records": 384
+    },
+    {
+      "alphabet": "corners",
+      "seed_rank": 4,
+      "independent_attempts_per_port": 8,
+      "replays": 48,
+      "median": {
+        "records": 384.0,
+        "germs": 57.5,
+        "local_clock_attempts": 1506.0,
+        "nucleations": 22.0,
+        "retirements": 33.5,
+        "largest_rank_three_germ": 45.0,
+        "rank_three_cube_count": 14.0,
+        "largest_rank_three_germ_full_stars": 1.0,
+        "rank_three_record_fraction": 0.5286458333333334,
+        "largest_other_rank_germ": 57.5,
+        "maximum_rank_visited": 5.0
+      },
+      "grew_a_rank_three_germ": 48,
+      "formed_a_cubic_cell": 48,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 9,
+      "largest_rank_three_germ_over_replays": 91,
+      "hit_record_budget": 48,
+      "largest_other_rank_germ_over_replays": 146,
+      "largest_rank_visited": 5,
+      "largest_total_records": 384
+    },
+    {
+      "alphabet": "radius2",
+      "seed_rank": 1,
+      "independent_attempts_per_port": 1,
+      "replays": 48,
+      "median": {
+        "records": 1.0,
+        "germs": 1.0,
+        "local_clock_attempts": 2.0,
+        "nucleations": 0.0,
+        "retirements": 0.0,
+        "largest_rank_three_germ": 0.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.0,
+        "largest_other_rank_germ": 1.0,
+        "maximum_rank_visited": 1.0
+      },
+      "grew_a_rank_three_germ": 0,
+      "formed_a_cubic_cell": 0,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 0,
+      "largest_rank_three_germ_over_replays": 0,
+      "hit_record_budget": 0,
+      "largest_other_rank_germ_over_replays": 1,
+      "largest_rank_visited": 1,
+      "largest_total_records": 1
+    },
+    {
+      "alphabet": "radius2",
+      "seed_rank": 1,
+      "independent_attempts_per_port": 8,
+      "replays": 48,
+      "median": {
+        "records": 1.0,
+        "germs": 1.0,
+        "local_clock_attempts": 16.0,
+        "nucleations": 0.0,
+        "retirements": 0.0,
+        "largest_rank_three_germ": 0.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.0,
+        "largest_other_rank_germ": 1.0,
+        "maximum_rank_visited": 1.0
+      },
+      "grew_a_rank_three_germ": 0,
+      "formed_a_cubic_cell": 0,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 0,
+      "largest_rank_three_germ_over_replays": 0,
+      "hit_record_budget": 0,
+      "largest_other_rank_germ_over_replays": 1,
+      "largest_rank_visited": 1,
+      "largest_total_records": 1
+    },
+    {
+      "alphabet": "radius2",
+      "seed_rank": 4,
+      "independent_attempts_per_port": 1,
+      "replays": 48,
+      "median": {
+        "records": 2.0,
+        "germs": 1.0,
+        "local_clock_attempts": 10.0,
+        "nucleations": 0.0,
+        "retirements": 0.0,
+        "largest_rank_three_germ": 0.0,
+        "rank_three_cube_count": 0.0,
+        "largest_rank_three_germ_full_stars": 0.0,
+        "rank_three_record_fraction": 0.0,
+        "largest_other_rank_germ": 2.0,
+        "maximum_rank_visited": 4.0
+      },
+      "grew_a_rank_three_germ": 23,
+      "formed_a_cubic_cell": 0,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 0,
+      "largest_rank_three_germ_over_replays": 10,
+      "hit_record_budget": 0,
+      "largest_other_rank_germ_over_replays": 5,
+      "largest_rank_visited": 5,
+      "largest_total_records": 26
+    },
+    {
+      "alphabet": "radius2",
+      "seed_rank": 4,
+      "independent_attempts_per_port": 8,
+      "replays": 48,
+      "median": {
+        "records": 384.0,
+        "germs": 30.0,
+        "local_clock_attempts": 1667.0,
+        "nucleations": 16.0,
+        "retirements": 13.0,
+        "largest_rank_three_germ": 119.0,
+        "rank_three_cube_count": 69.5,
+        "largest_rank_three_germ_full_stars": 12.0,
+        "rank_three_record_fraction": 0.828125,
+        "largest_other_rank_germ": 15.5,
+        "maximum_rank_visited": 4.0
+      },
+      "grew_a_rank_three_germ": 48,
+      "formed_a_cubic_cell": 48,
+      "rank_three_bulk_at_least_64_records_with_full_stars": 40,
+      "largest_rank_three_germ_over_replays": 276,
+      "hit_record_budget": 48,
+      "largest_other_rank_germ_over_replays": 51,
+      "largest_rank_visited": 5,
+      "largest_total_records": 384
+    }
+  ]
+}
