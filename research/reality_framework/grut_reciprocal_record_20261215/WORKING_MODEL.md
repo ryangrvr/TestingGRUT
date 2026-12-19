@@ -347,6 +347,14 @@ The continuous-coframe extension separates the occupied topology from the canoni
 
 The native graph has a growing bound on local structural retention. A distinct seam activation theorem and finite phase map give a common high-gain setting for fast 3D growth and off-critical subcriticality on independently supplied charts. The numerical probability bounds include the finite-clock allowance and a simultaneous sampling interval. [Coframe, retention and seam evidence](https://github.com/ryangrvr/TestingGRUT/blob/2ebb40b41dc108531de90a5d1b46faf99faf9425/research/reality_framework/grut_reciprocal_record_20261215/coframe_frontier/REPORT.md)
 
+### Finite banks and local port growth
+
+The coherent finite-pump separation lock supplies a canonical tangent scale and a positive uniform curvature $2K/(P-1)$. At $P=128$ the coherent uniform frequency is 1.174171. Cancelling the quadratic curvature and using the supplied coframe constraints gives the 0.294118 TT sum on all three held charts. The exact finite pair still has an angular gap. The native matter band needs nonaxial corner couplings for the calibrated cross-shear force.
+
+Finite proposals break the spherical zero-drag law at nonzero boost. Growing patches by local port nucleation and predecessor squares yields a finite rank-three bulk in 40 of 48 radius-two rank-four starts with eight paid attempts per port. Rank-one starts stall with that alphabet. Fixed finite retries give finite individual patches under the tested predecessor rule.
+
+The increasing native topology bound is tied to the coherent local exit norm of order $N^{-1}$. A recorded finite-range control at fixed local rate gives an all-time 99%-plaquette retention bound that approaches a finite time. The declared classical material law and its optical and resonance predictions remain scoped to their stated background and regular domain. [Finite-bank, rank and trajectory replay](https://github.com/ryangrvr/TestingGRUT/blob/83b54eecb194c1dc20576e021d3b4892b584c2ef/research/reality_framework/grut_reciprocal_record_20261215/native_banks_and_axes/REPORT.md)
+
 ## Reproduce
 
 Use Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0. Set `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1`. In this directory run each Python program with `python -B PROGRAM --output FILE` and compare with the archived JSON. The graph programs regenerate the supports with the existing formed-graph source at its repository path. The compiled graph route uses a C++17 compiler. The response figure is generated with Matplotlib 3.10.8 by `python -B plot_response.py --output reciprocal_response.svg`.
