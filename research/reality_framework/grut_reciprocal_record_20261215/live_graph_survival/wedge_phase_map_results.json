@@ -1,0 +1,199 @@
+{
+  "matched_topology_and_wedge_certificate": {
+    "cubic_side": 8,
+    "vertices": 512,
+    "edges_on_each_graph": 1536,
+    "frozen_pi_flux_bands": {
+      "cube": {
+        "corner_count_by_plaquette_multiplicity": {
+          "0": 1536,
+          "1": 6144
+        },
+        "shared_wedge_pairs": 0,
+        "simple_squares": 1536,
+        "four_compatible_partners_deficit": 0,
+        "second_moment": 6.0,
+        "fourth_moment": 42.000000000000014,
+        "sixth_moment": 324.0000000000002,
+        "maximum_absolute_eigenvalue": 3.46410161513776,
+        "matter_energy_per_vertex": -0.5690097836834864
+      },
+      "hypercube_ring": {
+        "corner_count_by_plaquette_multiplicity": {
+          "1": 7520,
+          "0": 160
+        },
+        "shared_wedge_pairs": 0,
+        "simple_squares": 1880,
+        "four_compatible_partners_deficit": 3072,
+        "second_moment": 6.0,
+        "fourth_moment": 36.625,
+        "sixth_moment": 227.24999999999997,
+        "maximum_absolute_eigenvalue": 3.2360679774997894,
+        "matter_energy_per_vertex": -0.5690463995599766
+      }
+    },
+    "hypercube_blocks": 8,
+    "maximum_short_chord_length": 12,
+    "tree_radius": 6,
+    "short_chord_length_per_vertex": 11.59375,
+    "per_vertex_mismatch_lower_bound": 0.134375,
+    "static_price_of_opposite_partner_control": 6.102646081695973e-06,
+    "dense_chain_control": {
+      "squares_per_vertex": 16.666666666666668,
+      "shared_wedges_per_vertex": 125.0,
+      "static_penalty_price_for_matching_cube": 1.4714896820322566e-07
+    },
+    "certificate": {
+      "parameters": {
+        "mass": 1.0,
+        "hop": 0.5,
+        "rewire": 1e-07
+      },
+      "static_band_advantage_bound": 2.4967072488429776e-05,
+      "ring_holonomy_penalty_upper_bound": 9.921861312286759e-10,
+      "last_positive_bound_at_electric": 4.780488266628661e-10,
+      "finite_electric_sweep": [
+        {
+          "electric": 1e-13,
+          "optimal_even_packet_power": 1230136,
+          "band_spread_upper_bound": 1.7827385127416343e-07,
+          "electric_price_upper_bound": 1.7827668808596697e-07,
+          "certified_advantage_lower_bound": 2.4309529762938416e-05,
+          "chain_cubical_energy_order_certified": true
+        },
+        {
+          "electric": 1e-12,
+          "optimal_even_packet_power": 389002,
+          "band_spread_upper_bound": 5.637521062429996e-07,
+          "electric_price_upper_bound": 5.637797167978063e-07,
+          "certified_advantage_lower_bound": 2.3538548479257743e-05,
+          "chain_cubical_energy_order_certified": true
+        },
+        {
+          "electric": 1e-11,
+          "optimal_even_packet_power": 123012,
+          "band_spread_upper_bound": 1.7827486573357741e-06,
+          "electric_price_upper_bound": 1.7830202148732026e-06,
+          "certified_advantage_lower_bound": 2.110031143008957e-05,
+          "chain_cubical_energy_order_certified": true
+        },
+        {
+          "electric": 1e-10,
+          "optimal_even_packet_power": 38900,
+          "band_spread_upper_bound": 5.637419618643366e-06,
+          "electric_price_upper_bound": 5.640533399368886e-06,
+          "certified_advantage_lower_bound": 1.3388127284286292e-05,
+          "chain_cubical_energy_order_certified": true
+        },
+        {
+          "electric": 1e-09,
+          "optimal_even_packet_power": 12300,
+          "band_spread_upper_bound": 1.7827921354755352e-05,
+          "electric_price_upper_bound": 1.7856115263831865e-05,
+          "certified_advantage_lower_bound": -1.101795631628867e-05,
+          "chain_cubical_energy_order_certified": false
+        },
+        {
+          "electric": 1e-08,
+          "optimal_even_packet_power": 3890,
+          "band_spread_upper_bound": 5.6361156665341966e-05,
+          "electric_price_upper_bound": 5.6681856400244253e-05,
+          "certified_advantage_lower_bound": -8.837693276328767e-05,
+          "chain_cubical_energy_order_certified": false
+        },
+        {
+          "electric": 1e-06,
+          "optimal_even_packet_power": 388,
+          "band_spread_upper_bound": 0.0005637564539456185,
+          "electric_price_upper_bound": 0.0005930224193548386,
+          "certified_advantage_lower_bound": -0.0011321127929981587,
+          "chain_cubical_energy_order_certified": false
+        },
+        {
+          "electric": 0.02,
+          "optimal_even_packet_power": 2,
+          "band_spread_upper_bound": 0.07310042019494853,
+          "electric_price_upper_bound": 0.6772916666666667,
+          "certified_advantage_lower_bound": -0.7503674207813129,
+          "chain_cubical_energy_order_certified": false
+        },
+        {
+          "electric": 0.25,
+          "optimal_even_packet_power": 2,
+          "band_spread_upper_bound": 0.07310042019494853,
+          "electric_price_upper_bound": 8.466145833333334,
+          "certified_advantage_lower_bound": -8.53922158744798,
+          "chain_cubical_energy_order_certified": false
+        }
+      ]
+    }
+  },
+  "fourth_order_corner_sweep": [
+    {
+      "electric": 0.0001,
+      "cube_coefficients_J2_J4": [
+        -2.9999250093742935,
+        5.249606318430634
+      ],
+      "chain_coefficients_J2_J4": [
+        -2.9999250093742935,
+        5.249606318430634
+      ],
+      "largest_difference": 0.0
+    },
+    {
+      "electric": 0.02,
+      "cube_coefficients_J2_J4": [
+        -2.985370200757406,
+        5.1739333720839635
+      ],
+      "chain_coefficients_J2_J4": [
+        -2.985370200757406,
+        5.1739333720839635
+      ],
+      "largest_difference": 0.0
+    },
+    {
+      "electric": 0.25,
+      "cube_coefficients_J2_J4": [
+        -2.863157894736799,
+        4.608970403848881
+      ],
+      "chain_coefficients_J2_J4": [
+        -2.863157894736799,
+        4.608970403848881
+      ],
+      "largest_difference": 0.0
+    },
+    {
+      "electric": 1.0,
+      "cube_coefficients_J2_J4": [
+        -2.857142857142886,
+        5.053449951409183
+      ],
+      "chain_coefficients_J2_J4": [
+        -2.857142857142886,
+        5.053449951409183
+      ],
+      "largest_difference": 0.0
+    },
+    {
+      "electric": 2.0,
+      "cube_coefficients_J2_J4": [
+        -3.6000000000000916,
+        11.951999999999963
+      ],
+      "chain_coefficients_J2_J4": [
+        -3.6000000000000916,
+        11.951999999999963
+      ],
+      "largest_difference": 0.0
+    }
+  ],
+  "background_hop_phase_control": {
+    "basis_states": 3975,
+    "maximum_unitary_difference": 3.0867394805640034e-15,
+    "maximum_low_energy_change_under_leg_phases": 1.1823875212257917e-14
+  }
+}

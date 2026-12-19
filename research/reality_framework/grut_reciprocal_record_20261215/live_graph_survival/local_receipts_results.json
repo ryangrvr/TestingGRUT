@@ -1,0 +1,240 @@
+{
+  "horizons_in_paired_frontier_ticks": [
+    100000.0,
+    1000000.0,
+    10000000.0,
+    100000000.0,
+    1000000000.0,
+    10000000000.0
+  ],
+  "small_gain_percolation_certificate": {
+    "shared_activation_scale": 0.001,
+    "tolerance_prefactor": 0.01,
+    "off_critical_bounds": [
+      {
+        "dimension": 1,
+        "ideal_integrated_price_upper_bound": 0.22359311203334126,
+        "finite_clock_ever_activation_probability_upper_bound": 0.010223593112033342,
+        "branch_count_times_probability_upper_bound": 0.010223593112033342
+      },
+      {
+        "dimension": 2,
+        "ideal_integrated_price_upper_bound": 0.22359311203334126,
+        "finite_clock_ever_activation_probability_upper_bound": 0.010223593112033342,
+        "branch_count_times_probability_upper_bound": 0.030670779336100025
+      },
+      {
+        "dimension": 4,
+        "ideal_integrated_price_upper_bound": 5.813934539352461,
+        "finite_clock_ever_activation_probability_upper_bound": 0.01581393453935246,
+        "branch_count_times_probability_upper_bound": 0.11069754177546723
+      },
+      {
+        "dimension": 5,
+        "ideal_integrated_price_upper_bound": 10.901127261285865,
+        "finite_clock_ever_activation_probability_upper_bound": 0.020901127261285866,
+        "branch_count_times_probability_upper_bound": 0.1881101453515728
+      },
+      {
+        "dimension": 6,
+        "ideal_integrated_price_upper_bound": 26.162705427086074,
+        "finite_clock_ever_activation_probability_upper_bound": 0.03616270542708608,
+        "branch_count_times_probability_upper_bound": 0.39778975969794683
+      }
+    ]
+  },
+  "frontier_replay": [
+    {
+      "dimension": 2,
+      "side": 41,
+      "input_seam_histories": 2048,
+      "seam_stages": 16384,
+      "local_gain": 12288.0,
+      "maturity_age": 4096,
+      "arms": {
+        "restart": {
+          "empirical_seam_completion_probabilities_by_horizon": [
+            0.9677734375,
+            0.96826171875,
+            0.96826171875,
+            0.96826171875,
+            0.96826171875,
+            0.96826171875
+          ],
+          "fraction_of_sampled_seams_with_any_completion": 0.96826171875,
+          "median_activated_vertices_in_16_grids": [
+            1681.0,
+            1681.0,
+            1681.0,
+            1681.0,
+            1681.0,
+            1681.0
+          ],
+          "grids_reaching_outer_boundary_by_horizon": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "mature_local_receipt": {
+          "empirical_seam_completion_probabilities_by_horizon": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fraction_of_sampled_seams_with_any_completion": 0.0,
+          "median_activated_vertices_in_16_grids": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "grids_reaching_outer_boundary_by_horizon": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "dimension": 3,
+      "side": 19,
+      "input_seam_histories": 2048,
+      "seam_stages": 16384,
+      "local_gain": 12288.0,
+      "maturity_age": 4096,
+      "arms": {
+        "restart": {
+          "empirical_seam_completion_probabilities_by_horizon": [
+            0.9970703125,
+            0.99755859375,
+            0.998046875,
+            0.998046875,
+            0.998046875,
+            0.998046875
+          ],
+          "fraction_of_sampled_seams_with_any_completion": 0.998046875,
+          "median_activated_vertices_in_16_grids": [
+            6859.0,
+            6859.0,
+            6859.0,
+            6859.0,
+            6859.0,
+            6859.0
+          ],
+          "grids_reaching_outer_boundary_by_horizon": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "mature_local_receipt": {
+          "empirical_seam_completion_probabilities_by_horizon": [
+            0.0,
+            0.01806640625,
+            0.34814453125,
+            0.60400390625,
+            0.66015625,
+            0.66259765625
+          ],
+          "fraction_of_sampled_seams_with_any_completion": 0.66259765625,
+          "median_activated_vertices_in_16_grids": [
+            1.0,
+            1.0,
+            7.5,
+            5231.5,
+            6842.0,
+            6842.5
+          ],
+          "grids_reaching_outer_boundary_by_horizon": [
+            0,
+            0,
+            0,
+            16,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "dimension": 4,
+      "side": 11,
+      "input_seam_histories": 2048,
+      "seam_stages": 16384,
+      "local_gain": 12288.0,
+      "maturity_age": 4096,
+      "arms": {
+        "restart": {
+          "empirical_seam_completion_probabilities_by_horizon": [
+            0.99951171875,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "fraction_of_sampled_seams_with_any_completion": 1.0,
+          "median_activated_vertices_in_16_grids": [
+            14641.0,
+            14641.0,
+            14641.0,
+            14641.0,
+            14641.0,
+            14641.0
+          ],
+          "grids_reaching_outer_boundary_by_horizon": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "mature_local_receipt": {
+          "empirical_seam_completion_probabilities_by_horizon": [
+            0.0,
+            0.0859375,
+            0.1044921875,
+            0.1044921875,
+            0.1044921875,
+            0.1044921875
+          ],
+          "fraction_of_sampled_seams_with_any_completion": 0.1044921875,
+          "median_activated_vertices_in_16_grids": [
+            1.0,
+            2.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0
+          ],
+          "grids_reaching_outer_boundary_by_horizon": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  ]
+}

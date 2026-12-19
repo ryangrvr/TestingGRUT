@@ -1,0 +1,182 @@
+{
+  "balanced_face_moves": [
+    {
+      "move": "one_face",
+      "homogeneous_quadrupole_change": -4.0,
+      "first_moment_change": 0.0,
+      "wave_readouts": [
+        {
+          "side": 16,
+          "wave_number": 0.39269908169872414,
+          "local_oscillator_weight_factor": 16.0
+        },
+        {
+          "side": 32,
+          "wave_number": 0.19634954084936207,
+          "local_oscillator_weight_factor": 16.0
+        },
+        {
+          "side": 64,
+          "wave_number": 0.09817477042468103,
+          "local_oscillator_weight_factor": 16.0
+        },
+        {
+          "side": 128,
+          "wave_number": 0.04908738521234052,
+          "local_oscillator_weight_factor": 16.0
+        }
+      ],
+      "weight_ratio_on_halving_smallest_sampled_k": 1.0
+    },
+    {
+      "move": "opposite_faces",
+      "homogeneous_quadrupole_change": 0.0,
+      "first_moment_change": 4.0,
+      "wave_readouts": [
+        {
+          "side": 16,
+          "wave_number": 0.39269908169872414,
+          "local_oscillator_weight_factor": 2.435854959638824
+        },
+        {
+          "side": 32,
+          "wave_number": 0.19634954084936207,
+          "local_oscillator_weight_factor": 0.6148710270966254
+        },
+        {
+          "side": 64,
+          "wave_number": 0.09817477042468103,
+          "local_oscillator_weight_factor": 0.15408874648969964
+        },
+        {
+          "side": 128,
+          "wave_number": 0.04908738521234052,
+          "local_oscillator_weight_factor": 0.038545401434483435
+        }
+      ],
+      "weight_ratio_on_halving_smallest_sampled_k": 3.9975909124103444
+    },
+    {
+      "move": "quadrupole_pair",
+      "homogeneous_quadrupole_change": 0.0,
+      "first_moment_change": 0.0,
+      "wave_readouts": [
+        {
+          "side": 16,
+          "wave_number": 0.39269908169872414,
+          "local_oscillator_weight_factor": 1.4268907993826545
+        },
+        {
+          "side": 32,
+          "wave_number": 0.19634954084936207,
+          "local_oscillator_weight_factor": 0.09360854005572075
+        },
+        {
+          "side": 64,
+          "wave_number": 0.09817477042468103,
+          "local_oscillator_weight_factor": 0.0059215441136346155
+        },
+        {
+          "side": 128,
+          "wave_number": 0.04908738521234052,
+          "local_oscillator_weight_factor": 0.00037121328687386604
+        }
+      ],
+      "weight_ratio_on_halving_smallest_sampled_k": 15.951864663849404
+    }
+  ],
+  "canonical_role_controls": [
+    {
+      "wave_number": 0.19634954084936207,
+      "controls": [
+        {
+          "arm": "conserved_occupation_two_derivative_stiffness",
+          "frequency": 0.038553142191755305,
+          "static_stiffness": 0.038553142191755305,
+          "coordinate_energy_weight_residue": 0.038553142191755305
+        },
+        {
+          "arm": "conserved_occupation_with_uniform_static_cost",
+          "frequency": 0.19634954084936207,
+          "static_stiffness": 1.0,
+          "coordinate_energy_weight_residue": 0.038553142191755305
+        },
+        {
+          "arm": "conserved_momentum_and_independent_coordinate",
+          "frequency": 0.19634954084936207,
+          "static_stiffness": 0.038553142191755305,
+          "coordinate_energy_weight_residue": 1.0
+        }
+      ]
+    },
+    {
+      "wave_number": 0.09817477042468103,
+      "controls": [
+        {
+          "arm": "conserved_occupation_two_derivative_stiffness",
+          "frequency": 0.009638285547938826,
+          "static_stiffness": 0.009638285547938826,
+          "coordinate_energy_weight_residue": 0.009638285547938826
+        },
+        {
+          "arm": "conserved_occupation_with_uniform_static_cost",
+          "frequency": 0.09817477042468103,
+          "static_stiffness": 1.0,
+          "coordinate_energy_weight_residue": 0.009638285547938826
+        },
+        {
+          "arm": "conserved_momentum_and_independent_coordinate",
+          "frequency": 0.09817477042468103,
+          "static_stiffness": 0.009638285547938826,
+          "coordinate_energy_weight_residue": 1.0
+        }
+      ]
+    },
+    {
+      "wave_number": 0.04908738521234052,
+      "controls": [
+        {
+          "arm": "conserved_occupation_two_derivative_stiffness",
+          "frequency": 0.0024095713869847065,
+          "static_stiffness": 0.0024095713869847065,
+          "coordinate_energy_weight_residue": 0.0024095713869847065
+        },
+        {
+          "arm": "conserved_occupation_with_uniform_static_cost",
+          "frequency": 0.04908738521234052,
+          "static_stiffness": 1.0,
+          "coordinate_energy_weight_residue": 0.0024095713869847065
+        },
+        {
+          "arm": "conserved_momentum_and_independent_coordinate",
+          "frequency": 0.04908738521234052,
+          "static_stiffness": 0.0024095713869847065,
+          "coordinate_energy_weight_residue": 1.0
+        }
+      ]
+    },
+    {
+      "wave_number": 0.02454369260617026,
+      "controls": [
+        {
+          "arm": "conserved_occupation_two_derivative_stiffness",
+          "frequency": 0.0006023928467461766,
+          "static_stiffness": 0.0006023928467461766,
+          "coordinate_energy_weight_residue": 0.0006023928467461766
+        },
+        {
+          "arm": "conserved_occupation_with_uniform_static_cost",
+          "frequency": 0.02454369260617026,
+          "static_stiffness": 1.0,
+          "coordinate_energy_weight_residue": 0.0006023928467461766
+        },
+        {
+          "arm": "conserved_momentum_and_independent_coordinate",
+          "frequency": 0.02454369260617026,
+          "static_stiffness": 0.0006023928467461766,
+          "coordinate_energy_weight_residue": 1.0
+        }
+      ]
+    }
+  ]
+}
