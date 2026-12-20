@@ -1,0 +1,72 @@
+{
+  "fixed_point_scale": 1000000000000000,
+  "grid_step_t_over_N": 0.001,
+  "hosts": {
+    "binary_host": {
+      "continuous_probability_lower": "565596103809093671451399368183/5400000000000000000000000000000",
+      "continuous_probability_lower_rounded_down": 0.104740019,
+      "dimension": 129,
+      "max_absolute_row_sum": 8,
+      "sample_probability_error_upper": "1651763206814837/102996826171875000000000",
+      "smallest_fixed_point_probability": 0.10824003526093638,
+      "smallest_sample_t_over_N": 2.07,
+      "vertices": 7
+    },
+    "diamond": {
+      "continuous_probability_lower": "24476306316796162064830769353733/94500000000000000000000000000000",
+      "continuous_probability_lower_rounded_down": 0.259008532,
+      "dimension": 119,
+      "max_absolute_row_sum": 5,
+      "sample_probability_error_upper": "174862800257/11812500000000000000",
+      "smallest_fixed_point_probability": 0.2610085472560695,
+      "smallest_sample_t_over_N": 2.57,
+      "vertices": 4
+    },
+    "ladder": {
+      "continuous_probability_lower": "108161332144112914864561632533/700000000000000000000000000000",
+      "continuous_probability_lower_rounded_down": 0.154516188,
+      "dimension": 390,
+      "max_absolute_row_sum": 6,
+      "sample_probability_error_upper": "41215374781419099/854492187500000000000000",
+      "smallest_fixed_point_probability": 0.15751623701106848,
+      "smallest_sample_t_over_N": 2.183,
+      "vertices": 6
+    },
+    "path_4": {
+      "continuous_probability_lower": "6097172337712563815877959133037/18900000000000000000000000000000",
+      "continuous_probability_lower_rounded_down": 0.32260171,
+      "dimension": 12,
+      "max_absolute_row_sum": 2,
+      "sample_probability_error_upper": "2312435302742599/1441955566406250000000000",
+      "smallest_fixed_point_probability": 0.32460171259376275,
+      "smallest_sample_t_over_N": 2.57,
+      "vertices": 4
+    },
+    "path_6": {
+      "continuous_probability_lower": "1647595723529539423022435880117/7000000000000000000000000000000",
+      "continuous_probability_lower_rounded_down": 0.235370817,
+      "dimension": 18,
+      "max_absolute_row_sum": 2,
+      "sample_probability_error_upper": "2002792968937353/854492187500000000000000",
+      "smallest_fixed_point_probability": 0.23837081999091705,
+      "smallest_sample_t_over_N": 2.519,
+      "vertices": 6
+    },
+    "path_8": {
+      "continuous_probability_lower": "59394291772869671900976701129321/189000000000000000000000000000000",
+      "continuous_probability_lower_rounded_down": 0.314255512,
+      "dimension": 24,
+      "max_absolute_row_sum": 2,
+      "sample_probability_error_upper": "4446990971007563/1441955566406250000000000",
+      "smallest_fixed_point_probability": 0.31825551510976546,
+      "smallest_sample_t_over_N": 2.497,
+      "vertices": 8
+    }
+  },
+  "interval_t_over_N": [
+    2.07,
+    2.57
+  ],
+  "joint_lower_bound_rounded_down": 0.104740019,
+  "taylor_order": 8
+}

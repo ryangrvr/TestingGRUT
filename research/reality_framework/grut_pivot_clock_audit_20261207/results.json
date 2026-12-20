@@ -1,0 +1,326 @@
+{
+  "rai_reference_source_blob": "ac093cbf297194ed4681ef98618361a46a410006",
+  "exact_live_graph_fixture": {
+    "sites": 8,
+    "graphs": 3507,
+    "dimension": 28056,
+    "target_unscaled_commutator": -0.125,
+    "target_unscaled_commutator_with_rest_energy": -0.125,
+    "target_fourth_order_probability_coefficient": 0.015625,
+    "largest_absolute_target_bracket_at_site_four": 0.125,
+    "order_loop_replay": [
+      {
+        "pulse_duration": 0.001,
+        "target_probability_over_duration_to_fourth": 0.015624949300196606
+      },
+      {
+        "pulse_duration": 0.0005,
+        "target_probability_over_duration_to_fourth": 0.015624987325036636
+      }
+    ],
+    "frozen_beta_one_to_two": 0.9428090415820628,
+    "live_graph_conditioned_beta_one_to_two": 0.942809041582062,
+    "live_beta_imaginary_roundoff": 7.515887736609362e-16,
+    "intrinsic_radius_three_control": {
+      "allowed_switches_from_ring": 8,
+      "site_four_residual": 0.0,
+      "graph_conditioned_beta_one_to_two": 0.9428090415820641
+    },
+    "uniform_graph_projection": {
+      "matter_block_error_against_complete_graph": 0.0,
+      "nonuniform_matter_gap_at_unit_hopping": 2.2857142857142856
+    }
+  },
+  "same_graph_beta_calibration": [
+    {
+      "sites": 32,
+      "modes": [
+        {
+          "incoming_angular_momentum": 2,
+          "beta_particle_unit_microscopic_rate": 0.016666028241586667,
+          "beta_particle_fixed_continuum_kinetic": 11.212760690471512,
+          "beta_rest_energy_control_at_mass_32": 0.9615171379773395,
+          "beta_canonical_wave_control": 0.8805052454242808
+        },
+        {
+          "incoming_angular_momentum": 4,
+          "beta_particle_unit_microscopic_rate": 0.0483642879420691,
+          "beta_particle_fixed_continuum_kinetic": 32.53907762536284,
+          "beta_rest_energy_control_at_mass_32": 0.8814082842793466,
+          "beta_canonical_wave_control": 0.6333746978884357
+        }
+      ],
+      "beta_ratio_held_out_to_calibration": 2.901968437890074,
+      "minimax_relative_error_of_one_beta": 0.4874381913039083
+    },
+    {
+      "sites": 64,
+      "modes": [
+        {
+          "incoming_angular_momentum": 2,
+          "beta_particle_unit_microscopic_rate": 0.0010960874492760779,
+          "beta_particle_fixed_continuum_kinetic": 11.799011581074272,
+          "beta_rest_energy_control_at_mass_32": 0.9924734062157283,
+          "beta_canonical_wave_control": 0.9696417402001107
+        },
+        {
+          "incoming_angular_momentum": 4,
+          "beta_particle_unit_microscopic_rate": 0.003531654094588899,
+          "beta_particle_fixed_continuum_kinetic": 38.01706477884059,
+          "beta_rest_energy_control_at_mass_32": 0.9766796582453894,
+          "beta_canonical_wave_control": 0.9036262990700656
+        }
+      ],
+      "beta_ratio_held_out_to_calibration": 3.222055043985238,
+      "minimax_relative_error_of_one_beta": 0.5262970332778558
+    },
+    {
+      "sites": 128,
+      "modes": [
+        {
+          "incoming_angular_momentum": 2,
+          "beta_particle_unit_microscopic_rate": 6.937913533450887e-05,
+          "beta_particle_fixed_continuum_kinetic": 11.949487743335744,
+          "beta_rest_energy_control_at_mass_32": 1.0003091305357694,
+          "beta_canonical_wave_control": 0.9923798938378706
+        },
+        {
+          "incoming_angular_momentum": 4,
+          "beta_particle_unit_microscopic_rate": 0.00022931850629485294,
+          "beta_particle_fixed_continuum_kinetic": 39.49658160307777,
+          "beta_rest_energy_control_at_mass_32": 1.001430652636127,
+          "beta_canonical_wave_control": 0.9756041736583713
+        }
+      ],
+      "beta_ratio_held_out_to_calibration": 3.3052949592006655,
+      "minimax_relative_error_of_one_beta": 0.5354557541462093
+    },
+    {
+      "sites": 256,
+      "modes": [
+        {
+          "incoming_angular_momentum": 2,
+          "beta_particle_unit_microscopic_rate": 4.349937229439063e-06,
+          "beta_particle_fixed_continuum_kinetic": 11.987355300833801,
+          "beta_rest_energy_control_at_mass_32": 1.002274142213873,
+          "beta_canonical_wave_control": 0.998093060621649
+        },
+        {
+          "incoming_angular_momentum": 4,
+          "beta_particle_unit_microscopic_rate": 1.4469239713260941e-05,
+          "beta_particle_fixed_continuum_kinetic": 39.87365983167537,
+          "beta_rest_energy_control_at_mass_32": 1.007677895518867,
+          "beta_canonical_wave_control": 0.9938820234214913
+        }
+      ],
+      "beta_ratio_held_out_to_calibration": 3.3263100017484164,
+      "minimax_relative_error_of_one_beta": 0.5377122769307496
+    },
+    {
+      "sites": 512,
+      "modes": [
+        {
+          "incoming_angular_momentum": 2,
+          "beta_particle_unit_microscopic_rate": 2.7208613787633887e-07,
+          "beta_particle_fixed_continuum_kinetic": 11.996837784533897,
+          "beta_rest_energy_control_at_mass_32": 1.0027657757907997,
+          "beta_canonical_wave_control": 0.9995231455402832
+        },
+        {
+          "incoming_angular_momentum": 4,
+          "beta_particle_unit_microscopic_rate": 9.064758212405026e-07,
+          "beta_particle_fixed_continuum_kinetic": 39.96838452669349,
+          "beta_rest_energy_control_at_mass_32": 1.0092434431849033,
+          "beta_canonical_wave_control": 0.9984693152252205
+        }
+      ],
+      "beta_ratio_held_out_to_calibration": 3.3315766408228007,
+      "minimax_relative_error_of_one_beta": 0.538274359236527
+    }
+  ],
+  "separated_smooth_clock_scaling": [
+    {
+      "exchange_rate_power": 0,
+      "sites": 32,
+      "receiver_count": 4,
+      "exchange_rate": 1,
+      "hopping": 25.93822301243847,
+      "remote_residual_lower_bound": 0.20264236728467552,
+      "closed_formula": 0.20264236728467555,
+      "max_graph_record_change_rate_bound": 62
+    },
+    {
+      "exchange_rate_power": 1,
+      "sites": 32,
+      "receiver_count": 4,
+      "exchange_rate": 0.03125,
+      "hopping": 25.93822301243847,
+      "remote_residual_lower_bound": 0.00633257397764611,
+      "closed_formula": 0.006332573977646111,
+      "max_graph_record_change_rate_bound": 1.9375
+    },
+    {
+      "exchange_rate_power": 1.5,
+      "sites": 32,
+      "receiver_count": 4,
+      "exchange_rate": 0.005524271728019903,
+      "hopping": 25.93822301243847,
+      "remote_residual_lower_bound": 0.0011194515004897582,
+      "closed_formula": 0.0011194515004897584,
+      "max_graph_record_change_rate_bound": 0.342504847137234
+    },
+    {
+      "exchange_rate_power": 2,
+      "sites": 32,
+      "receiver_count": 4,
+      "exchange_rate": 0.0009765625,
+      "hopping": 25.93822301243847,
+      "remote_residual_lower_bound": 0.00019789293680144094,
+      "closed_formula": 0.00019789293680144097,
+      "max_graph_record_change_rate_bound": 0.060546875
+    },
+    {
+      "exchange_rate_power": 0,
+      "sites": 128,
+      "receiver_count": 16,
+      "exchange_rate": 1,
+      "hopping": 415.0115681990155,
+      "remote_residual_lower_bound": 1.6211389382774046,
+      "closed_formula": 1.6211389382774044,
+      "max_graph_record_change_rate_bound": 254
+    },
+    {
+      "exchange_rate_power": 1,
+      "sites": 128,
+      "receiver_count": 16,
+      "exchange_rate": 0.0078125,
+      "hopping": 415.0115681990155,
+      "remote_residual_lower_bound": 0.012665147955292224,
+      "closed_formula": 0.012665147955292222,
+      "max_graph_record_change_rate_bound": 1.984375
+    },
+    {
+      "exchange_rate_power": 1.5,
+      "sites": 128,
+      "receiver_count": 16,
+      "exchange_rate": 0.0006905339660024879,
+      "hopping": 415.0115681990155,
+      "remote_residual_lower_bound": 0.0011194515004897584,
+      "closed_formula": 0.0011194515004897584,
+      "max_graph_record_change_rate_bound": 0.1753956273646319
+    },
+    {
+      "exchange_rate_power": 2,
+      "sites": 128,
+      "receiver_count": 16,
+      "exchange_rate": 6.103515625e-05,
+      "hopping": 415.0115681990155,
+      "remote_residual_lower_bound": 9.89464684007205e-05,
+      "closed_formula": 9.894646840072048e-05,
+      "max_graph_record_change_rate_bound": 0.0155029296875
+    },
+    {
+      "exchange_rate_power": 0,
+      "sites": 512,
+      "receiver_count": 64,
+      "exchange_rate": 1,
+      "hopping": 6640.185091184248,
+      "remote_residual_lower_bound": 12.969111506219237,
+      "closed_formula": 12.969111506219235,
+      "max_graph_record_change_rate_bound": 1022
+    },
+    {
+      "exchange_rate_power": 1,
+      "sites": 512,
+      "receiver_count": 64,
+      "exchange_rate": 0.001953125,
+      "hopping": 6640.185091184248,
+      "remote_residual_lower_bound": 0.025330295910584447,
+      "closed_formula": 0.025330295910584444,
+      "max_graph_record_change_rate_bound": 1.99609375
+    },
+    {
+      "exchange_rate_power": 1.5,
+      "sites": 512,
+      "receiver_count": 64,
+      "exchange_rate": 8.631674575031098e-05,
+      "hopping": 6640.185091184248,
+      "remote_residual_lower_bound": 0.0011194515004897586,
+      "closed_formula": 0.0011194515004897584,
+      "max_graph_record_change_rate_bound": 0.08821571415681782
+    },
+    {
+      "exchange_rate_power": 2,
+      "sites": 512,
+      "receiver_count": 64,
+      "exchange_rate": 3.814697265625e-06,
+      "hopping": 6640.185091184248,
+      "remote_residual_lower_bound": 4.947323420036025e-05,
+      "closed_formula": 4.947323420036024e-05,
+      "max_graph_record_change_rate_bound": 0.00389862060546875
+    },
+    {
+      "exchange_rate_power": 0,
+      "sites": 2048,
+      "receiver_count": 256,
+      "exchange_rate": 1,
+      "hopping": 106242.96145894798,
+      "remote_residual_lower_bound": 103.75289204975442,
+      "closed_formula": 103.75289204975388,
+      "max_graph_record_change_rate_bound": 4094
+    },
+    {
+      "exchange_rate_power": 1,
+      "sites": 2048,
+      "receiver_count": 256,
+      "exchange_rate": 0.00048828125,
+      "hopping": 106242.96145894798,
+      "remote_residual_lower_bound": 0.05066059182116915,
+      "closed_formula": 0.05066059182116889,
+      "max_graph_record_change_rate_bound": 1.9990234375
+    },
+    {
+      "exchange_rate_power": 1.5,
+      "sites": 2048,
+      "receiver_count": 256,
+      "exchange_rate": 1.0789593218788873e-05,
+      "hopping": 106242.96145894798,
+      "remote_residual_lower_bound": 0.001119451500489764,
+      "closed_formula": 0.0011194515004897584,
+      "max_graph_record_change_rate_bound": 0.04417259463772165
+    },
+    {
+      "exchange_rate_power": 2,
+      "sites": 2048,
+      "receiver_count": 256,
+      "exchange_rate": 2.384185791015625e-07,
+      "hopping": 106242.96145894798,
+      "remote_residual_lower_bound": 2.473661710018025e-05,
+      "closed_formula": 2.473661710018012e-05,
+      "max_graph_record_change_rate_bound": 0.0009760856628417969
+    }
+  ],
+  "matched_covariant_matter_cones": [
+    {
+      "matter_operator_coefficient": 8,
+      "transverse_speed_squared_at_emission": 0.8,
+      "longitudinal_speed_squared_at_emission": 0.7,
+      "arrival_proper_time": 2.0352042791463827,
+      "fractional_change_in_emission_to_arrival_interval": 0.03520427914638269
+    },
+    {
+      "matter_operator_coefficient": 0,
+      "transverse_speed_squared_at_emission": 1.0,
+      "longitudinal_speed_squared_at_emission": 1.0,
+      "arrival_proper_time": 2.0,
+      "fractional_change_in_emission_to_arrival_interval": 0.0
+    },
+    {
+      "matter_operator_coefficient": -8,
+      "transverse_speed_squared_at_emission": 1.3333333333333333,
+      "longitudinal_speed_squared_at_emission": 1.5,
+      "arrival_proper_time": 1.9595336776305645,
+      "fractional_change_in_emission_to_arrival_interval": -0.04046632236943548
+    }
+  ]
+}

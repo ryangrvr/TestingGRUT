@@ -1,0 +1,80 @@
+Physical pair order AB, AC, AD, BC, BD, CD. Direct overlaps: [-0.5 -0.5  1.   1.  -0.5 -0.5]
+Composed overlaps:
+ [[-0.5 -0.5]
+ [-0.5  1. ]
+ [ 1.  -0.5]]
+Low-volatility asymptotic coefficient: 0.004726744595
+  write=0.20, exact lambda_max=0.026425896, asymptotic product error=+0.118144
+  write=0.40, exact lambda_max=0.012453430, asymptotic product error=+0.053870
+  write=1.00, exact lambda_max=0.004825078, asymptotic product error=+0.020804
+  write=4.00, exact lambda_max=0.001187717, asymptotic product error=+0.005104
+  write=16.00, exact lambda_max=0.000295796, asymptotic product error=+0.001269
+Matched-mean drawdown test, M=18, B=+0.004804723, variance over a refresh of 66.812766560 correlated vs 4.206371096 independent.
+  correlated=True, buffer=29, survival at seed 16=0.769741121, survival-optimal M=4 at seed 16 gives 0.890135521
+  correlated=False, buffer=11, survival at seed 16=0.997507754, survival-optimal M=16 at seed 16 gives 0.997652739
+  reaching 33 before extinction or tick 64 from seed 16: optimal M=64, probability=0.441828940; at M=4: 0.009160303, at M=18: 0.217423217.
+Stationary media. Main refresh 28, paired refresh 46, reserve lease 16. Paired earliest use one tick after observation.
+  mean single composed at fixed M=28 is +0.020583418 quanta/encounter
+  mean single direct at fixed M=28 is +0.027726275 quanta/encounter
+  mean paired with two composed uses at fixed M=46 is +0.003166470 quanta/encounter
+  mean receipt tap 60% at fixed M=46 is -0.021077426 quanta/encounter
+  mean receipt tap 90% at fixed M=46 is +0.228733775 quanta/encounter
+
+Shared work, isolated tap. Starts=12000 ticks=3072, seed=410763, native write fee=0.20, tap=None
+  tick= 768 original= 2050 native useful=  315 nominal joint=  315 receipt pair=    0
+  tick=1536 original=  368 native useful=   96 nominal joint=   84 receipt pair=    0
+  tick=3072 original=   14 native useful=    6 nominal joint=    6 receipt pair=    0
+  Counts over the continuous histories: {'funded_pair': 7195, 'useful_native': 1353, 'native_fee_repaid': 32, 'read_same_original_twice': 2594, 'read_original_and_native': 353, 'both_with_repaid_native': 14, 'paired_started_after_native_payback': 10, 'actual_joint_fee_repaid': 2000, 'actual_mixed_fee_repaid': 242, 'write_on_nominal_joint': 2707, 'tap_write': 0}
+  Work per start, seed + donor = spent + held + exported: (96.0, 384.4029167, 428.8646833, 16.0991833, 35.43905)
+  Shared read: {"growth_at_native_first": 24.2, "growth_at_pair_first": 23.0, "history": 9268, "native_face": "BC", "native_first_bond": 119, "native_payback_tick": 0, "native_tick": 180, "original_generation": 1, "original_tick": 2, "paired_first_bond": 213, "paired_formation_tick": 215, "paired_read_tick": 215}
+  Shared read after investment payback: {"growth_at_native_first": 24.8, "growth_at_pair_first": 96.0, "history": 1125, "native_face": "BC", "native_first_bond": 148, "native_payback_tick": 895, "native_tick": 223, "original_generation": 1, "original_tick": 3, "paired_first_bond": 957, "paired_formation_tick": 958, "paired_read_tick": 958}
+
+Development spill diverted. Starts=12000 ticks=3072, seed=410763, native write fee=0.20, tap=None
+  tick= 768 original= 1529 native useful=    0 nominal joint=    0 receipt pair=    0
+  tick=1536 original=   63 native useful=    0 nominal joint=    0 receipt pair=    0
+  tick=3072 original=    0 native useful=    0 nominal joint=    0 receipt pair=    0
+  Counts over the continuous histories: {'funded_pair': 0, 'useful_native': 0, 'native_fee_repaid': 0, 'read_same_original_twice': 0, 'read_original_and_native': 0, 'both_with_repaid_native': 0, 'paired_started_after_native_payback': 0, 'actual_joint_fee_repaid': 0, 'actual_mixed_fee_repaid': 0, 'write_on_nominal_joint': 0, 'tap_write': 0}
+  Work per start, seed + donor = spent + held + exported: (96.0, 269.0001667, 296.8675667, 16.0, 52.1326)
+
+Second quantum read held to a bare axis. Starts=12000 ticks=3072, seed=410763, native write fee=0.20, tap=None
+  tick= 768 original= 2040 native useful=  299 nominal joint=  184 receipt pair=    0
+  tick=1536 original=  319 native useful=   78 nominal joint=   50 receipt pair=    0
+  tick=3072 original=    4 native useful=    3 nominal joint=    0 receipt pair=    0
+  Counts over the continuous histories: {'funded_pair': 7195, 'useful_native': 1302, 'native_fee_repaid': 10, 'read_same_original_twice': 0, 'read_original_and_native': 0, 'both_with_repaid_native': 0, 'paired_started_after_native_payback': 0, 'actual_joint_fee_repaid': 0, 'actual_mixed_fee_repaid': 0, 'write_on_nominal_joint': 2704, 'tap_write': 0}
+  Work per start, seed + donor = spent + held + exported: (96.0, 372.30925, 419.30035, 16.0361167, 32.9727833)
+
+Shared medium, receipt tap 60%. Starts=12000 ticks=3072, seed=410763, native write fee=0.20, tap=0.6
+  tick= 768 original= 2038 native useful=  308 nominal joint=   78 receipt pair=  150
+  tick=1536 original=  362 native useful=   93 nominal joint=   25 receipt pair=   19
+  tick=3072 original=   24 native useful=    9 nominal joint=    4 receipt pair=    1
+  Counts over the continuous histories: {'funded_pair': 7219, 'useful_native': 1329, 'native_fee_repaid': 20, 'read_same_original_twice': 941, 'read_original_and_native': 165, 'both_with_repaid_native': 6, 'paired_started_after_native_payback': 2, 'actual_joint_fee_repaid': 737, 'actual_mixed_fee_repaid': 109, 'write_on_nominal_joint': 1076, 'tap_write': 2141}
+  Work per start, seed + donor = spent + held + exported: (96.0, 397.5940833, 436.7717667, 16.2225667, 40.59975)
+  Shared read: {"growth_at_native_first": 24.6, "growth_at_pair_first": 46.0, "history": 294, "native_face": "AD", "native_first_bond": 118, "native_payback_tick": 0, "native_tick": 166, "original_generation": 1, "original_tick": 2, "paired_first_bond": 204, "paired_formation_tick": 205, "paired_read_tick": 205}
+  Shared read after investment payback: {"growth_at_native_first": 24.0, "growth_at_pair_first": 76.0, "history": 11665, "native_face": "BC", "native_first_bond": 107, "native_payback_tick": 1078, "native_tick": 189, "original_generation": 1, "original_tick": 3, "paired_first_bond": 1317, "paired_formation_tick": 1319, "paired_read_tick": 1319}
+
+Shared medium, receipt tap 90%. Starts=12000 ticks=3072, seed=410763, native write fee=0.20, tap=0.9
+  tick= 768 original= 2114 native useful=  362 nominal joint=   69 receipt pair=  354
+  tick=1536 original=  421 native useful=  120 nominal joint=   32 receipt pair=   61
+  tick=3072 original=   21 native useful=    3 nominal joint=    2 receipt pair=    1
+  Counts over the continuous histories: {'funded_pair': 7219, 'useful_native': 1481, 'native_fee_repaid': 15, 'read_same_original_twice': 914, 'read_original_and_native': 160, 'both_with_repaid_native': 4, 'paired_started_after_native_payback': 2, 'actual_joint_fee_repaid': 725, 'actual_mixed_fee_repaid': 100, 'write_on_nominal_joint': 1052, 'tap_write': 2141}
+  Work per start, seed + donor = spent + held + exported: (96.0, 421.8468333, 452.5958333, 16.1513333, 49.0996667)
+  Shared read: {"growth_at_native_first": 24.6, "growth_at_pair_first": 46.0, "history": 294, "native_face": "AD", "native_first_bond": 118, "native_payback_tick": 0, "native_tick": 166, "original_generation": 1, "original_tick": 2, "paired_first_bond": 204, "paired_formation_tick": 205, "paired_read_tick": 205}
+  Shared read after investment payback: {"growth_at_native_first": 24.0, "growth_at_pair_first": 76.0, "history": 11665, "native_face": "BC", "native_first_bond": 107, "native_payback_tick": 1078, "native_tick": 189, "original_generation": 1, "original_tick": 3, "paired_first_bond": 1317, "paired_formation_tick": 1319, "paired_read_tick": 1319}
+
+Direct read charged the composition price. Starts=12000 ticks=3072, seed=410763, native write fee=0.40, tap=None
+  tick= 768 original= 2071 native useful=  306 nominal joint=  288 receipt pair=    0
+  tick=1536 original=  328 native useful=   78 nominal joint=   79 receipt pair=    0
+  tick=3072 original=   13 native useful=    4 nominal joint=    3 receipt pair=    0
+  Counts over the continuous histories: {'funded_pair': 7192, 'useful_native': 1343, 'native_fee_repaid': 0, 'read_same_original_twice': 2627, 'read_original_and_native': 338, 'both_with_repaid_native': 0, 'paired_started_after_native_payback': 0, 'actual_joint_fee_repaid': 2014, 'actual_mixed_fee_repaid': 221, 'write_on_nominal_joint': 2725, 'tap_write': 0}
+  Work per start, seed + donor = spent + held + exported: (96.0, 381.9979167, 426.68055, 16.0971167, 35.22025)
+  Shared read: {"growth_at_native_first": 24.2, "growth_at_pair_first": 22.6, "history": 9268, "native_face": "BC", "native_first_bond": 119, "native_payback_tick": 0, "native_tick": 180, "original_generation": 1, "original_tick": 2, "paired_first_bond": 213, "paired_formation_tick": 215, "paired_read_tick": 215}
+
+Shared work, isolated tap, second seed. Starts=12000 ticks=3072, seed=410764, native write fee=0.20, tap=None
+  tick= 768 original= 2098 native useful=  320 nominal joint=  323 receipt pair=    0
+  tick=1536 original=  328 native useful=   74 nominal joint=   73 receipt pair=    0
+  tick=3072 original=   11 native useful=    5 nominal joint=    5 receipt pair=    0
+  Counts over the continuous histories: {'funded_pair': 7304, 'useful_native': 1347, 'native_fee_repaid': 35, 'read_same_original_twice': 2635, 'read_original_and_native': 351, 'both_with_repaid_native': 11, 'paired_started_after_native_payback': 6, 'actual_joint_fee_repaid': 2026, 'actual_mixed_fee_repaid': 225, 'write_on_nominal_joint': 2744, 'tap_write': 0}
+  Work per start, seed + donor = spent + held + exported: (96.0, 384.1170833, 428.3275833, 16.1042167, 35.6852833)
+  Shared read: {"growth_at_native_first": 24.4, "growth_at_pair_first": 23.4, "history": 11362, "native_face": "AD", "native_first_bond": 91, "native_payback_tick": 0, "native_tick": 124, "original_generation": 1, "original_tick": 4, "paired_first_bond": 92, "paired_formation_tick": 170, "paired_read_tick": 170}
+  Shared read after investment payback: {"growth_at_native_first": 27.6, "growth_at_pair_first": 24.0, "history": 8150, "native_face": "AD", "native_first_bond": 267, "native_payback_tick": 1090, "native_tick": 334, "original_generation": 3, "original_tick": 54, "paired_first_bond": 1094, "paired_formation_tick": 1102, "paired_read_tick": 1102}
+Every history passed its per-encounter energy identity.

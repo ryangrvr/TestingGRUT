@@ -1,0 +1,972 @@
+{
+  "decisions": {
+    "by_preparation": {
+      "active": {
+        "largest_midpoint_address_population": 0.28146638603601615,
+        "original_window_minimum_collected": 0.0,
+        "registered_maximum_collected": 0.0,
+        "registered_maximum_ordinary_exterior_arrival": 5.9273361359661e-06,
+        "registered_minimum_archive": 0.20397096303847773,
+        "registered_minimum_collected": 0.0,
+        "registered_minimum_joined": 0.3197266585563122,
+        "registered_minimum_joint_audited_inner_delivery": 0.0
+      },
+      "bare": {
+        "largest_midpoint_address_population": 0.28146638603601615,
+        "original_window_minimum_collected": 0.0,
+        "registered_maximum_collected": 0.0,
+        "registered_maximum_ordinary_exterior_arrival": 5.9273361359661e-06,
+        "registered_minimum_archive": 0.20397096303847773,
+        "registered_minimum_collected": 0.0,
+        "registered_minimum_joined": 0.3197266585563122,
+        "registered_minimum_joint_audited_inner_delivery": 0.0
+      },
+      "broken": {
+        "largest_midpoint_address_population": 0.21449606831718698,
+        "original_window_minimum_collected": 0.8420027597158024,
+        "registered_maximum_collected": 0.9284057034224525,
+        "registered_maximum_ordinary_exterior_arrival": 6.412158175682329e-06,
+        "registered_minimum_archive": 0.9691134666328511,
+        "registered_minimum_collected": 0.8953294531077652,
+        "registered_minimum_joined": 0.9824280529401662,
+        "registered_minimum_joint_audited_inner_delivery": 0.8692612501893698
+      },
+      "contact_cut": {
+        "largest_midpoint_address_population": 0.0,
+        "original_window_minimum_collected": 0.0,
+        "registered_maximum_collected": 0.0,
+        "registered_maximum_ordinary_exterior_arrival": 2.5353132257849506e-06,
+        "registered_minimum_archive": 0.0,
+        "registered_minimum_collected": 0.0,
+        "registered_minimum_joined": 0.0,
+        "registered_minimum_joint_audited_inner_delivery": 0.0
+      },
+      "identity": {
+        "largest_midpoint_address_population": 0.21449606831718698,
+        "original_window_minimum_collected": 0.8420027597158024,
+        "registered_maximum_collected": 0.9284057034224525,
+        "registered_maximum_ordinary_exterior_arrival": 6.412158175682329e-06,
+        "registered_minimum_archive": 0.9691134666328511,
+        "registered_minimum_collected": 0.8953294531077652,
+        "registered_minimum_joined": 0.9824280529401662,
+        "registered_minimum_joint_audited_inner_delivery": 0.8692612501893698
+      },
+      "parked": {
+        "largest_midpoint_address_population": 0.21449606831718698,
+        "original_window_minimum_collected": 0.8420027597158024,
+        "registered_maximum_collected": 0.9284057034224525,
+        "registered_maximum_ordinary_exterior_arrival": 6.412158175682329e-06,
+        "registered_minimum_archive": 0.9691134666328511,
+        "registered_minimum_collected": 0.8953294531077652,
+        "registered_minimum_joined": 0.9824280529401662,
+        "registered_minimum_joint_audited_inner_delivery": 0.8692612501893698
+      }
+    },
+    "passed": true
+  },
+  "former_window_indices": [
+    28,
+    30,
+    32
+  ],
+  "geometry": {
+    "armed_star_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "formed_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "formed_port_commutation_errors": {
+      "edge": 0.0,
+      "edge_and_relay": 0.0
+    },
+    "formed_routes": {
+      "half": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "incoming": 1,
+      "midpoint": [
+        1,
+        2
+      ],
+      "mirrored_half": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "reflection": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        6,
+        7
+      ],
+      "routes": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ]
+    },
+    "other_matching_routes": {
+      "half": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "incoming": 1,
+      "midpoint": [
+        1,
+        2
+      ],
+      "mirrored_half": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "reflection": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        6,
+        7
+      ],
+      "routes": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ]
+    },
+    "pre_exchange_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "stabilizers": {
+      "joined_unmarked": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          5,
+          4
+        ],
+        [
+          1,
+          0,
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          1,
+          5,
+          0,
+          4,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          4,
+          5,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          0,
+          5,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          5,
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          4,
+          2,
+          3,
+          1,
+          5,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1,
+          0,
+          5
+        ],
+        [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        [
+          5,
+          3,
+          1,
+          2,
+          0,
+          4
+        ]
+      ],
+      "marked_apices": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          5,
+          4
+        ]
+      ],
+      "preserving_both_stages": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          5,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          5,
+          4,
+          0,
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "labelled_inclusion": {
+    "active": {
+      "absolute_time_vector_error": 2.1588639277694884e-14,
+      "intertwining_error": 1.9229626863835636e-16,
+      "isometry_error": 4.440892098500626e-16,
+      "labelled_dimension": 13888,
+      "reduced_dimension": 496
+    },
+    "broken": {
+      "absolute_time_vector_error": 2.7381821605928204e-14,
+      "intertwining_error": 1.9229626863835636e-16,
+      "isometry_error": 4.440892098500626e-16,
+      "labelled_dimension": 13888,
+      "reduced_dimension": 496
+    },
+    "parked": {
+      "absolute_time_vector_error": 0.0,
+      "intertwining_error": 0.0,
+      "isometry_error": 0.0,
+      "labelled_dimension": 13888,
+      "reduced_dimension": 496
+    }
+  },
+  "local_matter": {
+    "active": {
+      "covariance_error": 0.0,
+      "forward_midpoint_amplitude": [
+        0.1403316058467366,
+        0.9901045603371779
+      ],
+      "matter": [
+        0,
+        3
+      ],
+      "middle_reflection_eigenvalue": -1.0,
+      "midpoint_occupied_as_required": 1.0,
+      "mirror_gate_product_error": 0.0,
+      "relative_phase_factor": -1.0
+    },
+    "bare": {
+      "covariance_error": 0.0,
+      "forward_midpoint_amplitude": [
+        1.0,
+        0.0
+      ],
+      "matter": [
+        0,
+        3
+      ],
+      "middle_reflection_eigenvalue": -1.0,
+      "midpoint_occupied_as_required": 1.0,
+      "mirror_gate_product_error": 0.0,
+      "relative_phase_factor": -1.0
+    },
+    "broken": {
+      "covariance_error": 2.0,
+      "forward_midpoint_amplitude": [
+        -0.1403316058467366,
+        -0.9901045603371779
+      ],
+      "matter": [
+        0,
+        3
+      ],
+      "middle_reflection_eigenvalue": -1.0,
+      "midpoint_occupied_as_required": 1.0,
+      "mirror_gate_product_error": 2.0,
+      "relative_phase_factor": 1.0
+    },
+    "contact_cut": {
+      "covariance_error": 0.0,
+      "forward_midpoint_amplitude": [
+        0.1403316058467366,
+        0.9901045603371779
+      ],
+      "matter": [
+        0,
+        3
+      ],
+      "middle_reflection_eigenvalue": -1.0,
+      "midpoint_occupied_as_required": 1.0,
+      "mirror_gate_product_error": 0.0,
+      "relative_phase_factor": -1.0
+    },
+    "identity": {
+      "covariance_error": 0.0,
+      "forward_midpoint_amplitude": [
+        0.0,
+        0.0
+      ],
+      "matter": [
+        0,
+        3
+      ],
+      "middle_reflection_eigenvalue": 1.0,
+      "midpoint_occupied_as_required": 0.0,
+      "mirror_gate_product_error": 0.0,
+      "relative_phase_factor": 1.0
+    },
+    "parked": {
+      "covariance_error": 0.0,
+      "forward_midpoint_amplitude": [
+        0.0,
+        0.0
+      ],
+      "matter": [
+        6,
+        7
+      ],
+      "middle_reflection_eigenvalue": 1.0,
+      "midpoint_occupied_as_required": 0.0,
+      "mirror_gate_product_error": 0.0,
+      "relative_phase_factor": 1.0
+    }
+  },
+  "mode_checks": {
+    "other_entering_port": {
+      "covariance_error": 0.0,
+      "forward_midpoint_amplitude": [
+        -0.1403316058467366,
+        -0.9901045603371779
+      ],
+      "matter": [
+        0,
+        3
+      ],
+      "middle_reflection_eigenvalue": -1.0,
+      "midpoint_occupied_as_required": 1.0,
+      "mirror_gate_product_error": 0.0,
+      "relative_phase_factor": -1.0
+    },
+    "other_matching": {
+      "covariance_error": 0.0,
+      "forward_midpoint_amplitude": [
+        0.1403316058467366,
+        0.9901045603371779
+      ],
+      "matter": [
+        0,
+        3
+      ],
+      "middle_reflection_eigenvalue": -1.0,
+      "midpoint_occupied_as_required": 1.0,
+      "mirror_gate_product_error": 0.0,
+      "relative_phase_factor": -1.0
+    }
+  },
+  "numpy": "2.3.5",
+  "original_square_audit": {
+    "cases": {
+      "imperfect_0.01": {
+        "full_square_error": 0.009999958333385395,
+        "preparations": {
+          "(0, 2)": {
+            "active_detector": 2.5023870055112128e-05,
+            "passive_fraction": 2.49997916673597e-05,
+            "passive_source_and_ports": [
+              0.010723435468453543,
+              0.26600899913071807,
+              0.26600899913071785
+            ],
+            "relative_amplitude": [
+              -0.9999500004166653,
+              -0.009999833334166708
+            ]
+          },
+          "(1, 3)": {
+            "active_detector": 4.949639957075197e-32,
+            "passive_fraction": 2.8281614042559973e-34,
+            "passive_source_and_ports": [
+              0.010723435468453578,
+              0.26600899913071807,
+              0.26600899913071807
+            ],
+            "relative_amplitude": [
+              -1.0,
+              0.0
+            ]
+          },
+          "(4, 5)": {
+            "active_detector": 0.9999999999999998,
+            "passive_fraction": 1.0000000000000002,
+            "passive_source_and_ports": [
+              0.010723435468453509,
+              0.2660089991307183,
+              0.2660089991307182
+            ],
+            "relative_amplitude": [
+              1.0,
+              0.0
+            ]
+          }
+        },
+        "rotation_error": 0.009999958333385395
+      },
+      "imperfect_0.04": {
+        "full_square_error": 0.03999733338666619,
+        "preparations": {
+          "(0, 2)": {
+            "active_detector": 0.000400331731090433,
+            "passive_fraction": 0.00039994666951102337,
+            "passive_source_and_ports": [
+              0.010723435468453566,
+              0.26600899913071796,
+              0.26600899913071796
+            ],
+            "relative_amplitude": [
+              -0.9992001066609778,
+              -0.03998933418663413
+            ]
+          },
+          "(1, 3)": {
+            "active_detector": 4.949639957075197e-32,
+            "passive_fraction": 2.8281614042559973e-34,
+            "passive_source_and_ports": [
+              0.010723435468453578,
+              0.26600899913071807,
+              0.26600899913071807
+            ],
+            "relative_amplitude": [
+              -1.0,
+              0.0
+            ]
+          },
+          "(4, 5)": {
+            "active_detector": 0.9999999999999998,
+            "passive_fraction": 1.0000000000000002,
+            "passive_source_and_ports": [
+              0.010723435468453509,
+              0.2660089991307183,
+              0.2660089991307182
+            ],
+            "relative_amplitude": [
+              1.0,
+              0.0
+            ]
+          }
+        },
+        "rotation_error": 0.03999733338666619
+      },
+      "imperfect_0.1": {
+        "full_square_error": 0.09995833854135659,
+        "preparations": {
+          "(0, 2)": {
+            "active_detector": 0.002500317262893395,
+            "passive_fraction": 0.002497917360987115,
+            "passive_source_and_ports": [
+              0.01072343546845353,
+              0.26600899913071807,
+              0.26600899913071785
+            ],
+            "relative_amplitude": [
+              -0.9950041652780257,
+              -0.09983341664682804
+            ]
+          },
+          "(1, 3)": {
+            "active_detector": 4.949639957075197e-32,
+            "passive_fraction": 2.8281614042559973e-34,
+            "passive_source_and_ports": [
+              0.010723435468453578,
+              0.26600899913071807,
+              0.26600899913071807
+            ],
+            "relative_amplitude": [
+              -1.0,
+              0.0
+            ]
+          },
+          "(4, 5)": {
+            "active_detector": 0.9999999999999998,
+            "passive_fraction": 1.0000000000000002,
+            "passive_source_and_ports": [
+              0.010723435468453509,
+              0.2660089991307183,
+              0.2660089991307182
+            ],
+            "relative_amplitude": [
+              1.0,
+              0.0
+            ]
+          }
+        },
+        "rotation_error": 0.09995833854135659
+      },
+      "rotations_complex": {
+        "full_square_error": 1.414213562373095,
+        "preparations": {
+          "(0, 2)": {
+            "active_detector": 1.0,
+            "passive_fraction": 1.0,
+            "passive_source_and_ports": [
+              0.010723435468453526,
+              0.2660089991307183,
+              0.26600899913071807
+            ],
+            "relative_amplitude": [
+              1.0,
+              -1.2246467991473532e-16
+            ]
+          },
+          "(1, 3)": {
+            "active_detector": 1.0,
+            "passive_fraction": 1.0,
+            "passive_source_and_ports": [
+              0.010723435468453538,
+              0.2660089991307182,
+              0.2660089991307182
+            ],
+            "relative_amplitude": [
+              1.0,
+              1.2246467991473532e-16
+            ]
+          },
+          "(4, 5)": {
+            "active_detector": 0.9999999999999998,
+            "passive_fraction": 1.0000000000000002,
+            "passive_source_and_ports": [
+              0.010723435468453509,
+              0.2660089991307183,
+              0.2660089991307182
+            ],
+            "relative_amplitude": [
+              1.0,
+              0.0
+            ]
+          }
+        },
+        "rotation_error": 0.0
+      },
+      "rotations_real": {
+        "full_square_error": 2.0,
+        "preparations": {
+          "(0, 2)": {
+            "active_detector": 4.274543422641487e-32,
+            "passive_fraction": 2.6581746938451156e-32,
+            "passive_source_and_ports": [
+              0.010723435468453526,
+              0.2660089991307182,
+              0.26600899913071807
+            ],
+            "relative_amplitude": [
+              -1.0,
+              2.4492935982947064e-16
+            ]
+          },
+          "(1, 3)": {
+            "active_detector": 1.8093530938258258e-32,
+            "passive_fraction": 6.133419427394879e-32,
+            "passive_source_and_ports": [
+              0.010723435468453531,
+              0.2660089991307184,
+              0.2660089991307182
+            ],
+            "relative_amplitude": [
+              -1.0,
+              -2.4492935982947064e-16
+            ]
+          },
+          "(4, 5)": {
+            "active_detector": 0.9999999999999998,
+            "passive_fraction": 1.0000000000000002,
+            "passive_source_and_ports": [
+              0.010723435468453509,
+              0.2660089991307183,
+              0.2660089991307182
+            ],
+            "relative_amplitude": [
+              1.0,
+              0.0
+            ]
+          }
+        },
+        "rotation_error": 0.0
+      },
+      "square": {
+        "full_square_error": 0.0,
+        "preparations": {
+          "(0, 2)": {
+            "active_detector": 1.111261577911435e-31,
+            "passive_fraction": 1.0871452437960055e-32,
+            "passive_source_and_ports": [
+              0.01072343546845358,
+              0.26600899913071807,
+              0.26600899913071807
+            ],
+            "relative_amplitude": [
+              -1.0,
+              0.0
+            ]
+          },
+          "(1, 3)": {
+            "active_detector": 4.949639957075197e-32,
+            "passive_fraction": 2.8281614042559973e-34,
+            "passive_source_and_ports": [
+              0.010723435468453578,
+              0.26600899913071807,
+              0.26600899913071807
+            ],
+            "relative_amplitude": [
+              -1.0,
+              0.0
+            ]
+          },
+          "(4, 5)": {
+            "active_detector": 0.9999999999999998,
+            "passive_fraction": 1.0000000000000002,
+            "passive_source_and_ports": [
+              0.010723435468453509,
+              0.2660089991307183,
+              0.2660089991307182
+            ],
+            "relative_amplitude": [
+              1.0,
+              0.0
+            ]
+          }
+        },
+        "rotation_error": 0.0
+      }
+    },
+    "largest_passive_population_difference": 3.3306690738754696e-16
+  },
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "spec_sha256": "a77096ce1bc55b8abd0209fd71807e28b4a2fdbb5dc51d4a56cbf80c890804b0",
+  "time_samples": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0,
+    10.5,
+    11.0,
+    11.5,
+    12.0,
+    12.5,
+    13.0,
+    13.5,
+    14.0,
+    14.5,
+    15.0,
+    15.5,
+    16.0,
+    16.5,
+    17.0,
+    17.5,
+    18.0,
+    18.5,
+    19.0,
+    19.5,
+    20.0
+  ],
+  "window_indices": [
+    32,
+    34,
+    36
+  ]
+}

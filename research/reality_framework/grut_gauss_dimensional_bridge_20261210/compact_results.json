@@ -1,0 +1,2151 @@
+{
+  "protocol_sha256": "213d629d6a1c5cae04a392e3647f0fe81b92c20370160929485c8ea02329fbeb",
+  "K_values": [
+    0.0,
+    1.0,
+    4.0,
+    16.0,
+    64.0,
+    256.0
+  ],
+  "cycle_cutoffs": [
+    8,
+    12,
+    16
+  ],
+  "cases": [
+    {
+      "growth": {
+        "N": 6,
+        "d": 2,
+        "trial": 0,
+        "seed": 3,
+        "radius": 0,
+        "center_label": 0,
+        "ticks": 67,
+        "tape_capacity": 20101,
+        "edges": 7,
+        "cycle_rank": 2,
+        "complete": true,
+        "full_neighbor_fraction": 0.0,
+        "parent_labelled_replay": false
+      },
+      "charges": [
+        2,
+        1
+      ],
+      "separation": 2,
+      "square_count": 2,
+      "basis": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "square_coordinate_shifts": [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "tree_integer_flux": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "twist_alpha": [
+        -0.4,
+        -0.1333333333333333
+      ],
+      "continuous_minimum_charge_difference": 0.4666666666666667,
+      "bare_integer_minimum": 1.0,
+      "cutoffs": [
+        {
+          "cutoff": 8,
+          "dimension": 289,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333333
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.45733345872944636,
+              "charged_energy": 0.19520690614468206,
+              "charge_energy_difference": 0.6525403648741284,
+              "difference_from_continuous": 0.1858736982074617
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.305902757058407,
+              "charged_energy": -3.829090851894313,
+              "charge_energy_difference": 0.47681190516409355,
+              "difference_from_continuous": 0.010145238497426878
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.31821573654293,
+              "charged_energy": -23.85154078646071,
+              "charge_energy_difference": 0.4666749500822185,
+              "difference_from_continuous": 8.283415551813e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37668591368991,
+              "charged_energy": -111.90965788506458,
+              "charge_energy_difference": 0.4670280286253359,
+              "difference_from_continuous": 0.00036136195866920406
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.20471215757226,
+              "charged_energy": -479.71205076393335,
+              "charge_energy_difference": 0.4926613936389117,
+              "difference_from_continuous": 0.02599472697224503
+            }
+          ]
+        },
+        {
+          "cutoff": 12,
+          "dimension": 625,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333333
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.4573334587294106,
+              "charged_energy": 0.1952069061446917,
+              "charge_energy_difference": 0.6525403648741023,
+              "difference_from_continuous": 0.1858736982074356
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.30590275705837,
+              "charged_energy": -3.829090851894361,
+              "charge_energy_difference": 0.4768119051640092,
+              "difference_from_continuous": 0.010145238497342501
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.31821576391491,
+              "charged_energy": -23.851540860246732,
+              "charge_energy_difference": 0.4666749036681779,
+              "difference_from_continuous": 8.237001511202102e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754268435235,
+              "charged_energy": -111.91087600579462,
+              "charge_energy_difference": 0.46666667855772914,
+              "difference_from_continuous": 1.1891062468016855e-08
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.50198173464247,
+              "charged_energy": -480.0350809698612,
+              "charge_energy_difference": 0.46690076478125775,
+              "difference_from_continuous": 0.00023409811459107477
+            }
+          ]
+        },
+        {
+          "cutoff": 16,
+          "dimension": 1089,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333333
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.45733345872951353,
+              "charged_energy": 0.19520690614481673,
+              "charge_energy_difference": 0.6525403648743302,
+              "difference_from_continuous": 0.18587369820766353
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.305902757058401,
+              "charged_energy": -3.829090851894472,
+              "charge_energy_difference": 0.47681190516392924,
+              "difference_from_continuous": 0.010145238497262565
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.318215763914733,
+              "charged_energy": -23.851540860246562,
+              "charge_energy_difference": 0.46667490366817077,
+              "difference_from_continuous": 8.237001504096675e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754269721219,
+              "charged_energy": -111.91087603054409,
+              "charge_energy_difference": 0.46666666666810386,
+              "difference_from_continuous": 1.4371837053772651e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.5030247151588,
+              "charged_energy": -480.0363578802404,
+              "charge_energy_difference": 0.4666668349183851,
+              "difference_from_continuous": 1.6825171844647713e-07
+            }
+          ]
+        }
+      ],
+      "max_cut12_to16_difference": 0.0002339298628726283,
+      "strong_loop_error": 1.6825171844647713e-07,
+      "cutoff_pass": false,
+      "strong_loop_pass": true
+    },
+    {
+      "growth": {
+        "N": 6,
+        "d": 2,
+        "trial": 1,
+        "seed": 0,
+        "radius": 0,
+        "center_label": 0,
+        "ticks": 33,
+        "tape_capacity": 20101,
+        "edges": 6,
+        "cycle_rank": 1,
+        "complete": true,
+        "full_neighbor_fraction": 0.0,
+        "parent_labelled_replay": false
+      },
+      "charges": [
+        0,
+        1
+      ],
+      "separation": 2,
+      "square_count": 1,
+      "basis": [
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "square_coordinate_shifts": [
+        [
+          -1
+        ]
+      ],
+      "tree_integer_flux": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "twist_alpha": [
+        -0.5
+      ],
+      "continuous_minimum_charge_difference": 0.4999999999999999,
+      "bare_integer_minimum": 1.0,
+      "cutoffs": [
+        {
+          "cutoff": 8,
+          "dimension": 17,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5000000000000001
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205368964,
+              "charged_energy": 0.44487559150395684,
+              "charge_energy_difference": 0.6724448935576465,
+              "difference_from_continuous": 0.17244489355764658
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151245,
+              "charged_energy": -1.6295914502804711,
+              "charge_energy_difference": 0.5106679588707737,
+              "difference_from_continuous": 0.010667958870773764
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.12933973730421,
+              "charged_energy": -11.629328896361136,
+              "charge_energy_difference": 0.5000108409430748,
+              "difference_from_continuous": 1.0840943074907905e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705112597432,
+              "charged_energy": -55.62705002429511,
+              "charge_energy_difference": 0.5000011016792101,
+              "difference_from_continuous": 1.1016792101914419e-06
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.1208829610649,
+              "charged_energy": -239.6182364414759,
+              "charge_energy_difference": 0.5026465195890069,
+              "difference_from_continuous": 0.002646519589006968
+            }
+          ]
+        },
+        {
+          "cutoff": 12,
+          "dimension": 25,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5000000000000001
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205371276,
+              "charged_energy": 0.4448755915039771,
+              "charge_energy_difference": 0.6724448935576899,
+              "difference_from_continuous": 0.17244489355769
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.1402594091512936,
+              "charged_energy": -1.6295914502804643,
+              "charge_energy_difference": 0.5106679588708294,
+              "difference_from_continuous": 0.010667958870829497
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304534,
+              "charged_energy": -11.62932889636376,
+              "charge_energy_difference": 0.5000108409407744,
+              "difference_from_continuous": 1.0840940774525798e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.127051614675736,
+              "charged_energy": -55.62705161467219,
+              "charge_energy_difference": 0.5000000000035456,
+              "difference_from_continuous": 3.5457192737453624e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600002735135,
+              "charged_energy": -239.62599972816008,
+              "charge_energy_difference": 0.5000002991912709,
+              "difference_from_continuous": 2.9919127098043674e-07
+            }
+          ]
+        },
+        {
+          "cutoff": 16,
+          "dimension": 33,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5000000000000001
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205367104,
+              "charged_energy": 0.4448755915038764,
+              "charge_energy_difference": 0.6724448935575474,
+              "difference_from_continuous": 0.17244489355754755
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151284,
+              "charged_energy": -1.6295914502804791,
+              "charge_energy_difference": 0.5106679588708047,
+              "difference_from_continuous": 0.01066795887080485
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304589,
+              "charged_energy": -11.62932889636379,
+              "charge_energy_difference": 0.5000108409407993,
+              "difference_from_continuous": 1.0840940799394794e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705161467564,
+              "charged_energy": -55.62705161467214,
+              "charge_energy_difference": 0.500000000003503,
+              "difference_from_continuous": 3.5030867095997564e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600027693702,
+              "charged_energy": -239.62600027693586,
+              "charge_energy_difference": 0.5000000000011653,
+              "difference_from_continuous": 1.1654011089490268e-12
+            }
+          ]
+        }
+      ],
+      "max_cut12_to16_difference": 2.991901055793278e-07,
+      "strong_loop_error": 1.1654011089490268e-12,
+      "cutoff_pass": true,
+      "strong_loop_pass": true
+    },
+    {
+      "growth": {
+        "N": 6,
+        "d": 2,
+        "trial": 2,
+        "seed": 0,
+        "radius": 0,
+        "center_label": 0,
+        "ticks": 110,
+        "tape_capacity": 20101,
+        "edges": 6,
+        "cycle_rank": 1,
+        "complete": true,
+        "full_neighbor_fraction": 0.0,
+        "parent_labelled_replay": false
+      },
+      "charges": [
+        0,
+        4
+      ],
+      "separation": 2,
+      "square_count": 1,
+      "basis": [
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "square_coordinate_shifts": [
+        [
+          -1
+        ]
+      ],
+      "tree_integer_flux": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "twist_alpha": [
+        -0.5
+      ],
+      "continuous_minimum_charge_difference": 0.5000000000000002,
+      "bare_integer_minimum": 1.0,
+      "cutoffs": [
+        {
+          "cutoff": 8,
+          "dimension": 17,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.4999999999999998
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205368964,
+              "charged_energy": 0.44487559150395684,
+              "charge_energy_difference": 0.6724448935576465,
+              "difference_from_continuous": 0.17244489355764625
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151245,
+              "charged_energy": -1.6295914502804711,
+              "charge_energy_difference": 0.5106679588707737,
+              "difference_from_continuous": 0.01066795887077343
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.12933973730421,
+              "charged_energy": -11.629328896361136,
+              "charge_energy_difference": 0.5000108409430748,
+              "difference_from_continuous": 1.0840943074574838e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705112597432,
+              "charged_energy": -55.62705002429511,
+              "charge_energy_difference": 0.5000011016792101,
+              "difference_from_continuous": 1.101679209858375e-06
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.1208829610649,
+              "charged_energy": -239.6182364414759,
+              "charge_energy_difference": 0.5026465195890069,
+              "difference_from_continuous": 0.002646519589006635
+            }
+          ]
+        },
+        {
+          "cutoff": 12,
+          "dimension": 25,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.4999999999999998
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205371276,
+              "charged_energy": 0.4448755915039771,
+              "charge_energy_difference": 0.6724448935576899,
+              "difference_from_continuous": 0.17244489355768966
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.1402594091512936,
+              "charged_energy": -1.6295914502804643,
+              "charge_energy_difference": 0.5106679588708294,
+              "difference_from_continuous": 0.010667958870829164
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304534,
+              "charged_energy": -11.62932889636376,
+              "charge_energy_difference": 0.5000108409407744,
+              "difference_from_continuous": 1.0840940774192731e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.127051614675736,
+              "charged_energy": -55.62705161467219,
+              "charge_energy_difference": 0.5000000000035456,
+              "difference_from_continuous": 3.545386206837975e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600002735135,
+              "charged_energy": -239.62599972816008,
+              "charge_energy_difference": 0.5000002991912709,
+              "difference_from_continuous": 2.9919127064736983e-07
+            }
+          ]
+        },
+        {
+          "cutoff": 16,
+          "dimension": 33,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.4999999999999998
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205367104,
+              "charged_energy": 0.4448755915038764,
+              "charge_energy_difference": 0.6724448935575474,
+              "difference_from_continuous": 0.17244489355754722
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151284,
+              "charged_energy": -1.6295914502804791,
+              "charge_energy_difference": 0.5106679588708047,
+              "difference_from_continuous": 0.010667958870804517
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304589,
+              "charged_energy": -11.62932889636379,
+              "charge_energy_difference": 0.5000108409407993,
+              "difference_from_continuous": 1.0840940799061727e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705161467564,
+              "charged_energy": -55.62705161467214,
+              "charge_energy_difference": 0.500000000003503,
+              "difference_from_continuous": 3.502753642692369e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600027693702,
+              "charged_energy": -239.62600027693586,
+              "charge_energy_difference": 0.5000000000011653,
+              "difference_from_continuous": 1.1650680420416393e-12
+            }
+          ]
+        }
+      ],
+      "max_cut12_to16_difference": 2.991901055793278e-07,
+      "strong_loop_error": 1.1650680420416393e-12,
+      "cutoff_pass": true,
+      "strong_loop_pass": true
+    },
+    {
+      "growth": {
+        "N": 6,
+        "d": 3,
+        "trial": 0,
+        "seed": 3,
+        "radius": 0,
+        "center_label": 0,
+        "ticks": 65,
+        "tape_capacity": 30152,
+        "edges": 7,
+        "cycle_rank": 2,
+        "complete": true,
+        "full_neighbor_fraction": 0.0,
+        "parent_labelled_replay": false
+      },
+      "charges": [
+        3,
+        0
+      ],
+      "separation": 2,
+      "square_count": 2,
+      "basis": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "square_coordinate_shifts": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "tree_integer_flux": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "twist_alpha": [
+        -0.4666666666666667,
+        -0.1333333333333333
+      ],
+      "continuous_minimum_charge_difference": 0.4666666666666663,
+      "bare_integer_minimum": 1.0,
+      "cutoffs": [
+        {
+          "cutoff": 8,
+          "dimension": 289,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333337
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.4573334587294555,
+              "charged_energy": 0.19520690614467265,
+              "charge_energy_difference": 0.6525403648741281,
+              "difference_from_continuous": 0.18587369820746186
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.3059027570583535,
+              "charged_energy": -3.8290908518944136,
+              "charge_energy_difference": 0.4768119051639399,
+              "difference_from_continuous": 0.010145238497273612
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.31821576391389,
+              "charged_energy": -23.85154086024269,
+              "charge_energy_difference": 0.46667490367120124,
+              "difference_from_continuous": 8.237004534950021e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754132192313,
+              "charged_energy": -111.91087332031583,
+              "charge_energy_difference": 0.46666800160730304,
+              "difference_from_continuous": 1.3349406367546557e-06
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.4906897160924,
+              "charged_energy": -480.02119908119994,
+              "charge_energy_difference": 0.4694906348924519,
+              "difference_from_continuous": 0.0028239682257856225
+            }
+          ]
+        },
+        {
+          "cutoff": 12,
+          "dimension": 625,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333337
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.4573334587293949,
+              "charged_energy": 0.19520690614464753,
+              "charge_energy_difference": 0.6525403648740424,
+              "difference_from_continuous": 0.18587369820737615
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.305902757058406,
+              "charged_energy": -3.829090851894377,
+              "charge_energy_difference": 0.4768119051640287,
+              "difference_from_continuous": 0.01014523849736243
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.31821576391474,
+              "charged_energy": -23.85154086024653,
+              "charge_energy_difference": 0.46667490366820985,
+              "difference_from_continuous": 8.237001543565103e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754269721235,
+              "charged_energy": -111.91087603054348,
+              "charge_energy_difference": 0.46666666666887124,
+              "difference_from_continuous": 2.204958438056792e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.50302438667137,
+              "charged_energy": -480.0363573295979,
+              "charge_energy_difference": 0.46666705707349365,
+              "difference_from_continuous": 3.904068273663519e-07
+            }
+          ]
+        },
+        {
+          "cutoff": 16,
+          "dimension": 1089,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333337
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.45733345872948733,
+              "charged_energy": 0.1952069061446573,
+              "charge_energy_difference": 0.6525403648741446,
+              "difference_from_continuous": 0.1858736982074783
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.3059027570583535,
+              "charged_energy": -3.829090851894455,
+              "charge_energy_difference": 0.4768119051638986,
+              "difference_from_continuous": 0.010145238497232312
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.318215763914807,
+              "charged_energy": -23.851540860246605,
+              "charge_energy_difference": 0.46667490366820275,
+              "difference_from_continuous": 8.237001536459676e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754269721212,
+              "charged_energy": -111.91087603054369,
+              "charge_energy_difference": 0.4666666666684307,
+              "difference_from_continuous": 1.76442194188553e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.5030251314708,
+              "charged_energy": -480.03635846480273,
+              "charge_energy_difference": 0.4666666666680612,
+              "difference_from_continuous": 1.394939719290278e-12
+            }
+          ]
+        }
+      ],
+      "max_cut12_to16_difference": 3.904054324266326e-07,
+      "strong_loop_error": 1.394939719290278e-12,
+      "cutoff_pass": true,
+      "strong_loop_pass": true
+    },
+    {
+      "growth": {
+        "N": 6,
+        "d": 3,
+        "trial": 1,
+        "seed": 0,
+        "radius": 0,
+        "center_label": 0,
+        "ticks": 35,
+        "tape_capacity": 30152,
+        "edges": 6,
+        "cycle_rank": 1,
+        "complete": true,
+        "full_neighbor_fraction": 0.0,
+        "parent_labelled_replay": false
+      },
+      "charges": [
+        0,
+        1
+      ],
+      "separation": 2,
+      "square_count": 1,
+      "basis": [
+        [
+          -1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "square_coordinate_shifts": [
+        [
+          -1
+        ]
+      ],
+      "tree_integer_flux": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "twist_alpha": [
+        -0.5
+      ],
+      "continuous_minimum_charge_difference": 0.49999999999999983,
+      "bare_integer_minimum": 1.0,
+      "cutoffs": [
+        {
+          "cutoff": 8,
+          "dimension": 17,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5000000000000002
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205368964,
+              "charged_energy": 0.44487559150395684,
+              "charge_energy_difference": 0.6724448935576465,
+              "difference_from_continuous": 0.17244489355764664
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151245,
+              "charged_energy": -1.6295914502804711,
+              "charge_energy_difference": 0.5106679588707737,
+              "difference_from_continuous": 0.01066795887077382
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.12933973730421,
+              "charged_energy": -11.629328896361136,
+              "charge_energy_difference": 0.5000108409430748,
+              "difference_from_continuous": 1.0840943074963416e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705112597432,
+              "charged_energy": -55.62705002429511,
+              "charge_energy_difference": 0.5000011016792101,
+              "difference_from_continuous": 1.101679210246953e-06
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.1208829610649,
+              "charged_energy": -239.6182364414759,
+              "charge_energy_difference": 0.5026465195890069,
+              "difference_from_continuous": 0.0026465195890070237
+            }
+          ]
+        },
+        {
+          "cutoff": 12,
+          "dimension": 25,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5000000000000002
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205371276,
+              "charged_energy": 0.4448755915039771,
+              "charge_energy_difference": 0.6724448935576899,
+              "difference_from_continuous": 0.17244489355769005
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.1402594091512936,
+              "charged_energy": -1.6295914502804643,
+              "charge_energy_difference": 0.5106679588708294,
+              "difference_from_continuous": 0.010667958870829553
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304534,
+              "charged_energy": -11.62932889636376,
+              "charge_energy_difference": 0.5000108409407744,
+              "difference_from_continuous": 1.0840940774581309e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.127051614675736,
+              "charged_energy": -55.62705161467219,
+              "charge_energy_difference": 0.5000000000035456,
+              "difference_from_continuous": 3.5457747848965937e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600002735135,
+              "charged_energy": -239.62599972816008,
+              "charge_energy_difference": 0.5000002991912709,
+              "difference_from_continuous": 2.991912710359479e-07
+            }
+          ]
+        },
+        {
+          "cutoff": 16,
+          "dimension": 33,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5000000000000002
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205367104,
+              "charged_energy": 0.4448755915038764,
+              "charge_energy_difference": 0.6724448935575474,
+              "difference_from_continuous": 0.1724448935575476
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151284,
+              "charged_energy": -1.6295914502804791,
+              "charge_energy_difference": 0.5106679588708047,
+              "difference_from_continuous": 0.010667958870804906
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304589,
+              "charged_energy": -11.62932889636379,
+              "charge_energy_difference": 0.5000108409407993,
+              "difference_from_continuous": 1.0840940799450305e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705161467564,
+              "charged_energy": -55.62705161467214,
+              "charge_energy_difference": 0.500000000003503,
+              "difference_from_continuous": 3.5031422207509877e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600027693702,
+              "charged_energy": -239.62600027693586,
+              "charge_energy_difference": 0.5000000000011653,
+              "difference_from_continuous": 1.165456620100258e-12
+            }
+          ]
+        }
+      ],
+      "max_cut12_to16_difference": 2.991901055793278e-07,
+      "strong_loop_error": 1.165456620100258e-12,
+      "cutoff_pass": true,
+      "strong_loop_pass": true
+    },
+    {
+      "growth": {
+        "N": 6,
+        "d": 3,
+        "trial": 2,
+        "seed": 0,
+        "radius": 0,
+        "center_label": 0,
+        "ticks": 81,
+        "tape_capacity": 30152,
+        "edges": 6,
+        "cycle_rank": 1,
+        "complete": true,
+        "full_neighbor_fraction": 0.0,
+        "parent_labelled_replay": false
+      },
+      "charges": [
+        0,
+        4
+      ],
+      "separation": 2,
+      "square_count": 1,
+      "basis": [
+        [
+          -1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "square_coordinate_shifts": [
+        [
+          -1
+        ]
+      ],
+      "tree_integer_flux": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "twist_alpha": [
+        -0.5
+      ],
+      "continuous_minimum_charge_difference": 0.5,
+      "bare_integer_minimum": 1.0,
+      "cutoffs": [
+        {
+          "cutoff": 8,
+          "dimension": 17,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205368964,
+              "charged_energy": 0.44487559150395684,
+              "charge_energy_difference": 0.6724448935576465,
+              "difference_from_continuous": 0.17244489355764647
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151245,
+              "charged_energy": -1.6295914502804711,
+              "charge_energy_difference": 0.5106679588707737,
+              "difference_from_continuous": 0.010667958870773653
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.12933973730421,
+              "charged_energy": -11.629328896361136,
+              "charge_energy_difference": 0.5000108409430748,
+              "difference_from_continuous": 1.0840943074796883e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705112597432,
+              "charged_energy": -55.62705002429511,
+              "charge_energy_difference": 0.5000011016792101,
+              "difference_from_continuous": 1.1016792100804196e-06
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.1208829610649,
+              "charged_energy": -239.6182364414759,
+              "charge_energy_difference": 0.5026465195890069,
+              "difference_from_continuous": 0.002646519589006857
+            }
+          ]
+        },
+        {
+          "cutoff": 12,
+          "dimension": 25,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205371276,
+              "charged_energy": 0.4448755915039771,
+              "charge_energy_difference": 0.6724448935576899,
+              "difference_from_continuous": 0.17244489355768988
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.1402594091512936,
+              "charged_energy": -1.6295914502804643,
+              "charge_energy_difference": 0.5106679588708294,
+              "difference_from_continuous": 0.010667958870829386
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304534,
+              "charged_energy": -11.62932889636376,
+              "charge_energy_difference": 0.5000108409407744,
+              "difference_from_continuous": 1.0840940774414776e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.127051614675736,
+              "charged_energy": -55.62705161467219,
+              "charge_energy_difference": 0.5000000000035456,
+              "difference_from_continuous": 3.5456082514429e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600002735135,
+              "charged_energy": -239.62599972816008,
+              "charge_energy_difference": 0.5000002991912709,
+              "difference_from_continuous": 2.9919127086941444e-07
+            }
+          ]
+        },
+        {
+          "cutoff": 16,
+          "dimension": 33,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205367104,
+              "charged_energy": 0.4448755915038764,
+              "charge_energy_difference": 0.6724448935575474,
+              "difference_from_continuous": 0.17244489355754744
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151284,
+              "charged_energy": -1.6295914502804791,
+              "charge_energy_difference": 0.5106679588708047,
+              "difference_from_continuous": 0.010667958870804739
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304589,
+              "charged_energy": -11.62932889636379,
+              "charge_energy_difference": 0.5000108409407993,
+              "difference_from_continuous": 1.0840940799283771e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705161467564,
+              "charged_energy": -55.62705161467214,
+              "charge_energy_difference": 0.500000000003503,
+              "difference_from_continuous": 3.502975687297294e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600027693702,
+              "charged_energy": -239.62600027693586,
+              "charge_energy_difference": 0.5000000000011653,
+              "difference_from_continuous": 1.1652900866465643e-12
+            }
+          ]
+        }
+      ],
+      "max_cut12_to16_difference": 2.991901055793278e-07,
+      "strong_loop_error": 1.1652900866465643e-12,
+      "cutoff_pass": true,
+      "strong_loop_pass": true
+    },
+    {
+      "growth": {
+        "N": 6,
+        "d": 4,
+        "trial": 0,
+        "seed": 3,
+        "radius": 0,
+        "center_label": 0,
+        "ticks": 79,
+        "tape_capacity": 40202,
+        "edges": 7,
+        "cycle_rank": 2,
+        "complete": true,
+        "full_neighbor_fraction": 0.0,
+        "parent_labelled_replay": false
+      },
+      "charges": [
+        2,
+        1
+      ],
+      "separation": 2,
+      "square_count": 2,
+      "basis": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "square_coordinate_shifts": [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "tree_integer_flux": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "twist_alpha": [
+        -0.4,
+        -0.1333333333333333
+      ],
+      "continuous_minimum_charge_difference": 0.4666666666666667,
+      "bare_integer_minimum": 1.0,
+      "cutoffs": [
+        {
+          "cutoff": 8,
+          "dimension": 289,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333333
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.45733345872944636,
+              "charged_energy": 0.19520690614468206,
+              "charge_energy_difference": 0.6525403648741284,
+              "difference_from_continuous": 0.1858736982074617
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.305902757058407,
+              "charged_energy": -3.829090851894313,
+              "charge_energy_difference": 0.47681190516409355,
+              "difference_from_continuous": 0.010145238497426878
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.31821573654293,
+              "charged_energy": -23.85154078646071,
+              "charge_energy_difference": 0.4666749500822185,
+              "difference_from_continuous": 8.283415551813e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37668591368991,
+              "charged_energy": -111.90965788506458,
+              "charge_energy_difference": 0.4670280286253359,
+              "difference_from_continuous": 0.00036136195866920406
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.20471215757226,
+              "charged_energy": -479.71205076393335,
+              "charge_energy_difference": 0.4926613936389117,
+              "difference_from_continuous": 0.02599472697224503
+            }
+          ]
+        },
+        {
+          "cutoff": 12,
+          "dimension": 625,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333333
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.4573334587294106,
+              "charged_energy": 0.1952069061446917,
+              "charge_energy_difference": 0.6525403648741023,
+              "difference_from_continuous": 0.1858736982074356
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.30590275705837,
+              "charged_energy": -3.829090851894361,
+              "charge_energy_difference": 0.4768119051640092,
+              "difference_from_continuous": 0.010145238497342501
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.31821576391491,
+              "charged_energy": -23.851540860246732,
+              "charge_energy_difference": 0.4666749036681779,
+              "difference_from_continuous": 8.237001511202102e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754268435235,
+              "charged_energy": -111.91087600579462,
+              "charge_energy_difference": 0.46666667855772914,
+              "difference_from_continuous": 1.1891062468016855e-08
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.50198173464247,
+              "charged_energy": -480.0350809698612,
+              "charge_energy_difference": 0.46690076478125775,
+              "difference_from_continuous": 0.00023409811459107477
+            }
+          ]
+        },
+        {
+          "cutoff": 16,
+          "dimension": 1089,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333333
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.45733345872951353,
+              "charged_energy": 0.19520690614481673,
+              "charge_energy_difference": 0.6525403648743302,
+              "difference_from_continuous": 0.18587369820766353
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.305902757058401,
+              "charged_energy": -3.829090851894472,
+              "charge_energy_difference": 0.47681190516392924,
+              "difference_from_continuous": 0.010145238497262565
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.318215763914733,
+              "charged_energy": -23.851540860246562,
+              "charge_energy_difference": 0.46667490366817077,
+              "difference_from_continuous": 8.237001504096675e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754269721219,
+              "charged_energy": -111.91087603054409,
+              "charge_energy_difference": 0.46666666666810386,
+              "difference_from_continuous": 1.4371837053772651e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.5030247151588,
+              "charged_energy": -480.0363578802404,
+              "charge_energy_difference": 0.4666668349183851,
+              "difference_from_continuous": 1.6825171844647713e-07
+            }
+          ]
+        }
+      ],
+      "max_cut12_to16_difference": 0.0002339298628726283,
+      "strong_loop_error": 1.6825171844647713e-07,
+      "cutoff_pass": false,
+      "strong_loop_pass": true
+    },
+    {
+      "growth": {
+        "N": 6,
+        "d": 4,
+        "trial": 1,
+        "seed": 0,
+        "radius": 0,
+        "center_label": 0,
+        "ticks": 36,
+        "tape_capacity": 40202,
+        "edges": 6,
+        "cycle_rank": 1,
+        "complete": true,
+        "full_neighbor_fraction": 0.0,
+        "parent_labelled_replay": false
+      },
+      "charges": [
+        0,
+        1
+      ],
+      "separation": 2,
+      "square_count": 1,
+      "basis": [
+        [
+          -1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "square_coordinate_shifts": [
+        [
+          -1
+        ]
+      ],
+      "tree_integer_flux": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "twist_alpha": [
+        -0.5
+      ],
+      "continuous_minimum_charge_difference": 0.49999999999999983,
+      "bare_integer_minimum": 1.0,
+      "cutoffs": [
+        {
+          "cutoff": 8,
+          "dimension": 17,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5000000000000002
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205368964,
+              "charged_energy": 0.44487559150395684,
+              "charge_energy_difference": 0.6724448935576465,
+              "difference_from_continuous": 0.17244489355764664
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151245,
+              "charged_energy": -1.6295914502804711,
+              "charge_energy_difference": 0.5106679588707737,
+              "difference_from_continuous": 0.01066795887077382
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.12933973730421,
+              "charged_energy": -11.629328896361136,
+              "charge_energy_difference": 0.5000108409430748,
+              "difference_from_continuous": 1.0840943074963416e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705112597432,
+              "charged_energy": -55.62705002429511,
+              "charge_energy_difference": 0.5000011016792101,
+              "difference_from_continuous": 1.101679210246953e-06
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.1208829610649,
+              "charged_energy": -239.6182364414759,
+              "charge_energy_difference": 0.5026465195890069,
+              "difference_from_continuous": 0.0026465195890070237
+            }
+          ]
+        },
+        {
+          "cutoff": 12,
+          "dimension": 25,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5000000000000002
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205371276,
+              "charged_energy": 0.4448755915039771,
+              "charge_energy_difference": 0.6724448935576899,
+              "difference_from_continuous": 0.17244489355769005
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.1402594091512936,
+              "charged_energy": -1.6295914502804643,
+              "charge_energy_difference": 0.5106679588708294,
+              "difference_from_continuous": 0.010667958870829553
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304534,
+              "charged_energy": -11.62932889636376,
+              "charge_energy_difference": 0.5000108409407744,
+              "difference_from_continuous": 1.0840940774581309e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.127051614675736,
+              "charged_energy": -55.62705161467219,
+              "charge_energy_difference": 0.5000000000035456,
+              "difference_from_continuous": 3.5457747848965937e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600002735135,
+              "charged_energy": -239.62599972816008,
+              "charge_energy_difference": 0.5000002991912709,
+              "difference_from_continuous": 2.991912710359479e-07
+            }
+          ]
+        },
+        {
+          "cutoff": 16,
+          "dimension": 33,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5000000000000002
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.22756930205367104,
+              "charged_energy": 0.4448755915038764,
+              "charge_energy_difference": 0.6724448935575474,
+              "difference_from_continuous": 0.1724448935575476
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -2.140259409151284,
+              "charged_energy": -1.6295914502804791,
+              "charge_energy_difference": 0.5106679588708047,
+              "difference_from_continuous": 0.010667958870804906
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -12.129339737304589,
+              "charged_energy": -11.62932889636379,
+              "charge_energy_difference": 0.5000108409407993,
+              "difference_from_continuous": 1.0840940799450305e-05
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -56.12705161467564,
+              "charged_energy": -55.62705161467214,
+              "charge_energy_difference": 0.500000000003503,
+              "difference_from_continuous": 3.5031422207509877e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -240.12600027693702,
+              "charged_energy": -239.62600027693586,
+              "charge_energy_difference": 0.5000000000011653,
+              "difference_from_continuous": 1.165456620100258e-12
+            }
+          ]
+        }
+      ],
+      "max_cut12_to16_difference": 2.991901055793278e-07,
+      "strong_loop_error": 1.165456620100258e-12,
+      "cutoff_pass": true,
+      "strong_loop_pass": true
+    },
+    {
+      "growth": {
+        "N": 6,
+        "d": 4,
+        "trial": 2,
+        "seed": 0,
+        "radius": 0,
+        "center_label": 0,
+        "ticks": 108,
+        "tape_capacity": 40202,
+        "edges": 7,
+        "cycle_rank": 2,
+        "complete": true,
+        "full_neighbor_fraction": 0.0,
+        "parent_labelled_replay": false
+      },
+      "charges": [
+        0,
+        4
+      ],
+      "separation": 2,
+      "square_count": 2,
+      "basis": [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "square_coordinate_shifts": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "tree_integer_flux": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "twist_alpha": [
+        -0.5333333333333333,
+        -0.1333333333333333
+      ],
+      "continuous_minimum_charge_difference": 0.46666666666666656,
+      "bare_integer_minimum": 1.0,
+      "cutoffs": [
+        {
+          "cutoff": 8,
+          "dimension": 289,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333334
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.4573334587294358,
+              "charged_energy": 0.1952069061446379,
+              "charge_energy_difference": 0.6525403648740737,
+              "difference_from_continuous": 0.18587369820740718
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.305902757058341,
+              "charged_energy": -3.829090851894407,
+              "charge_energy_difference": 0.4768119051639341,
+              "difference_from_continuous": 0.010145238497267561
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.318215763913898,
+              "charged_energy": -23.851540860241006,
+              "charge_energy_difference": 0.4666749036728923,
+              "difference_from_continuous": 8.237006225764176e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754132192332,
+              "charged_energy": -111.91087283214613,
+              "charge_energy_difference": 0.46666848977719155,
+              "difference_from_continuous": 1.823110524989957e-06
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.49068971609177,
+              "charged_energy": -480.02035359565417,
+              "charge_energy_difference": 0.47033612043759376,
+              "difference_from_continuous": 0.0036694537709272
+            }
+          ]
+        },
+        {
+          "cutoff": 12,
+          "dimension": 625,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333334
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.4573334587294516,
+              "charged_energy": 0.19520690614462974,
+              "charge_energy_difference": 0.6525403648740813,
+              "difference_from_continuous": 0.18587369820741473
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.3059027570583295,
+              "charged_energy": -3.8290908518944384,
+              "charge_energy_difference": 0.47681190516389105,
+              "difference_from_continuous": 0.010145238497224485
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.318215763914683,
+              "charged_energy": -23.851540860246676,
+              "charge_energy_difference": 0.46667490366800735,
+              "difference_from_continuous": 8.237001340782868e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754269721239,
+              "charged_energy": -111.91087603054359,
+              "charge_energy_difference": 0.4666666666688002,
+              "difference_from_continuous": 2.133626608724626e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.50302438667137,
+              "charged_energy": -480.0363571999001,
+              "charge_energy_difference": 0.46666718677124663,
+              "difference_from_continuous": 5.201045800706794e-07
+            }
+          ]
+        },
+        {
+          "cutoff": 16,
+          "dimension": 1089,
+          "rows": [
+            {
+              "K": 0.0,
+              "vacuum_energy": 0.0,
+              "charged_energy": 1.0,
+              "charge_energy_difference": 1.0,
+              "difference_from_continuous": 0.5333333333333334
+            },
+            {
+              "K": 1.0,
+              "vacuum_energy": -0.45733345872939374,
+              "charged_energy": 0.19520690614472494,
+              "charge_energy_difference": 0.6525403648741187,
+              "difference_from_continuous": 0.18587369820745214
+            },
+            {
+              "K": 4.0,
+              "vacuum_energy": -4.30590275705832,
+              "charged_energy": -3.8290908518944486,
+              "charge_energy_difference": 0.47681190516387106,
+              "difference_from_continuous": 0.0101452384972045
+            },
+            {
+              "K": 16.0,
+              "vacuum_energy": -24.31821576391484,
+              "charged_energy": -23.851540860246544,
+              "charge_energy_difference": 0.4666749036682951,
+              "difference_from_continuous": 8.237001628552676e-06
+            },
+            {
+              "K": 64.0,
+              "vacuum_energy": -112.37754269721212,
+              "charged_energy": -111.91087603054396,
+              "charge_energy_difference": 0.4666666666681607,
+              "difference_from_continuous": 1.4941381465405357e-12
+            },
+            {
+              "K": 256.0,
+              "vacuum_energy": -480.5030251314711,
+              "charged_energy": -480.0363584648019,
+              "charge_energy_difference": 0.4666666666691981,
+              "difference_from_continuous": 2.531530540750282e-12
+            }
+          ]
+        }
+      ],
+      "max_cut12_to16_difference": 5.201020485401386e-07,
+      "strong_loop_error": 2.531530540750282e-12,
+      "cutoff_pass": true,
+      "strong_loop_pass": true
+    }
+  ],
+  "archived_magnetic_matching": [
+    {
+      "m": 1,
+      "t": 1,
+      "epsilon_E": 0.25,
+      "J4_static_leading": 0.15625,
+      "dimensionless_K": 0.625,
+      "max_degree_8_bound_t2_normL_over_m2": 16.0,
+      "fixed_cycle_electric_resolvent_coefficient": 0.05587423838537001,
+      "fixed_cycle_resolvent_control": {
+        "ell": 4,
+        "mass": "1",
+        "electric": "1/4",
+        "z": "0",
+        "scope": "Fixed cycle host with rewiring omitted; diagonal-denominator hopping-skeleton control",
+        "resolvent_minimum_order_coefficient": "813694976/14562972123",
+        "coefficient_float": 0.05587423838537001,
+        "signed_H_power_amplitude": -1088,
+        "supports": [
+          {
+            "hops": 1,
+            "support": 4
+          },
+          {
+            "hops": 2,
+            "support": 6
+          },
+          {
+            "hops": 3,
+            "support": 8
+          },
+          {
+            "hops": 4,
+            "support": 9
+          },
+          {
+            "hops": 5,
+            "support": 8
+          },
+          {
+            "hops": 6,
+            "support": 6
+          },
+          {
+            "hops": 7,
+            "support": 4
+          },
+          {
+            "hops": 8,
+            "support": 1
+          }
+        ]
+      }
+    },
+    {
+      "m": 4,
+      "t": 1,
+      "epsilon_E": 0.25,
+      "J4_static_leading": 9.5367431640625e-06,
+      "dimensionless_K": 3.814697265625e-05,
+      "max_degree_8_bound_t2_normL_over_m2": 1.0,
+      "fixed_cycle_electric_resolvent_coefficient": 7.201273901909217e-06,
+      "fixed_cycle_resolvent_control": {
+        "ell": 4,
+        "mass": "4",
+        "electric": "1/4",
+        "z": "0",
+        "scope": "Fixed cycle host with rewiring omitted; diagonal-denominator hopping-skeleton control",
+        "resolvent_minimum_order_coefficient": "2826960896/392564001106875",
+        "coefficient_float": 7.201273901909217e-06,
+        "signed_H_power_amplitude": -1088,
+        "supports": [
+          {
+            "hops": 1,
+            "support": 4
+          },
+          {
+            "hops": 2,
+            "support": 6
+          },
+          {
+            "hops": 3,
+            "support": 8
+          },
+          {
+            "hops": 4,
+            "support": 9
+          },
+          {
+            "hops": 5,
+            "support": 8
+          },
+          {
+            "hops": 6,
+            "support": 6
+          },
+          {
+            "hops": 7,
+            "support": 4
+          },
+          {
+            "hops": 8,
+            "support": 1
+          }
+        ]
+      }
+    },
+    {
+      "m": 8,
+      "t": 1,
+      "epsilon_E": 0.25,
+      "J4_static_leading": 7.450580596923828e-08,
+      "dimensionless_K": 2.980232238769531e-07,
+      "max_degree_8_bound_t2_normL_over_m2": 0.25,
+      "fixed_cycle_electric_resolvent_coefficient": 6.459046748836523e-08,
+      "fixed_cycle_resolvent_control": {
+        "ell": 4,
+        "mass": "8",
+        "electric": "1/4",
+        "z": "0",
+        "scope": "Fixed cycle host with rewiring omitted; diagonal-denominator hopping-skeleton control",
+        "resolvent_minimum_order_coefficient": "612368384/9480785753877795",
+        "coefficient_float": 6.459046748836523e-08,
+        "signed_H_power_amplitude": -1088,
+        "supports": [
+          {
+            "hops": 1,
+            "support": 4
+          },
+          {
+            "hops": 2,
+            "support": 6
+          },
+          {
+            "hops": 3,
+            "support": 8
+          },
+          {
+            "hops": 4,
+            "support": 9
+          },
+          {
+            "hops": 5,
+            "support": 8
+          },
+          {
+            "hops": 6,
+            "support": 6
+          },
+          {
+            "hops": 7,
+            "support": 4
+          },
+          {
+            "hops": 8,
+            "support": 1
+          }
+        ]
+      }
+    }
+  ],
+  "gates": {
+    "all_computed": true,
+    "cutoff_convergence": false,
+    "strong_loop_static_limit": true
+  }
+}

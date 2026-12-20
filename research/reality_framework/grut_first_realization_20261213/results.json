@@ -1,0 +1,193 @@
+{
+  "seed": 20261213,
+  "matrix_check": {
+    "matrix_vs_vector_error": 6.21802026618431e-15,
+    "boosted_cost_error": 1.0880185641326534e-14
+  },
+  "reachability": {
+    "columns": [
+      "stage",
+      "proper_radius",
+      "min_rapidity",
+      "max_rapidity"
+    ],
+    "shells": [
+      [
+        1,
+        1.7320508075688772,
+        0.5493061443340548,
+        0.5493061443340548
+      ],
+      [
+        2,
+        2.5424597568374123,
+        0.16548026803867383,
+        0.9331320206294358
+      ],
+      [
+        3,
+        3.3983850765933776,
+        0.0,
+        1.2233003413120485
+      ],
+      [
+        4,
+        4.283198720815943,
+        0.0,
+        1.4547000951324178
+      ],
+      [
+        8,
+        7.973178838981972,
+        0.0,
+        2.0760832638447373
+      ],
+      [
+        16,
+        15.636632089471737,
+        0.0,
+        2.7496163723804337
+      ]
+    ],
+    "constructed_paths": 300,
+    "max_null_error": 5.6061821851471905e-12,
+    "max_rest_cost_error": 2.360334150353083e-13
+  },
+  "shared_record": {
+    "stage": 3,
+    "required_radius": 3.0000000000000004,
+    "stage_two_radius": 2.5424597568374123,
+    "stage_three_radius": 3.3983850765933776,
+    "path_a": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.65024744665003,
+        0.5684440857311827,
+        0.4863961705590293,
+        0.0
+      ],
+      [
+        3.3983850765933785,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "path_b": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.65024744665003,
+        -0.5684440857311827,
+        0.4863961705590293,
+        0.0
+      ],
+      [
+        3.3983850765933785,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "endpoint_agreement_max_error": 0.0
+  },
+  "earliest_meeting": {
+    "constructed_pairs": 243,
+    "stage_two_cosine_threshold": 0.07179676972449123,
+    "stage_two_angle_degrees": 85.8828057297598,
+    "stage_two_access_probability_uniform_first_directions": 0.4641016151377544,
+    "counts_in_angle_grid": {
+      "stage_two": 113,
+      "stage_three": 130
+    },
+    "max_null_error": 9.103828801926284e-15,
+    "max_rest_cost_error": 2.6645352591003757e-15
+  },
+  "directional_test": {
+    "trials_per_simulated_arm": 262144,
+    "current_frame": {
+      "forward_exact": "3/4",
+      "forward_replay": 0.7490730285644531,
+      "cosine_mean_exact": 0.35208156699783544,
+      "cosine_mean_replay": 0.3507576033075973,
+      "max_cdf_error_at_21_points": 0.0018709968118106324,
+      "max_rest_cost_error": 6.661338147750939e-16
+    },
+    "seed_frame": {
+      "forward_exact": "1/2",
+      "forward_replay": 0.4984779357910156,
+      "cosine_mean_exact": 0.0,
+      "cosine_mean_replay": -0.0014574894277844899,
+      "max_cdf_error_at_21_points": 0.0017227172851562167,
+      "max_rest_cost_error": 6.661338147750939e-16
+    },
+    "prospective_count_test": {
+      "trials": 128,
+      "forward_threshold": 82,
+      "seed_frame_upper_tail": 0.0009312342621495225,
+      "current_frame_power": 0.99784490508792,
+      "current_frame_power_with_5_percent_symmetric_sign_error": 0.985640652208158
+    }
+  },
+  "persistent_frame": {
+    "paths": 8192,
+    "columns": [
+      "stage",
+      "mean_gamma_exact",
+      "mean_gamma_replay",
+      "gamma_squared_mean_exact",
+      "gamma_squared_mean_replay"
+    ],
+    "moments": [
+      [
+        1,
+        1.1547005383792517,
+        1.154700538379252,
+        1.3333333333333335,
+        1.3333333333333333
+      ],
+      [
+        8,
+        1.3952851715603343,
+        1.3932048516243056,
+        2.0321403685539163,
+        2.0267077220194945
+      ],
+      [
+        64,
+        1.4709973315288403,
+        1.4656233177136648,
+        2.3015607736269024,
+        2.288095570814969
+      ],
+      [
+        256,
+        1.4797725650259361,
+        1.4742256393828503,
+        2.3343588573477687,
+        2.3216736279297803
+      ]
+    ]
+  }
+}

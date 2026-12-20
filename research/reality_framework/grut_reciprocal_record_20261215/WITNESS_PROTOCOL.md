@@ -1,0 +1,9 @@
+# Generate record inertia from two opposite calibration orientations
+
+Use two positive determinant-one responses with opposite symplectic area forms of equal strength. Penalize their hyperbolic separation by $K(\cosh d-1)$ and hold $I=\kappa^2/K=1$. Use the fixed timelike source $(1.30,0.22,0.12)$ and the declared initial midpoint and tangent momentum. Evolve both witnesses through time 16 with $\kappa=0.7,1.4,2.8,5.6,11.2$.
+
+One source reads the normalized common midpoint. A second source reads their raw average. Compare the individual first-order equations with an independent canonical calculation in midpoint and momentum variables. Require componentwise agreement, conserved energy and the unit-determinant constraints within $10^{-9}$. For the raw average, check the predicted convergence proportional to $\kappa^{-2}$ toward the normalized model. The Gaussian comparison is a variational realization of the symplectic shapes and energy terms. The replay itself solves the two classical response orbits.
+
+## Vacuum-matched gap transfer
+
+Set the normalized inertia and magnetic field scale to one. Choose the raw lock coefficient so both calibrations give the same homogeneous gap at zero flux. Use $\kappa=1,2,4$ and flux magnitudes 0, 0.5, 1 and 2. The raw and normalized preparations have the same stationary midpoint and energy at each flux. Compute the response frequencies directly from the four tangent directions of the two first-order witnesses. Compare with the predicted raw inverse inertia $1+(\sqrt{1+B^2}-1)/(4\kappa^2)$ on the attractive branch. Require both computed frequencies at each point to agree with the corresponding gap prediction within $10^{-10}$. The transfer concerns the homogeneous record. A finite wave number requires the spatial stiffness of the relevant model.

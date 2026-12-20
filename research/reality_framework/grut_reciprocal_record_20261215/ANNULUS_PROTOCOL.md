@@ -1,0 +1,7 @@
+# Geometry from a conserved flux on a closed annular sample
+
+Use an annulus with inner and outer radii 1 and 2 in a flat vacuum geometry. Use axial translation symmetry with a periodic axial direction. Fix the magnetic induction flux through a radial–axial cut, per unit axial length. Set b = 1. Use the flux that would give circulation constant 0.6 in the instantaneous limit. Leave the spatial distribution of field and record to the equilibrium equations. Set zero electric field and zero axion, and impose a vanishing normal derivative of the live log response at both insulating boundaries. The entire annulus has the same constitutive law.
+
+Compute the instantaneous analytic branch and live record inertia values .0025, .01, .04 and .16 at identical conserved flux. Solve the live equilibrium in two ways. Solve a boundary problem for profile and flux multiplier together, and independently solve the profile at fixed multiplier with a scalar flux match. Check their agreement, the radial stress identity and the positive scalar ruler coefficients. From the independent neutral ruler action compute the transport angle around a rectangle at fixed polar angle between radii 1.25 and 1.75 and axial width 0.8. The measured geometry is the ruler metric derived from stress. Finite-gradient transport equality for all wave species is not assumed.
+
+This is a fixed topology and flux sector. The annular support is prepared. The position-dependent optical geometry is an outcome and is not used as the input to the field equations.

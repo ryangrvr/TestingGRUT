@@ -1,0 +1,124 @@
+{
+  "protocol_sha256": "768c5c18f5ce1b953deb1faf49257a3980dd16861e7e2b082d268256044f9981",
+  "age_resolved_coherent_replay": {
+    "n": 4,
+    "steps": 3,
+    "maximum_shape_probability_discrepancy": 4.336808689942018e-19,
+    "maximum_norm_error": 6.661338147750939e-16,
+    "final_recorded_states": 262
+  },
+  "cases": [
+    {
+      "n": 8,
+      "shape_dimension": 341,
+      "record_modes_per_material_record": 1025,
+      "graph_step_duration": 0.25,
+      "maximum_row_normalization_error": 4.440892098500626e-16,
+      "maximum_evolution_normalization_error": 4.440892098500626e-15,
+      "largest_decrease_in_full_stock_probability": 0.0,
+      "full_stock_probability_at_512": 0.9999995572440096,
+      "minimum_full_stock_probability_512_to_1024": 0.9999995572440096,
+      "full_stock_probability_at_1024": 0.9999999999990189,
+      "formation_gate": true,
+      "retention_gate": true,
+      "sampled_curves": [
+        {
+          "tick": 0,
+          "full_stock_probability": 0.0,
+          "mean_active_fraction": 0.125
+        },
+        {
+          "tick": 32,
+          "full_stock_probability": 0.045514726589139784,
+          "mean_active_fraction": 0.6374920475980904
+        },
+        {
+          "tick": 64,
+          "full_stock_probability": 0.40884469856005706,
+          "mean_active_fraction": 0.8793520531595704
+        },
+        {
+          "tick": 128,
+          "full_stock_probability": 0.9151798642047899,
+          "mean_active_fraction": 0.9883699101849742
+        },
+        {
+          "tick": 256,
+          "full_stock_probability": 0.9988735524593872,
+          "mean_active_fraction": 0.9998582891536825
+        },
+        {
+          "tick": 512,
+          "full_stock_probability": 0.9999995572440096,
+          "mean_active_fraction": 0.9999999446514051
+        },
+        {
+          "tick": 768,
+          "full_stock_probability": 0.9999999995199282,
+          "mean_active_fraction": 0.9999999999399878
+        },
+        {
+          "tick": 1024,
+          "full_stock_probability": 0.9999999999990189,
+          "mean_active_fraction": 0.9999999999998738
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "shape_dimension": 3461,
+      "record_modes_per_material_record": 1025,
+      "graph_step_duration": 0.25,
+      "maximum_row_normalization_error": 4.440892098500626e-16,
+      "maximum_evolution_normalization_error": 7.549516567451064e-15,
+      "largest_decrease_in_full_stock_probability": 0.0,
+      "full_stock_probability_at_512": 0.9999844787070551,
+      "minimum_full_stock_probability_512_to_1024": 0.9999844787070551,
+      "full_stock_probability_at_1024": 0.9999999997083517,
+      "formation_gate": true,
+      "retention_gate": true,
+      "sampled_curves": [
+        {
+          "tick": 0,
+          "full_stock_probability": 0.0,
+          "mean_active_fraction": 0.08333333333333333
+        },
+        {
+          "tick": 32,
+          "full_stock_probability": 0.001463953161691147,
+          "mean_active_fraction": 0.5040539852799533
+        },
+        {
+          "tick": 64,
+          "full_stock_probability": 0.09821969628771765,
+          "mean_active_fraction": 0.784135543117777
+        },
+        {
+          "tick": 128,
+          "full_stock_probability": 0.704957405851107,
+          "mean_active_fraction": 0.9677575314530639
+        },
+        {
+          "tick": 256,
+          "full_stock_probability": 0.9909830844894132,
+          "mean_active_fraction": 0.9992314853069749
+        },
+        {
+          "tick": 512,
+          "full_stock_probability": 0.9999844787070551,
+          "mean_active_fraction": 0.9999987057596647
+        },
+        {
+          "tick": 768,
+          "full_stock_probability": 0.9999999429197357,
+          "mean_active_fraction": 0.9999999952431152
+        },
+        {
+          "tick": 1024,
+          "full_stock_probability": 0.9999999997083517,
+          "mean_active_fraction": 0.9999999999756891
+        }
+      ]
+    }
+  ]
+}

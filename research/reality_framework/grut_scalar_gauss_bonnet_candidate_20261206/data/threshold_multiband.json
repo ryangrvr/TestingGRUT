@@ -1,0 +1,267 @@
+{
+  "kinetic_mixing_at_fixed_physical_gap": [
+    {
+      "dipole_strength_20_hz_in_low_frequency_units": 2.299038105676658,
+      "kinetic_mixing": -0.3333333333333333,
+      "massive_to_massless_residue": 1.9999999999999998
+    },
+    {
+      "dipole_strength_20_hz_in_low_frequency_units": 1.649519052838329,
+      "kinetic_mixing": 0.0,
+      "massive_to_massless_residue": 1.0
+    },
+    {
+      "dipole_strength_20_hz_in_low_frequency_units": 1.3247595264191645,
+      "kinetic_mixing": 0.3333333333333333,
+      "massive_to_massless_residue": 0.5000000000000001
+    }
+  ],
+  "numerical_control_for_3_plus_1p4_high_pn_comparison": {
+    "half_grid_norm": 11.231325413315357,
+    "svd_cutoff_1e_minus_14_norm": 11.23128400340949
+  },
+  "one_field_bound_if_two_decihertz_strengths_within_5_percent": {
+    "detector_frequencies_hz": [
+      0.2,
+      0.6
+    ],
+    "maximum_amplitude": 1.0627329062240587,
+    "maximum_detector_gap_hz": 0.05367756821289954
+  },
+  "two_band_forecast": [
+    {
+      "adverse_independent_ground_phase_best_one_scalar": {
+        "flux_scale": 1.0000000211129043,
+        "phase_norm": 0.5129279604913995,
+        "threshold_detector_hz": 4.354839162273218e-05
+      },
+      "decihertz_detector_band_hz": [
+        0.09165097091485004,
+        1.0
+      ],
+      "decihertz_local_dipole_scale_stddev": 0.06672886140009382,
+      "decihertz_tensor_norm": 451.8411481703386,
+      "ground_band_high_hz": 80,
+      "ground_tensor_norm": 3176.970473403083,
+      "independent_ground_4pn_through_6pn_best_one_scalar": {
+        "flux_scale": 0.9861565390401938,
+        "phase_norm": 3.7337537988660205,
+        "threshold_detector_hz": 4.2800399837896245e-07
+      },
+      "masses_solar": [
+        3.6,
+        1.4
+      ],
+      "tied_joint_best_one_scalar": {
+        "flux_scale": 0.9900257949823479,
+        "phase_norm": 6.272377951446074,
+        "threshold_detector_hz": 0.023423600898992376
+      },
+      "tied_joint_forced_10_hz_gap_unwrapped_norm": 1516.2108711049275,
+      "tied_joint_massless_only_norm": 6.476154049372999
+    },
+    {
+      "adverse_independent_ground_phase_best_one_scalar": {
+        "flux_scale": 1.0000007023205542,
+        "phase_norm": 1.014140052642148,
+        "threshold_detector_hz": 0.00017047343504642408
+      },
+      "adverse_low_and_high_ground_phase_best_one_scalar": {
+        "flux_scale": 1.0000009953373563,
+        "phase_norm": 0.7160863535316422,
+        "threshold_detector_hz": 0.00018494495444807576
+      },
+      "decihertz_detector_band_hz": [
+        0.09165097091485004,
+        1.0
+      ],
+      "decihertz_local_dipole_scale_stddev": 0.06672886140009382,
+      "decihertz_tensor_norm": 451.8411481703386,
+      "ground_band_high_hz": 200,
+      "ground_tensor_norm": 3325.9999378190287,
+      "independent_ground_4pn_through_6pn_best_one_scalar": {
+        "flux_scale": 1.0216876378582675,
+        "phase_norm": 4.686362482670148,
+        "threshold_detector_hz": 4.2800462215903716e-07
+      },
+      "masses_solar": [
+        3.6,
+        1.4
+      ],
+      "nonlinear_forced_near_10_hz_refit": {
+        "bounded_tangent_norm_at_initial_point": 63263.33112151584,
+        "converged": true,
+        "detector_gap_hz": 9.900990099009901,
+        "flux_scale": 2.7539219364919378e-14,
+        "max_absolute_phase_in_band_rad": [
+          1304.7930833035477,
+          30.215358180378672
+        ],
+        "parameter_shifts": {
+          "aligned_spins": [
+            0.19999999999999996,
+            0.04999999999999999
+          ],
+          "fractional_chirp_mass": 0.0008322255341629232,
+          "symmetric_mass_ratio": -0.10159999999999998,
+          "tidal_deformability": 100.0000000000913
+        },
+        "per_band_waveform_norm": [
+          646.9373250831914,
+          4456.198815673139
+        ],
+        "phase_norm": 51844.73359698378,
+        "waveform_norm": 4502.914143906419
+      },
+      "nonlinear_small_gap_one_scalar_refit": {
+        "bounded_tangent_norm_at_initial_point": 82.24658376194036,
+        "converged": true,
+        "detector_gap_hz": 0.0037075148785429245,
+        "flux_scale": 0.9592001157589135,
+        "max_absolute_phase_in_band_rad": [
+          1.307111078806395,
+          0.07031099869560666
+        ],
+        "parameter_shifts": {
+          "aligned_spins": [
+            0.008120460879204535,
+            -0.04999999999999961
+          ],
+          "fractional_chirp_mass": -4.749453044546661e-06,
+          "symmetric_mass_ratio": 0.0017000826848767485,
+          "tidal_deformability": 100.00000000000003
+        },
+        "per_band_waveform_norm": [
+          55.822048971445696,
+          60.50447168964903
+        ],
+        "phase_norm": 82.53417098976011,
+        "waveform_norm": 82.32188193800008
+      },
+      "tied_joint_best_one_scalar": {
+        "flux_scale": 0.9982243399354772,
+        "phase_norm": 19.285415527934514,
+        "threshold_detector_hz": 2.3895771880904155e-06
+      },
+      "tied_joint_forced_10_hz_gap_unwrapped_norm": 1719.2252347485712,
+      "tied_joint_massless_only_norm": 19.28541561580391
+    },
+    {
+      "adverse_independent_ground_phase_best_one_scalar": {
+        "flux_scale": 1.0000000384361973,
+        "phase_norm": 1.2420277216665452,
+        "threshold_detector_hz": 2.1595819772855086e-07
+      },
+      "decihertz_detector_band_hz": [
+        0.09657143394123538,
+        1.0
+      ],
+      "decihertz_local_dipole_scale_stddev": 0.035163263708745784,
+      "decihertz_tensor_norm": 420.90539344739926,
+      "ground_band_high_hz": 80,
+      "ground_tensor_norm": 2962.61654243001,
+      "independent_ground_4pn_through_6pn_best_one_scalar": {
+        "flux_scale": 0.9944846170793119,
+        "phase_norm": 8.97784509850738,
+        "threshold_detector_hz": 8.886562309101806e-05
+      },
+      "masses_solar": [
+        3.0,
+        1.4
+      ],
+      "tied_joint_best_one_scalar": {
+        "flux_scale": 0.9895020275305264,
+        "phase_norm": 15.136845317260711,
+        "threshold_detector_hz": 0.02446388809139245
+      },
+      "tied_joint_forced_10_hz_gap_unwrapped_norm": 3100.6287569349656,
+      "tied_joint_massless_only_norm": 15.488277613867956
+    },
+    {
+      "adverse_independent_ground_phase_best_one_scalar": {
+        "flux_scale": 1.0000010894403215,
+        "phase_norm": 2.4556769555394617,
+        "threshold_detector_hz": 1.0950577201258411e-07
+      },
+      "adverse_low_and_high_ground_phase_best_one_scalar": {
+        "flux_scale": 1.0000013848722558,
+        "phase_norm": 1.7339603150334013,
+        "threshold_detector_hz": 0.00012595937009905351
+      },
+      "decihertz_detector_band_hz": [
+        0.09657143394123538,
+        1.0
+      ],
+      "decihertz_local_dipole_scale_stddev": 0.035163263708745784,
+      "decihertz_tensor_norm": 420.90539344739926,
+      "ground_band_high_hz": 200,
+      "ground_tensor_norm": 3101.5908137631727,
+      "independent_ground_4pn_through_6pn_best_one_scalar": {
+        "flux_scale": 1.0242967965442291,
+        "phase_norm": 11.23128400340949,
+        "threshold_detector_hz": 9.04763202752846e-07
+      },
+      "masses_solar": [
+        3.0,
+        1.4
+      ],
+      "nonlinear_forced_near_10_hz_refit": {
+        "bounded_tangent_norm_at_initial_point": 147821.95130425453,
+        "converged": true,
+        "detector_gap_hz": 9.900990099009901,
+        "flux_scale": 1.5131395569042898e-16,
+        "max_absolute_phase_in_band_rad": [
+          3421.1322157353175,
+          74.32644945477281
+        ],
+        "parameter_shifts": {
+          "aligned_spins": [
+            0.19999999999999996,
+            0.04999999999999999
+          ],
+          "fractional_chirp_mass": 0.001561427087330225,
+          "symmetric_mass_ratio": -0.11694214875993689,
+          "tidal_deformability": 100.00000000000003
+        },
+        "per_band_waveform_norm": [
+          589.1236641865744,
+          4201.132152750437
+        ],
+        "phase_norm": 136001.05954952913,
+        "waveform_norm": 4242.237388051043
+      },
+      "nonlinear_small_gap_one_scalar_refit": {
+        "bounded_tangent_norm_at_initial_point": 207.9904620240186,
+        "converged": true,
+        "detector_gap_hz": 0.003525022061359176,
+        "flux_scale": 0.8799210737472545,
+        "max_absolute_phase_in_band_rad": [
+          2.672257052953255,
+          0.49396182168752933
+        ],
+        "parameter_shifts": {
+          "aligned_spins": [
+            -0.0010204830662056145,
+            -0.0499999999999543
+          ],
+          "fractional_chirp_mass": -1.0204282566817898e-05,
+          "symmetric_mass_ratio": 0.00443128017098126,
+          "tidal_deformability": 100.00000000000003
+        },
+        "per_band_waveform_norm": [
+          109.8815370678201,
+          175.09892319958763
+        ],
+        "phase_norm": 208.2286846888323,
+        "waveform_norm": 206.7210320553809
+      },
+      "tied_joint_best_one_scalar": {
+        "flux_scale": 0.9986311689952979,
+        "phase_norm": 46.354975617398,
+        "threshold_detector_hz": 3.847067948064455e-07
+      },
+      "tied_joint_forced_10_hz_gap_unwrapped_norm": 3498.33632800117,
+      "tied_joint_massless_only_norm": 46.35497574565165
+    }
+  ]
+}

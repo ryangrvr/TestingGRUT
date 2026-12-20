@@ -1,0 +1,221 @@
+{
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "formation_time": 1.0,
+  "probe_time": 1.5707963267948966,
+  "formation": {
+    "4": {
+      "paired_fraction_mean": 0.5850843793791829,
+      "paired_fraction_stddev": 0.23661159574885737,
+      "probability_paired_fraction_at_least_one_quarter": 0.95863558166486,
+      "perfect_matching_probability": 0.2115331770935058,
+      "log_labelled_perfect_matchings_per_vertex": 0.27465307216702733
+    },
+    "6": {
+      "paired_fraction_mean": 0.5816743812541387,
+      "paired_fraction_stddev": 0.19080974264260156,
+      "probability_paired_fraction_at_least_one_quarter": 0.9964413242398588,
+      "perfect_matching_probability": 0.06529710522247831,
+      "log_labelled_perfect_matchings_per_vertex": 0.4513417001837019
+    },
+    "8": {
+      "paired_fraction_mean": 0.5807828631818315,
+      "paired_fraction_stddev": 0.16427017164978067,
+      "probability_paired_fraction_at_least_one_quarter": 0.9999305267637573,
+      "perfect_matching_probability": 0.020268695033811315,
+      "log_labelled_perfect_matchings_per_vertex": 0.5817450437696903
+    },
+    "16": {
+      "paired_fraction_mean": 0.5801185208398018,
+      "paired_fraction_stddev": 0.1147617022775412,
+      "probability_paired_fraction_at_least_one_quarter": 0.9999943219177793,
+      "perfect_matching_probability": 0.00019034449542949626,
+      "log_labelled_perfect_matchings_per_vertex": 0.9076299849284912
+    },
+    "64": {
+      "paired_fraction_mean": 0.5800065592100915,
+      "paired_fraction_stddev": 0.05676199020269959,
+      "probability_paired_fraction_at_least_one_quarter": 0.9999999999065988,
+      "perfect_matching_probability": 1.3466650710575721e-16,
+      "log_labelled_perfect_matchings_per_vertex": 1.5848364101344992
+    },
+    "256": {
+      "paired_fraction_mean": 0.580018546284593,
+      "paired_fraction_stddev": 0.028298793985349596,
+      "probability_paired_fraction_at_least_one_quarter": 0.9999999999999991,
+      "perfect_matching_probability": 3.4234423116323976e-65,
+      "log_labelled_perfect_matchings_per_vertex": 2.2739412537655843
+    },
+    "1024": {
+      "paired_fraction_mean": 0.580023738619548,
+      "paired_fraction_stddev": 0.014138987940916703,
+      "probability_paired_fraction_at_least_one_quarter": 0.9999999999999992,
+      "perfect_matching_probability": 1.434156958945179e-259,
+      "log_labelled_perfect_matchings_per_vertex": 2.9660742740986428
+    }
+  },
+  "probes": {
+    "4": {
+      "matching_dimension": 10,
+      "one_probe_dimension": 40,
+      "tag_01_probability_before_insertion": 0.19502812645972764,
+      "any_partner_probability_before_insertion": 0.5850843793791829,
+      "full_vs_grade_max_error": 1.1102230246251565e-16,
+      "screened_cut_exterior_probe_upper_bound": 0.8224670334241132,
+      "screened_cut_joint_receiver_upper_bound": 1.0,
+      "screened_cut_partner_lower_bound": 0.1775329665758868,
+      "fixed_readout_criterion_satisfied": true,
+      "arms": {
+        "screened": {
+          "partner_probability": 0.8420969954807465,
+          "original_tag_probability": 0.45767073996026375,
+          "exterior_probe_trace_distance": 0.013948266509613765,
+          "exterior_with_all_records_trace_distance": 0.16928218418283336,
+          "first_exterior_arrival_order_from_perfect_matching": 3,
+          "leading_exterior_probability_coefficient_from_perfect_matching": 0.0027434842249657075
+        },
+        "residual_all_pair": {
+          "partner_probability": 0.4809382404078765,
+          "original_tag_probability": 0.4490511026692078,
+          "exterior_probe_trace_distance": 0.36794782841410467,
+          "exterior_with_all_records_trace_distance": 0.4807824161472176,
+          "first_exterior_arrival_order_from_perfect_matching": 1,
+          "leading_exterior_probability_coefficient_from_perfect_matching": 0.2222222222222222
+        },
+        "contact_only": {
+          "partner_probability": 0.7315071651241893,
+          "original_tag_probability": 0.5158011581134209,
+          "exterior_probe_trace_distance": 0.008525512686858843,
+          "exterior_with_all_records_trace_distance": 0.27020975397737734,
+          "first_exterior_arrival_order_from_perfect_matching": 4,
+          "leading_exterior_probability_coefficient_from_perfect_matching": 0.0005144032921810704
+        }
+      }
+    },
+    "6": {
+      "matching_dimension": 76,
+      "one_probe_dimension": 456,
+      "tag_01_probability_before_insertion": 0.1163348762508277,
+      "any_partner_probability_before_insertion": 0.5816743812541385,
+      "full_vs_grade_max_error": 5.551115123125783e-16,
+      "screened_cut_exterior_probe_upper_bound": 0.4934802200544679,
+      "screened_cut_joint_receiver_upper_bound": 1.0,
+      "screened_cut_partner_lower_bound": 0.5065197799455321,
+      "fixed_readout_criterion_satisfied": true,
+      "arms": {
+        "screened": {
+          "partner_probability": 0.8653413965593657,
+          "original_tag_probability": 0.6568289772076343,
+          "exterior_probe_trace_distance": 0.016021013726993168,
+          "exterior_with_all_records_trace_distance": 0.18369932171041461,
+          "first_exterior_arrival_order_from_perfect_matching": 3,
+          "leading_exterior_probability_coefficient_from_perfect_matching": 0.0007111111111111111
+        },
+        "residual_all_pair": {
+          "partner_probability": 0.5797259475087573,
+          "original_tag_probability": 0.6515714461490549,
+          "exterior_probe_trace_distance": 0.29331150452472277,
+          "exterior_with_all_records_trace_distance": 0.41445886329170245,
+          "first_exterior_arrival_order_from_perfect_matching": 1,
+          "leading_exterior_probability_coefficient_from_perfect_matching": 0.16000000000000003
+        },
+        "contact_only": {
+          "partner_probability": 0.8288352755982586,
+          "original_tag_probability": 0.6793544319836773,
+          "exterior_probe_trace_distance": 0.009626376464208594,
+          "exterior_with_all_records_trace_distance": 0.23189830045309395,
+          "first_exterior_arrival_order_from_perfect_matching": 4,
+          "leading_exterior_probability_coefficient_from_perfect_matching": 0.00022222222222222218
+        }
+      }
+    },
+    "8": {
+      "matching_dimension": 764,
+      "one_probe_dimension": 6112,
+      "tag_01_probability_before_insertion": 0.08296898045454731,
+      "any_partner_probability_before_insertion": 0.5807828631818313,
+      "full_vs_grade_max_error": 1.4432899320127035e-15,
+      "screened_cut_exterior_probe_upper_bound": 0.35248587146747706,
+      "screened_cut_joint_receiver_upper_bound": 1.0,
+      "screened_cut_partner_lower_bound": 0.647514128532523,
+      "fixed_readout_criterion_satisfied": true,
+      "arms": {
+        "screened": {
+          "partner_probability": 0.8923775060353121,
+          "original_tag_probability": 0.7475698228786397,
+          "exterior_probe_trace_distance": 0.01121976069320015,
+          "exterior_with_all_records_trace_distance": 0.17127416974376589,
+          "first_exterior_arrival_order_from_perfect_matching": 3,
+          "leading_exterior_probability_coefficient_from_perfect_matching": 0.00027766208524226005
+        },
+        "residual_all_pair": {
+          "partner_probability": 0.6623902950099638,
+          "original_tag_probability": 0.7442428732724762,
+          "exterior_probe_trace_distance": 0.23489591756648964,
+          "exterior_with_all_records_trace_distance": 0.34989126795194536,
+          "first_exterior_arrival_order_from_perfect_matching": 1,
+          "leading_exterior_probability_coefficient_from_perfect_matching": 0.12244897959183673
+        },
+        "contact_only": {
+          "partner_probability": 0.8739095144909078,
+          "original_tag_probability": 0.7598165829050286,
+          "exterior_probe_trace_distance": 0.007191588180656412,
+          "exterior_with_all_records_trace_distance": 0.20253125598869462,
+          "first_exterior_arrival_order_from_perfect_matching": 4,
+          "leading_exterior_probability_coefficient_from_perfect_matching": 0.00012147716229348875
+        }
+      }
+    }
+  },
+  "memory": {
+    "prepared_chain_blocks": 8,
+    "bare_memory_commutator_norm": 0.006765875086793227,
+    "time": 3.141592653589793,
+    "fixed_readout_criterion_satisfied": true,
+    "arms": {
+      "spectator": {
+        "added_commutator_norm": 0.0,
+        "wrong_history_probabilities": [
+          8.66456360968516e-05,
+          8.664563609685387e-05
+        ],
+        "wrong_history_probability_upper_bound": 0.00011295038225096539,
+        "pointer_Y_contrast": 0.0,
+        "pointer_Y_contrast_lower_bound": null
+      },
+      "fixed_incompatible_end_term": {
+        "added_commutator_norm": 0.43301600555476655,
+        "wrong_history_probabilities": [
+          0.027101329920254394,
+          0.02710132992025499
+        ],
+        "wrong_history_probability_upper_bound": 0.4772153650103288,
+        "pointer_Y_contrast": 0.0,
+        "pointer_Y_contrast_lower_bound": null
+      },
+      "reader_1": {
+        "added_commutator_norm": 0.24999427780130248,
+        "wrong_history_probabilities": [
+          0.01636088951066357,
+          0.016360889510664382
+        ],
+        "wrong_history_probability_upper_bound": 0.16266533251288012,
+        "pointer_Y_contrast": 0.9586000079748306,
+        "pointer_Y_contrast_lower_bound": 0.16566041630473272
+      },
+      "reader_4": {
+        "added_commutator_norm": 0.03118914307759038,
+        "wrong_history_probabilities": [
+          0.0005865157439203506,
+          0.0005865157439202283
+        ],
+        "wrong_history_probability_upper_bound": 0.003554497075715054,
+        "pointer_Y_contrast": 0.9994083942300959,
+        "pointer_Y_contrast_lower_bound": 0.8807130550679608
+      }
+    }
+  }
+}

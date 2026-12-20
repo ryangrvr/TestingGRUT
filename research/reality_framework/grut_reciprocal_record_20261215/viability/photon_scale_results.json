@@ -1,0 +1,98 @@
+{
+  "tesla_in_GeV_squared": 1.9535277129472852e-16,
+  "heavy_contact_benchmark": {
+    "b_GeV2": 10000.0,
+    "sqrt_b_GeV": 100.0,
+    "test_field_tesla": 10.0,
+    "unit_flux_in_tesla": 5.118944529797845e+19,
+    "field_over_b": 1.9535277129472849e-19,
+    "upper_bound_on_impulse_weight_difference": 3.8162705252530493e-38,
+    "impulse_weight_difference_at_k_equal_to_gap": 3.8162705252530493e-38
+  },
+  "unit_field_ten_tesla_ten_metre_chamber": {
+    "b_GeV2": 1.953527712947285e-15,
+    "sqrt_b_eV": 44.19872976621935,
+    "minimum_gap_eV": 6.199209921660013e-08,
+    "minimum_coupling_per_GeV": 0.03173341171755006
+  },
+  "weak_mixing_short_mass_lines": [
+    {
+      "experiment": "ALPS II",
+      "coupling_per_GeV": 1.5e-09,
+      "approximate_mass_max_eV": 0.0001,
+      "weak_branch_minimum_sqrt_b_GeV_at_upper_mass": 0.008164965809277261
+    },
+    {
+      "experiment": "CAST",
+      "coupling_per_GeV": 5.8e-11,
+      "approximate_mass_max_eV": 0.02,
+      "weak_branch_minimum_sqrt_b_GeV_at_upper_mass": 0.5872202195147035
+    }
+  ],
+  "CMS_published_resonance_band": {
+    "gap_range_GeV": [
+      5,
+      100
+    ],
+    "coupling_limit_range_per_GeV": [
+      0.0001,
+      0.0004
+    ],
+    "sqrt_b_span_at_given_mass_GeV": [
+      {
+        "gap_GeV": 5.0,
+        "lower_threshold_span_GeV": [
+          111.80339887498948,
+          223.60679774997897
+        ]
+      },
+      {
+        "gap_GeV": 10.0,
+        "lower_threshold_span_GeV": [
+          158.11388300841898,
+          316.22776601683796
+        ]
+      },
+      {
+        "gap_GeV": 30.0,
+        "lower_threshold_span_GeV": [
+          273.8612787525831,
+          547.7225575051662
+        ]
+      },
+      {
+        "gap_GeV": 100.0,
+        "lower_threshold_span_GeV": [
+          500.0,
+          1000.0
+        ]
+      }
+    ]
+  },
+  "illustrative_resonant_search_point": {
+    "gap_GeV": 10.0,
+    "coupling_per_GeV": 2e-05,
+    "sqrt_b_GeV": 707.1067811865474,
+    "each_two_photon_width_GeV": 1.989436788648692e-09,
+    "proper_decay_length_m": 9.91873587465602e-08,
+    "equivalent_single_resonance_coupling_per_GeV": 2.8284271247461906e-05
+  },
+  "contact_propagator_bound_below_maximum_energy": [
+    {
+      "mass_over_maximum_collision_energy": 2.0,
+      "maximum_fractional_s_kernel_error": 0.3333333333333333
+    },
+    {
+      "mass_over_maximum_collision_energy": 3.0,
+      "maximum_fractional_s_kernel_error": 0.125
+    },
+    {
+      "mass_over_maximum_collision_energy": 5.0,
+      "maximum_fractional_s_kernel_error": 0.041666666666666664
+    },
+    {
+      "mass_over_maximum_collision_energy": 10.0,
+      "maximum_fractional_s_kernel_error": 0.010101010101010102
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Transfer the common response to moving and reciprocally rotated states
+
+Use zero ruler load and begin with a unit magnetic field in its rest chart. At two angles to the wave axis and the signed speeds −0.35, 0 and 0.55, construct the Lorentz transformed electric and magnetic fields. At each point apply rotations of 0, 0.37 and 1.2 radians to the canonical displacement–induction pair. Use fixed chart wave numbers 0.12 and 1. Find the record by minimizing the local energy in the chart with both fields present.
+
+Compute the linear operator directly by differentiating all eight field and momentum equations on a two-phase Fourier mode. Compare its four signed twofold frequencies with the transformed scalar dispersion $s(s+\mu^2)-g_B^2 k_{\perp,\mathrm{rest}}^2=0$, where $s=k^2-\omega^2$. Independently reconstruct the neutral ruler from the material stress and compare its frequency with the boost of the rest-frame cone. Require direct frequencies to agree within $10^{-10}$ and the neutral frequencies within $10^{-11}$. The chart has a stationary field strength. Its vector potential can have a uniform time derivative.

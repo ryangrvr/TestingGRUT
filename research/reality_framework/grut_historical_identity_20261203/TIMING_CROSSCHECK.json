@@ -1,0 +1,65 @@
+{
+  "hosts": {
+    "binary_host": {
+      "actuation": [
+        0.10824003526196206,
+        0.6741393264965195,
+        0.28107577085757707
+      ],
+      "delivery_sample": {
+        "probability": 0.6744762243665422,
+        "t_over_N": 0.79
+      }
+    },
+    "diamond": {
+      "actuation": [
+        0.4908727049617816,
+        0.4177005365320278,
+        0.26100854725784106
+      ],
+      "delivery_sample": {
+        "probability": 0.4772903397436881,
+        "t_over_N": 2.03
+      }
+    },
+    "ladder": {
+      "actuation": [
+        0.18880078724194196,
+        0.17388245640401517,
+        0.16212430861691085
+      ],
+      "delivery_sample": {
+        "probability": 0.24474397345197077,
+        "t_over_N": 1.5
+      }
+    },
+    "path_4": {
+      "actuation": [
+        0.8769474089714124,
+        0.5691867239388902,
+        0.32460171259640913
+      ]
+    },
+    "path_6": {
+      "actuation": [
+        0.8686686524705267,
+        0.567598423383011,
+        0.2510611115627954
+      ]
+    },
+    "path_8": {
+      "actuation": [
+        0.8758514618029661,
+        0.40909338108677,
+        0.31888423783705894
+      ]
+    }
+  },
+  "maximum_absolute_probability_difference": 1.3322676295501878e-14,
+  "method": "Sparse matrix exponential on the frozen configuration graph.",
+  "sampled_t_over_N": [
+    2.07,
+    2.32,
+    2.57
+  ]
+}
