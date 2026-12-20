@@ -77,7 +77,7 @@ pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-w
 
 # Abstract
 
-**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. The original whole-sample test remains open. The archival edition and previous research alternatives remain identifiable below.
+**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. The heating test failed and three global lines remain unresolved. The archival edition and previous research alternatives remain identifiable below.
 
 The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. Renewal restores one of two unknown historical classical contents when enough encoded information survives the declared damage. A stationary model joins unmarked graph formation, two paid repairs, and delivery of the restored history through a physical return-and-release sequence. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
 
@@ -96,7 +96,7 @@ Two systems interact, separate and meet again. For the first encounter to change
 
 **The current GRUT candidate gives one finite population three physical jobs.** The carriers transmit a request, protect an admitted relationship against a change of partner, and give the retained response its inertia. The resulting theory links communication, persistence and field response. Its proposed continuum extension lets the population flow and contribute to the stress that gravitates.
 
-The [complete finite equations][Common-Stock], [continuum action and derivation][Mobile-Stock] and [reproducible experiments][Stock-Replay] form the current specification. The following sections and chapters retain the choices that led to it, including competing models. In particular, the first reciprocal model's independent ruler and later determinant replacements describe separate experiments. The present continuum action uses an irrotational current. The graph's material shear remains massive.
+The [complete finite equations][Common-Stock], [continuum action and derivation][Mobile-Stock] and [reproducible experiments][Stock-Replay] specify the shared-clock and continuum models. The [symmetric repair proposal][Repair-Report] changes the hopping energy and place count during the repair stage. The following sections and chapters retain the choices that led to it, including competing models. In particular, the first reciprocal model's independent ruler and later determinant replacements describe separate experiments. The present continuum action uses an irrotational current. The graph's material shear remains massive.
 
 ### One stock, three independent measurements
 
@@ -240,7 +240,7 @@ The coefficient and change of clock come from the bond Hamiltonian. The test com
 
 The worst case had a site with a single bond inside the pulse source. At zero charge that bond cannot carry a circulating electric impulse. A neutral carrier can still cross it. Two independent paths can never end there because they would have to share the only link. This is a permanent obstruction under the first repair law.
 
-The **revised candidate** allows one verified three-link route to bring an old rejection back for a fresh vote. Five of eighteen marks are required, as in growth. There are eight rounds, with no new sites. On the next eight histories the median error in the predicted field was 0.53%, with all eight below 10%. The following eight also passed. Only three of the first eight and six of the next eight met the older growth criterion. In the first eight runs the repair supplied 14,658 to 15,074 new gauge pairs per chart. A driven preparation paid for the added links and the readjustment of the background. There is no closed account yet of that work from the original stock.
+The **revised candidate** allows one verified three-link route to bring an old rejection back for a fresh vote. Five of eighteen marks are required, as in growth. There are eight rounds, with no new sites. On the next eight histories the median error in the predicted field was 0.53%, with all eight below 10%. The following eight also passed. Only three of the first eight and six of the next eight met the older growth criterion. In the first eight runs the repair supplied 14,658 to 15,074 new gauge pairs per chart. A driven preparation paid for the added links and the readjustment of the background. The next experiments test how much of that work a finite initial stock can cover.
 
 ### A prediction about the receiver
 
@@ -270,11 +270,67 @@ The same calculation clarified the earlier dilution result. At eightfold dilutio
 
 [Research report and replay][Vacuum-Report] · [Mathematical derivation][Vacuum-Derivation] · [Six reserved histories][Vacuum-Depth]
 
+### Can the network pay for its own interior?
+
+A missing bond costs more than an entry in a table. It binds material that could have moved. Its formation changes the energy of nearby links. If that process releases energy, the system must carry the energy somewhere.
+
+We charged the entire sequence from the birth tree through repair on two growth histories at 32,768 sites and two at 65,536. The first model uses coherent mean occupation. Give every prospective site 30 free units at the outset and bind half a unit at each end of a new link. With $q_i$ free and $E$ links, the conserved amount is $\sum_i q_i+E$. The older capacity sector in this book charges a whole unit at each end and fixes each site's total separately. Mobile transport needs a local current equation instead.
+
+The first isolated link already costs 0.59688 in the original hopping energy. To supply that work we postulate one unit of internal energy per free carrier relative to bound material. At rest, every link could then be paid for, leaving at least 27 mobile units everywhere. Moving links from the frontier preserved total link count but neither of two relocation rules made a twenty-one-hop interior. Even the entire initial supply of edges outside squares covered less than one quarter of the full repair demand.
+
+**Paying the bill does not keep the interior cold.** On the larger of two live trials, releasing the assembly and repair surplus into record motion sent 644 energy units outward across the planned twelve-hop surface by time 32. The network still lost 684 proposed repairs and reached a depth of only nine. Holding the assembly surplus back left 2,560 deep sites, with a record fluctuation of about 0.21 against a cold comparison scale of 0.000005. Even perfect storage of all the surplus left the original carriers moving. At a later launch the wave errors were 86% and 37%.
+
+#### A repair that preserves equilibrium
+
+The unsuccessful trials suggest a more precise question. Can the same local state minimize the energy before and after a link forms?
+
+Average the hopping law with the law obtained by interchanging occupied and empty places. Give each unoccupied direction an available place in addition to the 54 in a fully coordinated neighborhood. Write $d_i$ for the sum of local bond occupations, including a fractional occupation while a bond forms. Then
+
+$$
+m_i=60-d_i,\qquad q_i=30-d_i/2,\qquad f_i=q_i/m_i=\tfrac12
+$$
+
+on the aligned branch. The new edge energy is
+
+$$
+h_{ij}=1-2\sqrt{f_i(1-f_i)f_j(1-f_j)}\cos(\theta_i-\theta_j).
+$$
+
+At half filling the derivative with respect to either population vanishes. A bond consumes the mean content of exactly the place it removes from each end. No site-dependent chemical force starts a current. Changing only one of the two assumptions failed to cancel that force.
+
+A completed three-link route allows a qualified new bond to form. A mechanical coordinate moves as the bond forms and carries the remaining kinetic energy forward. One unit leaves the free stock, half a unit enters the hopping interaction and half goes into that motion. The [equations and exact forward solution][Repair-Derivation] specify the prepared marks and delay law. They allow the growth of an ordered region without cooling a hot system.
+
+This gives a fresh prediction. The carrier speed in a complete region is $c_*=\sqrt{1.5}/27$. The density-gradient correction is proportional to $(1-2f)^2$ and vanishes. The old term $-tD^{(3)}(t)/960$ should disappear. We fixed this prediction before generating four further growth histories. The comparison used all sites at twelve times, with no adjustment of speed or amplitude.
+
+| Sites | New links | Sites at depth ≥21 | Wave error | Error retaining the old correction |
+|---:|---:|---:|---:|---:|
+| 32,768 | 14,843 | 230 | 0.4715% | 2.987% |
+| 32,768 | 15,036 | 297 | 0.4061% | 2.977% |
+| 65,536 | 29,608 | 3,285 | 0.0000494% | 2.951% |
+| 65,536 | 29,782 | 3,542 | 0.0000106% | 2.951% |
+
+Both formulas pass the ten-percent threshold. The difference in accuracy favors the symmetric prediction on these histories. The last history still failed the older growth criterion. At a one-percent energy threshold the carrier front traveled at 4.6% of the gauge speed and the massive record front at about 73%. Agreement after changing clocks leaves a common limiting speed open.
+
+**The preservation has a duration.** For ideal reflecting repair tracks of length $X$ in the model's coordinate units, the first return to the activation region occurs at $5X$. Length 58 suffices to finish all four measurements. At the first return, 284–491 other links lose their last fully completed witness. A rule for paying for the ensuing changes is missing. The finite calculation establishes an interval of equilibrium under a particular preparation. It leaves the origin and long-term survival of that preparation open.
+
+#### What the magnetic pulse measures
+
+A separate comparison used the original carrier law at its independently computed cold equilibrium on the two 131,072-site supports. The earlier 7,892 deep successes counted sampled antinodes. The full depth-21 populations were 14,463 and 17,029. We confined a smoothly tapered magnetic probe to those interiors and transplanted the identical pulse to an ordered lattice. The grown and ordered traces agreed within $2.4\times10^{-9}$ in relative norm over twelve time units. Comparing with a single plane wave gave errors of 33–46%. Spatial confinement alone can broaden this short signal.
+
+The predicted slow period was about 185 time units with only 0.0043% of the axial electric weight. Three narrow lines remain unresolved. On the four new symmetric charts a separately applied magnetic field gave the short-time density and electric return ratios near 32 and 255. These are local tests of coupling. Maintaining the magnetic background on an open chart still requires a source.
+
+[Energy, wave and return calculations][Repair-Report] · [Prospective rule][Repair-Rule] · [Finite-track diagnostic][Repair-Return]
+
 ### What GRUT must explain next
 
-The candidate now predicts when two different probes can give compatible spatial readings inside a prepared growing structure. The next physical question is whether the structure can create and maintain enough of that interior with its own finite stock. Count every new link, failed vote and change of holding energy during growth, then repeat the same receiver test at fixed resources per site. The neutral continuum action remains a separate proposal.
+The next calculation must let the same carriers pay for comparisons and bonds while births are still taking place. The repair trials used a prepared raw graph, assigned the delays and left the work of the witness and reset mechanism unpriced. A stronger test must keep every gate reversible or account for its memory, follow the first return of stored energy, and repeat the wave measurement from a perturbed initial state. The neutral continuum action remains a separate proposal.
 
 The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
+
+[Repair-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/REPORT.md
+[Repair-Derivation]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/DERIVATION.md
+[Repair-Rule]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/SYMMETRY.md
+[Repair-Return]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/returns.json
 
 [Vacuum-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/REPORT.md
 [Vacuum-Derivation]: ../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/DERIVATION.md

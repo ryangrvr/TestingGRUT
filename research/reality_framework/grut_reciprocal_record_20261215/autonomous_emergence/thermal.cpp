@@ -155,6 +155,7 @@ struct Graph {
     if(time>=28)snap.write((char*)r.data(),n*sizeof(double));
  }
 };
+#ifndef GRUT_FLUX_DRIVER
 int main(int argc,char**argv) {
  assert(argc==5);
  Graph g(argv[1]);bool hot=stoi(argv[2]);int sub=stoi(argv[3]);ofstream z(argv[4],ios::binary);
@@ -170,3 +171,4 @@ int main(int argc,char**argv) {
  assert(next==g.m);
  for(auto &e:g.links){z.write((char*)&e.i,sizeof(int));z.write((char*)&e.j,sizeof(int));}
 }
+#endif
