@@ -87,10 +87,10 @@ def local_rings(g,new,p):
         if admit(basis,ring):keep.append(z-g.f)
     return keep,tested
 
-def prep(w,n):
+def prep(w,n,policy=complete):
     c=json.loads((w/'audit.json').read_text())['selected'][str(n)]
     g=Graph(w,c)
-    edges,counts,inspected=complete(g)
+    edges,counts,inspected=policy(g)
     full=w/f'srep{n}'
     stream=w/f'rep{n}.txt'
     stream.write_text((w/f's{c}0.txt').read_text()+''.join('%d %d %d %d\n'%r for r in edges))
@@ -103,7 +103,7 @@ def prep(w,n):
     # Graph constructor needs a nonempty .rings file. Empty case handled in read().
     side.write_text(''.join(lines[i] for i in keep))
     h=read(w,n,'repair')
-    assert h.f>=g.f+2*len(edges)
+    assert h.f>=g.f+(2 if policy is complete else 1)*len(edges)
     assert np.array_equal(h.i[:g.e],g.i) and np.array_equal(h.j[:g.e],g.j)
     # An exact integer test on a superposition of all loop currents.
     E=g.C.T@((np.arange(g.C.shape[0])*101)%37-18)
