@@ -77,7 +77,7 @@ pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-w
 
 # Abstract
 
-**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A separate timed response distinguishes two classes of carrier current in simulation. The archival edition and previous research alternatives remain identifiable below.
+**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. The original whole-sample test remains open. The archival edition and previous research alternatives remain identifiable below.
 
 The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. Renewal restores one of two unknown historical classical contents when enough encoded information survives the declared damage. A stationary model joins unmarked graph formation, two paid repairs, and delivery of the restored history through a physical return-and-release sequence. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
 
@@ -212,11 +212,73 @@ The separate growth criterion passed 13 of 16 small and four of eight large fres
 
 [Derivations, calibration, numerical tests and replay][Mobile-Comparison] · [Spectral protocol][Mobile-Protocol] · [Reserved amplitude test][Mobile-Ratio] · [Fresh timing test][Mobile-Timing]
 
+### Where does the network behave like a wave medium?
+
+A receiver deep inside the grown structure can give the ordered answer even when a measurement over the entire structure fails. We can now predict some of the places where that happens.
+
+Start with the two graphs used in the spectral comparison. At the end of growth neither had an active redirect. Continuing the quiet clock for a million service units produced a further 50 and 424 switches. The same longer magnetic comparisons remained. A switch moves the path of a comparison while preserving its receipt. It cannot reopen a rejected port.
+
+The first proposed repair allowed a missing link when two independent three-link paths agreed on its partner. On the larger graph this added 13,944 links. A local calculation also allowed 8,984 of 8,985 extra magnetic comparisons to be retired because the new squares already spanned them. This conserved charge and changed the energy. With a compact gauge pulse, the original sample reached the one-percent energy threshold in only eleven of sixty receivers during the observation interval. After repair it reached all sixty.
+
+The two probes still traveled at different speeds. For filling $f=5/9$, the ordered hopping law gives a long-wave speed relative to the gauge wave of
+
+$$
+c_*=\frac{\sqrt{6f(1-f)}}{27}=0.04508005.
+$$
+
+The two-route graph gave a ratio of 0.04592 from compact pulses and 0.04465 with a lower-frequency preparation. The hopping amplitude controls most of the difference from the earlier fluid example. On the large repaired graph the directional variation of the compact gauge speed fell from 1.21% at the nearer receivers to 0.96% at the farther ones. Different arrival thresholds gave different speeds. The measurements support an approximately isotropic finite region and leave a universal limiting speed undetermined.
+
+### A failed prediction and a change to the law
+
+The two probes let us predict a whole pattern. Start the same localized shape on the three orientations of square separately and read the returning circulation in each orientation. Let $D(t)$ be half their sum. Write $p$ for the momentum conjugate to density and $L$ for the graph Laplacian. The carrier current divergence in its natural units is $Lp$. On a complete grid the two transverse gauge components have the same spatial dispersion as the leading scalar term. The density gradient gives a small calculable correction,
+
+$$
+Lp(t/c_*)\simeq D(t)-\frac{t}{960}D^{(3)}(t).
+$$
+
+The coefficient and change of clock come from the bond Hamiltonian. The test compared every site at twelve times without fitting a speed. On six further growth histories, the two-route repair improved every comparison but only four met the ten-percent error threshold. Five were required.
+
+The worst case had a site with a single bond inside the pulse source. At zero charge that bond cannot carry a circulating electric impulse. A neutral carrier can still cross it. Two independent paths can never end there because they would have to share the only link. This is a permanent obstruction under the first repair law.
+
+The **revised candidate** allows one verified three-link route to bring an old rejection back for a fresh vote. Five of eighteen marks are required, as in growth. There are eight rounds, with no new sites. On the next eight histories the median error in the predicted field was 0.53%, with all eight below 10%. The following eight also passed. Only three of the first eight and six of the next eight met the older growth criterion. In the first eight runs the repair supplied 14,658 to 15,074 new gauge pairs per chart. A driven preparation paid for the added links and the readjustment of the background. There is no closed account yet of that work from the original stock.
+
+### A prediction about the receiver
+
+The improved rule still failed the test for a common band of narrow waves. Even a regular open cube spreads the plane impulse among several modes. A standing wave matched to its boundary recovered the exact frequency. Broadening by itself cannot identify a scattering or localization mechanism.
+
+We therefore made a separate prediction for an electric reading at the center. A magnetic background lets the population affect one polarization. The earlier density response appears at order $t^5$. Its effect must return through the retained record to change the electric field. The paired mobile and fixed readings agree through order seven. Where the coupling is nonzero their first difference can appear at **order eight**. The [operator calculation][Vacuum-Derivation] predicted this difference across 107,961 eligible antinodes in six validation histories.
+
+One can also ask whether two exact cosines could reproduce the reading. Arrange the signed even derivatives through order eight into a three-by-three moment matrix. Two cosines give a matrix of rank at most two. The ordered mobile response predicts a nonzero determinant in the radial polarization. Eight new central receivers passed both the short waveform test and the determinant comparison. The predicted slow period is about 185 time units. We observed twelve. The result detects an additional response under the model assumptions. Three separate spectral lines have yet to be resolved on a grown chart.
+
+Was the center representative? Across those eight samples, only 3,752 of 65,665 potential receivers at pulse antinodes passed both tests. We counted missing detectors against coverage. The successful centers lay well inside regions with complete coordination.
+
+Define **depth** as the fewest hops from the receiver to a site with fewer than six neighbors. We fixed a twelve-hop threshold for the waveform and a twenty-one-hop threshold for both tests before growing six further samples. Two histories were run at each size.
+
+| Sites per sample | All antinodes passing both | Waveform at depth ≥12 | Both tests at depth ≥21 |
+|---:|---:|---:|---:|
+| 32,768 | 6.20% | 2,733 / 2,733 | 158 / 158 |
+| 65,536 | 13.03% | 8,636 / 8,636 | 1,533 / 1,533 |
+| 131,072 | 22.92% | 23,949 / 23,949 | 7,892 / 7,892 |
+
+These are correlated readings within six growth histories. Both largest samples needed more than the earlier allowance of 100 million service units. The increased coverage is a finite trend.
+
+![Spectral weight, local magnetic response and receiver coverage by depth](../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/result.png)
+
+There is a mathematical reason for a well-coordinated interior to approach the ordered answer. When all remaining comparisons are squares, the stationary record differs from the ordered value by at most a constant times an exponential decreasing with depth. On the six validation charts the bound at depth twenty-one was below five parts in a million in record units. The local equations then approach the ordered reading on every fixed observation interval as the distance from incomplete neighborhoods grows. The proof does not determine the two empirical thresholds. It also leaves open how much of a growing sample acquires such an interior. A finite number of retries still permits permanent rejections.
+
+The same calculation clarified the earlier dilution result. At eightfold dilution the proposed continuum band extended to 5.60 times the original large graph's lowest scalar wave number. Removing only the density-gradient penalty produced a negative energy direction. Restoring it stabilized the same disturbance. That disturbance occupied roughly one site. The microscopic gradient matters locally, and the possibility of much longer waves becoming unstable in a larger sample remains.
+
+[Research report and replay][Vacuum-Report] · [Mathematical derivation][Vacuum-Derivation] · [Six reserved histories][Vacuum-Depth]
+
 ### What GRUT must explain next
 
-The current finite candidate now has a tested response with explicit mobility. Its neutral continuum action remains a separate proposal. The first unresolved measurement is why the vacuum wave spreads over so many modes and whether physical coarse graining yields a narrow signal without choosing a different detector for each field. A second question is whether the same microscopic waves determine compression, gradients and inertia in a common large-volume limit.
+The candidate now predicts when two different probes can give compatible spatial readings inside a prepared growing structure. The next physical question is whether the structure can create and maintain enough of that interior with its own finite stock. Count every new link, failed vote and change of holding energy during growth, then repeat the same receiver test at fixed resources per site. The neutral continuum action remains a separate proposal.
 
 The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
+
+[Vacuum-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/REPORT.md
+[Vacuum-Derivation]: ../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/DERIVATION.md
+[Vacuum-Depth]: ../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/depth.json
 
 [Mobile-Comparison]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/REPORT.md
 [Mobile-Protocol]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/PROTOCOL.md
