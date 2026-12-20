@@ -355,6 +355,14 @@ Finite proposals break the spherical zero-drag law at nonzero boost. Growing pat
 
 The increasing native topology bound is tied to the coherent local exit norm of order $N^{-1}$. A recorded finite-range control at fixed local rate gives an all-time 99%-plaquette retention bound that approaches a finite time. The declared classical material law and its optical and resonance predictions remain scoped to their stated background and regular domain. [Finite-bank, rank and trajectory replay](https://github.com/ryangrvr/TestingGRUT/blob/83b54eecb194c1dc20576e021d3b4892b584c2ef/research/reality_framework/grut_reciprocal_record_20261215/native_banks_and_axes/REPORT.md)
 
+### Spatial torsion, vacancy bypass and finite repair
+
+The three-term Weitzenböck spatial energy recovers the held quadratic vacuum stencil and its rotation and shift nulls. A lapse-gradient term is required when the lapse is inhomogeneous. Moving the full finite bank lock to differences also removes its uniform momentum term. Its long-wave spectral weight vanishes, while the supplied local inertia retains $5/17$. Literal finite-bank operators and the measured nonflat transport give separate adverse tests.
+
+A five-of-eighteen acceptance rule gives rank-three percolation with subcritical ranks two and four on independent identified bonds. OR growth bypasses a closed edge and stitches around a six-edge cycle locally. The finite-radius port process duplicates vertices when the needed comparison lies beyond its certificate, even at high open probability.
+
+At fixed local attempt rate, independent recorded defects have a first-passage crossover controlled by their equilibrium density. Attractive defects can cross the same threshold on much shorter times despite a large isolated barrier. Finite paid healing extends the measured window and the model charges both stock and uphill work. [Torsion, stitching and fixed-rate barrier packet](https://github.com/ryangrvr/TestingGRUT/blob/4c7c4634321500a6c4c3de85060d5db86fbb4cff/research/reality_framework/grut_reciprocal_record_20261215/torsion_stitching_retention/REPORT.md)
+
 ## Reproduce
 
 Use Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0. Set `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1`. In this directory run each Python program with `python -B PROGRAM --output FILE` and compare with the archived JSON. The graph programs regenerate the supports with the existing formed-graph source at its repository path. The compiled graph route uses a C++17 compiler. The response figure is generated with Matplotlib 3.10.8 by `python -B plot_response.py --output reciprocal_response.svg`.
