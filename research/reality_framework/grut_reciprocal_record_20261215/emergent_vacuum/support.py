@@ -114,8 +114,24 @@ def prep(w,n):
                 squares_inspected=tested,retired=len(lines)-len(keep),electric_gauss=0.,
                 fixed_stock_sites=n,additional_link_variables=h.e-g.e)
 
+class OpenGraph(Graph):
+    # Same weak-field calibration as the parent. An empty set of extra loops has maximum zero here.
+    def static(self,nu):
+        # E(B)/N = c2 B^2/2 - c4 B^4/8 + ... . The field order is even.
+        _,_,K,P,w=self.record(nu,0.,np.zeros(self.n))
+        rhs=P.T@(w*self.flux**2)
+        dx=solve(K,rhs)
+        c2=np.mean(rhs);c4=rhs@dx/self.n
+        b=np.sqrt(c2/c4)
+        small=.02*b
+        r,E,*_=self.relax(nu,small)
+        c4_fd=(c2*small**2/2-E/self.n)*8/small**4
+        assert abs(c4_fd/c4-1)<.002
+        return dict(c2=c2,c4=c4,b=b,local_b=np.sqrt(c2/np.mean(dx)),c4_fd=c4_fd,
+                    active_xy=int(sum(self.normal==2)),extra_loops=len(self.flux)-self.f,
+                    ring_flux_max=max(abs(self.flux[self.f:]),default=0.))
 def basic(i,j,axis,n,coor,normal,base,C):
-    g=Graph.__new__(Graph);g.n=n;g.e=len(i);g.f=len(base)
+    g=OpenGraph.__new__(OpenGraph);g.seed='cube';g.n=n;g.e=len(i);g.f=len(base)
     g.i=i;g.j=j;g.axis=axis;g.G=grad(i,j,n);g.L=g.G.T.tocsr()@g.G
     g.deg=g.L.diagonal();g.L0=g.L+csr([0],[0],[1.],(n,n))
     g.normal=normal;g.base=base;g.C=C;g.owner=i;g.X=coor[:,0].astype(float)
@@ -145,7 +161,7 @@ def read(w,n,arm):
         with tempfile.TemporaryDirectory() as folder:
             shutil.copy(w/f's{seed}',Path(folder)/f's{seed}')
             (Path(folder)/f's{seed}.rings').write_text('2 1 -1\n')
-            g=Graph(folder,seed)
+            g=OpenGraph(folder,seed)
             g.C=g.C[:g.f];g.U=g.U[:g.f];g.flux=g.flux[:g.f]
     else:g=Graph(w,seed)
     g.pos=xyz(g)

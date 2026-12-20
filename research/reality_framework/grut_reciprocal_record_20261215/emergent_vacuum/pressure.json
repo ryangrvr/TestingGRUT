@@ -1,0 +1,169 @@
+{
+ "raw": {
+  "calibrated_b": 1.3182894233310742,
+  "calibrated_kJ": 0.4722655988133279,
+  "scalar_gap": 0.08440468329546434,
+  "gap_ratio": 5.595253490379557,
+  "nominal_box_ratio": 4.810457888217285,
+  "extent_ratios": [
+   7.666667259346299,
+   7.666667259346299,
+   7.816994068353088
+  ],
+  "cases": {
+   "parent_field": {
+    "field": 1.3182894233310742,
+    "periodic": {
+     "a": 8.0,
+     "mean_carriers": 0.05859375,
+     "pressure_gradient": 114.82513578101239,
+     "kcrit": 0.09287698507091224,
+     "minimum_periodic_length": 67.6506165912075,
+     "fastest_k": 0.06565805773835415,
+     "fastest_growth": 8.113269572484654e-05,
+     "periodic_first": {
+      "16": 0.0,
+      "32": 0.0,
+      "64": 0.0,
+      "128": 7.281821582463657e-05,
+      "256": 4.137179909248905e-05
+     },
+     "unit_k_frequencies": [
+      0.017068461289308775,
+      0.8862558440491664,
+      1.4651763350322724
+     ],
+     "unit_k_weights": [
+      5.828843179149861e-07,
+      0.9016028952220883,
+      0.09839652189359453
+     ]
+    },
+    "drop": {
+     "no_gradient": -0.3151391643669513,
+     "gradient": 163.35568888096282,
+     "restored": 163.04054971659588,
+     "net_number": 4.440892098500626e-16,
+     "participating_sites": 1.019708366983619,
+     "k_rms": 1.3249352404454076,
+     "max_site": 20890
+    },
+    "certificate": {
+     "method": "shifted_symmetric_pivots",
+     "pivots": 65536,
+     "min_pivot": 1.9999900193371325,
+     "shift": 1e-05,
+     "solve_inf": 1.509903313490213e-14,
+     "comparison": {
+      "min_test_entry": 1.0,
+      "min_image": -4.439285300623824,
+      "ratio_floor": -4.439285300623824
+     }
+    }
+   }
+  }
+ },
+ "repair": {
+  "calibrated_b": 1.0823209572981423,
+  "calibrated_kJ": 0.0,
+  "scalar_gap": 0.09650398545679074,
+  "gap_ratio": 0.0,
+  "nominal_box_ratio": 0.0,
+  "extent_ratios": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cases": {
+   "own_field": {
+    "field": 1.0823209572981423,
+    "periodic": {
+     "a": 8.0,
+     "mean_carriers": 0.05859375,
+     "pressure_gradient": 114.82513578101239,
+     "kcrit": 0.0,
+     "minimum_periodic_length": null,
+     "fastest_k": 0.0,
+     "fastest_growth": 0.0,
+     "periodic_first": {
+      "16": 0.0,
+      "32": 0.0,
+      "64": 0.0,
+      "128": 0.0,
+      "256": 0.0
+     },
+     "unit_k_frequencies": [
+      0.017152977247668108,
+      0.9062965603471599,
+      1.4426619755239494
+     ],
+     "unit_k_weights": [
+      1.8853368058184796e-07,
+      0.9221983364236892,
+      0.07780147504263014
+     ]
+    },
+    "drop": {
+     "no_gradient": 0.12711957630694667,
+     "gradient": 67.38855635643854,
+     "restored": 67.5156759327455,
+     "net_number": -8.881784197001252e-16,
+     "participating_sites": 8.188176647173599,
+     "k_rms": 1.0888056242655122,
+     "max_site": 32554
+    },
+    "certificate": {
+     "method": "shifted_symmetric_pivots",
+     "pivots": 65536,
+     "min_pivot": 1.9999900170530551,
+     "shift": 1e-05,
+     "solve_inf": 2.4313884239290928e-14,
+     "comparison": {
+      "min_test_entry": 1.0,
+      "min_image": -1.0394101100797872,
+      "ratio_floor": -1.0394101100797872
+     }
+    }
+   },
+   "parent_field": {
+    "field": 1.3182894233310742,
+    "periodic": {
+     "a": 8.0,
+     "mean_carriers": 0.05859375,
+     "pressure_gradient": 114.82513578101239,
+     "kcrit": 0.09287698507091224,
+     "minimum_periodic_length": 67.6506165912075,
+     "fastest_k": 0.06565805773835415,
+     "fastest_growth": 8.113269572484654e-05,
+     "periodic_first": {
+      "16": 0.0,
+      "32": 0.0,
+      "64": 0.0,
+      "128": 7.281821582463657e-05,
+      "256": 4.137179909248905e-05
+     },
+     "unit_k_frequencies": [
+      0.017068461289308775,
+      0.8862558440491664,
+      1.4651763350322724
+     ],
+     "unit_k_weights": [
+      5.828843179149861e-07,
+      0.9016028952220883,
+      0.09839652189359453
+     ]
+    },
+    "drop": {
+     "no_gradient": -0.3094134819691812,
+     "gradient": 131.5364690099834,
+     "restored": 131.2270555280142,
+     "net_number": 0.0,
+     "participating_sites": 4.122554657341158,
+     "k_rms": 1.2311898376830321,
+     "max_site": 32554
+    },
+    "certificate": null
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+# A field prediction across probes
+
+New test after observing the first repaired 32,768-site arrival ratios of about 0.045 and the failure of the common plane-wave band. Neither the following spatial waveforms nor the repaired responses on the remaining six large successful supports have been scored. These are the six large entries in [the previous amplitude holdout](../micro_to_mobile_continuum/holdout.json). Their old magnetic density ratios were seen. Use **all six** as the test set. Use the previous discovery pair and open cubes as diagnostics.
+
+On a full cubic grid let h² be the usual scalar Laplacian symbol. In the divergence-free subspace the electric wave operator has symbol h². Take the same compact bell F from the front experiment, this time anchored identically at each site for all three oriented squares. Excite each of the three axes separately by the adjoint curl of the corresponding face bell and read the matching oriented curl of the electric momentum back onto the same sites. Take half their sum. No division by missing faces. Compare this spatial field D(t) with the hopping current divergence from initial phase F, in units with the constant current multiplier removed. The latter field is L p(t/c*) where c* = sqrt(6 f(1-f))/27. The trace of the transverse projector is two, so the ordered prediction is independent of polarization convention. The two dispersion laws differ by the known density gradient. Write d = (1-2f)^2/[24 f(1-f)]. The first correction to the entire measured field is
+
+$$
+L p(t/c_*) \simeq D(t) - \frac{d t}{2}D^{(3)}(t).
+$$
+
+No measured propagation speed enters the relation. Use t = 1,2,...,12 on the large support, through 6 on the small one. Score the relative L2 error over all sites and times, denominator from the actual scalar signal. Compare with no correction and the opposite sign. Use the same angle, launch, clock and readout everywhere, with no spectral selection. Check numerical error by step halving on the discovery pair. A finite transport relation passes if at least five of six repaired large graphs have corrected relative error below 0.10, every repaired error beats its own raw error and the median corrected error beats both rival signs (zero and reversed). Publish failures. Also report the relative error in the outer region at distance at least five, and deviations as time increases. An integrated pass does not guarantee pointwise accuracy.
+
+This prediction uses a new repair rule, aligned ports, the specified hopping amplitude, the existing electromagnetic law, the same origin and a prepared neutral background. It does not imply equality of speeds, Lorentz symmetry, uniquely quantum motion or a new force.

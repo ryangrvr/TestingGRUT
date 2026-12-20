@@ -70,6 +70,12 @@ def bands(rows,L):
     return dict(indices=passed,half_mass_indices=passed_half,centers=triples,
                 chosen_k=(triples[0]*np.pi/L if triples else np.pi/4))
 
+def save_scan(w,data):
+    import re
+    content=json.dumps(data,indent=1,allow_nan=False,default=lambda z:z.tolist())
+    content=re.sub(r'"bins002": \[[^\]]*\]',lambda m:' '.join(m.group().split()),content)
+    (w/'scan.json').write_text(content+'\n')
+
 def main(w):
     supp=json.loads((w/'supports.json').read_text())
     out={};jobs=[];records={}
@@ -87,5 +93,5 @@ def main(w):
                 data=records[n,a]
                 out[n][a]=dict(**bands(data,round(n**(1/3))),rows=data)
                 print(n,a,out[n][a]['indices'],flush=True)
-    dump(w/'scan.json',out)
+    save_scan(w,out)
 if __name__=='__main__':main(Path(sys.argv[1]))
