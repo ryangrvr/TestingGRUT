@@ -1,0 +1,9 @@
+# What does the frontier do to a radiating core?
+
+This secondary comparison is specified after the wave scores on 150–157, before the following thermal control. The nonlinear reaction test in the parent used a different initial state. We cannot infer a thermal cause from the neutral tangent there.
+
+Use 150–153. Hold mobile transport and shear fixed, leave the radial record free and use the completed bond chart with the outermost six layers initially inactive. Turn on one outer layer every eight service units. Assign all inactive sites zero field and momentum. Charge the exact Hamiltonian change for their new gradients. No damping or removal of active sites. Use the fixed original depth ≥12 surface for integrated flux.
+
+For each vertex of depth ≥12 that owns a positive repair bond with another such endpoint, move half an energy unit of the first such completed bond into a local harmonic emitter. Keep the rest of the tracks fixed. Use deterministic random signs for emitter momenta. Compare a frequency in the low part of the record band (wave number π/4 on an ordered axis) with a frequency of 5 above the bare record band, holding local exchange strength 1/4 fixed. Compare unchanged outer inertia, a step down to 1/4 at the outer six layers and a geometric taper from one at depth 12 to 1/4 at the surface. Scale spring strength with inertia, using the harmonic mean at each contact.
+
+Report the fraction of the deposited energy exported by time 224, the residual stored locally, the best earlier export, the expansion work, and the radial RMS in the depth-21 region over the last four sampled times. Keep the earlier 5e-6 cold comparison. Check time propagation resolution. This tests deliberately coupled emission and a prescribed finite expansion on the same charts. It cannot pay simultaneously for a returning pilot and an emitter using that half unit. No temperature-to-linewidth law is assumed.
