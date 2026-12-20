@@ -1,0 +1,9 @@
+# A source band fixed by the private line
+
+The first speed-limited results on known histories show a failure with the one-unit smooth drive, despite a successful prepared pulse. Freeze a new test before generating 158–161. No earlier decision changes.
+
+For $\mu=l/486$ the first fixed-end internal mode is $2\sqrt{486w}\sin(\pi/(2l))$. For the known routes up to length nine and $w\ge 1/8$ its lower bound is about 2.71. A raised cosine of duration $T$ has its first spectral zero at $4\pi/T$. Choose the smallest integer $T$ that puts that zero below the bound, hence $T=5$. This suppresses internal excitation without eliminating side lobes. A loaded network has different eigenfrequencies. This is a testable guess. Retain five even if a longer route occurs.
+
+On streams 150–161, from rest at 1050, drive only chart vertices with the original spatial pulse times $(1-\cos(2\pi s/T))/T$ on $[0,T]$. Use the same twelve readings including the four taken during the drive, with the identically driven gauge comparator. Primary comparison keeps the original site susceptibilities. Keep the inertia debit as a control. Run 128 and 256 steps per unit. Also run the primary arm with the finite lines stationary at their resting split. Report both total error and change due to switching. A different drive cannot rescue the original impulse or one-unit-drive scores.
+
+The new histories have 65,536 sites and must all be reported, including generation failures and extra magnetic rings. Apply the earlier 10% prediction and 1% refinement tests on each, quoting 0.5% separately. Require at least one moving link during the test and full occupation by reading twelve for the joint test. Record the old growth score and square-only subset separately. No time or amplitude fit. Compare the one-unit drive directly on 158–161, on the same fixed-site law. The original mechanical search and the preparation of the new medium remain assumptions.
