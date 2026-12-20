@@ -40,7 +40,13 @@ template<class Observer> class Search {
         }
         return -1;
     }
+#ifdef GRUT_COMPLETION
+#include "repair.hpp"
+#endif
     int locate(int v,int p) {
+#ifdef GRUT_COMPLETION
+        local_length=0;
+#endif
         vector<int> path;
         for(const auto &r:routes[p]) {
             int u=v;
@@ -52,7 +58,12 @@ template<class Observer> class Search {
             }
             int z=u;
             for(auto it=path.rbegin();it!=path.rend();++it){go(u,*it);u=*it;}
-            if(path.size()==r.size())return z;
+            if(path.size()==r.size()){
+#ifdef GRUT_COMPLETION
+                local_length=path.size();local_path=path;
+#endif
+                return z;
+            }
         }
         path.clear();
         int skip=-1,u=v,target;
@@ -105,6 +116,9 @@ template<class Observer> class Search {
             c.queued+=5;
             c.max_queue=max(c.max_queue,c.queued);
         }
+#ifdef GRUT_COMPLETION
+        if(!fresh)repair(v,u,p);
+#endif
         a[v].port[p]=u; a[u].port[p^1]=v;
         c.insert(v,p,u,n);
         if(fresh)update(v,p);
@@ -129,6 +143,10 @@ public:
         int queued=0;
         for(auto &r:a)for(int j:r.port)queued+=j==untested;
         assert(c.queued==queued && int(a.size())==c.g.n && seen.size()==a.size());
+#ifdef GRUT_COMPLETION
+        if(c.status=="complete")assert(ring_count==int(c.g.rings.size()));
+        cout<<additional<<" "<<ring_count<<" "<<peak_queue<<"\n";
+#endif
         c.dump();
     }
 };

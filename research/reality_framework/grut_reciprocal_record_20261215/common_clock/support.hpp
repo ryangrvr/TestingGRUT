@@ -40,7 +40,20 @@ struct Support {
     vector<Tile> tiles;
     vector<Face> faces;
     vector<array<int,6>> ids;
+#ifdef GRUT_COMPLETION
+    vector<vector<int>> rings;
+#endif
     Support(const char *path) {
+#ifdef GRUT_COMPLETION
+        ifstream list(string(path)+".rings");assert(list);
+        int n_steps;
+        while(list>>n_steps){
+            vector<int> r(n_steps);
+            for(auto &e:r)list>>e;
+            assert(list);
+            rings.push_back(r);
+        }
+#endif
         ifstream in(path);
         int N,E,T,F;
         in>>N>>E>>T>>F;

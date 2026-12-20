@@ -106,6 +106,26 @@ struct Field {
             out[E+f.e]-=m;out[E+f.f]+=m;
             out[E+f.l]+=m;out[E+f.r]-=m;
         }
+#ifdef GRUT_COMPLETION
+        // Added circulation term after eliminating the phase differences
+        // at fixed total holonomy. The transition c_live=U c preserves it.
+        if(mode!=3) for(const auto &ring:g.rings){
+            if(abs(ring[0])>g.ne)break;
+            double phi=0.,compliance=0.;
+            for(int code:ring){
+                int j=abs(code)-1;
+                phi+=(code>0?1.:-1.)*y[j];
+                compliance+=exp(-y[slot(g.edges[j].a)]);
+            }
+            double f=phi/compliance;
+            energy+=.5*phi*f;
+            for(int code:ring){
+                int j=abs(code)-1,v=slot(g.edges[j].a);
+                out[E+j]-=(code>0?f:-f);
+                out[v+4]-=.5*f*f*exp(-y[v]);
+            }
+        }
+#endif
         if(mode==1 || mode==2)for(int i=0;i<g.n;++i) {
             int j=slot(i)+(mode==1?2:0);
             out[j]=out[j+1]=out[j+4]=out[j+5]=0;
