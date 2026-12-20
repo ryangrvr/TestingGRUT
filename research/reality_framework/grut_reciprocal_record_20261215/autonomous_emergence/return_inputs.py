@@ -9,7 +9,7 @@ tick=3000000000000
 
 def job(pair):
     root,i=pair;w=root/str(i);w.mkdir(exist_ok=True)
-    n=32768 if i<148 else 65536
+    n=32768 if i in [146,147,150,151] else 65536
     d=new_stream(w,root/'build',i,n,100000000 if n==32768 else 500000000)
     d.update(index=i,n=n)
     if d['ready']:
@@ -26,6 +26,9 @@ def job(pair):
         rng=np.random.default_rng(seed+7213451)
         offset=rng.integers(1,6*a*tick)
         independent=rng.integers(0,6*a*tick)
+        if i>=150:
+            offset=rng.integers(1,(6*a*tick)//18)
+            changes=[rng.integers(-j,j+1,size=(n,3)) for j in (1000,10000)]
         def edge(x):return x[g.i,g.axis]
         # Reserve for all unused positive ports, including permanently inactive ones.
         deg=np.bincount(np.r_[g.i[:b],g.j[:b]],minlength=n)
@@ -37,10 +40,13 @@ def job(pair):
             rings=len(g.flux)-g.f,clock=connect.info)
         with (w/'initial').open('w') as f:
             print(n,b,g.e,file=f)
-            np.savetxt(f,np.c_[g.i,g.j,g.axis,edge(a),edge(offset),edge(independent)],fmt='%d')
+            table=np.c_[g.i,g.j,g.axis,edge(a),edge(offset),edge(independent)]
+            if i>=150:table=np.c_[table,edge(changes[0]),edge(changes[1])]
+            np.savetxt(f,table,fmt='%d')
     dump(w/'result.json',d)
     print(i,d['ready'],d.get('old_pass'),d.get('moving'),d.get('rings'),flush=True)
 if __name__=='__main__':
+    start=150 if len(sys.argv)>2 and sys.argv[2]=='phase' else 146
     root=Path(sys.argv[1]).resolve()/'return_runs'
     (root/'build').mkdir(exist_ok=True,parents=True);compile_all(root/'build')
-    with ProcessPoolExecutor(4) as pool:list(pool.map(job,[(root,i) for i in range(146,150)]))
+    with ProcessPoolExecutor(4) as pool:list(pool.map(job,[(root,i) for i in range(start,start+4)]))

@@ -3,7 +3,7 @@ from common import *
 from symmetry import transfer
 import subprocess
 from concurrent.futures import ProcessPoolExecutor
-names=['aligned','open','independent','shorter','longer']
+names=['aligned','open','independent','shorter','longer','search','scatter1000','scatter10000']
 cols='time full ramp unsupported stock_error energy_error events completions exits upper_bounces launches lower_bounces window_changes first_reflection first_exit'.split()
 
 def one(job):
@@ -40,14 +40,19 @@ def wave(job):
 if __name__=='__main__':
     out=Path(sys.argv[1]).resolve();root=out/'return_runs'
     subprocess.run(['g++','-std=c++17','-O3',str(ROOT/'return.cpp'),'-o',str(root/'ret')],check=True)
-    data=[json.loads((root/str(i)/'result.json').read_text()) for i in range(146,150)]
+    phase=len(sys.argv)>2 and sys.argv[2]=='phase'
+    start=150 if phase else 146
+    arms=range(5,8) if phase else range(5)
+    data=[json.loads((root/str(i)/'result.json').read_text()) for i in range(start,start+4)]
     valid=[d for d in data if d['ready']]
     with ProcessPoolExecutor(5) as pool:
-        results=list(pool.map(one,[(root,d,a) for d in valid for a in range(len(names))]))
+        results=list(pool.map(one,[(root,d,a) for d in valid for a in arms]))
         for d,waveform in zip(valid,pool.map(wave,[(root,d) for d in valid])):
             d['wave']=waveform
             d['runs']=[r for r in results if r['index']==d['index']]
             for r in d['runs']:
                 r['passed']=bool(r['eligible'] and r['full'] and not r['mismatches'] and
                     waveform['error']<.1 and d['rings']==0)
-    dump(out/'return_run.json',data)
+                if r['mode']=='search':
+                    r['passed']=r['passed'] and r['reformed'] and r['samples'][2]['exits']>0
+    dump(out/('phase_run.json' if phase else 'return_run.json'),data)

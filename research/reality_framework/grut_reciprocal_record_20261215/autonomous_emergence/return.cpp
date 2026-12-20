@@ -13,7 +13,7 @@ using namespace std;
 using I=long long;
 constexpr I unit=3000000000000LL,stop=2300*unit;
 enum Segment {LOW,UP,HIGH,DOWN};
-struct Edge {int i,j,d,a; I first,freehand;};
+struct Edge {int i,j,d,a; I first,freehand; int narrow=0,wide=0;};
 struct Flight {int s;I next;};
 struct Sim {
  int n,raw,m,arm;vector<Edge> edges;
@@ -33,6 +33,7 @@ struct Sim {
     for(auto &p:ports)p.fill(-1);
     for(int e=0;e<m;++e){
         auto &a=edges[e];in>>a.i>>a.j>>a.d>>a.a>>a.first>>a.freehand;
+        if(arm>=5)in>>a.narrow>>a.wide;
         int d=2*a.d;
         assert(ports[a.i][d]==-1&&ports[a.j][d+1]==-1);
         ports[a.i][d]=ports[a.j][d+1]=e;
@@ -55,14 +56,18 @@ struct Sim {
  }
  I duration(int e,int s) const {
     I a=edges[e].a;
-    if(s==LOW)return 6*a*unit;
+    if(s==LOW)return (6*a*unit)/(arm>=5?18:1);
+    if(s==HIGH&&arm>=6){
+       int ppm=arm==6?edges[e].narrow:edges[e].wide;
+       return (unit/8000000)*99*a*(1000000+ppm);
+    }
     if(s==HIGH)return (unit/300)*37*a*(arm==3?99:(arm==4?101:100));
     return 3*a*unit;
  }
  bool aperture(int e,I t) const {
     if(arm==1)return true;
-    auto &a=edges[e];I period=duration(e,LOW);
-    I origin=arm==2?a.freehand:(a.first+3*a.a*unit);
+    auto &a=edges[e];I period=6*a.a*unit;
+    I origin=(arm==2||arm>=5)?a.freehand:(a.first+3*a.a*unit);
     I delta=(t-origin)%period;
     if(delta<0)delta+=period;
     return min(delta,period-delta)<period/36;
@@ -74,7 +79,8 @@ struct Sim {
        assert(previous<t&&t==f[e].next);previous=t;
        int old=f[e].s,s;
        if(old==LOW||old==DOWN){
-          bool open=witness(e);
+          bool hand=arm<5||aperture(e,(rev?stop-t:t)+3*edges[e].a*unit);
+          bool open=hand&&witness(e);
           s=(open==(old==LOW))?UP:LOW;
           if(!rev){launch+=(old==LOW&&open);denied+=!open;}
        }else{
