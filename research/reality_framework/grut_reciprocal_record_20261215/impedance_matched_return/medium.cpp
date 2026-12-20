@@ -14,10 +14,10 @@ struct Medium:Sim {
  vector<int> dep,legs,count;
  vector<Path> routes;
  int live_count=0,partial=0,active=0;double upper=0;
- bool finite,shared,schur,standby;
+ bool finite,shared,schur,standby,driven; double drive_work=0;
  Medium(string root,string source,string id,string m,int steps,double mass,double span,int start):
    Sim((root+"/initial").c_str(),5),mode(m),sub(steps),launch(start),mu(mass),width(span){
-   standby=m=="standby"||m=="barekick"||m=="off"||m=="staticline";
+   driven=m=="drive";standby=driven||m=="standby"||m=="barekick"||m=="off"||m=="staticline";
    finite=m=="private"||standby;shared=m=="wire"||m=="wire3";
    schur=m=="ideal"||m=="ideal3";
    ifstream in(source+"/paths"+id),bell(source+"/bell"+id),depth(source+"/depth"+id);
@@ -53,8 +53,8 @@ struct Medium:Sim {
     for(int j=r.first;j<r.first+r.len-1;j++){s+=sq(p[j]-x);x=p[j];}
     return sq(p[a.j]-x)+s;
  }
- void set(I tick){
-    run(tick);
+ void set(I tick,bool backwards=false){
+    run(tick,backwards);
     double total=raw;d=base;active=0;live_count=0;partial=0;upper=0;
     for(int e=raw;e<m;e++){
        auto &f0=f[e];double t=f0.s==HIGH?1.:0.;
@@ -147,22 +147,36 @@ struct Medium:Sim {
        }
        cout<<" "<<cnt<<" "<<zero<<" "<<sqrt(dc/cnt)<<" "<<sqrt(dz/max(1,cnt-zero))<<" "<<mc<<" "<<mz;
     }
+    if(driven)cout<<" "<<drive_work/ref<<" "<<(E-drive_work-work)/ref;
     cout<<endl;
  }
+ void drive(double pulse){
+    // At fixed graph and density, measure only the work of the source.
+    // It directly changes p at real vertices only.
+    if(pulse==0)return;
+    lap();double prior=energy();
+    for(int i=0;i<n;i++)p[i]+=pulse*initial[i];
+    lap();drive_work+=energy()-prior;
+ }
  void go(ofstream &out){
-    set(launch*unit);work=0;lap();ref=energy();
+    set(launch*unit);work=0;lap();ref=energy();if(driven)fill(p.begin(),p.end(),0.);
     double dt=1./sub,c=sqrt(1.5)/27;
     for(int s=1;s<=READINGS*sub;s++){
        set(launch*unit+llround((s-.5)*dt*unit/c));clock+=upper*dt;
+       auto area=[](double t){return t-sin(2*acos(-1.)*t)/(2*acos(-1.));};
+       if(driven&&s<=sub)drive(area((s-.5)*dt)-area((s-1)*dt));
        for(size_t i=0;i<p.size();i++)p[i]-=.5*dt*k[i]*q[i];
        lap();
        for(size_t i=0;i<p.size();i++){q[i]+=dt*y[i];p[i]-=.5*dt*k[i]*q[i];}
+       if(driven&&s<=sub)drive(area(s*dt)-area((s-.5)*dt));
        if(s%sub==0){set(launch*unit+llround(s*dt*unit/c));diagnose(s/sub,out);}
     }
  }
 };
+#ifndef SPEED_TEST
 int main(int argc,char**argv){
    assert(argc==10);cout<<setprecision(17);
    Medium x(argv[1],argv[2],argv[3],argv[4],stoi(argv[5]),stod(argv[6]),stod(argv[7]),stoi(argv[8]));
    ofstream out(argv[9],ios::binary);x.go(out);
 }
+#endif
