@@ -3,7 +3,7 @@ from inputs import *
 from drive import prediction,vacuum,dct
 import subprocess
 
-def quadrature(g,T,order=96):
+def quadrature(g,T,order=96,lead=0):
     V=vacuum(g);C=g.C[:g.f].tocsr()
     e=C.T@(np.eye(3)[g.normal]*bell(g.pos)[g.base,None])
     def obs(a):
@@ -12,7 +12,7 @@ def quadrature(g,T,order=96):
     om=np.sqrt(16+16*np.cos(np.pi*(np.arange(order)+.5)/order))
     def integral(m):
         x,w=np.polynomial.legendre.leggauss(m);values=[]
-        for t in range(1,13):
+        for t in range(1+lead,13+lead):
             h=min(t,T)/2;z=h*(1+x);a=w*h/T*(1-np.cos(2*np.pi*z/T))
             values.append(a@np.cos((t-z[:,None])*om))
         return np.array(values)
