@@ -25,11 +25,11 @@ def signal(g,t,live,ids):
             x,y=(.5/term)*(M@y),(-.5/term)*(K@x)
             q=q+x;p=p+y
         if i%2:tr.append(readout(p)/norm)
-    return np.asarray(tr).transpose(1,2,0),det,eligible
+    return np.asarray(tr).transpose(1,2,0),det,eligible,m
 
-def run(job):
+def run(job,n=32768):
     w,index,arm,r=job
-    g=read(w,32768,arm)
+    g=read(w,n,arm)
     sites=np.where(g.X%4==0)[0]
     nxt=np.full((g.n,3),-1)
     nxt[g.i,g.axis]=np.arange(g.e)
@@ -39,14 +39,15 @@ def run(job):
     t=g.tangent(NU,b)
     pred,target=forecast(b)
     actual={};delta={};det={};keep=np.ones(len(chosen),bool)
-    check=0.
+    check=0.;moments=[]
     for live in (False,True):
-        tr,d,ok=signal(g,t,live,ids)
+        tr,d,ok,m=signal(g,t,live,ids)
+        moments.append(m)
         keep&=ok
         for j,axis in enumerate('yz'):
             name=axis+str(int(live))
             actual[name]=tr[:,j];det[name]=d[:,j]
-            if arm=='repair':
+            if arm=='repair' and r is not None:
                 root=np.where(chosen==0)[0][0]
                 check=max(check,max(abs(actual[name][root]-r['measured'][name]['trace'][:6])))
     assert check<1e-9
@@ -66,6 +67,19 @@ def run(job):
         return dict(total=len(sel),eligible=eligible[sel].sum(),wave=wave[sel].sum(),
             null=null[sel].sum(),both=(null[sel]&wave[sel]).sum())
     row=group(sites)
+    if r is None:
+        p=np.stack([pulse(g,d) for d in (1,2)],axis=1)
+        x=t.DB@p;v=t.J.T@(t.F.T@x)/NU
+        y=t.DB@(t.F@(t.J@(t.T@v)))/NU
+        pred8=y[ids,[0,1]][keep]/x[ids,[0,1]][keep]
+        delta=(moments[1]-moments[0])[keep]
+        residual=np.max(abs(delta[:,:,4]-pred8))
+        low=np.max(abs(delta[:,:,:4]))
+        detdiff=(det['y1']-det['y0'])[keep]
+        m=moments[0][keep,0,:]
+        err=np.max(abs(detdiff-(m[:,0]*m[:,2]-m[:,1]**2)*pred8[:,0]))
+        assert low<1.e-9 and residual<1.e-8 and err<1.e-7
+        row.update(max_lower=low,max_eighth=residual,max_det=err,peak_eighth=np.max(abs(pred8)))
     bins={j:group(sites[depth[sites]==j]) for j in range(1+int(max(depth[sites])))}
     frac=row['both']/len(sites)
     print(index,arm,frac,row['wave']/len(sites),row['null']/len(sites),flush=True)

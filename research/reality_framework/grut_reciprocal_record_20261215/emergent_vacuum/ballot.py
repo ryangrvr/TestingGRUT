@@ -29,22 +29,23 @@ def qualify(g):
     qualify.attempts=draws
     return links,counts,inspected
 
-def new_stream(w,build,idx):
-    seed=SEED0+62837*idx;n=32768;stem=str(w/f's{seed}')
+def new_stream(w,build,idx,n=32768,limit=100000000):
+    seed=SEED0+62837*idx;stem=str(w/f's{seed}')
     fields=subprocess.check_output([str(build/'reference'),str(n),'1',str(seed),str(P),stem],text=True).split()
     path=Path(stem+'0.txt')
     ref=dict(seed=seed,stream_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
              counts=description(path,Path(stem)),prior_hops=sum(map(int,fields[16:19])))
     if ref['counts'][0]!=n:return dict(seed=seed,ready=False,reason='size')
     audit=analyze((path,ref),Path(stem+'.rings'))
-    runner=subprocess.run([str(build/'priced'),stem,str(seed),str(P),'10','0','16','0','100000000'],
+    runner=subprocess.run([str(build/'priced'),stem,str(seed),str(P),'10','0','16','0',str(limit)],
                           check=True,capture_output=True,text=True)
     d=priced_readout(runner.stdout.splitlines(),ref)
     terminal=runner.stderr.strip().splitlines()[-1]
     cap=audit['all_short']['max_routed_load']
     ready=d['status']=='complete' and terminal=='terminal'
-    dump(w/'audit.json',dict(selected={'32768':seed}))
-    return dict(seed=seed,ready=ready,reference=ref,peak=d['max_loss_during_growth'],
+    dump(w/'audit.json',dict(selected={str(n):seed}))
+    prefix={} if idx<136 else dict(time=d['end'],exceeded=bool(d['end']>1.e8))
+    return dict(**prefix,seed=seed,ready=ready,reference=ref,peak=d['max_loss_during_growth'],
         acceptance=d['switches_accepted'],terminal=terminal,max_bound=cap,
         old_pass=bool(d['first_early_failure']<0 and d['first_late_failure']<0 and
                    d['switches_accepted'] and d['status']=='complete' and cap<=10))

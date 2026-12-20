@@ -62,8 +62,11 @@ def first(t,h,epsilon,r,c):
         result.update(near=measure(r[:5],times[:,:5]),far=measure(r[5:],times[:,5:]))
     return result
 
-def propagate(g,kind):
+def propagate(g,kind,filter_steps=0):
     x,p,K,M,c,energy=inputs(g,kind)
+    # Optional polynomial preparation only. Leave evolution unchanged.
+    for _ in range(filter_steps):
+        p=p-(K@(M@p))/(24*c*c)
     # Spectral diagnostic only. Evolution uses the sparse original generators.
     p=p/np.sqrt((p*(M@p)).sum(axis=0)*p.shape[1])
     if kind=='carrier':
