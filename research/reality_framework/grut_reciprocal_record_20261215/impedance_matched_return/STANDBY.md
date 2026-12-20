@@ -1,0 +1,11 @@
+# A finite standby line
+
+The old samples 150–153 and the failure of cold-start private lines are known. Freeze this modification before evaluating it. Preserve the previous comparisons.
+
+Give each replaceable bond the first shortest bypass on the permanently active chart, isolated from through traffic at the interior ports. Keep the linear site pressure coefficient fixed. For length $l$ the conductance of each leg is $lw$ and the direct conductance is $1-w$. Give each of the $l-1$ intermediate stages positive inertia $1/1024$ in the rescaled wave units. Use $w=1/8+(7/8)\sin^2\theta$ where the direct arm is strongest at $\theta=0$. The weak connection remains live before and after exchange. The initial compact phase pulse extends to each line by linear interpolation between its ends. The density perturbation vanishes everywhere at launch. No reset during transit. The law supplies fast internal propagation and a prepared path. It has extra degrees of freedom.
+
+Test 150–153 first, retaining the effects of a vertex-only kick, zero standby, stage inertia 1/256 and ramp compression. A full-width exchange at the declared inertia and standby fraction is the only primary proposal. Use substeps 128 and 256 per carrier-rescaled time unit for the primary comparison. Output errors against both the previous gauge prediction and an uninterrupted wave in the same finite medium.
+
+Then generate 154–157 using the unmodified parent generator, which assigns 65,536 records to these indices. Require all four to finish, change bonds during the original launch at 1050, return to full occupation, and pass the same 10% gauge prediction threshold with a change under 1% of waveform norm on refinement. Report the 0.5% score separately. Also test one later full launch, and retain any older missed growth criterion. No speed fit, seed selection, pulse retiming or parameter revision.
+
+The mechanical hand spends its original energy on the aligned branch. While the bond is away each half unit remains bound in transit. A parking register alone would change the force driving the track. Maintaining the previous trajectory requires explicitly assigning that stored energy to an internal state. The finite lines constitute a new linear-response model. Their propagation speed, physical cost and the exchange of work with a finite-amplitude wave must be stated separately.
