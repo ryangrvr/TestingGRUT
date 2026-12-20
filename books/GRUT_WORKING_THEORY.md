@@ -77,7 +77,7 @@ pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-w
 
 # Abstract
 
-**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The archival edition and the previous research alternatives remain identifiable below.
+**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A separate timed response distinguishes two classes of carrier current in simulation. The archival edition and previous research alternatives remain identifiable below.
 
 The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. Renewal restores one of two unknown historical classical contents when enough encoded information survives the declared damage. A stationary model joins unmarked graph formation, two paid repairs, and delivery of the restored history through a physical return-and-release sequence. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
 
@@ -131,7 +131,7 @@ A second difficulty emerged in the calculation. At 32,768 records the intact squ
 | Ten carriers, same prospective comparison | 60/64 | 7/8 |
 | Ten carriers, charging additional loop searches on those seeds | 58/64 | 7/8 |
 
-The third row is an extension after seeing the first two. All 72 supports admitted a short loop completion with an upper bound of ten extra traversals per bond under the stated counting convention. The coupled field experiments used 64 records. In the extended three-carrier experiment the pulse experienced 113 switches, with the largest charge error below $6\times10^{-15}$. The ten-carrier pulse experienced no switches after injection. Formation, local memory and the physical cost of searching can now be tested together on the same clock. A large graph with a live pulse and an internally generated clock remains to be demonstrated.
+The third row is an extension after seeing the first two. All 72 supports admitted a short loop completion with an upper bound of ten extra traversals per bond under the stated counting convention. The first coupled field experiments used 64 records. In the extended three-carrier experiment the pulse experienced 113 switches, with the largest charge error below $6\times10^{-15}$. The ten-carrier pulse experienced no switches after injection. Formation, local memory and the physical cost of searching can now be tested together on the same clock. A large graph with a live pulse and an internally generated clock remains to be demonstrated.
 
 ### A current that carries its own history
 
@@ -144,13 +144,84 @@ $$
 
 The shift of $\theta$ conserves a population of density $\nu=(y-\mathcal D)/\lambda$. At fixed population and low rates the record has $I=\nu i$ and $b^2=\nu\epsilon$. The square root has a specific purpose. Simply letting the old kinetic coefficient follow the local density gave a squared front speed of 1.335982 in a rolling example. Within this pressure law, retaining both record fronts on the reference light cone requires $\partial_X^2(\mathcal D^2)=0$. The low-rate calibration then fixes the displayed root. The coupled principal polynomial, its regular domain and the finite-frequency stability test are derived in [the mobile theory][Mobile-Stock].
 
-At unit density, unit magnetic loading and unit transverse wave number in the stated calibration, a fixed sample has two resonances at 0.780015 and 1.675050. Letting the material flow predicts three in the radial polarization at 0.640309, 0.813865 and 1.681405, with impulse weights 14.79%, 67.89% and 17.32%. The other polarization retains two. This is a proposed measurement on a calibrated medium. The map from a disordered graph to that medium is open.
+At unit density, unit magnetic loading and unit transverse wave number in the stated calibration, a fixed sample has two resonances at 0.780015 and 1.675050. Letting the material flow predicts three in the radial polarization at 0.640309, 0.813865 and 1.681405, with impulse weights 14.79%, 67.89% and 17.32%. The other polarization retains two. This is a proposed measurement on a calibrated medium. The next section tests how much of this prediction follows from the growing graph.
 
 In homogeneous expansion without the gauge field, the conserved population gives $\rho=\nu_0 e/a^3+\lambda\nu_0^2/(2a^6)$ and $p=\lambda\nu_0^2/(2a^6)$. The per-carrier energy $e$ is constant even while the record moves. This supplies a matter-like dilution law and positive pressure. It does not establish a dark matter abundance or accelerated expansion. A separate sequence of magnetic equilibria loses long-wave stability at a length ratio of 4.428639 under unit initial conditions. The distinction between causal fronts and a stable state is essential.
 
+### Can the network generate the continuum response?
+
+The direct test gave a negative answer at the tested scales. In the growing network a request moves from one bank to another. Occupants remain at their sites. A redirect changes which endpoints meet while carrying the flux consistently. It does not release a mobile density. The existing microscopic law therefore has no carrier sound mode to calibrate. Assigning the continuum speed to the request process would assume the very relation we want to establish.
+
+All seven original growth losses have now been traced to individual events. In every case the first successful redirect displaced two to five original squares when only 150 to 495 had formed. The same tile reversed, restoring all of them. Every history reached its intended size. The tests had constant occupancy and zero magnetic energy. These were real failures of the survival criterion. Carrier depletion and magnetic collapse cannot account for them.
+
+To give the population a way to move, consider an additional interaction. Each link pairs eighteen hard-core places at its ends. Take a coherent hopping amplitude of $1/18$ per pair in service units and align the local phases of the 54 places on each site. For filling $f_i=\nu_i/2$ and $s_i=\sqrt{f_i(1-f_i)}$, the product-state energy per link is
+
+$$
+H_{ij}=f_i+f_j-2s_i s_j\cos(\theta_i-\theta_j).
+$$
+
+This is a new microscopic hypothesis. The service probability does not determine the hopping amplitude. We keep the original record and completed magnetic loops, hold the shear fixed, and use static sources to prepare the magnetic field and equal mean occupancy on an irregular sample. During the perturbation those sources supply no restoring stiffness.
+
+On the first surviving 4,096- and 32,768-record samples, a vacuum record impulse measured a gap of one. The effective magnetic scales inferred from static relaxation were 1.34891 and 1.31829. The corresponding neutral density measurements at wave number 0.25 gave characteristic speeds of 0.03455 and 0.03413. The neutral spectrum was broad. By comparison, the ideal continuum example has a zero-field speed of 0.70711. The difference of the sums of squared mobile and fixed frequencies equals $c_B^2 k^2$ and gives 0.69662 for the sound speed **in the field** in that example.
+
+We fixed the calibration before applying either scored polarization. On the large graph the revised continuum prediction put the additional line at 0.03330 with only 0.00233% of the impulse. In the actual graph calculation, only 6.61% of the radial impulse weight lay within 0.05 of any of the three predicted positions combined. With the population held fixed only 6.59% lay near the doublet. The orthogonal polarization also spread over many frequencies. Even in vacuum the graph gives the plane-wave probe a broad response. Increasing sample size at fixed bond length did not yield the required convergence. This eliminates the direct transfer of the homogeneous spectrum to these probes. A long-wavelength limit and a different physical preparation remain open.
+
+### Which wavelengths become unstable?
+
+In the continuum radial polarization the three squared frequencies are the eigenvalues of
+
+$$
+\begin{pmatrix}
+ k^2 & g_B k & 0\\
+ g_B k & k^2+\mu^2 & \alpha c_B k\\
+ 0 & \alpha c_B k & c_B^2 k^2
+\end{pmatrix}.
+$$
+
+Here $g_B$ measures the coupling to the applied magnetic field, $\alpha$ the coupling between density and the radial record, and $c_B$ the bare sound speed in that field. Eliminating the two positive diagonal entries at nonzero k leaves $k^2+\Omega^2u_0-\alpha^2$. Exactly one mode grows when
+
+$$
+0<k<k_J,\qquad k_J^2=\alpha^2-\Omega^2 u_0>0 .
+$$
+
+This is a **long-wavelength instability**. Short wavelengths remain stable. In the unit preparation diluted by a length factor of five, the band ends at 0.35888 and grows fastest near 0.24953. The linear mode allows a concentration of flux to accompany a reduction in local carrier density. Formation of a lasting filament would require a nonlinear calculation.
+
+The graph's independent calibration moves the proposed continuum crossing to 6.54871. The large graph retained positive energy curvature for every physical direction tested by the full matrix calculation at factors 1, 2, 4, 5 and 8. The microscopic exchange energy adds a penalty for density gradients that becomes large at low filling. The simple pressure law lacks that term. The two descriptions consequently make different predictions about instability in the available sample.
+
+In a separate two-unit nonlinear check on the 32,768-record graph, the mobile model admitted 202 switches at factor five and 210 at factor eight. The largest charge error in the switched runs was below $3\times10^{-17}$. The switch rule in this extension uses instantaneous mean occupation. Charge conservation survives this change of dynamics. It does not establish a common continuum limit.
+
+### A time measurement that survives the missing lines
+
+A gauge pulse can move a record even when its energy spreads across many frequencies. Compare pulses of equal momentum norm at unit wave number, traveling along x with the applied magnetic field along z. At time one measure how much the density at each site has changed. Take the norm over sites and combine sine and cosine pulse preparations by root mean square.
+
+On the two discovery graphs the y-polarized pulse changed density about twelve times as much as the z-polarized pulse. Before calculating any further response we specified an interval from 10 to 15. **All 63 remaining successful graphs met that prediction.** The median ratios were 12.29 on 57 smaller graphs and 12.24 on six larger ones. A competing instantaneous current also gave ratios above ten. The amplitude contrast alone is insufficient to identify how the population moves.
+
+Timing gives a sharper test. The gauge pulse changes the potential at first order in time and the radial record at third order. A current with inertia needs two further integrations to move density. A current that responds instantaneously needs one. The density signal therefore begins at order $t^5$ or $t^4$ respectively. Doubling a sufficiently short observation interval predicts factors approaching 32 or 16.
+
+| Density response from time 1/8 to 1/4 | Observed factor on 24 fresh histories |
+|---|---:|
+| Coherent hopping | 31.636–31.730 |
+| Current with unit momentum damping | 30.994–31.087 |
+| Instantaneous current | 15.742–15.813 |
+
+Both polarizations passed the prespecified timing test on every new history, including those with growth losses. The result distinguishes an inertial current from an immediate dissipative law in this class. Damping preserves the leading exponent. The effect is small, with early density norms of order $10^{-10}$ or less for the inertial examples. A real experiment would have to resolve both the onset of the pulse and that change.
+
+The separate growth criterion passed 13 of 16 small and four of eight large fresh histories. Six histories with early damage and one conservative reservation count explain the seven misses. The reservation of eleven involved a redirect forbidden at fixed stock. Counting only allowed redirects kept the upper bound at ten across all 96 supports. This additional audit leaves the original score intact.
+
+![Spectra, growth rates and time tests for the carrier population](../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/result.png)
+
+[Derivations, calibration, numerical tests and replay][Mobile-Comparison] · [Spectral protocol][Mobile-Protocol] · [Reserved amplitude test][Mobile-Ratio] · [Fresh timing test][Mobile-Timing]
+
 ### What GRUT must explain next
 
-The selected action couples to Einstein gravity and conventional visible matter as an additional neutral sector. A universal geometry under which all matter moves would require a further derivation. Neither the three signed directions, the finite task scheduler, quantum probabilities nor Einstein's equations follow from the present counting argument. The previous foundational verdict remains unchanged. The immediate physical test is whether independently measured carrier loading, rearrangement, compression and resonance agree in one preparation. The immediate mathematical test is whether the measured poles of the irregular graphs converge to those of the proposed current without refitting them.
+The current finite candidate now has a tested response with explicit mobility. Its neutral continuum action remains a separate proposal. The first unresolved measurement is why the vacuum wave spreads over so many modes and whether physical coarse graining yields a narrow signal without choosing a different detector for each field. A second question is whether the same microscopic waves determine compression, gradients and inertia in a common large-volume limit.
+
+The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
+
+[Mobile-Comparison]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/REPORT.md
+[Mobile-Protocol]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/PROTOCOL.md
+[Mobile-Ratio]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/HOLDOUT.md
+[Mobile-Timing]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/TIMING.md
 
 [Common-Stock]: ../research/reality_framework/grut_reciprocal_record_20261215/common_clock/THEORY.md
 [Mobile-Stock]: ../research/reality_framework/grut_reciprocal_record_20261215/common_clock/MOBILE.md

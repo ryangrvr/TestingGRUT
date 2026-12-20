@@ -1,5 +1,7 @@
 # Grand Responsive Universe Theory
 
+**Subsequent test, 20 December 2026.** The [direct comparison on the grown networks](../micro_to_mobile_continuum/REPORT.md) failed the predicted spectral match. The continuum has a finite unstable band. A separate microscopic hopping model passed a timing test on 24 fresh graphs. The [primary manuscript](../../../../books/GRUT_WORKING_THEORY.md#can-the-network-generate-the-continuum-response) records the revised status.
+
 ## A working theory of relationships that retain a physical response
 
 20 December 2026 · D. Ryan Grover's GRUT research program · Candidate for testing
