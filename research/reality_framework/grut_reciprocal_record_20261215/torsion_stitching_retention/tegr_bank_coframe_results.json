@@ -1,0 +1,225 @@
+{
+  "curvature_counterterm": 0.0,
+  "supplied_local_TT_inertia": 1.7,
+  "linear_spatial_torsion_chart": [
+    {
+      "side": 4,
+      "tested_nonzero_modes": 63,
+      "rotation_null": 4.440892098500626e-16,
+      "longitudinal_relabel_null": 3.0198066269804253e-15,
+      "transverse_relabel_null": 2.4825089871676158e-15,
+      "torsion_vs_einstein_Hessian": 1.7763568394002505e-15,
+      "clock_and_shift_preservation": 4.184448198803644e-15,
+      "normalized_tt_squared_dispersion": 5.551115123125783e-16,
+      "conformal_energy_coefficient_plus_two": 2.220446049250313e-16,
+      "two_TT_frequencies_at_lowest_wave": [
+        1.414213562373095,
+        1.414213562373095
+      ],
+      "local_kinetic_lowest_wave_f_sum_per_TT": 0.29411764705882354,
+      "whole_lock_differenced_lowest_wave_f_sum_per_TT": 0.588235294117647,
+      "whole_lock_differenced_uniform_f_sum": 0.0,
+      "torsion_uniform_Hessian": 0.0
+    },
+    {
+      "side": 8,
+      "tested_nonzero_modes": 511,
+      "rotation_null": 8.881784197001252e-16,
+      "longitudinal_relabel_null": 5.089714119289219e-15,
+      "transverse_relabel_null": 2.5888112288423274e-15,
+      "torsion_vs_einstein_Hessian": 3.552713678800501e-15,
+      "clock_and_shift_preservation": 5.329070518200751e-15,
+      "normalized_tt_squared_dispersion": 8.881784197001252e-16,
+      "conformal_energy_coefficient_plus_two": 4.440892098500626e-16,
+      "two_TT_frequencies_at_lowest_wave": [
+        0.7653668647301796,
+        0.7653668647301796
+      ],
+      "local_kinetic_lowest_wave_f_sum_per_TT": 0.29411764705882354,
+      "whole_lock_differenced_lowest_wave_f_sum_per_TT": 0.1722901287137956,
+      "whole_lock_differenced_uniform_f_sum": 0.0,
+      "torsion_uniform_Hessian": 0.0
+    },
+    {
+      "side": 16,
+      "tested_nonzero_modes": 4095,
+      "rotation_null": 8.881784197001252e-16,
+      "longitudinal_relabel_null": 5.089714119289219e-15,
+      "transverse_relabel_null": 3.3213360255138103e-15,
+      "torsion_vs_einstein_Hessian": 4.440892098500626e-15,
+      "clock_and_shift_preservation": 6.782228237039247e-15,
+      "normalized_tt_squared_dispersion": 8.881784197001252e-16,
+      "conformal_energy_coefficient_plus_two": 4.440892098500626e-16,
+      "two_TT_frequencies_at_lowest_wave": [
+        0.3901806440322565,
+        0.3901806440322565
+      ],
+      "local_kinetic_lowest_wave_f_sum_per_TT": 0.29411764705882354,
+      "whole_lock_differenced_lowest_wave_f_sum_per_TT": 0.04477674558159602,
+      "whole_lock_differenced_uniform_f_sum": 0.0,
+      "torsion_uniform_Hessian": 0.0
+    }
+  ],
+  "inhomogeneous_lapse_test": {
+    "unweighted_spatial_means_defect": 4.163336342344337e-17,
+    "lapse_weighted_minus_R": -0.1090853426774135,
+    "lapse_weighted_T": -0.03283977578225872,
+    "lapse_with_divergence_contribution": -0.10908534267741353,
+    "defect_if_lapse_divergence_is_dropped": 0.07624556689515478
+  },
+  "relative_bank_with_observed_nonflat_transport": {
+    "rotation_angle": 0.125,
+    "square": [
+      {
+        "held_bank_direction": "parallel",
+        "smallest_squared_neighbor_mismatch": 5.906596027842326e-29,
+        "squared_closure_error_over_four": 0.0
+      },
+      {
+        "held_bank_direction": "transverse",
+        "smallest_squared_neighbor_mismatch": 0.0039011663853354738,
+        "squared_closure_error_over_four": 0.0039011663853354738
+      }
+    ]
+  },
+  "finite_bank_variants": [
+    {
+      "pump": 32,
+      "target_inertia": 1.7,
+      "coherent_expectation_symbol_uniform_curvature": 0.0,
+      "literal_onsite_momentum_square_operator_uniform_curvature_in_product_state": -28.785578747628147,
+      "literal_operator_finite_difference_curvature": -28.785578747355753,
+      "unit_relative_coordinate_penalty_uniform_product_variance_curvature": -0.19115423387096817,
+      "literal_onsite_momentum_square_lowest_exact_angular_gap": 0.4348005790970741,
+      "literal_onsite_momentum_square_midpoint_f_sum": 0.060451479781805414,
+      "literal_ground_pump_depletion_fraction": 0.4999999999999999
+    },
+    {
+      "pump": 64,
+      "target_inertia": 1.7,
+      "coherent_expectation_symbol_uniform_curvature": 0.0,
+      "literal_onsite_momentum_square_operator_uniform_curvature_in_product_state": -9.84593837535017,
+      "literal_operator_finite_difference_curvature": -9.845938375058715,
+      "unit_relative_coordinate_penalty_uniform_product_variance_curvature": -0.06538318452380973,
+      "literal_onsite_momentum_square_lowest_exact_angular_gap": 0.24309310883501428,
+      "literal_onsite_momentum_square_midpoint_f_sum": 0.06967857401207218,
+      "literal_ground_pump_depletion_fraction": 0.5000000000000019
+    },
+    {
+      "pump": 128,
+      "target_inertia": 1.7,
+      "coherent_expectation_symbol_uniform_curvature": 0.0,
+      "literal_onsite_momentum_square_operator_uniform_curvature_in_product_state": -0.2559055118110573,
+      "literal_operator_finite_difference_curvature": -0.25590551151007135,
+      "unit_relative_coordinate_penalty_uniform_product_variance_curvature": -0.0016993725393703023,
+      "literal_onsite_momentum_square_lowest_exact_angular_gap": 0.1521122094971827,
+      "literal_onsite_momentum_square_midpoint_f_sum": 0.10404486907532845,
+      "literal_ground_pump_depletion_fraction": 0.5000000000000089
+    },
+    {
+      "pump": 256,
+      "target_inertia": 1.7,
+      "coherent_expectation_symbol_uniform_curvature": 0.0,
+      "literal_onsite_momentum_square_operator_uniform_curvature_in_product_state": 4.568339100346019,
+      "literal_operator_finite_difference_curvature": 4.568339100651803,
+      "unit_relative_coordinate_penalty_uniform_product_variance_curvature": 0.03033662683823529,
+      "literal_onsite_momentum_square_lowest_exact_angular_gap": 0.10918975005131265,
+      "literal_onsite_momentum_square_midpoint_f_sum": 0.20995040739294787,
+      "literal_ground_pump_depletion_fraction": 0.5000000000000251
+    },
+    {
+      "pump": 512,
+      "target_inertia": 1.7,
+      "coherent_expectation_symbol_uniform_curvature": 0.0,
+      "literal_onsite_momentum_square_operator_uniform_curvature_in_product_state": 6.987668355013204,
+      "literal_operator_finite_difference_curvature": 6.987668355321369,
+      "unit_relative_coordinate_penalty_uniform_product_variance_curvature": 0.046402485170009555,
+      "literal_onsite_momentum_square_lowest_exact_angular_gap": 0.08940076980704928,
+      "literal_onsite_momentum_square_midpoint_f_sum": 0.5579467919620936,
+      "literal_ground_pump_depletion_fraction": 0.49999999999996403
+    }
+  ],
+  "exact_two_neighbor_banks": [
+    {
+      "pump_per_witness": 4,
+      "Hilbert_dimension": 81,
+      "force_constant_in_relative_term": 1.7,
+      "arms": {
+        "uncoupled": {
+          "uniform": {
+            "lowest_visible_gap": 3.755187111876767,
+            "energy_weighted_sum": 0.15184589460784365
+          },
+          "staggered": {
+            "lowest_visible_gap": 3.755187111876767,
+            "energy_weighted_sum": 0.1518458946078436
+          }
+        },
+        "relative_mismatch": {
+          "uniform": {
+            "lowest_visible_gap": 3.7079340726311423,
+            "energy_weighted_sum": 0.1506498049748311
+          },
+          "staggered": {
+            "lowest_visible_gap": 3.789036270220664,
+            "energy_weighted_sum": 0.15064979081799182
+          }
+        }
+      }
+    },
+    {
+      "pump_per_witness": 8,
+      "Hilbert_dimension": 625,
+      "force_constant_in_relative_term": 1.7,
+      "arms": {
+        "uncoupled": {
+          "uniform": {
+            "lowest_visible_gap": 1.7296457303004873,
+            "energy_weighted_sum": 0.08770011911014362
+          },
+          "staggered": {
+            "lowest_visible_gap": 1.7296457303004873,
+            "energy_weighted_sum": 0.08770011911014365
+          }
+        },
+        "relative_mismatch": {
+          "uniform": {
+            "lowest_visible_gap": 1.677931578163268,
+            "energy_weighted_sum": 0.08573268897614642
+          },
+          "staggered": {
+            "lowest_visible_gap": 1.780494775632198,
+            "energy_weighted_sum": 0.08573266416629866
+          }
+        }
+      }
+    },
+    {
+      "pump_per_witness": 12,
+      "Hilbert_dimension": 2401,
+      "force_constant_in_relative_term": 1.7,
+      "arms": {
+        "uncoupled": {
+          "uniform": {
+            "lowest_visible_gap": 1.1289345774225228,
+            "energy_weighted_sum": 0.07165618055073247
+          },
+          "staggered": {
+            "lowest_visible_gap": 1.1289345774225228,
+            "energy_weighted_sum": 0.07165618055073253
+          }
+        },
+        "relative_mismatch": {
+          "uniform": {
+            "lowest_visible_gap": 1.0676985840326196,
+            "energy_weighted_sum": 0.06863352242406501
+          },
+          "staggered": {
+            "lowest_visible_gap": 1.2003050014143162,
+            "energy_weighted_sum": 0.06863348227053385
+          }
+        }
+      }
+    }
+  ]
+}
