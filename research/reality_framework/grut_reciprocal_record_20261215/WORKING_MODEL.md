@@ -363,6 +363,12 @@ A five-of-eighteen acceptance rule gives rank-three percolation with subcritical
 
 At fixed local attempt rate, independent recorded defects have a first-passage crossover controlled by their equilibrium density. Attractive defects can cross the same threshold on much shorter times despite a large isolated barrier. Finite paid healing extends the measured window and the model charges both stock and uphill work. [Torsion, stitching and fixed-rate barrier packet](https://github.com/ryangrvr/TestingGRUT/blob/4c7c4634321500a6c4c3de85060d5db86fbb4cff/research/reality_framework/grut_reciprocal_record_20261215/torsion_stitching_retention/REPORT.md)
 
+### Identity, retention and shear during growth
+
+The [routed comparison](https://github.com/ryangrvr/TestingGRUT/blob/38d0a655a34310179a884d3797377f2961882067/research/reality_framework/grut_reciprocal_record_20261215/routed_metric/REPORT.md) checks signed offsets against the existing birth tree when short detours fail. It reached all three budgets with 72 of 72 duplicate-free histories at fixed rank three. The largest budget used a median 630 comparison and update hops per record. The construction assumes commuting ports, persistent branch information and an ordered search.
+
+On the first twelve 4,096-record histories, a scalar wave drives a unit-determinant shear metric on the actual evolving links. Switches can replace two opposite bonds with diagonals. A cost of $\ln 2$ per independent approving vote and a constant cost of 8.869136 per switch both kept original-square loss below one percent through time 120. Their isolated redirection rates differ by their dependence on approval count. A frozen history of switches also shows that projecting away the uniform shear force reduces the median pulse difference from 90.17% to 2.41% in the one-bit arm. The growth clock, thermodynamic price and shear law are supplied in this experiment. The full gauge and ruler equations above have yet to be evolved with this feedback.
+
 ## Reproduce
 
 Use Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0. Set `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1`. In this directory run each Python program with `python -B PROGRAM --output FILE` and compare with the archived JSON. The graph programs regenerate the supports with the existing formed-graph source at its repository path. The compiled graph route uses a C++17 compiler. The response figure is generated with Matplotlib 3.10.8 by `python -B plot_response.py --output reciprocal_response.svg`.
