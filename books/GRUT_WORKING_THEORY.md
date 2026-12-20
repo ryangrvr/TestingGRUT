@@ -2,7 +2,7 @@
 title: Grand Responsive Universe Theory
 subtitle: A Working Framework for Physical Organization, Historical Identity, and Emergent Causal Structure
 author: D. Ryan Grover for the GRUT research program
-date: Living manuscript after Research Edition 1.0-r2 · 19 December 2026
+date: Living manuscript after Research Edition 1.0-r2 · 20 December 2026
 lang: en-US
 documentclass: book
 classoption: [oneside, openany]
@@ -77,6 +77,8 @@ pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-w
 
 # Abstract
 
+**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The archival edition and the previous research alternatives remain identifiable below.
+
 The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. Renewal restores one of two unknown historical classical contents when enough encoded information survives the declared damage. A stationary model joins unmarked graph formation, two paid repairs, and delivery of the restored history through a physical return-and-release sequence. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
 
 A closed physical account charges the preparation, clocks, comparisons and recoverable records to processes inside the world under study. GRUT treats that requirement as a way to test how the premises of a physical description can arise and continue to hold. One result may recover a familiar equation. Another may show that an assumed record, geometry or source of order could not have become available under the declared law and stock. The scientific claim is assessed at each transition. An open foundational seam is a missing physical construction or selection argument. [Closed access example](https://github.com/ryangrvr/TestingGRUT/blob/7a061531d9cf1e49b9b17cc203aba319f2edceb0/research/reality_framework/grut_first_realization_20261213/link_access/REPORT.md)
@@ -85,6 +87,74 @@ The pre-spatial candidate compares assembly-first and differentiation-first rout
 
 
 A covariant continuum candidate now puts organization, a retained strain record and geometric response in one action. Its density-driven transition develops finite shear stiffness. A coupled Legendre map makes matter and moving rulers carry the same normal energy current required by the spacetime constraint algebra. The action fixes a relation between independently readable shear moduli and a pair of tensor poles in a frozen regime. The graph replay tests coarse local response on already formed supports. The material constitutive law and the microscopic origin of the continuum remain distinct questions. [Action, derivation and verification](https://github.com/ryangrvr/TestingGRUT/blob/fb05ac4d3dae65263ebec22d31910e5af45e4c87/research/reality_framework/grut_covariant_organization_20261212/REPORT.md)
+
+## The current working theory
+
+### A physical account of a second encounter
+
+Two systems interact, separate and meet again. For the first encounter to change the second, something must retain a difference and couple it back to what arrives. The cost of that difference matters. A relationship that uses its constituents to carry a history has fewer ways to rearrange them and a measurable resistance to changing the response they carry.
+
+**The current GRUT candidate gives one finite population three physical jobs.** The carriers transmit a request, protect an admitted relationship against a change of partner, and give the retained response its inertia. The resulting theory links communication, persistence and field response. Its proposed continuum extension lets the population flow and contribute to the stress that gravitates.
+
+The [complete finite equations][Common-Stock], [continuum action and derivation][Mobile-Stock] and [reproducible experiments][Stock-Replay] form the current specification. The following sections and chapters retain the choices that led to it, including competing models. In particular, the first reciprocal model's independent ruler and later determinant replacements describe separate experiments. The present continuum action uses an irrotational current. The graph's material shear remains massive.
+
+### One stock, three independent measurements
+
+Each record has three banks. Each bank has $C=18$ possible places with exactly $M$ of them occupied. A successful qualification marks a place on the relationship. Let $n$ be the number of marks. A change of partner requires the marked places to be vacant. If occupied places equilibrate rapidly, the chance that the bank can be redirected is
+
+$$
+P_n=\frac{\binom{C-n}{M}}{\binom{C}{M}}.
+$$
+
+A service attempt samples one place, so its success probability is $f=M/C$. Hold the other partner and the mechanical cost fixed and measure the hazard ratio $R_n$ for one more mark. In the specified kinetics $R_n=P_{n+1}/P_n$. An independent measurement comes from the two oppositely oriented responses carried by each constituent. Rigid alignment and additive locking give record inertia $I=3M\kappa_0^2/K_0$, restoring coefficient $b^2=3M\epsilon_0$ and vacuum frequency $\Omega=b/\sqrt I$. A greater population stiffens the record and raises its inertia in the same proportion.
+
+At fixed cell volume, with shear and density held, take a homogeneous ordered preparation in magnetic field $B_*$. Write $\mu$ for the gap in the field. The linking prediction is
+
+$$
+\boxed{ f=\frac{C-n}{C}(1-R_n),\qquad
+ f\left[(\mu/\Omega)^4-1\right]=\frac{B_*^2}{3C\epsilon_0} .}
+$$
+
+One can now measure the service rate, redirect hazard and field resonance on separate trials and demand agreement. The six-mark relative to five-mark hazard at half filling is $4/13$. Independent occupancy predicts $1/2$, and a constant barrier predicts one. A finite penalty in place of strict exclusion removes the exact cutoff. A lock that fails to scale with population spoils the vacuum-frequency prediction. The correlations are stronger tests than reconstructing a single response curve after it has been measured.
+
+### A growing space can carry a conserved field
+
+A relationship can close around a vacancy. The process first looks for an endpoint along short paths, then sends a comparison through the birth tree. Running out of time or address storage leaves the question pending. This prevents a stalled comparison from inventing a second copy of an existing record. Each attempted transmission takes time, and defects continue to occur while the request travels.
+
+When two bonds exchange destinations, carrying their old flux numbers to the new endpoints would create false charge. Let $e,f$ be the two opposite bonds and $s$ the intact side joining their original destinations from the end of $e$ to the end of $f$. Add $E_f-E_e$ to the flux on $s$. The resulting linear map $U$ obeys $\partial_{\rm live}U=\partial_{\rm old}$ for the two incidence matrices. Transform the conjugate potential by $U^{-T}$ and each oriented path by $U$. Gauss charge and circulation are then preserved exactly. The pulse can still do work because the energy reads the live flux and the current neighbors.
+
+A second difficulty emerged in the calculation. At 32,768 records the intact square measurements missed a median 4,839 independent circulations, about 10.58% of the cycle space. The route by which a new bond recognizes its other endpoint already supplies a closed comparison. Keep such a loop when no square is available, using a shorter return path for long searches. Every bond outside the birth tree now has a loop involving only that bond and earlier ones. This triangular construction covers every circulation. Assign the loop a positive energy by minimizing the cost of its individual phase drops at fixed total circulation. The [finite theory][Common-Stock] gives the result, its capacity cost and the remaining locality question.
+
+| Complete histories with at least one switch and at least 99% of formed squares intact throughout | 4,096 records | 32,768 records |
+|---|---:|---:|
+| Nine carriers, original clocked test on new seeds | 28/64 | 2/8 |
+| Ten carriers, same prospective comparison | 60/64 | 7/8 |
+| Ten carriers, charging additional loop searches on those seeds | 58/64 | 7/8 |
+
+The third row is an extension after seeing the first two. All 72 supports admitted a short loop completion with an upper bound of ten extra traversals per bond under the stated counting convention. The coupled field experiments used 64 records. In the extended three-carrier experiment the pulse experienced 113 switches, with the largest charge error below $6\times10^{-15}$. The ten-carrier pulse experienced no switches after injection. Formation, local memory and the physical cost of searching can now be tested together on the same clock. A large graph with a live pulse and an internally generated clock remains to be demonstrated.
+
+### A current that carries its own history
+
+Let $Q=(r,\chi)$ be the reciprocal shape introduced below, $u=e^r$, $x=\cosh r-1+e^{-r}\chi^2/2$ and $G=\operatorname{diag}(1,e^{-2r})$. A continuum phase can allow the carrier population to move. In signature $(-+++)$ let $y=\sqrt{-(\nabla\theta)^2}$ be the chemical potential from a velocity potential and $X=-G_{ab}\nabla_\mu Q^a\nabla^\mu Q^b$. Define $V=m+\epsilon x$ and $\mathcal D=\sqrt{V^2-iVX}$, where $i$ is a positive inertia coefficient. The new material action density is
+
+$$
+\mathcal L_{\rm mat}=-\tfrac14u F^2-\tfrac14\chi F\widetilde F+
+\frac{(y-\mathcal D)^2}{2\lambda},\qquad y>\mathcal D>0.
+$$
+
+The shift of $\theta$ conserves a population of density $\nu=(y-\mathcal D)/\lambda$. At fixed population and low rates the record has $I=\nu i$ and $b^2=\nu\epsilon$. The square root has a specific purpose. Simply letting the old kinetic coefficient follow the local density gave a squared front speed of 1.335982 in a rolling example. Within this pressure law, retaining both record fronts on the reference light cone requires $\partial_X^2(\mathcal D^2)=0$. The low-rate calibration then fixes the displayed root. The coupled principal polynomial, its regular domain and the finite-frequency stability test are derived in [the mobile theory][Mobile-Stock].
+
+At unit density, unit magnetic loading and unit transverse wave number in the stated calibration, a fixed sample has two resonances at 0.780015 and 1.675050. Letting the material flow predicts three in the radial polarization at 0.640309, 0.813865 and 1.681405, with impulse weights 14.79%, 67.89% and 17.32%. The other polarization retains two. This is a proposed measurement on a calibrated medium. The map from a disordered graph to that medium is open.
+
+In homogeneous expansion without the gauge field, the conserved population gives $\rho=\nu_0 e/a^3+\lambda\nu_0^2/(2a^6)$ and $p=\lambda\nu_0^2/(2a^6)$. The per-carrier energy $e$ is constant even while the record moves. This supplies a matter-like dilution law and positive pressure. It does not establish a dark matter abundance or accelerated expansion. A separate sequence of magnetic equilibria loses long-wave stability at a length ratio of 4.428639 under unit initial conditions. The distinction between causal fronts and a stable state is essential.
+
+### What GRUT must explain next
+
+The selected action couples to Einstein gravity and conventional visible matter as an additional neutral sector. A universal geometry under which all matter moves would require a further derivation. Neither the three signed directions, the finite task scheduler, quantum probabilities nor Einstein's equations follow from the present counting argument. The previous foundational verdict remains unchanged. The immediate physical test is whether independently measured carrier loading, rearrangement, compression and resonance agree in one preparation. The immediate mathematical test is whether the measured poles of the irregular graphs converge to those of the proposed current without refitting them.
+
+[Common-Stock]: ../research/reality_framework/grut_reciprocal_record_20261215/common_clock/THEORY.md
+[Mobile-Stock]: ../research/reality_framework/grut_reciprocal_record_20261215/common_clock/MOBILE.md
+[Stock-Replay]: ../research/reality_framework/grut_reciprocal_record_20261215/common_clock/REPORT.md
 
 ## The working reciprocal record model
 
