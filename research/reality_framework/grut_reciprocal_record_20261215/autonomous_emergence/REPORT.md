@@ -1,6 +1,6 @@
 # Can a grown network pay for its own coherent interior?
 
-20 December 2026 · [Working Theory](../../../../books/GRUT_WORKING_THEORY.md#can-the-network-pay-for-its-own-interior) · [Derivations](DERIVATION.md) · [Replay](replay.sh) · [Previous vacuum experiment](../emergent_vacuum/REPORT.md)
+20 December 2026 · [Working Theory](../../../../books/GRUT_WORKING_THEORY.md#can-the-network-pay-for-its-own-interior) · [Derivations](DERIVATION.md) · [Replay](replay.sh) · [Finite return follow-up](RETURN.md) · [Previous vacuum experiment](../emergent_vacuum/REPORT.md)
 
 **The strongest construction is a conditional, energy-conserving solution for repair.** It keeps the carriers in equilibrium as links form. Four fresh growth histories developed a depth-21 region and passed a prospective wave test with no fitted speed. This required a new particle–hole symmetry, one available place per unoccupied port, prepared qualification marks and a way to retain energy as mechanical motion. The original carrier Hamiltonian did not do this. In particular, the tested networks failed to cool by radiating their binding energy.
 

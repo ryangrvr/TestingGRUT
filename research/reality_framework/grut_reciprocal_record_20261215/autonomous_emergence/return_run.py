@@ -1,4 +1,4 @@
-"""Score all five cases on the same fresh histories and reverse the trajectories."""
+"""Score each set of controls on its four histories and reverse the trajectories."""
 from common import *
 from symmetry import transfer
 import subprocess

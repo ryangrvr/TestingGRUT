@@ -13,7 +13,7 @@ for job in cold window controls; do python "$job.py" "$w/scaling" "$w"; done
 for job in fresh symmetry probes returns; do python "$job.py" "$w"; done
 python verify.py "$w"
 python figure.py "$w"
-for file in *.json result.png; do
+for file in ledger.json heating.json flux.json stored.json cold.json window.json controls.json symmetry.json probes.json returns.json result.png; do
     cmp "$file" "$w/$file"
     printf 'Identical %s\n' "$file"
 done

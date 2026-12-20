@@ -77,7 +77,7 @@ pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-w
 
 # Abstract
 
-**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. The heating test failed and three global lines remain unresolved. The archival edition and previous research alternatives remain identifiable below.
+**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. A [reversible return calculation](#when-the-links-return) recovers a complete network after withdrawal but changes the wave already moving through it. The heating test failed and three global lines remain unresolved. The archival edition and previous research alternatives remain identifiable below.
 
 The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. Renewal restores one of two unknown historical classical contents when enough encoded information survives the declared damage. A stationary model joins unmarked graph formation, two paid repairs, and delivery of the restored history through a physical return-and-release sequence. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
 
@@ -311,7 +311,7 @@ This gives a fresh prediction. The carrier speed in a complete region is $c_*=\s
 
 Both formulas pass the ten-percent threshold. The difference in accuracy favors the symmetric prediction on these histories. The last history still failed the older growth criterion. At a one-percent energy threshold the carrier front traveled at 4.6% of the gauge speed and the massive record front at about 73%. Agreement after changing clocks leaves a common limiting speed open.
 
-**The preservation has a duration.** For ideal reflecting repair tracks of length $X$ in the model's coordinate units, the first return to the activation region occurs at $5X$. Length 58 suffices to finish all four measurements. At the first return, 284–491 other links lose their last fully completed witness. A rule for paying for the ensuing changes is missing. The finite calculation establishes an interval of equilibrium under a particular preparation. It leaves the origin and long-term survival of that preparation open.
+**The preservation has a duration.** For ideal reflecting repair tracks of length $X$ in the model's coordinate units, the first return to the activation region occurs at $5X$. Length 58 suffices to finish all four measurements. At the first return, 284–491 other links lose their last fully completed witness. That version supplies no rule for the ensuing changes. The finite calculation establishes an interval of equilibrium under a particular preparation. It leaves the origin and long-term survival of that preparation open.
 
 #### What the magnetic pulse measures
 
@@ -321,12 +321,37 @@ The predicted slow period was about 185 time units with only 0.0043% of the axia
 
 [Energy, wave and return calculations][Repair-Report] · [Prospective rule][Repair-Rule] · [Finite-track diagnostic][Repair-Return]
 
+### When the links return
+
+The previous rule used a completed path as permission to form a link. If the permission also controlled the stored energy, withdrawing the path could erase the energy of a different link. A more physical use of permission is to control passage at a gate. A closed gate reflects a moving part. A link already carrying energy keeps it until the moving part returns.
+
+We put a small moving weight and a rotating hand on every unused positive port, including those that never connect. A weight costs $1/16$ unit of kinetic energy and the hand costs $1/64$. A single pre-existing bond has left a quarter unit at each end. Even a site with one bond can pay for three devices. This prices their motion. The devices, qualification marks, routes and original network are prepared.
+
+At zero occupation a complete three-link route is required for passage in either direction. At full occupation a second gate admits the moving weight during one eighteenth of a hand cycle. In between, every unit of progress releases half a unit of energy into motion. The walls reflect. Losing a neighboring witness can now affect a future crossing without changing the energy of an occupied bond.
+
+The first arrangement had a surprising defect. The weight returned to the entrance once per revolution. A hand set to the wrong position at the start could keep missing forever. All four initially aligned examples worked. All four independently phased controls failed.
+
+A shorter waiting chamber makes the weight revisit the entrance eighteen times per revolution. If the route stays available it samples every position it needs. The entrance opens half a revolution before the upper gate, exactly the time required to traverse the ramp. This removes the need to prepare the **mechanical** phases together. We still align the carrier field and specify the period ratios.
+
+On four fresh histories, the fully coordinated interior disappeared during the first withdrawal and formed again. The complete network could support a fresh wave measurement both before and after the interruption. There were as few as nine deep sites on one history. In a separate setting, varying track lengths by up to 0.1% preserved the first interval in four of four trials. At 1% none passed. Across all 32 mechanical runs, reversing the motion recovered the starting states of the moving candidates after 44,464,874 forward gate encounters in total.
+
+**What happens to a wave already in flight?** We sent the same neutral pulse through the first withdrawal on each of the four new histories. We followed the current on the changing links without restarting the pulse. The stationary prediction missed by 76–80% across the twelve readings. Every link had returned by the last reading. Even allowing a freely fitted amplitude and travel time left 82–85% spatial error. The medium had done work on the wave, increasing its energy by about one fifth.
+
+![Intervals of complete repair and the distortion of a neutral pulse through the first return](../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/return_result.png)
+
+The calculations distinguish three claims. The ideal gate dynamics are reversible on the prepared branch. The structure can regain its ability to carry a new pulse. The stationary wave law fails during the interruption. Recovering a graph and recovering the field on that graph are different physical requirements.
+
+[Return experiments and equations][Repair-Cycles] · [Moving pulse results][Repair-Crossing] · [Reproduction][Repair-Replay]
+
 ### What GRUT must explain next
 
-The next calculation must let the same carriers pay for comparisons and bonds while births are still taking place. The repair trials used a prepared raw graph, assigned the delays and left the work of the witness and reset mechanism unpriced. A stronger test must keep every gate reversible or account for its memory, follow the first return of stored energy, and repeat the wave measurement from a perturbed initial state. The neutral continuum action remains a separate proposal.
+The next calculation must let the same carriers pay for comparisons and bonds while births are still taking place. The repair trials used a prepared raw graph, assigned the delays and left the work of the witness and reset mechanism unpriced. The return experiment points to a specific problem. A replacement can change both the current a link carries and the cost of shifting the local population. A stronger model must calculate both effects during replacement, exchange energy with the active field and follow a single pulse through the change. Its magnetic sector also needs a law for partially occupied squares. The neutral continuum action remains a separate proposal.
 
 The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
 
+[Repair-Cycles]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/RETURN.md
+[Repair-Crossing]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/crossing.json
+[Repair-Replay]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/return_replay.sh
 [Repair-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/REPORT.md
 [Repair-Derivation]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/DERIVATION.md
 [Repair-Rule]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/SYMMETRY.md

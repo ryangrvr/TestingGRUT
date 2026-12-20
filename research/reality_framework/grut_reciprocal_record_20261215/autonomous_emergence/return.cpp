@@ -157,6 +157,7 @@ struct Sim {
     }
  }
 };
+#ifndef RETURN_WAVE
 int main(int argc,char**argv){
     assert(argc==4);Sim s(argv[1],stoi(argv[2]));
     ofstream out(argv[3],ios::binary);cout<<setprecision(17);
@@ -165,3 +166,4 @@ int main(int argc,char**argv){
     s.reverse();cout<<s.mismatch<<endl;
     for(auto [u,v]:s.windows)cout<<double(u)/unit<<" "<<double(v)/unit<<endl;
 }
+#endif
