@@ -19,7 +19,7 @@ def graph(root,i):
     b=d['reference']['counts'][1]
     edges=np.loadtxt(z/'initial',skiprows=1,usecols=(0,1,2),dtype=int)
     assert np.array_equal(edges,np.c_[g.i,g.j,g.axis]) and g.e==b+d['moving']
-    assert len(g.flux)==g.f
+    assert len(g.flux)-g.f==d["rings"]
     return g,b,z
 
 def paths(g,b):
@@ -74,3 +74,16 @@ def prepare(job):
 if __name__=='__main__':
     root,w=map(Path,sys.argv[1:]);w.mkdir(parents=True,exist_ok=True)
     with ProcessPoolExecutor(4) as pool:dump(w/'paths.json',list(pool.map(prepare,[(root,w,i) for i in range(150,154)])))
+
+def comparison(g):
+    if len(g.flux)==g.f:return gauge(g)[0]
+    # Preserve extra loops in evolution. Only squares carry source and readout.
+    from scan import vacuum
+    from transfer import step
+    V=vacuum(g);C=g.C[:g.f].tocsr()
+    E=C.T@(np.eye(3)[g.normal]*bell(g.pos)[g.base,None]);v=0*E
+    ans=[]
+    for t in range(1,13):
+        for _ in range(2):E,v=step(V,E,v,.5)
+        ans.append(.5*np.bincount(g.base,(C@E)[np.arange(g.f),g.normal],minlength=g.n))
+    return np.array(ans)

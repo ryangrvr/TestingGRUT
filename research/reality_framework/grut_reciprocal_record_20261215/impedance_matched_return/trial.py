@@ -1,10 +1,10 @@
 from inputs import *
 import subprocess
 def run(job):
-    root,w,i,spec=job;label,mode,sub,mu,width,start=spec
+    root,w,i,spec=job[:4];exe=job[4] if len(job)>4 else "medium";label,mode,sub,mu,width,start=spec
     folder=root/'return_runs'/str(i)
     out=w/(str(i)+'-'+label)
-    cmd=[w/'medium',folder,w,i,mode,sub,mu,width,start,out]
+    cmd=[w/exe,folder,w,i,mode,sub,mu,width,start,out]
     t=np.loadtxt(subprocess.check_output(list(map(str,cmd)),text=True).splitlines())
     assert t.shape==(12,25)
     return i,label,dict(mode=mode,sub=sub,mass=mu,width=width,start=start,

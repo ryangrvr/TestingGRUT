@@ -3,6 +3,9 @@
 #include "../autonomous_emergence/return.cpp"
 #include <string>
 using Vec=vector<double>;
+#ifndef READINGS
+#define READINGS 12
+#endif
 struct Path {int e,len,first;double share;};
 struct Medium:Sim {
  string mode;
@@ -10,17 +13,20 @@ struct Medium:Sim {
  Vec initial,p,q,y,k,k0,b,g,w,d,full,prev,base;
  vector<int> dep,legs,count;
  vector<Path> routes;
- int active=0;double upper=0;
- bool finite,shared,schur;
+ int live_count=0,partial=0,active=0;double upper=0;
+ bool finite,shared,schur,standby;
  Medium(string root,string source,string id,string m,int steps,double mass,double span,int start):
    Sim((root+"/initial").c_str(),5),mode(m),sub(steps),launch(start),mu(mass),width(span){
-   finite=m=="private";shared=m=="wire"||m=="wire3";
+   standby=m=="standby"||m=="barekick"||m=="off"||m=="staticline";
+   finite=m=="private"||standby;shared=m=="wire"||m=="wire3";
    schur=m=="ideal"||m=="ideal3";
    ifstream in(source+"/paths"+id),bell(source+"/bell"+id),depth(source+"/depth"+id);
    int r,h,v,z;in>>r>>h>>v>>z;assert(r==raw&&h==this->m&&v==n);
    int N=n;count.resize(h);
    while(z--){
-      int e,l;in>>e>>l;count[e]++;
+      int e,l;in>>e>>l;
+      if(standby&&count[e]){for(int j=0,f;j<l;j++)in>>f;continue;}
+      count[e]++;
       routes.push_back({e,l,N,0});
       for(int j=0;j<l;j++){int f;in>>f;assert(abs(f)<=raw);legs.push_back(abs(f)-1);}
       if(finite)N+=l-1;
@@ -28,7 +34,12 @@ struct Medium:Sim {
    for(auto &a:routes)a.share=1./count[a.e];
    p.resize(N);q.resize(N);y.resize(N);dep.resize(n);
    for(int i=0;i<n;i++){bell>>p[i];depth>>dep[i];}
-   initial=p;assert(in&&bell&&depth);
+   assert(in&&bell&&depth);
+   if(standby&&m!="barekick"&&m!="off")for(auto &r:routes){
+      auto &e=edges[r.e];
+      for(int j=1;j<r.len;j++)p[r.first+j-1]=((r.len-j)*p[e.i]+j*p[e.j])/r.len;
+   }
+   initial=p;
    k.resize(N,finite?1/mu:1.);k0.resize(n);full.resize(n);
    b.resize(h,1);g.resize(h,1);w.resize(h,1);prev.resize(h);base.resize(n);d.resize(n);
    for(auto &a:edges){full[a.i]++;full[a.j]++;}
@@ -44,7 +55,7 @@ struct Medium:Sim {
  }
  void set(I tick){
     run(tick);
-    double total=raw;d=base;active=0;upper=0;
+    double total=raw;d=base;active=0;live_count=0;partial=0;upper=0;
     for(int e=raw;e<m;e++){
        auto &f0=f[e];double t=f0.s==HIGH?1.:0.;
        if(f0.s==UP||f0.s==DOWN){
@@ -55,6 +66,11 @@ struct Medium:Sim {
              u=clamp(.5+(u-.5)/width,0.,1.);
              t=sq(sin(acos(-1.)*.5*u));
           }else t=.5*u*(1+u);
+       }
+       if(standby){
+          if(mode=="staticline")t=1;
+          live_count+=(t<1);partial+=(t>0&&t<1);
+          if(mode!="off")t*=.875;
        }
        b[e]=t;total+=t;
        d[edges[e].i]+=t;d[edges[e].j]+=t;
@@ -114,7 +130,7 @@ struct Medium:Sim {
     lap();out.write((char*)y.data(),n*sizeof(double));
     long double mass=0;for(double z:q)mass+=z;
     double E=energy();
-    cout<<s<<" "<<clock<<" "<<active<<" "<<(E-ref)/ref<<" "<<work/ref<<" "<<(E-ref-work)/ref<<" "<<double(mass);
+    cout<<s<<" "<<clock<<" "<<(standby?live_count:active)<<" "<<(E-ref)/ref<<" "<<work/ref<<" "<<(E-ref-work)/ref<<" "<<double(mass);
     // Three local axial proxies on fully coordinated receivers. For a
     // finite private line this is only its zero-frequency terminal limit.
     for(int radius:{1,12,21}){
@@ -136,7 +152,7 @@ struct Medium:Sim {
  void go(ofstream &out){
     set(launch*unit);work=0;lap();ref=energy();
     double dt=1./sub,c=sqrt(1.5)/27;
-    for(int s=1;s<=12*sub;s++){
+    for(int s=1;s<=READINGS*sub;s++){
        set(launch*unit+llround((s-.5)*dt*unit/c));clock+=upper*dt;
        for(size_t i=0;i<p.size();i++)p[i]-=.5*dt*k[i]*q[i];
        lap();
