@@ -77,7 +77,7 @@ pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-w
 
 # Abstract
 
-**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. A [reversible return calculation](#when-the-links-return) recovers a complete network after withdrawal but changes the wave already moving through it. A [finite replacement line](#what-a-replacement-must-carry) carries a longer pulse within the 10% tolerance on four new networks. In a separate closed calculation, the internal shape of the wave determines whether a moving link returns on time. Cooling and three resolved global lines remain open. The archival edition and previous research alternatives remain identifiable below.
+**Current candidate, 20 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. A [reversible return calculation](#when-the-links-return) recovers a complete network after withdrawal but changes the wave already moving through it. A [finite replacement line](#what-a-replacement-must-carry) carries a longer pulse within the 10% tolerance on four new networks. In a [collective test](#when-the-wave-moves-the-network) the wave acts back on each moving link. A strong disturbance turned one pilot around on four networks while distant pulse readings changed by at most 0.121%. A proposed periodic bank paid the stage inertia in two prepared tests. Cooling and three resolved global lines remain open. The archival edition and previous research alternatives remain identifiable below.
 
 The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. Renewal restores one of two unknown historical classical contents when enough encoded information survives the declared damage. A stationary model joins unmarked graph formation, two paid repairs, and delivery of the restored history through a physical return-and-release sequence. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
 
@@ -385,7 +385,7 @@ At the same larger energy of $1/64$, all eight linearly interpolated profiles re
 
 ![Wave profile and mechanical return time for one closed track](../research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/gate.png)
 
-We tested that interaction numerically on one track. The network trials still prescribe the mechanical motion. Transferring the bound to many simultaneously changing links would require controlling the energy entering and leaving each path.
+The network trials at this stage prescribed the mechanical motion. The following collective test lets each track exchange work with the field and checks a local bound on that exchange.
 
 The charged field has a further requirement. The potential difference between the direct edge and its bypass is a magnetic circulation. A reversible rotation can store that circulation and its conjugate while routing electric displacement along the path. In the test of this representation the charge residual stayed below $1.4\times10^{-20}$. A receiver using only the visible curls could still miss about 63% of the flux pattern. Recovering the original magnetic field required access to the stored pair.
 
@@ -393,12 +393,76 @@ In a separate thermal comparison, coupling the mechanical release inside the rec
 
 [Replacement experiments][Line-Report] · [Wave and circulation equations][Line-Math] · [Reproduction][Line-Replay]
 
+### When the wave moves the network
+
+A small region can fail while a distant receiver still reads a pulse. That is the main result of letting the field do work on all the mechanical tracks at once. The test also revealed how much the answer depends on where the excess energy is stored.
+
+Let $x$ be a link's occupation on its ramp, with $x=1$ at the top and $x=0$ at the bottom. Its private path carries a fraction $w$ of the static stiffness, rising from $1/8$ to one on withdrawal. With $\Delta_j$ the phase step along leg $j$ and $\bar\Delta$ the mean step, the first descent obeys
+
+$$
+B=\frac{l}{2}\sum_{j=1}^{l}|\Delta_j-\bar\Delta|^2,\qquad
+K_{\rm pilot}(x)=\frac1{16}+\frac{x}{2}
+-\int_{1/8}^{w(x)}B\,dw .
+$$
+
+If the pilot turns back before reaching zero, the wave has taken more than $1/16$ of work on this descent. The integration interval has length at most $7/8$. Somewhere along the descent $B$ must therefore exceed $1/14$. This necessary condition holds while other links move and exchange waves with this one. A missed gate appointment can require much less work. The timing and energy tests have to be kept separate.
+
+In the first four 65,536-record networks a smooth pulse was prepared before withdrawal. At each of two pulse energies, 0.0001 and 0.1, every one of the 100,330 pilots that departed reached zero and returned by the twelfth reading. The signal changed by 0.61–0.66% relative to the same lines held stationary. A strong oscillation confined initially to a single line turned its pilot around on all four networks. No second pilot turned early. On two networks the original receiver, which reads every site, was particularly sensitive to the motion of that one line.
+
+#### How far did the disturbance travel?
+
+We used those histories to choose a test and fixed it before introducing the disturbance on four other networks. These used the local inertia allocation described below. A clean pulse had energy 0.1. An internal oscillation on one line added $1/4$. We subtracted a separate run with the same added energy and no pulse. We then compared the resulting signal to the clean moving network. This is a controlled measurement with access to the disturbing preparation.
+
+The distant receivers sat at least four links from both ends of the disturbed bond. They kept 94.76–97.14% of the squared reference signal. The same twelve readings were scored in both regions.
+
+| Question | Result on four new seeded histories |
+|---|---|
+| Did the first pilot turn back? | Yes on all four. |
+| Did any other pilot turn early, miss an upper opening or remain away at reading 12 or 16? | None did. |
+| Did the pulse change by less than 1% when every site was read? | 0/4 passed. One magnitude remained numerically unresolved. |
+| Did it change by less than 1% at the distant receivers? | 4/4 passed. The changes were 0.006–0.121%. |
+| How closely did the stationary magnetic calculation predict those distant readings? | The errors were 2.53–3.81%. |
+
+A failure close to a detector can dominate the error on the whole network. In this interval its effect on remote measurements stayed small. A longer test with repeated failures could give a different result.
+
+![Response to one disrupted link and the dependence of energy export on emitter phases](../research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/result.png)
+
+#### Can the same bank provide the replacement?
+
+We debited each intermediate stage to the free stock at its actual host. Assigning one whole unit per stage gave 19–22% prediction error. A smaller debit follows from the required inertia. At full coordination there are 27 free units and a susceptibility of one. A stage on a line with $l$ legs needs $l/486$ of that susceptibility, equivalent to $l/18$ of a unit. We tried integer shares of that size, retaining each host's actual inertia per unit at the boundary.
+
+On eight networks all 200,759 withdrawals returned on time. The clean prediction errors were 2.55–5.40%, with 0.59–0.65% change due to switching. All passed the 10% signal test. None reached 0.5%. Seven passed the combined growth and return test. A requirement that two neighboring tiles already touch a candidate before redirection reduced early damage on earlier histories. On one new history its first switch temporarily removed five of 282 faces. That exceeded the 1% growth limit even though all five returned.
+
+There is a concrete way to carry the required inertia in a bank of periodic phases. It requires an extra assumption that each free half-unit has an angle and a conjugate momentum. A positive average of equal-mass phases is too heavy for nearly all the stages. Instead, let three local cells contribute the complex amplitude
+
+$$
+z=e^{i\theta_1}+b e^{i\theta_2}-b e^{i\theta_3},
+\qquad b^2=\frac{9/l-1}{2}.
+$$
+
+The common phase is preserved. Near alignment the squared coefficient norm is $9/l$, giving precisely the required inverse inertia in half-unit mass coordinates. An orthogonal combination retains the remaining susceptibility at the host. The [full construction][Collective-Math] gives the periodic spring energy and the stock current. On two networks all 50,162 withdrawals returned. The pulse differed from the harmonic calculation by less than 0.015%. Each monitored cell stayed within 0.00245 of half filling.
+
+This realizes the inertia in a prepared classical bank. The phase variables, their couplings and their alignment are still supplied. Counting vacant places in the receipt system alone gives no reason that each carries such a phase.
+
+#### Where the heat stays
+
+The earlier radiation tests contained no private lines. At time 224 the low-frequency emitters and their coupling springs still held 92–94% of the deposit. In a separate test we assigned equal total energies to bulk motion or directly to the internal lines. The six bulk preparations gave 512 early turns altogether. Concentrating the same budgets in the lines gave 31,880. Individual hot trajectories were sensitive to integration step and two attempted reversals of the concentrated preparation failed. The contrast is a warning about where the energy goes. Its detailed dynamics remain unresolved.
+
+The local record springs supplied a new test. For independent random signs the mean squared frequency sampled by the emitters is the mean diagonal of the record stiffness in mass-normalized coordinates. In the uniform interior this is $1+6+1/4=7.25$. At that setting the net exported fraction increased from 3.40–5.26% to 14.84–31.18% in the twelve paired tests. The deep interior became noisier. With aligned signs the same frequency change reduced net export in all twelve comparisons. The state of the emitters matters as much as their frequency for this test.
+
+A separate charged readout on one moving history recovered all 180,740 individual static face circulations with maximum error below $8.5\times10^{-21}$. The electric divergence error was below $3.4\times10^{-21}$. The direct edge and its bypass had to retain two independent coordinates. Halfway through their exchange the difference between them is blind to the original circulation. The readout uses the pilot history and an independent gauge solution. Its physical memory and force on the moving bank remain open.
+
+[Collective experiments and failures][Collective-Report] · [Derivation][Collective-Math] · [Reproduction][Collective-Replay]
+
 ### What GRUT must explain next
 
-The private lines used 30,480–62,218 extra phase and density pairs, nearly one per original site. The stock ledger can park a retired bond. It does not yet provide the paths, internal stages, fixed pressure or the extra pair that stores magnetic circulation. The next test must pay for these resources with the same local banks that finance comparisons and growth, and let the field's work change the motion of the returning parts. It must include a charged receiver on the changing faces. That calculation must also count missed gate openings. The neutral continuum action remains a separate proposal.
+The next calculation should keep the emitters live inside the periodic bank, carry their energy through repeated returns and test whether the interior can cool while a distant receiver keeps its signal. The clock, routes, pressure during withdrawal and magnetic memory must be paid for by the same underlying dynamics. The observed localization covers one interval. The three global resonances and the link between this finite system and the neutral continuum action remain open.
 
 The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
 
+[Collective-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/REPORT.md
+[Collective-Math]: ../research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/DERIVATION.md
+[Collective-Replay]: ../research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/replay.sh
 [Line-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/REPORT.md
 [Line-Math]: ../research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/DERIVATION.md
 [Line-Reaction]: ../research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/REACTION_RESULT.md
