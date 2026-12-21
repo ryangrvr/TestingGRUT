@@ -4,6 +4,8 @@
 
 [Question fixed before calculation](CUT_TEST.md) · [Code](cut.py) · [Numbers](cut.json) · [Manuscript under review](https://github.com/ryangrvr/TestingGRUT/blob/f54a815375af6092f68bebc8aa0753a44bc8d6eb/books/GRUT_WORKING_THEORY.md)
 
+![Two first-rung shares and convergence at fixed positive lag](cut.png)
+
 ## Identify the measured object
 
 | Object | What the archive provides | Meaning of a pole |
