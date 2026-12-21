@@ -1,0 +1,5 @@
+# Can the network store a rough disturbance without moving its endpoints?
+
+The single-seed results at 128 and 256 steps, cooling tables and counts of equal-length cycles are known. Use an additional test of the actual internal mode content. Combine equal frequency classes across lengths before counting independent endpoint-cancelling modes. Compute the orthogonal projection of each mapped emitter preparation into that subspace on the stationary chart. Compare it with the single-seed projection. The historical thermal Hamiltonian itself has no such coordinates.
+
+On chart 159 choose the first fundamental cycle of the three-leg first-mode subgraph in admission order. Initialize exactly one cancelling wave of total energy 1/4, shared equally around that cycle. Keep all other waves at rest. Track how much energy leaves the private lines and the projected subspace after withdrawal, checking stationarity with motion blocked. Use the same mechanical preparation, readings and resolution controls. Report all failures on and off the selected cycle. No change to the primary criteria. The new preparation is a deliberate loading test.
