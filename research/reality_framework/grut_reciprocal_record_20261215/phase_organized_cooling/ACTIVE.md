@@ -1,0 +1,5 @@
+# Active late control
+
+The overlap law missed the first distant target on both charts at 96 steps. Both late differences were exactly zero. Integer quiet sampling shows no moving ramps from 864 through 881, and hundreds of moving ramps around 853–856. Keep those four results. Add a separate branch starting at 849 on each chart so transfers again overlap the fifth unit of the probe. Use the two thermal states at 864, integrating the reduced heat equation backwards by 15 units under the same symmetric scheme to recover the initial conditions for this branch. Advance the pilots forward from zero. Repeat with the same gates. Check the change in the hot minus cold signal itself as well as the full reading.
+
+Use 48 and 96 steps for the additional branch. Refine the first branch to 192 and 384 steps and the additional late one to 192. A different state from the 32-step thermal integration measures sensitivity to the preparation. Keep the same law on both charts. The two 65,536-site charts have both been seen by now.
