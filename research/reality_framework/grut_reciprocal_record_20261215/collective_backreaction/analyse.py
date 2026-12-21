@@ -53,7 +53,7 @@ def one(w,i):
         mask=np.arange(len(radius))!=seed
         row.update(seed=seed,incident=int(sum((radius==0)&mask)),localized=[])
         previous=None
-        for sub in ([128,256,512,1024,2048,4096] if i in [158,159] else [128,256,512,1024]):
+        for sub in ([128,256,512,1024,2048,4096,8192] if i in [158,159] else [128,256,512,1024]):
             pair=get('pair',sub);only=get('seed',sub)
             q,x,t,y,h,r=pair
             assert int(h[0])==seed

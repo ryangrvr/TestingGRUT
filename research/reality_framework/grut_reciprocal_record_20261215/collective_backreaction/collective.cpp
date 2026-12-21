@@ -148,7 +148,7 @@ struct World{
     inline void add(int a,int b,double g){
         double d=g*(p[a]-p[b]);K[a]+=d;K[b]-=d;
     }
-    void force(bool track){
+    virtual void force(bool track){
         fill(K.begin(),K.end(),0.);
         for(int k=0;k<raw;k++)add(edge[k][0],edge[k][1],1.);
         for(int e=0;e<m;e++){
@@ -171,7 +171,7 @@ struct World{
             double z=(1-w)*d;K[i]+=z;K[j]-=z;
         }
     }
-    void kick(double h){
+    virtual void kick(double h){
         for(int i=0;i<N;i++)P[i]-=h*K[i];
         if(!fixed&&!mute)for(auto &q:u)if(!q.side){
             double old=q.v;q.v+=h*q.F*q.inv;
@@ -185,7 +185,8 @@ struct World{
         for(int i=0;i<N;i++)p[i]+=dt*inv[i]*P[i];
         fly(t);force(true);kick(.5*dt);
     }
-    double wave()const{
+    virtual const double *readout(){return K.data();}
+    virtual double wave()const{
         long double E=0;
         for(int i=0;i<N;i++)E+=p[i]*K[i]+inv[i]*P[i]*P[i];
         return .5*double(E);
@@ -195,7 +196,7 @@ struct World{
         for(auto &q:u)E+=.5*(q.v*q.v/q.inv-q.x)-1./16;
         return E;
     }
-    void prep(double E,bool patch){
+    virtual void prep(double E,bool patch){
         if(E==0){force(false);return;}
         if(patch){
             copy(bell.begin(),bell.end(),p.begin());
@@ -295,7 +296,7 @@ struct World{
                 stats<<k/sub<<" "<<count<<" "<<lo<<" "<<unfinished<<" "<<turned<<" "<<reject
                      <<" "<<en<<" "<<mech<<" "<<en+mech-base<<" "<<B<<endl;
                 masks.write((char*)x.data(),m*sizeof(double));
-                if(k>0)signals.write((char*)K.data(),n*sizeof(double));
+                if(k>0)signals.write((const char*)readout(),n*sizeof(double));
             }
             if(k<steps)step(k*dt);
         }
@@ -310,7 +311,9 @@ struct World{
         if(backward)reverse_test(cut,steps,snap,data);
     }
 };
+#ifndef GRUT_ROTOR
 int main(int argc,char**argv){
     assert(argc==11);World z(argv[1],stoi(argv[3]),argv[4]);
     z.run(argv[2],argv[5],stod(argv[6]),stod(argv[7]),stoi(argv[8])*z.sub,stoi(argv[9]),argv[10]);
 }
+#endif
