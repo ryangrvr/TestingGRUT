@@ -66,7 +66,7 @@ struct World{
             L.push_back({i,j,l,start});
             for(int j=0;j<l-1;j++){
                 int a=host[start-n];double unit=initial[a]/freebank[a];
-                double mu=bank=="whole"?unit:l/486.;
+                double mu=bank=="whole"?unit:(bank=="slots"?l*unit/18:l/486.);
                 mass[start++]=mu;
                 if(bank=="free")extra+=mu;
                 else{mass[a]-=mu;cost[a]+=mu/unit;}
@@ -230,9 +230,15 @@ struct World{
         for(int a=1;a<l;a++)p[k+a-1]+=amp*sin(pi*a/l);
         return amp;
     }
-    void thermal(string file){
+    void thermal(string file,bool probe){
         // Site and private initial momenta specified by the heat-transfer control.
-        auto z=readfile<double>(file,2*N);copy_n(z.begin(),N,P.begin());copy_n(z.begin()+N,N,p.begin());force(false);
+        auto z=readfile<double>(file,2*N);
+        if(probe){
+            for(int i=0;i<N;i++){P[i]+=z[i];p[i]+=z[i+N];}
+        }else{
+            copy_n(z.begin(),N,P.begin());copy_n(z.begin()+N,N,p.begin());
+        }
+        force(false);
     }
     struct Snap{Vec p,P;vector<Pilot> u;};
     void reverse_test(int begin,int steps,const Snap&s,ostream &z){
@@ -254,12 +260,14 @@ struct World{
         z<<errs<<" "<<dp<<" "<<dP<<" "<<dx<<" "<<dv<<" "<<df<<endl;
     }
     void run(string dest,string mode,double E,double rough,int steps,bool backward,string heat){
-        bool patch=n==4096;mute=mode=="mute";fixed=mode=="fixed";last=steps*dt;
+        bool patch=n==4096;mute=mode=="mute";fixed=mode=="fixed"||mode=="darkfixed";last=steps*dt;
         int cut=rough&&!patch?sub*27/8:0;
-        prep(E,patch);if(heat!="-")thermal(heat);
+        prep(E,patch);if(heat!="-")thermal(heat,mode=="probe");
         energy0=wave();double origin=pilot();double amp=0;Snap snap;
         ofstream signals(dest+".y",ios::binary),stats(dest+".txt"),masks(dest+".x",ios::binary);
         stats<<setprecision(17);
+        ofstream states;
+        if(mode=="dark"||mode=="darkfixed")states.open(dest+".state",ios::binary);
         double base=energy0;
         for(int k=0;k<=steps;k++){
             if(k==cut){
@@ -272,6 +280,10 @@ struct World{
                 if(backward)snap={p,P,u};
             }
             if(k%sub==0){
+                if(states.is_open()){
+                    states.write((char*)p.data(),N*sizeof(double));
+                    states.write((char*)P.data(),N*sizeof(double));
+                }
                 int count=0,lo=0,unfinished=0,turned=0,reject=0;Vec x(m);
                 double B=0;
                 for(int e=0;e<m;e++){

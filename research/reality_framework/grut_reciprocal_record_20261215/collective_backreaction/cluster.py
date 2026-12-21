@@ -11,7 +11,7 @@ def load(base):
     return q,x,s,y.reshape(len(s)-1,-1),np.fromstring(log[0],sep=' '),np.fromstring(log[1],sep=' ') if len(log)>1 else None
 def job(z):
     w,m,E,seed=z;out={}
-    for step in [128,256]:
+    for step in [128,256,512,1024,2048]:
         f=w/f'p{m}_{E}_{seed}_{step}'
         cmd=[w/'live',w/f'chart{m}',f,step,'free','live',E,seed,4,1,'-']
         subprocess.run(list(map(str,cmd)),check=True)
@@ -25,8 +25,9 @@ def job(z):
                peak_wB=q[:,4],net_work=q[:,5],variation=q[:,6],error=max(abs(s[:,8])),
                inverse=r,waiting=int(s[-1,1]))
         out[str(step)]=d
-        if step==128:first=y
-        else:out['change']=np.linalg.norm(y-first)/max(1e-16,np.linalg.norm(y))
+        if step>=256:
+            out["change" if step==256 else f"change{step}"]=np.linalg.norm(y-first)/max(1e-16,np.linalg.norm(y))
+        first=y
     return dict(tracks=m,pulse=E,seed=seed,**out)
 if __name__=='__main__':
     w=Path(sys.argv[1]).resolve();build(w)
