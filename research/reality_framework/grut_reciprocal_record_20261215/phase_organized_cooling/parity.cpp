@@ -7,6 +7,8 @@ using C=complex<double>;
 const double freq2=1+4*pow(sin(pi/8),2);
 struct Even:World{
     int nch,center,relative,original;
+    int law=0; // 0 paired rotations, 1 thermal spring alone, 2 feedback through split
+    double transferred=0;
     vector<int> site,depth,group;
     Vec mu,r,h,coef,unit,lift,wt,stage,signal,J,drive,I;
     vector<C> z,g,rot,A,C2;
@@ -110,6 +112,12 @@ struct Even:World{
         for(int k=0;k<raw;k++)spring(edge[k][0],edge[k][1],1.);
         for(int k=0;k<original;k++){
             auto [i,j,d]=edge[k];C a=conj(A[i])*A[j],b=conj(z[i])*z[j];
+            if(law){
+                V+=J[k]*(1-real(a));
+                double f=J[k]*imag(a);
+                K[relative+i]-=f;K[relative+j]+=f;
+                continue;
+            }
             C term=J[k]*C(1-real(a),-epsilon*imag(a));
             V+=real(b*term);g[i]+=term*z[j];g[j]+=conj(term)*z[i];
             double f=J[k]*(real(b)*imag(a)+epsilon*imag(b)*real(a));
@@ -122,11 +130,26 @@ struct Even:World{
                 double c=sqrt(1+8*q.x),a=.5*pi*(c-1);
                 w=.5625+.4375*cos(a);wx=-.875*pi*sin(a)/c;
             }
+            int route[12];double split=0,w0=w,t=law==3?(w0-.125)/.875:1.;
+            if(law>=2){
+                assert(l<12);route[0]=i;route[l]=j;
+                for(int k=1;k<l;k++)route[k]=site[n+3*(start+k-1-n)];
+                for(int k=0;k<l;k++)split+=.25*norm(A[route[k]]-A[route[k+1]])/l;
+                w+=(1-w)*t*split;wx*=1+(law==3?1-2*t:-1)*split;
+            }
             q.w=w;int a=i;double S=0;
             for(int k=0;k<l;k++){
                 int b=k==l-1?j:start+k;S+=norm(z[a]-z[b]);spring(a,b,l*w);a=b;
             }
             double B=.5*max(0.,l*S-norm(z[i]-z[j]));q.F=-wx*B;
+            if(law>=2){
+                for(int k=0;k<l;k++){
+                    int c=route[k],d=route[k+1];
+                    double f=(1-w0)*t*B*.5/l*imag(conj(A[c])*A[d]);
+                    K[relative+c]-=f;K[relative+d]+=f;
+                }
+                if(track)transferred=max(transferred,(w-w0)*B);
+            }
             if(track)peakB=max(peakB,B);
             spring(i,j,1-w);
         }
@@ -157,9 +180,20 @@ struct Even:World{
     }
     void probe(string dest,string saved,int begin,bool pulse){
         if(begin){
-            assert(begin==864);
+            assert(begin==864||begin==849);
             if(saved!="-"){
                 ifstream f(saved,ios::binary);f.read((char*)&p[relative],n*sizeof(double));f.read((char*)&P[relative],n*sizeof(double));assert(f);
+                if(begin==849){
+                    int stride=saved.find("even32.state")!=string::npos?32:64;
+                    double hstep=1./stride;heat_force();
+                    for(int k=0;k<15*stride;k++){
+                        for(int i=relative;i<N;i++){
+                            P[i]+=.5*hstep*K[i];p[i]-=hstep*P[i]*inv[i];
+                        }
+                        heat_force();
+                        for(int i=relative;i<N;i++)P[i]+=.5*hstep*K[i];
+                    }
+                }
             }
             for(int k=0;k<sub*begin;k++)fly(k*dt);
         }
