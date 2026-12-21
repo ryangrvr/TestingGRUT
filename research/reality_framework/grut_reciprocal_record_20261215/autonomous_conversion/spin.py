@@ -77,7 +77,7 @@ def make(job):
         d=(22 if l==3 else 12) if r==6 else (32 if l==3 else 16)
         k,b,row=reduced(s,l,r,d,144 if r==6 else 192)
         rows.append(row)
-        for step in ([32,48,96] if r==6 else [64]):
+        for step in ([32,48,96] if r==6 else [64,128]):
             file=w/f'tab{s}_{r}_{step}_{l}'
             with open(file,'wb') as f:
                 k.tofile(f);b.tofile(f);table(k,b,step).tofile(f)

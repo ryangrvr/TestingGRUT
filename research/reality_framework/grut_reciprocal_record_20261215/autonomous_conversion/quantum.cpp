@@ -162,8 +162,10 @@ template<int R>struct Spins:Converter{
 template<int R>void trial(char** v){
     Spins<R> a(v[1],stoi(v[3]),stoi(v[4]),v[5],stoi(v[6]));a.runQ(v[2],stoi(v[7]),stoi(v[8]));
 }
+#ifndef TIMING_CHECK
 int main(int argc,char**v){
     assert(argc==10);
     if(stoi(v[9])==6)trial<6>(v);
     else {assert(stoi(v[9])==12);trial<12>(v);}
 }
+#endif

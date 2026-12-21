@@ -1,0 +1,7 @@
+# Frozen first-contact calls for six additional charts
+
+The two original charts gave 15 true rejections and no other calls on 399 three-leg lines with $a=8$. A stronger test is to fix each pilot's prediction before running the coupled spin calculation on other archived charts. These are the remaining six histories in the same 162–169 growth batch. They have previously been used for classical experiments. This is an internal transfer check of the effective law.
+
+[Exact positive calls](forecast.json) are the zero-based pilot IDs within the same depth-21 extraction used in [the parent program](../phase_organized_cooling/setup_chart.py), grouped by chart, hand class and length. Every other eligible ID is a negative call. Use the [same clock test](TIMING_TEST.md) and its unconditional prediction on $a=5,8$ together at $s=8192$, using twelve states per path, the weak upper latch, 128 steps through time 60. The score is the first rejected upper encounter versus first acceptance, including rejections followed by eventual return. Compare to 64 steps. Do not replace a forecast with a logged release phase.
+
+Primary test on three legs, 253 predicted rejections out of 5,636. Require every eligible contact resolved, pooled precision and recall both at least 80%, and show each chart. Report five legs separately, 17 predicted rejections out of 170. Include every chart regardless of growth classification. No changes to the oscillator basis, the coupling, or the prediction rule after seeing the real contacts.

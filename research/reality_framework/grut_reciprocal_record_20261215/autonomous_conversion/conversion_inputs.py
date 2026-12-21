@@ -5,7 +5,7 @@ import sys, json, subprocess
 here=Path(__file__).resolve().parent
 prev=here.parent/'phase_organized_cooling'
 sys.path.insert(0,str(prev))
-def chart(p,i):return p if i==169 else p/'second'
+def chart(p,i):return p if i==169 else (p/'second' if i==162 else p/f'other{i}')
 def settings(p,i):return json.loads((chart(p,i)/'chart.json').read_text())
 def build(w,k):
     w.mkdir(exist_ok=True,parents=True)
