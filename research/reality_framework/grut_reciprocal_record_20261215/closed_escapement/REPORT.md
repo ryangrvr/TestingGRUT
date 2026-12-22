@@ -41,7 +41,7 @@ The same parts, computed for smaller supplies, also work there. Three-leg pilots
 
 **The long run.** By time 2700 the teeth were to halve the misses of the matched chamber alone. They left 100 of 176 on chart 170 and 93 of 174 on chart 172, which is 57% and 53%. In a rougher calculation on a used chart the gain had looked larger, and the gate was set from that.
 
-**What is left.** Each ramp leaves about half a percent of a path's spins excited. After the score we repeated the matched arm with spins that never leave their ground state ([ripple.py](ripple.py)). Then 27 pilots slip instead of 197, all in their first trips, and none after that. So the continuing loss is the ripple.
+**What is left.** Each ramp leaves about half a percent of a path's spins excited. After the score we repeated the matched arm with spins that never leave their ground state ([ripple.py](ripple.py)). Then 27 pilots slip instead of 197, all by time 240, and none after that. So the continuing loss is the ripple.
 
 **Strict service.** No arm reached zero. With teeth, about ten more three-leg pilots per chart slip in every 300 time units, with no sign of stopping. With the matched chamber alone the rate rises from about 15 to 25. Some five-leg pilots slip as well, and on both charts of the full run at least one pilot completes no trip.
 
