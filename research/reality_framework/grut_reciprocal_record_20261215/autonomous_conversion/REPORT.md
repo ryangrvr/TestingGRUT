@@ -50,6 +50,8 @@ Each path now carries its own evolving quantum state of $s$ units per stage. Its
 
 Early turns stop from $s=1024$ and $B$ stays under $1/14$ there, so the ramps survive. The gate schedule does not. No tested size qualifies, and we do not extrapolate to one that would. The model evolves each path separately and omits entanglement between paths, so it does not set a minimum for other quantum versions. The largest energy drift in these runs is 0.018, at $s=4096$, against a ground-energy cost of 2.0. A finer run with twice the states and half the step gives the same misses to time 24 at $s=256$, and 53 and 65 against 53 and 63 at $s=8192$.
 
+> **Correction, 22 December 2026.** The counts in this table after the first trips carry a numerical error. Six spin levels put the first spin gap 2% too high, so the ripple left by one ramp met the next with the wrong phase. With the full spin space, 869 three-leg pilots on chart 169 miss a gate at $s=8192$, about 890 with five-leg paths, against 973 above. The comparison at early times, section 4 and the verdict are unaffected. See [the next test](../closed_escapement/REPORT.md).
+
 ## 4. Predicting the first missed gate
 
 The rule uses a pilot's stored departure phase and the ground energy of its path. It has no fitted number. The calls were committed on 21 December, and no earlier run of this simulation on charts 163 to 168 is recorded.

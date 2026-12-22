@@ -1,0 +1,775 @@
+{
+ "gates": {
+  "original": {
+   "passed": true,
+   "at_least": 0.45,
+   "fractions": [
+    0.6043,
+    0.59,
+    0.5624,
+    0.5613
+   ]
+  },
+  "reversed": {
+   "passed": true,
+   "at_least": 0.15,
+   "fractions": [
+    0.2786,
+    0.285,
+    0.2583,
+    0.2847
+   ]
+  },
+  "light": {
+   "passed": true,
+   "at_least": 0.2,
+   "fractions": [
+    0.3493,
+    0.3702,
+    0.3594,
+    0.3719
+   ]
+  },
+  "mismatched": {
+   "passed": true,
+   "at_least": 0.25,
+   "fractions": [
+    0.4699,
+    0.4526,
+    0.468,
+    0.4632
+   ]
+  },
+  "matched": {
+   "passed": true,
+   "at_most": 0.08,
+   "fractions": [
+    0.0353,
+    0.0316,
+    0.0398,
+    0.0279
+   ]
+  },
+  "teeth": {
+   "passed": true,
+   "at_most": 0.04,
+   "fractions": [
+    0.0277,
+    0.0206,
+    0.0202,
+    0.0129
+   ]
+  },
+  "teeth_beat_matched": {
+   "passed": true
+  },
+  "reset_law": {
+   "passed": true,
+   "seen": [
+    396,
+    695,
+    1210,
+    1866,
+    3389
+   ],
+   "forecast": [
+    379,
+    633,
+    1152,
+    2082,
+    3575
+   ],
+   "error": [
+    -0.043,
+    -0.089,
+    -0.048,
+    0.116,
+    0.055
+   ]
+  },
+  "drift_law_excluded": {
+   "passed": true,
+   "seen": [
+    396,
+    695,
+    1210,
+    1866,
+    3389
+   ],
+   "forecast": [
+    1782,
+    3319,
+    5434,
+    5829,
+    5850
+   ]
+  },
+  "five_leg": {
+   "passed": true,
+   "with_neighbours": [
+    39,
+    1,
+    2,
+    442
+   ],
+   "without": [
+    32,
+    9,
+    9,
+    434
+   ],
+   "order": "hit, false call, missed, clear"
+  },
+  "machine_agrees": {
+   "passed": true,
+   "fractions": {
+    "original170": 0.5766,
+    "matched170": 0.0319,
+    "teeth170": 0.0187,
+    "reversed170": 0.2814,
+    "original172": 0.5687,
+    "matched172": 0.033,
+    "teeth172": 0.0247,
+    "reversed172": 0.3132
+   }
+  },
+  "weak_heat_is_carried": {
+   "passed": true,
+   "fractions": [
+    0.017325017325017324,
+    0.02197802197802198
+   ]
+  },
+  "strong_heat_breaks_timing": {
+   "passed": true,
+   "fractions": [
+    0.5751905751905751,
+    0.5521978021978022
+   ]
+  },
+  "hands_do_not_pay_for_heat": {
+   "passed": true,
+   "share": [
+    0.023879757302301005,
+    0.01668126073142262
+   ]
+  },
+  "heat_below_a_thousandth_of_repair": {
+   "passed": true
+  },
+  "reverses": {
+   "passed": true,
+   "largest": [
+    1.4214e-09,
+    4.90957e-11
+   ]
+  },
+  "energy": {
+   "passed": true,
+   "largest": 0.000161100581931
+  },
+  "step_converged": {
+   "passed": true,
+   "changed": {
+    "matched": 1,
+    "teeth": 8
+   }
+  },
+  "teeth_last_longer": {
+   "passed": false,
+   "counts": {
+    "matched170": [
+     51,
+     101,
+     176
+    ],
+    "teeth170": [
+     40,
+     76,
+     100
+    ],
+    "matched172": [
+     46,
+     103,
+     174
+    ],
+    "teeth172": [
+     30,
+     56,
+     93
+    ]
+   }
+  },
+  "smaller_stock": {
+   "passed": true,
+   "fractions": {
+    "original170_4096": 0.9037,
+    "matched170_4096": 0.079,
+    "teeth170_4096": 0.0333,
+    "original170_2048": 0.711,
+    "matched170_2048": 0.1684,
+    "teeth170_2048": 0.045,
+    "original172_4096": 0.8853,
+    "matched172_4096": 0.0769,
+    "teeth172_4096": 0.0309,
+    "original172_2048": 0.7205,
+    "matched172_2048": 0.1696,
+    "teeth172_2048": 0.0598
+   }
+  },
+  "strict_service": {
+   "passed": false,
+   "expected": false
+  },
+  "seventy_percent_of_repair": {
+   "passed": false,
+   "expected": false,
+   "stock": {
+    "170": {
+     "unspent": 1272.8125,
+     "repair_work": 11623.0
+    },
+    "172": {
+     "unspent": 1254.1875,
+     "repair_work": 11717.5
+    }
+   }
+  }
+ },
+ "three_leg": {
+  "170": {
+   "original": {
+    "paths": 1443,
+    "missed": [
+     127,
+     195,
+     313,
+     478,
+     872
+    ],
+    "norm": 3.8902214782865485e-13
+   },
+   "matched": {
+    "paths": 1443,
+    "missed": [
+     6,
+     9,
+     14,
+     24,
+     51
+    ],
+    "norm": 3.6903813338540203e-13
+   },
+   "teeth": {
+    "paths": 1443,
+    "missed": [
+     6,
+     6,
+     8,
+     18,
+     40
+    ],
+    "norm": 3.985700658404312e-13
+   },
+   "reversed": {
+    "paths": 1443,
+    "missed": [
+     50,
+     69,
+     143,
+     248,
+     402
+    ],
+    "norm": 3.7569947153315297e-13
+   },
+   "light": {
+    "paths": 1443,
+    "missed": [
+     21,
+     56,
+     111,
+     266,
+     504
+    ],
+    "norm": 4.063416270128073e-13
+   },
+   "mismatched": {
+    "paths": 1443,
+    "missed": [
+     134,
+     187,
+     295,
+     460,
+     678
+    ],
+    "norm": 3.135269821541442e-13
+   }
+  },
+  "172": {
+   "original": {
+    "paths": 1456,
+    "missed": [
+     82,
+     170,
+     308,
+     493,
+     859
+    ],
+    "norm": 3.9257486150745535e-13
+   },
+   "matched": {
+    "paths": 1456,
+    "missed": [
+     6,
+     11,
+     13,
+     24,
+     46
+    ],
+    "norm": 3.594902153736257e-13
+   },
+   "teeth": {
+    "paths": 1456,
+    "missed": [
+     5,
+     5,
+     6,
+     14,
+     30
+    ],
+    "norm": 3.823608096809039e-13
+   },
+   "reversed": {
+    "paths": 1456,
+    "missed": [
+     46,
+     67,
+     146,
+     243,
+     415
+    ],
+    "norm": 4.014566457044566e-13
+   },
+   "light": {
+    "paths": 1456,
+    "missed": [
+     18,
+     63,
+     134,
+     270,
+     539
+    ],
+    "norm": 4.25659507641285e-13
+   },
+   "mismatched": {
+    "paths": 1456,
+    "missed": [
+     138,
+     175,
+     281,
+     445,
+     659
+    ],
+    "norm": 3.135269821541442e-13
+   }
+  },
+  "173": {
+   "original": {
+    "paths": 1483,
+    "missed": [
+     102,
+     177,
+     314,
+     470,
+     834
+    ],
+    "norm": 3.8702374638432957e-13
+   },
+   "matched": {
+    "paths": 1483,
+    "missed": [
+     9,
+     15,
+     17,
+     30,
+     59
+    ],
+    "norm": 3.6903813338540203e-13
+   },
+   "teeth": {
+    "paths": 1483,
+    "missed": [
+     8,
+     8,
+     12,
+     16,
+     30
+    ],
+    "norm": 4.3010039973978564e-13
+   },
+   "reversed": {
+    "paths": 1483,
+    "missed": [
+     54,
+     78,
+     143,
+     228,
+     383
+    ],
+    "norm": 4.2010839251815923e-13
+   },
+   "light": {
+    "paths": 1483,
+    "missed": [
+     28,
+     66,
+     130,
+     281,
+     533
+    ],
+    "norm": 4.0945025148175773e-13
+   },
+   "mismatched": {
+    "paths": 1483,
+    "missed": [
+     133,
+     192,
+     293,
+     463,
+     694
+    ],
+    "norm": 3.135269821541442e-13
+   }
+  },
+  "175": {
+   "original": {
+    "paths": 1468,
+    "missed": [
+     85,
+     153,
+     275,
+     425,
+     824
+    ],
+    "norm": 3.7836400679225335e-13
+   },
+   "matched": {
+    "paths": 1468,
+    "missed": [
+     3,
+     8,
+     9,
+     18,
+     41
+    ],
+    "norm": 3.488320743372242e-13
+   },
+   "teeth": {
+    "paths": 1468,
+    "missed": [
+     1,
+     1,
+     2,
+     5,
+     19
+    ],
+    "norm": 4.027889133340068e-13
+   },
+   "reversed": {
+    "paths": 1468,
+    "missed": [
+     39,
+     71,
+     142,
+     259,
+     418
+    ],
+    "norm": 4.0167869030938164e-13
+   },
+   "light": {
+    "paths": 1468,
+    "missed": [
+     20,
+     62,
+     120,
+     269,
+     546
+    ],
+    "norm": 4.2366110619695974e-13
+   },
+   "mismatched": {
+    "paths": 1468,
+    "missed": [
+     134,
+     182,
+     261,
+     435,
+     680
+    ],
+    "norm": 3.0597746558669314e-13
+   }
+  }
+ },
+ "machine": {
+  "original170": {
+   "three_missed": 832,
+   "three": 1443,
+   "five_missed": 27,
+   "five": 33,
+   "trips": 17659,
+   "five_trips": 1383,
+   "fewest_trips": 1,
+   "turned": 0,
+   "largest_B": 0.0122797721819,
+   "pilots": -0.567486642226,
+   "spins": 0.567449639364,
+   "hands": 7.90513488003e-14,
+   "drift": 0.000161100581931,
+   "norm": 1.1856480242e-09
+  },
+  "matched170": {
+   "three_missed": 46,
+   "three": 1443,
+   "five_missed": 10,
+   "five": 33,
+   "trips": 23080,
+   "five_trips": 1466,
+   "fewest_trips": 0,
+   "turned": 0,
+   "largest_B": 0.0112488709941,
+   "pilots": -0.0853201085488,
+   "spins": 0.0853449668262,
+   "hands": 7.90513488003e-14,
+   "drift": 8.65997591144e-05,
+   "norm": 1.14567155762e-09
+  },
+  "teeth170": {
+   "three_missed": 27,
+   "three": 1443,
+   "five_missed": 6,
+   "five": 33,
+   "trips": 23246,
+   "five_trips": 1468,
+   "fewest_trips": 0,
+   "turned": 0,
+   "largest_B": 0.0115896855155,
+   "pilots": -0.0421009032443,
+   "spins": 0.0748262329592,
+   "hands": -0.0328095495011,
+   "drift": 0.00010647144902,
+   "norm": 1.7573711375e-09
+  },
+  "reversed170": {
+   "three_missed": 406,
+   "three": 1443,
+   "five_missed": 15,
+   "five": 33,
+   "trips": 20055,
+   "five_trips": 1365,
+   "fewest_trips": 0,
+   "turned": 0,
+   "largest_B": 0.0114260591169,
+   "pilots": -0.380703158934,
+   "spins": 0.407085220753,
+   "hands": -0.0264539503043,
+   "drift": 9.94557605172e-05,
+   "norm": 1.39705458313e-09
+  },
+  "heat170_12": {
+   "three_missed": 25,
+   "three": 1443,
+   "five_missed": 4,
+   "trips": 23276,
+   "five_trips": 1469,
+   "heat": 0.0398074483937,
+   "left_core": 0.8107710282432435,
+   "over_gross": 3.420471592515896e-06,
+   "from_hands": 1.0195075796549395,
+   "pilots": -0.0730638227652,
+   "spins": 0.0738845517293,
+   "hands": -0.0405839953641,
+   "drift": 8.78405646632e-05,
+   "norm": 1.34825162146e-09
+  },
+  "heat170_10": {
+   "three_missed": 153,
+   "three": 1443,
+   "five_missed": 6,
+   "trips": 22803,
+   "five_trips": 1464,
+   "heat": 0.489974783939,
+   "left_core": 0.8250627096563582,
+   "over_gross": 4.297458965390519e-05,
+   "from_hands": 0.1504264634826106,
+   "pilots": -0.579315564908,
+   "spins": 0.164242477665,
+   "hands": -0.0737051739436,
+   "drift": 0.000135220455624,
+   "norm": 9.90602044837e-10
+  },
+  "heat170_8": {
+   "three_missed": 830,
+   "three": 1443,
+   "five_missed": 21,
+   "trips": 20085,
+   "five_trips": 1447,
+   "heat": 4.79990588472,
+   "left_core": 0.8277664239601594,
+   "over_gross": 0.00047795926161015685,
+   "from_hands": 0.023879757302301005,
+   "pilots": -5.58044974794,
+   "spins": 0.906825584259,
+   "hands": -0.114620587601,
+   "drift": 9.97656125686e-05,
+   "norm": 2.43138675859e-09
+  },
+  "original172": {
+   "three_missed": 828,
+   "three": 1456,
+   "five_missed": 24,
+   "five": 28,
+   "trips": 18039,
+   "five_trips": 1408,
+   "fewest_trips": 0,
+   "turned": 0,
+   "largest_B": 0.0123573776205,
+   "pilots": -0.612882812981,
+   "spins": 0.612806712893,
+   "hands": 8.1164241994e-14,
+   "drift": 0.000107156391803,
+   "norm": 1.21601462233e-09
+  },
+  "matched172": {
+   "three_missed": 48,
+   "three": 1456,
+   "five_missed": 15,
+   "five": 28,
+   "trips": 23234,
+   "five_trips": 1468,
+   "fewest_trips": 0,
+   "turned": 0,
+   "largest_B": 0.0112689791978,
+   "pilots": -0.117385410066,
+   "spins": 0.117419755866,
+   "hands": 8.1164241994e-14,
+   "drift": 8.33191229287e-05,
+   "norm": 1.10601239278e-09
+  },
+  "teeth172": {
+   "three_missed": 36,
+   "three": 1456,
+   "five_missed": 2,
+   "five": 28,
+   "trips": 23435,
+   "five_trips": 1477,
+   "fewest_trips": 0,
+   "turned": 0,
+   "largest_B": 0.010658749036,
+   "pilots": -0.0439205003803,
+   "spins": 0.0748220732938,
+   "hands": -0.0308464369021,
+   "drift": 8.49033569518e-05,
+   "norm": 3.56607743335e-10
+  },
+  "reversed172": {
+   "three_missed": 456,
+   "three": 1456,
+   "five_missed": 13,
+   "five": 28,
+   "trips": 19668,
+   "five_trips": 1330,
+   "fewest_trips": 0,
+   "turned": 0,
+   "largest_B": 0.0117924789886,
+   "pilots": -0.413135491334,
+   "spins": 0.449444576475,
+   "hands": -0.0363666207831,
+   "drift": 7.28568421114e-05,
+   "norm": 1.44917899902e-09
+  },
+  "heat172_12": {
+   "three_missed": 32,
+   "three": 1456,
+   "five_missed": 4,
+   "trips": 23434,
+   "five_trips": 1476,
+   "heat": 0.027637343282,
+   "left_core": 0.8188882824905963,
+   "over_gross": 2.35873886506785e-06,
+   "from_hands": 1.290299094295557,
+   "pilots": -0.0675494913005,
+   "spins": 0.0756780108687,
+   "hands": -0.0356604390055,
+   "drift": 7.09401846369e-05,
+   "norm": 7.43183625751e-10
+  },
+  "heat172_10": {
+   "three_missed": 114,
+   "three": 1456,
+   "five_missed": 4,
+   "trips": 23142,
+   "five_trips": 1468,
+   "heat": 0.374017541799,
+   "left_core": 0.8228623776378792,
+   "over_gross": 3.2323700786362454e-05,
+   "from_hands": 0.2619169047403806,
+   "pilots": -0.409130482799,
+   "spins": 0.133922765808,
+   "hands": -0.0979615168666,
+   "drift": 7.60078260363e-05,
+   "norm": 1.01564268107e-09
+  },
+  "heat172_8": {
+   "three_missed": 804,
+   "three": 1456,
+   "five_missed": 15,
+   "trips": 20443,
+   "five_trips": 1451,
+   "heat": 4.67635246985,
+   "left_core": 0.8058002711504058,
+   "over_gross": 0.00045750158683657003,
+   "from_hands": 0.01668126073142262,
+   "pilots": -5.43803761082,
+   "spins": 0.852269996038,
+   "hands": -0.0780074548216,
+   "drift": 0.000158959529007,
+   "norm": 3.27346949547e-09
+  }
+ },
+ "long": {
+  "matched170": [
+   51,
+   101,
+   176
+  ],
+  "teeth170": [
+   40,
+   76,
+   100
+  ],
+  "matched172": [
+   46,
+   103,
+   174
+  ],
+  "teeth172": [
+   30,
+   56,
+   93
+  ]
+ },
+ "sizes": {
+  "original170_4096": 1304,
+  "matched170_4096": 114,
+  "teeth170_4096": 48,
+  "original170_2048": 1026,
+  "matched170_2048": 243,
+  "teeth170_2048": 65,
+  "original172_4096": 1289,
+  "matched172_4096": 112,
+  "teeth172_4096": 45,
+  "original172_2048": 1049,
+  "matched172_2048": 247,
+  "teeth172_2048": 87
+ }
+}
