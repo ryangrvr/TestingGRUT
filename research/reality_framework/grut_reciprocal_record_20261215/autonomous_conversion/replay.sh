@@ -14,7 +14,8 @@ cmp "$w/forecast.json" forecast.json
 python thermal.py "$p" "$w"
 python extra.py "$p" "$w" blank
 python pulse.py "$p" "$w"
-python pulse.py "$p" "$w" target
+# pulse.py defines the stretched reference but its main block never calls it.
+python -c "import sys;from pulse import *;target(*args())" "$p" "$w"
 python quantum.py "$p" "$w"
 python extra.py "$p" "$w" stretched
 python clock.py "$p" "$w"
@@ -24,3 +25,9 @@ python transfer.py "$c" "$w" test
 python transit.py "$p" "$w"
 python dispersion.py "$w"
 python score.py "$p" "$w"
+python check_contacts.py "$w" 100000
+python baseline.py "$w"
+python verify.py "$w"
+for f in scores transfer delay dispersion check_contacts baseline;do
+    cmp "$w/$f.json" "$f.json" || { echo "Machine or replay differs for $f.json. Inspect before use." >&2;exit 1; }
+done

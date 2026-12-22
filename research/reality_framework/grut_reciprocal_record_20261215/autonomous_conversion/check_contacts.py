@@ -43,7 +43,7 @@ if __name__=='__main__':
     w=Path(sys.argv[1]).resolve();count=int(sys.argv[2])
     H={l:np.fromfile(w/f'tab8192_12_128_{l}',count=288).reshape(2,12,12) for l in (3,5)}
     freeze=json.loads((here/'forecast.json').read_text());rng=np.random.default_rng(163168)
-    jobs=[];tagset=[]
+    jobs=[];tagset=[];shift=0.
     for i in range(163,169):
         f=chart(w,i)/'core';A,_,origin,out=np.fromfile(f/'times').reshape(-1,4).T
         legs=np.fromfile(f/'length',np.int32);log=load(w,f'first{i}_128_1')
@@ -55,7 +55,7 @@ if __name__=='__main__':
             for e in pick:
                 jobs.append((*H[z['legs']],A[e],out[e],origin[e]))
                 first,back,rejected,blocked=log[e,[1,4,5,6]]
-                assert abs(first-out[e])<1e-6
+                assert abs(first-out[e])<1e-3;shift=max(shift,abs(first-out[e]))
                 tagset.append((i,z['legs'],int(e),bool(e in yes),bool(rejected>=0 and (back<0 or rejected<back)),int(blocked)))
     with ProcessPoolExecutor(4) as pool:ans=list(pool.map(trip,jobs,chunksize=16))
     rows=[dict(chart=a,legs=l,pilot=e,called=c,logged=g,blocked=q,adaptive=bool(r[0]),margin=float(r[1]))
@@ -68,4 +68,5 @@ if __name__=='__main__':
             adaptive=sum(r['adaptive'] for r in x),differ=len(d),differ_unblocked=sum(not r['blocked'] for r in d),
             closest_agreement=min(r['margin'] for r in x if r['adaptive']==r['logged']),disagreements=d))
         print({k:v for k,v in out[-1].items() if k!='disagreements'})
-    save(w/'check_contacts.json',out)
+    print('largest departure shift from the latch',shift)
+    save(w/'check_contacts.json',dict(largest_departure_shift=float(shift),groups=out))

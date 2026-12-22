@@ -1,0 +1,732 @@
+{
+ "rules": [
+  {
+   "legs": 3,
+   "cost": 0.0011882272066589413,
+   "delay": 0.0012076483946092953,
+   "quadrature_error": 5.5645227032486304e-15,
+   "lower_period": 0.05609130790160969
+  },
+  {
+   "legs": 5,
+   "cost": 0.0023108618771848634,
+   "delay": 0.0023656501370293848,
+   "quadrature_error": 5.577379126402362e-15,
+   "lower_period": 0.05661199261183256
+  }
+ ],
+ "scores": [
+  {
+   "chart": 169,
+   "a": 5,
+   "legs": 3,
+   "primary_pass": null,
+   "rows": [
+    {
+     "k": 128,
+     "latch": true,
+     "n": 1240,
+     "resolved": 1240,
+     "rejected": 51,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 31,
+     "released_fail": 20,
+     "unconditional": {
+      "tp": 50,
+      "fp": 5,
+      "fn": 1,
+      "tn": 1184,
+      "precision": 0.9090909090909091,
+      "recall": 0.9803921568627451
+     },
+     "conditional": {
+      "tp": 51,
+      "fp": 0,
+      "fn": 0,
+      "tn": 1189,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 64,
+     "latch": true,
+     "n": 1240,
+     "resolved": 1240,
+     "rejected": 51,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 31,
+     "released_fail": 20,
+     "unconditional": {
+      "tp": 50,
+      "fp": 5,
+      "fn": 1,
+      "tn": 1184,
+      "precision": 0.9090909090909091,
+      "recall": 0.9803921568627451
+     },
+     "conditional": {
+      "tp": 51,
+      "fp": 0,
+      "fn": 0,
+      "tn": 1189,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 128,
+     "latch": false,
+     "n": 1240,
+     "resolved": 1240,
+     "rejected": 51,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 31,
+     "released_fail": 20,
+     "unconditional": {
+      "tp": 50,
+      "fp": 5,
+      "fn": 1,
+      "tn": 1184,
+      "precision": 0.9090909090909091,
+      "recall": 0.9803921568627451
+     },
+     "conditional": {
+      "tp": 51,
+      "fp": 0,
+      "fn": 0,
+      "tn": 1189,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "chart": 169,
+   "a": 5,
+   "legs": 5,
+   "primary_pass": null,
+   "rows": [
+    {
+     "k": 128,
+     "latch": true,
+     "n": 22,
+     "resolved": 22,
+     "rejected": 2,
+     "disagreements": 0,
+     "blocked": 14,
+     "reflected_fail": 2,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "tn": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.5
+     },
+     "conditional": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 64,
+     "latch": true,
+     "n": 22,
+     "resolved": 22,
+     "rejected": 2,
+     "disagreements": 0,
+     "blocked": 14,
+     "reflected_fail": 2,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "tn": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.5
+     },
+     "conditional": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 128,
+     "latch": false,
+     "n": 22,
+     "resolved": 22,
+     "rejected": 2,
+     "disagreements": 0,
+     "blocked": 14,
+     "reflected_fail": 2,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "tn": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.5
+     },
+     "conditional": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "chart": 162,
+   "a": 5,
+   "legs": 3,
+   "primary_pass": null,
+   "rows": [
+    {
+     "k": 128,
+     "latch": true,
+     "n": 1265,
+     "resolved": 1265,
+     "rejected": 64,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 27,
+     "released_fail": 37,
+     "unconditional": {
+      "tp": 58,
+      "fp": 0,
+      "fn": 6,
+      "tn": 1201,
+      "precision": 1.0,
+      "recall": 0.90625
+     },
+     "conditional": {
+      "tp": 63,
+      "fp": 0,
+      "fn": 1,
+      "tn": 1201,
+      "precision": 1.0,
+      "recall": 0.984375
+     }
+    },
+    {
+     "k": 64,
+     "latch": true,
+     "n": 1265,
+     "resolved": 1265,
+     "rejected": 64,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 27,
+     "released_fail": 37,
+     "unconditional": {
+      "tp": 58,
+      "fp": 0,
+      "fn": 6,
+      "tn": 1201,
+      "precision": 1.0,
+      "recall": 0.90625
+     },
+     "conditional": {
+      "tp": 63,
+      "fp": 0,
+      "fn": 1,
+      "tn": 1201,
+      "precision": 1.0,
+      "recall": 0.984375
+     }
+    },
+    {
+     "k": 128,
+     "latch": false,
+     "n": 1265,
+     "resolved": 1265,
+     "rejected": 64,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 27,
+     "released_fail": 37,
+     "unconditional": {
+      "tp": 58,
+      "fp": 0,
+      "fn": 6,
+      "tn": 1201,
+      "precision": 1.0,
+      "recall": 0.90625
+     },
+     "conditional": {
+      "tp": 63,
+      "fp": 0,
+      "fn": 1,
+      "tn": 1201,
+      "precision": 1.0,
+      "recall": 0.984375
+     }
+    }
+   ]
+  },
+  {
+   "chart": 162,
+   "a": 5,
+   "legs": 5,
+   "primary_pass": null,
+   "rows": [
+    {
+     "k": 128,
+     "latch": true,
+     "n": 29,
+     "resolved": 29,
+     "rejected": 1,
+     "disagreements": 0,
+     "blocked": 6,
+     "reflected_fail": 1,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 28,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "tn": 27,
+      "precision": 0.5,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 64,
+     "latch": true,
+     "n": 29,
+     "resolved": 29,
+     "rejected": 1,
+     "disagreements": 0,
+     "blocked": 6,
+     "reflected_fail": 1,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 28,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "tn": 27,
+      "precision": 0.5,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 128,
+     "latch": false,
+     "n": 29,
+     "resolved": 29,
+     "rejected": 1,
+     "disagreements": 0,
+     "blocked": 6,
+     "reflected_fail": 1,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 28,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "tn": 27,
+      "precision": 0.5,
+      "recall": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "chart": 169,
+   "a": 8,
+   "legs": 3,
+   "primary_pass": true,
+   "rows": [
+    {
+     "k": 128,
+     "latch": true,
+     "n": 202,
+     "resolved": 202,
+     "rejected": 12,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 6,
+     "released_fail": 6,
+     "unconditional": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "tn": 190,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "tn": 190,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 64,
+     "latch": true,
+     "n": 202,
+     "resolved": 202,
+     "rejected": 12,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 6,
+     "released_fail": 6,
+     "unconditional": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "tn": 190,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "tn": 190,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 128,
+     "latch": false,
+     "n": 202,
+     "resolved": 202,
+     "rejected": 12,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 6,
+     "released_fail": 6,
+     "unconditional": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "tn": 190,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "tn": 190,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "chart": 169,
+   "a": 8,
+   "legs": 5,
+   "primary_pass": null,
+   "rows": [
+    {
+     "k": 128,
+     "latch": true,
+     "n": 3,
+     "resolved": 3,
+     "rejected": 1,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 1,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 64,
+     "latch": true,
+     "n": 3,
+     "resolved": 3,
+     "rejected": 1,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 1,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 128,
+     "latch": false,
+     "n": 3,
+     "resolved": 3,
+     "rejected": 1,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 1,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "chart": 162,
+   "a": 8,
+   "legs": 3,
+   "primary_pass": true,
+   "rows": [
+    {
+     "k": 128,
+     "latch": true,
+     "n": 197,
+     "resolved": 197,
+     "rejected": 3,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 1,
+     "released_fail": 2,
+     "unconditional": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 194,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 194,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 64,
+     "latch": true,
+     "n": 197,
+     "resolved": 197,
+     "rejected": 3,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 1,
+     "released_fail": 2,
+     "unconditional": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 194,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 194,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    {
+     "k": 128,
+     "latch": false,
+     "n": 197,
+     "resolved": 197,
+     "rejected": 3,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 1,
+     "released_fail": 2,
+     "unconditional": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 194,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "conditional": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 194,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "chart": 162,
+   "a": 8,
+   "legs": 5,
+   "primary_pass": null,
+   "rows": [
+    {
+     "k": 128,
+     "latch": true,
+     "n": 5,
+     "resolved": 5,
+     "rejected": 0,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 0,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5,
+      "precision": null,
+      "recall": null
+     },
+     "conditional": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5,
+      "precision": null,
+      "recall": null
+     }
+    },
+    {
+     "k": 64,
+     "latch": true,
+     "n": 5,
+     "resolved": 5,
+     "rejected": 0,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 0,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5,
+      "precision": null,
+      "recall": null
+     },
+     "conditional": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5,
+      "precision": null,
+      "recall": null
+     }
+    },
+    {
+     "k": 128,
+     "latch": false,
+     "n": 5,
+     "resolved": 5,
+     "rejected": 0,
+     "disagreements": 0,
+     "blocked": 0,
+     "reflected_fail": 0,
+     "released_fail": 0,
+     "unconditional": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5,
+      "precision": null,
+      "recall": null
+     },
+     "conditional": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5,
+      "precision": null,
+      "recall": null
+     }
+    }
+   ]
+  }
+ ]
+}
