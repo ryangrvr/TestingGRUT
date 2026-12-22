@@ -25,3 +25,7 @@ Charts 162 to 169 were regrown from their seeds with the committed growth, routi
 8. The local dispersion check kicks the deepest admitted pair, lowest index first, with the sign of the coupling. It reports when less than half of the energy remains on the pair and within two and four raw steps.
 
 No threshold will be changed after this commit. A code error found later will be corrected in a separate commit and described.
+
+## Correction after the first launch
+
+The transfer run stopped on chart 164 before computing a history. The parent constructor requires a three-leg pilot within four sites of the origin and stores it as a seed for an older experiment. Chart 164 has none; its nearest is 5.8 sites away. The seed is not read by any calculation in this test. [timing_open.py](timing_open.py) builds the same solver from a scratch copy with only that condition removed. Outputs already written for the other charts are kept and compared byte for byte with the new build. This was committed before any contact on charts 163 to 168 was read or scored.

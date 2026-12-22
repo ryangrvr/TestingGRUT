@@ -19,6 +19,7 @@ python quantum.py "$p" "$w"
 python extra.py "$p" "$w" stretched
 python clock.py "$p" "$w"
 python delay.py "$p" "$w"
+python timing_open.py "$w"
 python transfer.py "$c" "$w" test
 python transit.py "$p" "$w"
 python dispersion.py "$w"
