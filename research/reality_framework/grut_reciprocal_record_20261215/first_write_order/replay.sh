@@ -8,3 +8,5 @@ python once.py "$1" score
 python after.py "$1/after"          # written after the first freeze: the derivation checked on raw worlds
 python second/twice.py "$1/second" run
 python second/twice.py "$1/second" score
+python second/longer.py "$1/second" run      # written after the second scored run: why gates 5 to 7 failed
+python second/longer.py "$1/second" read

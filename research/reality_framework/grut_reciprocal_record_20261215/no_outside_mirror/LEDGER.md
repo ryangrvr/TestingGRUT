@@ -52,7 +52,7 @@ The mirror also bears on becoming. GRUT's [first-write theorem](../live_closure/
 
 *Proof.* A new record means two preparations that give the same reading before the write and different readings after. The write is reversible, so they already differed. Before it, the mirror could not tell them apart. ∎
 
-Turned around, a mirror that shows everything can record nothing new. In a world of this kind something new can be recorded only while the picture is incomplete, and each new record is one more thing to be seen. This is a small counting result, close to [Breuer's](https://www.cambridge.org/core/journals/philosophy-of-science/article/impossibility-of-accurate-state-selfmeasurements/80B368D210379DA587D41603B551B95D) work on self-measurement. It says that a blind spot is needed for unfolding. It does not say that unfolding must happen, or why it began. That would take a law that drives the network to complete its own picture, and GRUT has none yet.
+Turned around, a mirror that shows everything can record nothing new. In a world of this kind something new can be recorded only while the picture is incomplete, and each new record is one more thing to be seen. This is a small counting result, close to [Breuer's](https://www.cambridge.org/core/journals/philosophy-of-science/article/impossibility-of-accurate-state-selfmeasurements/80B368D210379DA587D41603B551B95D) work on self-measurement. It says that a blind spot is needed for unfolding. It does not say that unfolding must happen, or why it began. That would take a law that drives the network to complete its own picture, and GRUT has none yet. The first write is no help here. [Every history it allows can be read backwards](../first_write_order/DERIVATION.md#4-what-does-not-follow) and is equally good.
 
 ## Next
 
@@ -66,9 +66,13 @@ The first gate comes first. If no local rule of the kind GRUT allows can pass it
 
 **The first gate has been tried and is not passed.** [Result, 23 December](../intrinsic_3d_survival/REPORT.md). A network whose only distances are its links collapses under free swaps, under unordered local moves and under birth order alone. It keeps one extended body when each wall inside a moment has one cell before it and one after. Distances in that body still grow too slowly for three dimensions at the sizes we could run. Published runs with four-dimensional cells do better, so the route stays open.
 
-Nothing has left this page. Adopting such a network would add two rules:
+Nothing has left this page. Adopting such a network would add these:
 
 - **Cells.** Five sites, all linked to each other. This supplies the dimension at the smallest scale.
-- **One-way order.** One cell before each wall and one after. It resembles the first write, but has not been derived from it.
+- **One record for each piece.** Every site, link and wall of a cell carries one smallest record, and a cell writes every piece it does not receive.
 
-Line 5, a supplied order, would stay. In two dimensions of space plus time a [preferred slicing into moments is not needed](https://arxiv.org/abs/1307.5469), which is a hint that it might one day go.
+The one-way order itself, one cell before each wall and one after, does not have to be added. It has been [derived from the first write](../first_write_order/DERIVATION.md) given those two, along with the overall shape of space, which must be a sphere. A second write in the smallest slot erases the first, so every piece is written once.
+
+**Line 5 stays, and is now sharper.** [Tests of the derived rule](../first_write_order/REPORT.md) separate order from pace. With the first write alone, time winds through all of space like a thread. With a shared clock alone, everything happens at once. With both, one round body forms, though its growth law is not yet shown. So GRUT needs a pace as well as an order, and the clock that supplied it was shared by the whole world. A clock read from inside is still missing.
+
+The first gate asks for three dimensions of space, and those need four-dimensional cells. Such worlds do not settle with the computing we have, so the gate stays open. In two dimensions of space plus time a [preferred slicing into moments is not needed](https://arxiv.org/abs/1307.5469), which is a hint that it might one day go.
