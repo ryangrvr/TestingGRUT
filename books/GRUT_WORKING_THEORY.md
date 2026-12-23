@@ -2,7 +2,7 @@
 title: Grand Responsive Universe Theory
 subtitle: A Working Framework for Physical Organization, Historical Identity, and Emergent Causal Structure
 author: D. Ryan Grover for the GRUT research program
-date: Living manuscript after Research Edition 1.0-r2 · 21 December 2026
+date: Living manuscript after Research Edition 1.0-r2 · 23 December 2026
 lang: en-US
 documentclass: book
 classoption: [oneside, openany]
@@ -77,7 +77,7 @@ pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-w
 
 # Abstract
 
-**Current candidate, 23 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. A [reversible return calculation](#when-the-links-return) recovers a complete network after withdrawal but changes the wave already moving through it. A [finite replacement line](#what-a-replacement-must-carry) carries a longer pulse within the 10% tolerance on four new networks. In a [collective test](#when-the-wave-moves-the-network) the wave acts back on each moving link. A strong disturbance turned one pilot around on four networks while distant pulse readings changed by at most 0.121%. A proposed periodic bank paid the stage inertia in two prepared tests. In [repeated service](#can-the-interior-cool-and-keep-a-signal) the original hot banks disrupt renewal. A symmetric extension transports most of a single heat deposit out of the interior and protects quiet renewal on two charts. Both active early pulses miss the distant signal target. On a [finite quantum supply](#can-the-clock-run-on-a-finite-supply) a waiting chamber of the right length cut the moving parts that ever arrive late from 57.9% to 3.4% on four new networks. The chamber was put in by hand, late parts still spoil the signal at their own ends, and repair cannot supply the heat the test asked for. Sustained cooling and three resolved global lines remain open. The archival edition and previous research alternatives remain identifiable below.
+**Current candidate, 23 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. A [reversible return calculation](#when-the-links-return) recovers a complete network after withdrawal but changes the wave already moving through it. A [finite replacement line](#what-a-replacement-must-carry) carries a longer pulse within the 10% tolerance on four new networks. In a [collective test](#when-the-wave-moves-the-network) the wave acts back on each moving link. A strong disturbance turned one pilot around on four networks while distant pulse readings changed by at most 0.121%. A proposed periodic bank paid the stage inertia in two prepared tests. In [repeated service](#can-the-interior-cool-and-keep-a-signal) the original hot banks disrupt renewal. A symmetric extension transports most of a single heat deposit out of the interior and protects quiet renewal on two charts. Both active early pulses miss the distant signal target. On a [finite quantum supply](#can-the-clock-run-on-a-finite-supply) a waiting chamber of the right length cut the moving parts that ever arrive late from 57.9% to 3.4% on four new networks. The chamber was put in by hand, late parts still spoil the signal at their own ends, and repair cannot supply the heat the test asked for. For [gravity](#what-gravity-asks-of-the-network), fixed lattice axes give the tensor wave a mass. In a network whose sites can move, no mass was measurable. That motion is supplied and growth has yet to produce it. Sustained cooling and three resolved global lines remain open. The archival edition and previous research alternatives remain identifiable below.
 
 The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. Renewal restores one of two unknown historical classical contents when enough encoded information survives the declared damage. A stationary model joins unmarked graph formation, two paid repairs, and delivery of the restored history through a physical return-and-release sequence. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
 
@@ -543,9 +543,46 @@ The 0.203% and 0.210% in the section on cooling belong to the earlier device wit
 
 The chamber length and the teeth are supplied. A chamber 1.2% too short loses most of the gain, so this is a precise setting that growth has yet to explain. The spin tables cover three- and five-leg paths. Four of the twenty new charts contain a seven-leg path and were left out of the main test for that reason, before any motion was computed. Entanglement between paths is not included. No outside group has repeated these calculations. The B/C verdict stands, and the number of confirmed novel predictions is still zero.
 
+### What gravity asks of the network
+
+A gravitational wave stretches space one way and squeezes it the other. In Einstein's theory a very long wave costs almost nothing to start, which is why gravity reaches across the universe. We asked whether a wave on the GRUT lattice has this property. On fixed axes it does not. If the network can flow, no cost remains that we can measure. [Fixed axes][Gravity-Report] · [Flowing network][Flow-Report]
+
+#### Fixed axes give the wave a mass
+
+The tensor waves of the coframe model keep their share $5/17$ of the response at every wavelength. That calculation was classical. Each wave also has zero-point energy, and on a lattice this energy depends on how space is sheared against the axes. A uniform shear then costs energy at every size, and the gap settles at 0.4575 in units where the wave speed, the spacing and $\hbar$ are one. An exact calculation on eight sites agrees within 0.2%.
+
+Larger witness banks do not help. The recorded gap of 1.174 at pump 128 comes from the finite bank and falls toward zero as the pump grows. The lattice part stays. If the spacing is read as a length in our space, the observed limit on the graviton's mass would require it to be at least about a nanometer. This is a rough estimate, and it rules out the version with fixed axes and nothing tuned.
+
+#### A network that flows does not
+
+A crystal resists shear and a liquid does not. We let the sites move, with links formed between whichever sites are near, and computed the ground state of sites and waves together. The table gives the energy per site for a shear of mean square one.
+
+| Network | Uniform shear | Tensor wave |
+|---|---:|---:|
+| Pinned lattice, side 5 | 0.311 | 0.320 |
+| Flowing, side 5 | $-0.001\pm0.002$ | $0.001\pm0.002$ |
+| Same rule, frozen into a crystal, side 4 | $0.220\pm0.005$ | $0.240\pm0.006$ |
+
+All eight conditions fixed in advance were met. The wave's gap is below 0.06, where the pinned lattice of this test has 0.61. A network of random but frozen sites has no average cost either, but its uneven pushes would bend space by order one at about 3,000 spacings. Motion removes the cost, as measured here, and should average out the pushes. [What was fixed in advance][Flow-Test] · [Scores][Flow-Scores]
+
+The original GRUT used crystallinity and fluidity as images of the vacuum. Here they have a definite meaning. In this model, gravity needs the fluid side.
+
+#### What this does not give
+
+Four problems remain, and the first is GRUT's own.
+
+- **The motion is supplied.** The grown networks repair their links and their sites stay put. A growth law has to produce the motion.
+- **Vacuum energy.** The network is held in a box. Its zero-point energy would curve space about as strongly as the mass that was removed.
+- **Equal speeds.** A liquid has a rest frame, and nothing yet makes gravity and light travel at the same speed.
+- **A sound wave.** The liquid carries a scalar wave that Einstein gravity lacks.
+
+The metric, the tensor waves and their constraints are supplied, and damping was not measured. The B/C verdict stands, with zero confirmed novel predictions.
+
 ### What GRUT must explain next
 
 A closed renewal law must show how energy enters a mode that can carry it outward. In the design tested here the work of repair cannot be that energy, because each trip returns what it spends. The law needs a supply with its own account, or a much cheaper cycle. It must also derive the length of the lower chamber, which is now the most exact setting the network asks for. Follow successive repairs without preparing the internal phases anew and measure the net outward flux, signal fidelity and all return costs in the same trajectory. The clock, routes, pressure during withdrawal and magnetic memory still need a common accounting. The three global resonances and the derivation of the neutral continuum action from the network remain open.
+
+For gravity, the next question is whether growth can produce a network whose sites move and that holds itself together without a box. The first would supply the flow that a massless wave needs. The second would remove the pressure, which is the most direct way to approach the vacuum energy.
 
 The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
 
@@ -677,8 +714,11 @@ The model selects a material law under stated symmetry and response requirements
 8. A minimum-state theorem for an internal witness and a stationary formation, readout and reset of a bounded joint record. [Distinction-to-unit result][Relational-unit]
 9. A finite-frequency obstruction to matching two frozen bypass settings using static stiffness alone, a two-mode resource test and two explicit examples showing why the same flat TT cut leaves the first relaxation weight undetermined. [Network calculation][Phase-Math] · [Cut calculation][Phase-Cut]
 10. A rule for a finite-supply clock in which each trip is a fresh risk of arriving late, a chamber length that cancels most of it, and forecasts of the first missed gates on new networks. [Timing tests][Clock-Report]
+11. A calculation showing that fixed lattice axes give the tensor wave a mass through its own zero-point energy, and that the mass falls below detection when the sites can move. [Fixed axes][Gravity-Report] · [Flowing network][Flow-Report]
 
 ## Index of Principal Quantitative Results
+
+**Tensor mass on fixed and flowing networks.** On fixed axes the uniform gap is 0.4575 from side 16 to infinite size. In the test with movable sites it is 0.61 when they are pinned and below 0.06 when they flow. The mobility is supplied. [Gravity and the network](#what-gravity-asks-of-the-network)
 
 **Repeated renewal and response.** On two 65,536-site charts a symmetric transport hypothesis supports 24,000 and 24,531 quiet trips after one heat deposit. Active early pulses miss the distant target on both. The finite spin calculation brackets the pilot work limit at 311 and 312 quanta per internal stage. On a finite supply of $s=8192$ per stage, a computed chamber length cuts three-leg pilots that ever miss a gate by time 900 from 57.9% to 3.4%, and teeth on a heavy hand to 2.0%, on 5,850 paths. Unspent formation energy is 11% of the gross repair work of one run. In a different sector two positive continuations of the same flat cut assign 32.09% and 68.49% to the first pole at unit dimensionless lag. [Scores][Phase-Report] · [Finite supply][Clock-Report] · [Scope of the pole calculation][Phase-Cut]
 
@@ -2846,3 +2886,7 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [Clock-Test]: https://github.com/ryangrvr/TestingGRUT/blob/c0d6564c70f6a6fa7dd97e6e193c909ea6cd261c/research/reality_framework/grut_reciprocal_record_20261215/closed_escapement/TEST.md
 [Carry-Test]: https://github.com/ryangrvr/TestingGRUT/blob/c0d6564c70f6a6fa7dd97e6e193c909ea6cd261c/research/reality_framework/grut_reciprocal_record_20261215/closed_escapement/CARRY_TEST.md
 [Carry-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/c0d6564c70f6a6fa7dd97e6e193c909ea6cd261c/research/reality_framework/grut_reciprocal_record_20261215/closed_escapement/carry.json
+[Gravity-Report]: https://github.com/ryangrvr/TestingGRUT/blob/d02d746afd0a4b314109123c56d02cb462fa2a3d/research/reality_framework/grut_reciprocal_record_20261215/gravity_bridge/REPORT.md
+[Flow-Report]: https://github.com/ryangrvr/TestingGRUT/blob/d02d746afd0a4b314109123c56d02cb462fa2a3d/research/reality_framework/grut_reciprocal_record_20261215/gravity_bridge/flowing/REPORT.md
+[Flow-Test]: https://github.com/ryangrvr/TestingGRUT/blob/d02d746afd0a4b314109123c56d02cb462fa2a3d/research/reality_framework/grut_reciprocal_record_20261215/gravity_bridge/flowing/TEST.md
+[Flow-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/d02d746afd0a4b314109123c56d02cb462fa2a3d/research/reality_framework/grut_reciprocal_record_20261215/gravity_bridge/flowing/flow.json
