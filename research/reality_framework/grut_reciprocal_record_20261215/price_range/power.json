@@ -1,0 +1,60 @@
+{
+ "expected_error_percent": {
+  "duration": [
+   0.71,
+   0.87,
+   1.07,
+   1.63
+  ],
+  "distance": [
+   0.25,
+   0.29,
+   0.34,
+   0.5
+  ]
+ },
+ "verdicts": {
+  "ordinary, exactly": {
+   "a range": 0.707,
+   "a point, not a range": 0.033,
+   "no range": 0.0,
+   "undecided": 0.26
+  },
+  "ordinary, with a fixed length of +1.5 added to every distance": {
+   "a range": 0,
+   "a point, not a range": 0.0,
+   "no range": 1.0,
+   "undecided": 0
+  },
+  "volume ordinary, distances with a steady power of 0.21": {
+   "a range": 0,
+   "a point, not a range": 0,
+   "no range": 1.0,
+   "undecided": 0
+  },
+  "volume ordinary, distances slipping as at a = -8": {
+   "a range": 0,
+   "a point, not a range": 0,
+   "no range": 1.0,
+   "undecided": 0
+  },
+  "volume ordinary, distances passing 0.25 on the way down: 0.27, 0.25, 0.23": {
+   "a range": 0,
+   "a point, not a range": 0.057,
+   "no range": 0.936,
+   "undecided": 0.007
+  },
+  "everything as at a = -8: duration 0.278, distances slipping": {
+   "a range": 0,
+   "a point, not a range": 0,
+   "no range": 1.0,
+   "undecided": 0
+  },
+  "distances ordinary, duration 0.30": {
+   "a range": 0,
+   "a point, not a range": 0.048,
+   "no range": 0.943,
+   "undecided": 0.01
+  }
+ }
+}
