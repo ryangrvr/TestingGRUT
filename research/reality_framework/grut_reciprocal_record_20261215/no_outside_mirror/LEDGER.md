@@ -54,6 +54,8 @@ The mirror also bears on becoming. GRUT's [first-write theorem](../live_closure/
 
 Turned around, a mirror that shows everything can record nothing new. In a world of this kind something new can be recorded only while the picture is incomplete, and each new record is one more thing to be seen. This is a small counting result, close to [Breuer's](https://www.cambridge.org/core/journals/philosophy-of-science/article/impossibility-of-accurate-state-selfmeasurements/80B368D210379DA587D41603B551B95D) work on self-measurement. It says that a blind spot is needed for unfolding. It does not say that unfolding must happen, or why it began. That would take a law that drives the network to complete its own picture, and GRUT has none yet. The first write is no help here. [Every history it allows can be read backwards](../first_write_order/DERIVATION.md#4-what-does-not-follow) and is equally good.
 
+Records do last for a while. A site, once written, stays part of space while cells come and go, and it limits what can be written there. But everything written is sealed in the end, and a record that lasts a while still does so when the history is read backwards. An arrow would need a record that is never sealed, or a beginning that differs from the end. The rule has neither.
+
 ## Next
 
 Giving each site its own frame is not enough. [It keeps the mass](REPORT.md#5-turning-the-frames-does-not-help). Lines 1 and 2 have to go together, by dropping the separate geometry and reading distance from the links. The tensor waves on line 13 would then have to come out of the wiring. A test has to pass three gates at once:
@@ -70,6 +72,8 @@ Nothing has left this page. Adopting such a network would add these:
 
 - **Cells.** Five sites, all linked to each other. This supplies the dimension at the smallest scale.
 - **One record for each piece.** Every site, link and wall of a cell carries one smallest record, and a cell writes every piece it does not receive.
+- **Every order counts.** Each order in which a world can be written is counted, and not only each finished history. The pace rests on this.
+- **Two prices,** one for cells and one for sites. The first only sets the size. The second changes what kind of world settles.
 
 The one-way order itself, one cell before each wall and one after, does not have to be added. It has been [derived from the first write](../first_write_order/DERIVATION.md) given those two, along with the overall shape of space, which must be a sphere. A second write in the smallest slot erases the first, so every piece is written once.
 
