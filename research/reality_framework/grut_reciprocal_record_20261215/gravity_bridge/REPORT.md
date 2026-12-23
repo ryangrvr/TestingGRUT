@@ -82,6 +82,8 @@ Three ways out remain, and none is free:
 
 The third is the one that belongs to GRUT, because its networks grow and rewire. If links re-form so that their spacing stays even in the metric $q$, the zero-point energy per volume no longer depends on the shear. Whether live rewiring does this fast enough, and without damping the wave, has not been computed.
 
+**Added later on 23 December.** We then tested this. In a network whose sites can move, the cost of a shear disappears and the gap falls below 0.06. The motion itself is a supplied rule. [Flowing network](flowing/REPORT.md)
+
 ## 5. Limits
 
 The estimate is leading order in $1/I$. The eight-site check is exact for the shear and its waves with their speed law, and leaves out scattering between waves. The metric, the torsion energy, the constraints and the local inertia are supplied, as before. Gates 2 to 4 were not started. Gate 3 asks for a wave that stays massless at zero field, and on fixed axes this floor already answers that.
