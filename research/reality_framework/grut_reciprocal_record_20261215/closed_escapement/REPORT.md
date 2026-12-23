@@ -7,6 +7,7 @@
 | Why does the finite clock slip? | The spins slow each ramp a little. Each trip is then a fresh risk of arriving after the gate shuts. A forecast from that rule matched the counts of late pilots within 12% at every time |
 | Can the slip be removed? | **Mostly.** A lower chamber of the right computed length cuts the pilots that ever slip from 58% to 3.4%. Weak teeth on a recoiling hand bring that to 2.0% |
 | Does it keep service? | **No.** Some pilots still slip on every chart, and they keep slipping at a steady rate |
+| Does it carry a distant signal? | **No.** The change falls by 43% late in the run but misses its limit in 15 of 16 cases. Added 23 December, [section 7](#7-the-distant-signal-tested-afterwards) |
 | Can the hands pay for heat? | **No.** They supply about 2% of it. Once the pilots pay for noticeable heat, the clock fails |
 
 Both added parts are supplied by hand. Nothing here shows that growth would produce them.
@@ -85,6 +86,34 @@ The rule gives counts. After the first trips it does not say which pilots.
 
 Its finite-stock table used six spin levels. Each ramp leaves a small ripple in the spins, and six levels put the ripple's frequency 2% off, so its effect on later trips was wrong. First trips and the first-contact forecasts are unaffected. At $s=8192$ on chart 169 it reported 973 pilots with a missed gate, and the better figure is about 890. That test's verdict, that no size keeps service, stands. A dated note has been added there.
 
+## 7. The distant signal, tested afterwards
+
+23 December 2026. This was [fixed](CARRY_TEST.md) in commit `a05167c9` before any signal was computed on these charts, and scored once. A pulse was sent from the center of each core and read four or more links away. The change is measured against an ideal clock that is always on time.
+
+**The rebuilt clock does not carry the signal cleanly.** With teeth, one case in sixteen met the 0.1% limit.
+
+| Launch | Original | Matched chamber | With teeth |
+|---|---:|---:|---:|
+| Start | 0.66% | 0.43% | 0.43% |
+| Time 849 | 1.77% | 1.29% | 1.00% |
+
+Entries are root mean squares over four charts and two pulse lengths.
+
+| Gate | Result |
+|---|---|
+| Change below 0.1% everywhere | **Failed**, largest 1.68%. Expected |
+| Core readings within 10% of the stationary prediction | **Failed**, largest 15.3%. We expected a narrow pass |
+| At the late launch, at most 0.75 of the original's change | Passed, 0.57 |
+| At least 85% of the squared change at the ends of late paths | Passed, 99.8% and 92.1% |
+| Below 0.4% once those ends are left out | **Failed**, largest 0.48%. We expected a pass |
+| Step size and energy | Passed |
+
+- **The damage is local.** A late path changes the reading at its own two ends and almost nowhere else. At the early launch one to five late pilots per chart make nearly all of the change.
+- **So counting late pilots is not enough.** The chamber cut them from about 50 to about 3 per chart in the first pulse, and the change fell only by a third. One late pilot near the source is enough to fail. On chart 173 the long early pulse was disturbed more with the new chamber than without it.
+- **Paths that miss nothing also contribute.** A gate admits a pilot up to one thirty-sixth of a cycle off its time. On the worst case the largest such changes sit at the ends of five-leg paths.
+
+The 0.203% to 0.210% quoted in the working theory belongs to an earlier device with no finite spins, and is not the baseline for this test. Scores are in [carry.json](carry.json).
+
 ## What this changes
 
 1. The binding limit found last time, timing, is mostly a matter of one length. A finite supply a quarter as large now does better than the full one did before.
@@ -92,7 +121,7 @@ Its finite-stock table used six spin levels. Each ramp leaves a small ripple in 
 3. Repair cannot run on what formation left behind. A lasting version needs an outside supply, or a cycle that costs far less than half a unit per trip.
 4. The chamber length is now the most exact thing the model asks for, and it is put in by hand. The open question is whether growth can set it.
 
-The distant signal was not retested with the new chamber. Entanglement between paths is still left out. The foundational B/C verdict, the count of confirmed novel predictions, which is zero, and the open gravity bridge are unchanged. No outside group has repeated any of this.
+The distant signal, tested afterwards in section 7, is not carried within its limit. Entanglement between paths is still left out. The foundational B/C verdict, the count of confirmed novel predictions, which is zero, and the open gravity bridge are unchanged. No outside group has repeated any of this.
 
 ## Files
 
