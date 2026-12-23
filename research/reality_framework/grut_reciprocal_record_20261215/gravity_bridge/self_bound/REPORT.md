@@ -13,6 +13,8 @@
 
 Binding is now the second supplied ingredient, after mobility. Growth has produced neither.
 
+**Added later on 23 December.** Asking growth to produce the motion turned out to be the wrong question. In the grown networks the mass comes from the direction printed on each link, and it stays when the links change partners freely. The network here has no such labels, but it moves in ordinary space that we supplied. [Labels and the mass](../../no_outside_mirror/REPORT.md)
+
 ## 1. Binding has to be added
 
 Stretching the old network lowers every term of its energy, so it disperses at any mobility. The [proof](TEST.md#1-the-old-network-cannot-hold-itself-together) is three lines. At densities 0.3, 0.6 and 1 its energy per site was 1.24, 2.05 and 2.86.
