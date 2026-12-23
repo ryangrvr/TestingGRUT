@@ -77,7 +77,7 @@ pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-w
 
 # Abstract
 
-**Current candidate, 21 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. A [reversible return calculation](#when-the-links-return) recovers a complete network after withdrawal but changes the wave already moving through it. A [finite replacement line](#what-a-replacement-must-carry) carries a longer pulse within the 10% tolerance on four new networks. In a [collective test](#when-the-wave-moves-the-network) the wave acts back on each moving link. A strong disturbance turned one pilot around on four networks while distant pulse readings changed by at most 0.121%. A proposed periodic bank paid the stage inertia in two prepared tests. In [repeated service](#can-the-interior-cool-and-keep-a-signal) the original hot banks disrupt renewal. A symmetric extension transports most of a single heat deposit out of the interior and protects quiet renewal on two charts. Both active early pulses miss the distant signal target. Sustained cooling and three resolved global lines remain open. The archival edition and previous research alternatives remain identifiable below.
+**Current candidate, 23 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. A [reversible return calculation](#when-the-links-return) recovers a complete network after withdrawal but changes the wave already moving through it. A [finite replacement line](#what-a-replacement-must-carry) carries a longer pulse within the 10% tolerance on four new networks. In a [collective test](#when-the-wave-moves-the-network) the wave acts back on each moving link. A strong disturbance turned one pilot around on four networks while distant pulse readings changed by at most 0.121%. A proposed periodic bank paid the stage inertia in two prepared tests. In [repeated service](#can-the-interior-cool-and-keep-a-signal) the original hot banks disrupt renewal. A symmetric extension transports most of a single heat deposit out of the interior and protects quiet renewal on two charts. Both active early pulses miss the distant signal target. On a [finite quantum supply](#can-the-clock-run-on-a-finite-supply) a waiting chamber of the right length cut the moving parts that ever arrive late from 57.9% to 3.4% on four new networks. The chamber was put in by hand, late parts still spoil the signal at their own ends, and repair cannot supply the heat the test asked for. Sustained cooling and three resolved global lines remain open. The archival edition and previous research alternatives remain identifiable below.
 
 The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. Renewal restores one of two unknown historical classical contents when enough encoded information survives the declared damage. A stationary model joins unmarked graph formation, two paid repairs, and delivery of the restored history through a physical return-and-release sequence. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
 
@@ -489,9 +489,63 @@ Reproducing the harmonic impulse within 0.015% in all four local tests first pas
 
 [Repeated-service experiments][Phase-Report] · [Derivations and assumptions][Phase-Math] · [Reproduction and chronology][Phase-Replay]
 
+### Can the clock run on a finite supply?
+
+The quiet renewals above used ideal springs. Two further tests replaced them with a finite quantum supply and asked two plain questions. Do the moving parts stay in time? Can the network pay for its own renewal? Each test was fixed in the repository before its new cases were computed. [First test][Convert-Report] · [Second test][Clock-Report] · [What was fixed in advance][Clock-Test]
+
+#### Where the clock slips
+
+Each path now carries its own evolving quantum state, a spin of size $s$ holding $2s$ quanta at each stage. The spins slow every ramp by a small amount, about 0.0012 of a hand cycle on a three-leg path at $s=8192$. The gate is open for only 1/36 of a cycle on either side, so a pilot already near the edge arrives late.
+
+The first test failed at every supply from $s=256$ to 8192. By time 900 most pilots had missed a gate. It also produced a usable rule. A pilot's stored phase and the ground energy of its path say in advance whether it will miss its first gate. On six growth histories where this had not been computed, the rule called 253 of 5,636 three-leg pilots. Of these 242 were right, with 262 misses in all.
+
+One count in that test was wrong and has been corrected. Six spin levels put the first spin gap 2% too high, which spoiled the later trips. At $s=8192$ on chart 169 about 890 pilots miss a gate, where the first report said 973. The verdict did not change. [Dated correction][Convert-Report]
+
+#### A chamber of the right length
+
+The lower waiting chamber opens at the first bounce inside its window. It therefore resets the phase on every trip. Lateness does not build up. Each trip carries a fresh risk. That rule forecast the number of late pilots within 12% at five times up to 900. A rival rule in which delays add up was too high by a factor of 4.5 at time 240.
+
+The delay can be cancelled by shortening the lower chamber and widening its opening by amounts computed from the spins. No number was fitted to a missed gate. Weak teeth on a heavier hand then push a late pilot on and hold an early one back, at the hand's expense. The table gives three-leg pilots that ever miss a gate by time 900, on four new charts with 5,850 such paths.
+
+| Arrangement | Missed a gate |
+|---|---:|
+| Original clock | 57.9% |
+| Lower chamber of the computed length | 3.4% |
+| The same, with teeth on a heavy hand | 2.0% |
+| Teeth reversed | 27.7% |
+| Teeth on the original light hand | 36.3% |
+| Chamber 1.2% too short | 46.3% |
+
+With these parts a quarter of the supply does better than the full supply did before. The heavy hand holds the formation energy left unspent at its site. It works as a flywheel and gives up almost none of that energy.
+
+Five-leg paths depend on whether the paths around them are closed at that moment. A forecast that follows those neighbors named 40 first misses among 484 five-leg paths of fourteen new charts. It was right on 39, and 41 occurred. These forecasts concern our own detailed simulation. They are not predictions about an experiment.
+
+#### What still fails
+
+**Pilots keep slipping.** Each ramp leaves about half a percent of a path's spins excited. The ripple survives the wait and disturbs the next ramp. With the ripple removed, 27 pilots slip instead of 197, and none after time 240. The teeth correct the pilot and leave the ripple alone. By time 2700 they had cut the misses only to 57% and 53% of the chamber alone. The gate fixed in advance asked for half.
+
+**Repair does not supply the heat.** A pilot spends half a unit on the way down and gets it back on the way up. Repair in this design returns what it spends. The planned test asked for exported heat equal to 70% of the gross repair work, which is about 11,600 units in one run. All the formation energy left unspent in the core is about 1,270 units, or 11%. At the strongest coupling the heat reached 0.05% of the gross work, the timing failed, and the hands had paid about 2% of it. A lasting network needs an outside supply with its own account, or a cycle that costs far less per trip.
+
+#### Can it still carry a signal?
+
+A pulse sent from the center of each core was read four or more links away and compared with an ideal clock that is always on time. The test was fixed before any signal was computed on the four new charts. [Signal test][Carry-Test] · [Scores][Carry-Scores]
+
+| Launch | Original clock | Chamber alone | Chamber with teeth |
+|---|---:|---:|---:|
+| Start | 0.66% | 0.43% | 0.43% |
+| Time 849 | 1.77% | 1.29% | 1.00% |
+
+The limit was 0.1%, and one case in sixteen met it. One core reading was also off by 15%, beyond the 10% allowed. The damage is local. A late path changes the reading at its own two ends and almost nowhere else, so a single late pilot near the source is enough to spoil a reading. Paths that missed no gate added up to 0.48%, because a gate still admits a pilot slightly early or late.
+
+The 0.203% and 0.210% in the previous section belong to the earlier device with ideal springs. They are not the baseline for these numbers.
+
+#### What was put in by hand
+
+The chamber length and the teeth are supplied. A chamber 1.2% too short loses most of the gain, so this is a precise setting that growth has yet to explain. The spin tables cover three- and five-leg paths. Four of the twenty new charts contain a seven-leg path and were left out of the main test for that reason, before any motion was computed. Entanglement between paths is not included. No outside group has repeated these calculations. The B/C verdict stands, and the number of confirmed novel predictions is still zero.
+
 ### What GRUT must explain next
 
-A closed renewal law must show how the work of repair enters a mode that can carry it outward. Start with the actual work left by a completed repair. Follow successive repairs without preparing the internal phases anew and measure the net outward flux, signal fidelity and all return costs in the same trajectory. The clock, routes, pressure during withdrawal and magnetic memory still need a common accounting. The three global resonances and the derivation of the neutral continuum action from the network remain open.
+A closed renewal law must show how energy enters a mode that can carry it outward. In the design tested here the work of repair cannot be that energy, because each trip returns what it spends. The law needs a supply with its own account, or a much cheaper cycle. It must also derive the length of the lower chamber, which is now the most exact setting the network asks for. Follow successive repairs without preparing the internal phases anew and measure the net outward flux, signal fidelity and all return costs in the same trajectory. The clock, routes, pressure during withdrawal and magnetic memory still need a common accounting. The three global resonances and the derivation of the neutral continuum action from the network remain open.
 
 The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
 
@@ -622,10 +676,11 @@ The model selects a material law under stated symmetry and response requirements
 7. A working reciprocal-record dynamics that derives common carrier and ruler geometry from magnetic flux, writes a recoverable gapped phase, and fixes a polarization-resolved impulse relation. [Selected material theory][Reciprocal-record]
 8. A minimum-state theorem for an internal witness and a stationary formation, readout and reset of a bounded joint record. [Distinction-to-unit result][Relational-unit]
 9. A finite-frequency obstruction to matching two frozen bypass settings using static stiffness alone, a two-mode resource test and two explicit examples showing why the same flat TT cut leaves the first relaxation weight undetermined. [Network calculation][Phase-Math] · [Cut calculation][Phase-Cut]
+10. A rule for a finite-supply clock in which each trip is a fresh risk of arriving late, a chamber length that cancels most of it, and forecasts of the first missed gates on new networks. [Timing tests][Clock-Report]
 
 ## Index of Principal Quantitative Results
 
-**Repeated renewal and response.** On two 65,536-site charts a symmetric transport hypothesis supports 24,000 and 24,531 quiet trips after one heat deposit. Active early pulses miss the distant target on both. The finite spin calculation brackets the pilot work limit at 311 and 312 quanta per internal stage. In a different sector two positive continuations of the same flat cut assign 32.09% and 68.49% to the first pole at unit dimensionless lag. [Scores][Phase-Report] · [Scope of the pole calculation][Phase-Cut]
+**Repeated renewal and response.** On two 65,536-site charts a symmetric transport hypothesis supports 24,000 and 24,531 quiet trips after one heat deposit. Active early pulses miss the distant target on both. The finite spin calculation brackets the pilot work limit at 311 and 312 quanta per internal stage. On a finite supply of $s=8192$ per stage, a computed chamber length cuts three-leg pilots that ever miss a gate by time 900 from 57.9% to 3.4%, and teeth on a heavy hand to 2.0%, on 5,850 paths. Unspent formation energy is 11% of the gross repair work of one run. In a different sector two positive continuations of the same flat cut assign 32.09% and 68.49% to the first pole at unit dimensionless lag. [Scores][Phase-Report] · [Finite supply][Clock-Report] · [Scope of the pole calculation][Phase-Cut]
 
 **Fixed-support readout and the strong zero mode.** For parity-related histories on a prepared $M$-block Ising chain, pointer contrast $D_{\mathrm{ptr}}(t)$ with apparatus coupling $V$ restricted to the first $\ell$ blocks implies
 $$
@@ -2785,3 +2840,9 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [Phase-Matrix]: https://github.com/ryangrvr/TestingGRUT/blob/d887aec11f5e07800a640ed2865100b7393351a3/research/reality_framework/grut_reciprocal_record_20261215/phase_organized_cooling/MATRIX.md
 [Phase-Cut]: https://github.com/ryangrvr/TestingGRUT/blob/d887aec11f5e07800a640ed2865100b7393351a3/research/reality_framework/grut_reciprocal_record_20261215/phase_organized_cooling/CUT.md
 [Phase-Replay]: https://github.com/ryangrvr/TestingGRUT/blob/d887aec11f5e07800a640ed2865100b7393351a3/research/reality_framework/grut_reciprocal_record_20261215/phase_organized_cooling/REPLAY.md
+
+[Convert-Report]: https://github.com/ryangrvr/TestingGRUT/blob/c0d6564c70f6a6fa7dd97e6e193c909ea6cd261c/research/reality_framework/grut_reciprocal_record_20261215/autonomous_conversion/REPORT.md
+[Clock-Report]: https://github.com/ryangrvr/TestingGRUT/blob/c0d6564c70f6a6fa7dd97e6e193c909ea6cd261c/research/reality_framework/grut_reciprocal_record_20261215/closed_escapement/REPORT.md
+[Clock-Test]: https://github.com/ryangrvr/TestingGRUT/blob/c0d6564c70f6a6fa7dd97e6e193c909ea6cd261c/research/reality_framework/grut_reciprocal_record_20261215/closed_escapement/TEST.md
+[Carry-Test]: https://github.com/ryangrvr/TestingGRUT/blob/c0d6564c70f6a6fa7dd97e6e193c909ea6cd261c/research/reality_framework/grut_reciprocal_record_20261215/closed_escapement/CARRY_TEST.md
+[Carry-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/c0d6564c70f6a6fa7dd97e6e193c909ea6cd261c/research/reality_framework/grut_reciprocal_record_20261215/closed_escapement/carry.json

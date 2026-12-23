@@ -14,3 +14,5 @@ python score.py "$w"
 python verify.py "$w"
 python ripple.py "$w"
 for f in scores verify ripple;do cmp $f.json "$old/$f.json" || echo "$f.json differs. Inspect before use." >&2;done
+# The distant signal, section 7. pulse is the parent's ../autonomous_conversion/pulse.cpp, built as in its replay.sh. About ten minutes.
+if [ $# -gt 1 ];then python carry.py "$w" "$2";python carry.py "$w" "$2" score;fi
