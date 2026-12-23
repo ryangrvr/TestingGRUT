@@ -47,6 +47,8 @@ A frozen network with sites placed at random also has no average cost, $-0.002\p
 - **Damping** was not measured. At zero temperature a quantum liquid should damp long waves very weakly, but that is an argument and not a result.
 - The metric, the two tensor waves, their inertia and the constraints are supplied, as before.
 
+**Added later on 23 December.** With a binding rule the network holds itself together at zero pressure and still flows. Its energy density remains. [Self-bound network](../self_bound/REPORT.md)
+
 Gate 1 is not rescored. Its limit was 0.05 and it was defined for the pinned lattice with witness banks. The B/C verdict stands, and the number of confirmed novel predictions is still zero. No outside group has repeated this.
 
 ## 4. Checks and blemishes
