@@ -41,7 +41,7 @@ The four runs at 64,000 cells and the counts above were made after the scored ru
 ## What this means for GRUT
 
 - **The first gate in the ledger is not passed.** It asked for a network that stays three-dimensional with no space or direction supplied. This one supplies the dimension in its cells and an order in its moments, and still does not read three.
-- **The route is not closed either.** Three-dimensional space needs four-dimensional cells. There, published runs with 181,000 cells give 4.02 ± 0.1 by walking and 3.8 ± 0.25 by size, and about 3 for a single moment by distance. Ours were too small and too slow to settle to check that.
+- **The route is not closed either.** Three-dimensional space needs four-dimensional cells. There, a published run with 181,000 cells gives 4.02 ± 0.1 by walking. A series of runs with up to 160,000 cells of one type, 362,000 in all, gives 3.8 ± 0.25 by size. A single moment reads about 3 by distance. Ours were too small and too slow to settle to check that.
 - **GRUT's present growth cannot supply this.** Free swaps destroy distance. Birth order, which GRUT has, is not enough. The one-way rule would be new.
 - **A price in the ledger.** Adopting this network would add two rules, cells and one-way order. It would remove the separate space only once light, records and growth had been moved onto it.
 - **A single moment is rough.** It reads near 3 by distance and near 1.5 by walking. If this is GRUT's space, space is smooth only over a stretch of becoming, and not at an instant.
@@ -50,7 +50,7 @@ The four runs at 64,000 cells and the counts above were made after the scored ru
 
 [An earlier result](../live_graph_survival/REPORT.md) capped any wave made of link swaps at a strength falling as N^(−1/2). That came from sharing one fixed rate among all possible links. Local moves escape it. Let each move act at a fixed rate γ and change at most r links, and let each link take part in at most z available moves. For a pattern X = Σ f_e n_e with Σ f_e² = 1, one move shifts X by an amount whose square is at most r Σ f_e² over the links it touches. Summed over moves, the same double commutator is at most of order γ r z, with no N in it.
 
-So the earlier wall does not forbid a wave in the wiring here. It does not show that there is one. The founders of the causal program wrote of gravitons as [something still to be tested](https://arxiv.org/abs/hep-th/0505154), and a brief search found no report of one.
+So the earlier wall does not forbid a wave in the wiring here. It does not show that there is one. The founders of the causal program wrote of gravitons as [something still to be tested](https://arxiv.org/abs/hep-th/0505154), and a brief search found no report of one. *Added later the same day:* a [2026 study](https://arxiv.org/abs/2504.11047) of curvature correlations at up to 320,000 cells of one type finds them falling off exponentially, as for something with mass. Its authors call this at most a hint.
 
 ## Checks and limits
 
@@ -61,3 +61,8 @@ So the earlier wall does not forbid a wave in the wiring here. It does not show 
 - The settings scored are samples. A narrow window between them was not excluded here. [Published work](https://arxiv.org/abs/hep-lat/9910003) on the plain unordered model finds a sudden jump there.
 
 **The B/C verdict stands, with zero confirmed novel predictions.** Nothing here derives the number three.
+
+## Corrections, 23 December 2026
+
+- An earlier version said that the size dimension of 3.8 ± 0.25 came from runs with 181,000 cells. It comes from the series described above. The walk dimension does come from 181,000 cells.
+- The one-way order that this test supplied by hand has since been [derived from the first write](../first_write_order/DERIVATION.md), given cells.
