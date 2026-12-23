@@ -6,3 +6,4 @@ export OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 python mirror.py "$1" run
 python mirror.py "$1" score
 python after.py
+python frames.py

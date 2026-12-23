@@ -49,7 +49,7 @@ A frozen network with sites placed at random also has no average cost, $-0.002\p
 
 **Added later on 23 December.** With a binding rule the network holds itself together at zero pressure and still flows. Its energy density remains. [Self-bound network](../self_bound/REPORT.md)
 
-**Added later on 23 December.** Asking growth to produce the motion turned out to be the wrong question. In the grown networks the mass comes from the direction printed on each link, and it stays when the links change partners freely. The network here has no such labels, but it moves in ordinary space that we supplied. [Labels and the mass](../../no_outside_mirror/REPORT.md)
+**Added later on 23 December.** Asking growth to produce the motion turned out to be the wrong question. In the grown networks the mass comes from links that stay as they are while space is sheared, and it survives when they change partners freely. Here links are chosen by distance and follow the shear, but the distance belongs to ordinary space that we supplied. [Labels and the mass](../../no_outside_mirror/REPORT.md)
 
 Gate 1 is not rescored. Its limit was 0.05 and it was defined for the pinned lattice with witness banks. The B/C verdict stands, and the number of confirmed novel predictions is still zero. No outside group has repeated this.
 

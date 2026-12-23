@@ -12,8 +12,8 @@ Physics knows this as background independence, and GRUT did not invent it. It ea
 
 | Outside reference | Where it enters | What it costs | What would remove it |
 |---|---|---|---|
-| 1. A direction printed on each link | Growth, light, the tensor waves | Gravity has a mass, gap 0.46. [Shown here](REPORT.md) | Directions that neighbors agree on, in a network that stays three-dimensional |
-| 2. Ordinary space for the sites to move in | The flowing network | Space is assumed and not built | Distances read from the links alone |
+| 1. A geometry separate from the links, with one link per site along each of three directions | Growth, light, the tensor waves | Gravity has a mass, gap 0.46. [Shown here](REPORT.md) | Distance read from the links alone, in a network that stays three-dimensional |
+| 2. Ordinary space for the sites to move in | The flowing network | Space is assumed and not built | The same |
 | 3. A zero of energy | Gravity in the flowing network | Vacuum energy | Gravity that responds only to energy measured from the resting state |
 | 4. A rest frame | The flowing network | Unequal speeds and an extra sound wave | One speed limit for everything |
 | 5. A clock and an order of service | Growth and repair | Time is assumed | Time read from one part of the network against another. [Page and Wootters'](https://arxiv.org/abs/1310.4691) idea has been illustrated with photons |
@@ -56,8 +56,10 @@ Turned around, a mirror that shows everything can record nothing new. In a world
 
 ## Next
 
-One test can remove line 1 or show that it cannot go this way. Give each site its own frame, let a link carry only the turn between two frames, and add no constants. It has to pass three gates at once:
+Giving each site its own frame is not enough. [It keeps the mass](REPORT.md#5-turning-the-frames-does-not-help). Lines 1 and 2 have to go together, by dropping the separate geometry and reading distance from the links. The tensor waves on line 13 would then have to come out of the wiring. A test has to pass three gates at once:
 
-1. A uniform shear costs nothing.
-2. The network stays three-dimensional.
+1. The network stays three-dimensional with no space or direction supplied.
+2. Its long waves include a tensor wave whose frequency falls to zero with its wave number.
 3. Nothing new is added to the first table.
+
+The first gate comes first. If no local rule of the kind GRUT allows can pass it, this route closes.
