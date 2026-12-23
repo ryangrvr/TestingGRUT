@@ -535,9 +535,9 @@ A pulse sent from the center of each core was read four or more links away and c
 | Start | 0.66% | 0.43% | 0.43% |
 | Time 849 | 1.77% | 1.29% | 1.00% |
 
-The limit was 0.1%, and one case in sixteen met it. One core reading was also off by 15%, beyond the 10% allowed. The damage is local. A late path changes the reading at its own two ends and almost nowhere else, so a single late pilot near the source is enough to spoil a reading. Paths that missed no gate added up to 0.48%, because a gate still admits a pilot slightly early or late.
+The limit was 0.1%, and one case in sixteen met it. Core readings also missed the stationary prediction by more than the 10% allowed in four cases, by up to 15%. The damage is local. A late path changes the reading at its own two ends and almost nowhere else, so a single late pilot near the source is enough to spoil a reading. Paths that missed no gate added up to 0.48%, because a gate still admits a pilot slightly early or late.
 
-The 0.203% and 0.210% in the previous section belong to the earlier device with ideal springs. They are not the baseline for these numbers.
+The 0.203% and 0.210% in the section on cooling belong to the earlier device with ideal springs. They are not the baseline for these numbers.
 
 #### What was put in by hand
 
