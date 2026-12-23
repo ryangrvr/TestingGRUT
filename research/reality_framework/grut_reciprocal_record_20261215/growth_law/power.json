@@ -1,0 +1,60 @@
+{
+ "expected_error_percent": [
+  0.13,
+  0.17,
+  0.26,
+  0.52,
+  0.77,
+  1.07
+ ],
+ "chances": {
+  "one third with a fixed offset, a = -4": {
+   "small": 0.412,
+   "large": 0.36,
+   "falls": 0.932,
+   "stopped": 0.068
+  },
+  "one third with a fixed offset, a = -2": {
+   "small": 0.471,
+   "large": 0.377,
+   "falls": 0.999,
+   "stopped": 0.001
+  },
+  "a steady power of 0.385": {
+   "small": 0.385,
+   "large": 0.385,
+   "falls": 0.001,
+   "stopped": 0.999
+  },
+  "a steady power of 0.40": {
+   "small": 0.4,
+   "large": 0.4,
+   "stopped": 1.0
+  },
+  "falls until 2,000 cells and then stops at 0.385": {
+   "small": 0.412,
+   "large": 0.385,
+   "falls": 0.061,
+   "stopped": 0.939
+  }
+ },
+ "solved": {
+  "rounds": [
+   32.5,
+   47.95,
+   69.88,
+   145.62,
+   209.63,
+   296.95
+  ],
+  "small": [
+   0.5523,
+   0.002889
+  ],
+  "large": [
+   0.51403,
+   0.0031422
+  ],
+  "verdict": "falls"
+ }
+}
