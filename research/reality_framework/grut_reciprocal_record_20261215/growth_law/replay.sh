@@ -8,3 +8,4 @@ python growth.py "$1" run 32000
 python growth.py "$1" run 16000
 python growth.py "$1" run small
 python growth.py "$1" score
+python after.py "$1"          # written after the scored run: why the settling gates failed
