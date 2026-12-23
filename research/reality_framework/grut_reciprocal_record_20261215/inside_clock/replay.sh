@@ -6,3 +6,4 @@ export OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 python lot.py
 python inside.py "$1" run
 python inside.py "$1" score
+python after.py "$1/after"          # written after the freeze: the two claims of the derivation, checked separately

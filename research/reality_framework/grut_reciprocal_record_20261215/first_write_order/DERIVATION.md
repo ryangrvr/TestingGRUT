@@ -54,7 +54,7 @@ H = (number of open walls) − g × (sum over all allowed events).
 
 The cost per wall only sets the unit of time. So the clock adds a rule but no number.
 
-GRUT already lists [a clock](../no_outside_mirror/LEDGER.md) among its outside references. This one is shared by the whole world, so it does not remove that line.
+GRUT already lists [a clock](../no_outside_mirror/LEDGER.md) among its outside references. *Corrected later the same day:* an earlier version said that this clock is shared by the whole world. It is not. Each cell has its own time and compares it only with the cells it touches, and the weight is the same as that of [a fair lottery with no times](../inside_clock/DERIVATION.md).
 
 ## 6. What is not new
 

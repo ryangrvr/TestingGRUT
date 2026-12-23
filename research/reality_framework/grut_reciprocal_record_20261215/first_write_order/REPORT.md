@@ -60,7 +60,7 @@ In four-dimensional cells, space was checked to be closed, in one piece, and wit
 
 - **A rule has been traded for a premise.** The one-way rule goes. In its place stands the premise that every piece of a cell carries one smallest record, and that a cell writes every piece it does not receive. That is closer to what GRUT already says, but it is still a premise.
 - **The first write has no arrow.** Read backwards, every such history is again one that the rule allows, with the same number of cells and sites. So the first write says that history has an order. It does not say which way it runs. GRUT needs another source for that.
-- **Pace is a separate ingredient.** Nothing in the first write makes the parts of space advance together. We supplied a clock shared by the whole world. That is an outside mirror, line 5 of the [ledger](../no_outside_mirror/LEDGER.md). It adds no new number, because the cost of an open record only sets the unit of time.
+- **Pace is a separate ingredient.** Nothing in the first write makes the parts of space advance together. We supplied it with a clock. It adds no new number, because the cost of an open record only sets the unit of time. *Corrected later the same day:* an earlier version called this clock shared by the whole world. [It compares only cells that touch](../inside_clock/DERIVATION.md), and it is the same as a fair lottery with no times.
 - **Cells and their dimension are still supplied.**
 
 ## Limits
