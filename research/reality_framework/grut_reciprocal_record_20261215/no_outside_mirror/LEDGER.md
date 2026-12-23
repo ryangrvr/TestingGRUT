@@ -63,3 +63,12 @@ Giving each site its own frame is not enough. [It keeps the mass](REPORT.md#5-tu
 3. Nothing new is added to the first table.
 
 The first gate comes first. If no local rule of the kind GRUT allows can pass it, this route closes.
+
+**The first gate has been tried and is not passed.** [Result, 23 December](../intrinsic_3d_survival/REPORT.md). A network whose only distances are its links collapses under free swaps, under unordered local moves and under birth order alone. It keeps one extended body when each wall inside a moment has one cell before it and one after. Distances in that body still grow too slowly for three dimensions at the sizes we could run. Published runs with four-dimensional cells do better, so the route stays open.
+
+Nothing has left this page. Adopting such a network would add two rules:
+
+- **Cells.** Five sites, all linked to each other. This supplies the dimension at the smallest scale.
+- **One-way order.** One cell before each wall and one after. It resembles the first write, but has not been derived from it.
+
+Line 5, a supplied order, would stay. In two dimensions of space plus time a [preferred slicing into moments is not needed](https://arxiv.org/abs/1307.5469), which is a hint that it might one day go.

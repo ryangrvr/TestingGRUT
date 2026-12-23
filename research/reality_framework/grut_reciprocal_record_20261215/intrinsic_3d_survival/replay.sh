@@ -5,3 +5,6 @@ cd "$(dirname "$0")"
 export OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 python space.py "$1" run
 python space.py "$1" score
+python after.py "$1/after"          # written after the scored run: raw networks checked without the engine's bookkeeping
+python larger.py "$1" run           # written after the scored run: why the distance reading failed
+python larger.py "$1" read
