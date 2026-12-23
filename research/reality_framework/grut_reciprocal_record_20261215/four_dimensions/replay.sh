@@ -7,3 +7,4 @@ python four.py "$1" start
 python four.py "$1" run 16000
 python four.py "$1" run small
 python four.py "$1" score
+python after.py "$1"          # written after the scored run
