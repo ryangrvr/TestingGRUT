@@ -9,3 +9,4 @@ python prices.py "$1" run a
 python prices.py "$1" run b
 python prices.py "$1" run c
 python prices.py "$1" score
+python after.py "$1"
