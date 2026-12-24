@@ -1,0 +1,752 @@
+{
+ "gates": {
+  "1 the sampler matches the exact count of every past of up to six cells, in all four cases": true,
+  "2 the runs have settled: with the rule as it is, two unlike starts agree within 2 points": true,
+  "3 typical spaces are the same as in the last test, within 1 point, and from two unlike starts": true,
+  "4 the price of cells is the one the grown worlds had, within 0.05": true
+ },
+ "verdict": "more ways to be built goes with farther across; which part does it is unclear",
+ "more_ways_goes_with_farther": "yes",
+ "parts": {
+  "price of sites off": "works against",
+  "writing once off": "unclear",
+  "both off": "unclear"
+ },
+ "smallest_spaces": {
+  "answer": "more ways, farther",
+  "cells_in_a_past_at_most": 7,
+  "different_spaces": 390,
+  "pasts": 8057.5,
+  "largest_space": 23,
+  "with the price of sites": {
+   "groups": 11,
+   "spaces": 384,
+   "pairs": 4062,
+   "share_where_more_ways_goes_with_farther": 0.67701,
+   "mean_lead_over_the_same_spaces_counted_once": 0.031808
+  },
+  "without it": {
+   "groups": 11,
+   "spaces": 384,
+   "pairs": 4062,
+   "share_where_more_ways_goes_with_farther": 0.67701,
+   "mean_lead_over_the_same_spaces_counted_once": 0.031302
+  }
+ },
+ "share_left": {
+  "-8": {
+   "price of sites off": {
+    "share_left": 1.5292,
+    "error": 0.17821,
+    "answer": "works against"
+   },
+   "writing once off": {
+    "share_left": 2.0681,
+    "error": 0.26522,
+    "answer": "unclear"
+   },
+   "both off": {
+    "share_left": 2.4125,
+    "error": 0.30332,
+    "answer": "unclear"
+   }
+  },
+  "-5.5": {
+   "price of sites off": {
+    "share_left": 1.4312,
+    "error": 0.15138,
+    "answer": "works against"
+   },
+   "writing once off": {
+    "share_left": 1.8544,
+    "error": 0.20684,
+    "answer": "works against"
+   },
+   "both off": {
+    "share_left": 2.2707,
+    "error": 0.28701,
+    "answer": "unclear"
+   }
+  }
+ },
+ "readings": {
+  "-8": {
+   "cells": 474,
+   "sites": 82,
+   "typical": {
+    "steps": 6.8551,
+    "error_in_points": 0.097489,
+    "starts_apart": -0.08618,
+    "against_the_last_test": -0.15992
+   },
+   "lead_of_whole_histories_in_the_last_test": [
+    4.1823,
+    0.15095
+   ],
+   "arms": {
+    "as the rule has it": {
+     "lead": [
+      1.9194,
+      0.17221
+     ],
+     "each_run": [
+      2.3956,
+      2.3264,
+      1.472,
+      1.5383,
+      1.7732,
+      2.3193,
+      2.0496,
+      1.4807
+     ],
+     "starts_apart": 0.0064265,
+     "error_of_that": 0.30666,
+     "halves_apart": -0.12784,
+     "by_length_of_the_past": [
+      {
+       "cells": [
+        500.0,
+        875.0
+       ],
+       "lead": 2.6287,
+       "readings": 426
+      },
+      {
+       "cells": [
+        875.0,
+        1250.0
+       ],
+       "lead": 2.2601,
+       "readings": 637
+      },
+      {
+       "cells": [
+        1250.0,
+        1625.0
+       ],
+       "lead": 2.0074,
+       "readings": 579
+      },
+      {
+       "cells": [
+        1625.0,
+        2000.0
+       ],
+       "lead": 1.8346,
+       "readings": 759
+      }
+     ],
+     "ends_reached_by_each_run": [
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+     ],
+     "price_of_cells": 1.3937,
+     "sites_sealed": 0.83292,
+     "busiest_site": 67.34
+    },
+    "price of sites off": {
+     "lead": [
+      2.9352,
+      0.21828
+     ],
+     "each_run": [
+      3.0539,
+      2.0779,
+      2.5631,
+      3.0861,
+      2.6634,
+      3.3654,
+      3.904,
+      2.7676
+     ],
+     "starts_apart": 0.22188,
+     "error_of_that": 0.41205,
+     "halves_apart": 0.038683,
+     "by_length_of_the_past": [
+      {
+       "cells": [
+        500.0,
+        875.0
+       ],
+       "lead": 3.4033,
+       "readings": 457
+      },
+      {
+       "cells": [
+        875.0,
+        1250.0
+       ],
+       "lead": 3.5324,
+       "readings": 527
+      },
+      {
+       "cells": [
+        1250.0,
+        1625.0
+       ],
+       "lead": 3.1151,
+       "readings": 580
+      },
+      {
+       "cells": [
+        1625.0,
+        2000.0
+       ],
+       "lead": 2.7329,
+       "readings": 838
+      }
+     ],
+     "ends_reached_by_each_run": [
+      0,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "price_of_cells": 1.6362,
+     "sites_sealed": 95.825,
+     "busiest_site": 68.526
+    },
+    "writing once off": {
+     "lead": [
+      3.9694,
+      0.36373
+     ],
+     "each_run": [
+      5.6898,
+      2.5733,
+      2.8208,
+      3.3952,
+      2.303,
+      3.9098,
+      5.4327,
+      2.8918,
+      4.0685,
+      2.6446,
+      3.6071,
+      7.2435,
+      2.0856,
+      9.1387,
+      3.0287,
+      3.7431,
+      3.7423,
+      4.131,
+      2.5034,
+      6.0627,
+      4.4416,
+      3.0266,
+      4.6022,
+      2.1806
+     ],
+     "starts_apart": -0.55127,
+     "error_of_that": 0.70689,
+     "halves_apart": 0.0028036,
+     "by_length_of_the_past": [
+      {
+       "cells": [
+        500.0,
+        875.0
+       ],
+       "lead": NaN,
+       "readings": 0
+      },
+      {
+       "cells": [
+        875.0,
+        1250.0
+       ],
+       "lead": 2.4326,
+       "readings": 1
+      },
+      {
+       "cells": [
+        1250.0,
+        1625.0
+       ],
+       "lead": 4.1452,
+       "readings": 611
+      },
+      {
+       "cells": [
+        1625.0,
+        2000.0
+       ],
+       "lead": 3.8887,
+       "readings": 1308
+      }
+     ],
+     "ends_reached_by_each_run": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "price_of_cells": 2.0934,
+     "sites_sealed": 3.0411,
+     "busiest_site": 73.617
+    },
+    "both off": {
+     "lead": [
+      4.6306,
+      0.40783
+     ],
+     "each_run": [
+      3.9427,
+      2.7957,
+      3.7451,
+      3.0288,
+      3.5671,
+      11.434,
+      3.184,
+      5.6858,
+      6.3238,
+      3.5323,
+      4.6223,
+      5.1119,
+      6.0629,
+      3.4033,
+      4.5513,
+      4.0817,
+      4.7386,
+      1.8517,
+      5.402,
+      4.7719,
+      6.8858,
+      2.2332,
+      4.3896,
+      5.7892
+     ],
+     "starts_apart": 0.30796,
+     "error_of_that": 0.80715,
+     "halves_apart": -0.22954,
+     "by_length_of_the_past": [
+      {
+       "cells": [
+        500.0,
+        875.0
+       ],
+       "lead": NaN,
+       "readings": 0
+      },
+      {
+       "cells": [
+        875.0,
+        1250.0
+       ],
+       "lead": 4.7962,
+       "readings": 76
+      },
+      {
+       "cells": [
+        1250.0,
+        1625.0
+       ],
+       "lead": 4.9726,
+       "readings": 740
+      },
+      {
+       "cells": [
+        1625.0,
+        2000.0
+       ],
+       "lead": 4.4351,
+       "readings": 1105
+      }
+     ],
+     "ends_reached_by_each_run": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "price_of_cells": 2.2094,
+     "sites_sealed": 122.16,
+     "busiest_site": 75.771
+    }
+   }
+  },
+  "-5.5": {
+   "cells": 712,
+   "sites": 121,
+   "typical": {
+    "steps": 7.6043,
+    "error_in_points": 0.095838,
+    "starts_apart": -0.19168,
+    "against_the_last_test": -0.074085
+   },
+   "lead_of_whole_histories_in_the_last_test": [
+    6.658,
+    0.34817
+   ],
+   "arms": {
+    "as the rule has it": {
+     "lead": [
+      2.7693,
+      0.24121
+     ],
+     "each_run": [
+      2.0564,
+      3.511,
+      2.4698,
+      2.4782,
+      3.2495,
+      2.8509
+     ],
+     "starts_apart": -0.35478,
+     "error_of_that": 0.46209,
+     "halves_apart": -0.13896,
+     "by_length_of_the_past": [
+      {
+       "cells": [
+        700.0,
+        1225.0
+       ],
+       "lead": 4.0428,
+       "readings": 96
+      },
+      {
+       "cells": [
+        1225.0,
+        1750.0
+       ],
+       "lead": 3.3018,
+       "readings": 615
+      },
+      {
+       "cells": [
+        1750.0,
+        2275.0
+       ],
+       "lead": 2.9472,
+       "readings": 543
+      },
+      {
+       "cells": [
+        2275.0,
+        2800.0
+       ],
+       "lead": 2.5682,
+       "readings": 547
+      }
+     ],
+     "ends_reached_by_each_run": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "price_of_cells": 1.4336,
+     "sites_sealed": 5.4817,
+     "busiest_site": 80.451
+    },
+    "price of sites off": {
+     "lead": [
+      3.9635,
+      0.2378
+     ],
+     "each_run": [
+      3.019,
+      4.1673,
+      4.1493,
+      3.8069,
+      4.6153,
+      4.0232
+     ],
+     "starts_apart": -0.071266,
+     "error_of_that": 0.48534,
+     "halves_apart": -0.79814,
+     "by_length_of_the_past": [
+      {
+       "cells": [
+        700.0,
+        1225.0
+       ],
+       "lead": 5.4247,
+       "readings": 509
+      },
+      {
+       "cells": [
+        1225.0,
+        1750.0
+       ],
+       "lead": 5.0114,
+       "readings": 436
+      },
+      {
+       "cells": [
+        1750.0,
+        2275.0
+       ],
+       "lead": 4.4363,
+       "readings": 381
+      },
+      {
+       "cells": [
+        2275.0,
+        2800.0
+       ],
+       "lead": 3.5933,
+       "readings": 475
+      }
+     ],
+     "ends_reached_by_each_run": [
+      1,
+      1,
+      0,
+      2,
+      1,
+      3
+     ],
+     "price_of_cells": 1.6423,
+     "sites_sealed": 114.26,
+     "busiest_site": 85.872
+    },
+    "writing once off": {
+     "lead": [
+      5.1353,
+      0.35782
+     ],
+     "each_run": [
+      3.547,
+      6.878,
+      7.0913,
+      4.7728,
+      4.8081,
+      3.1554,
+      4.0803,
+      6.4668,
+      6.3499,
+      4.6316,
+      5.7313,
+      3.8816,
+      7.5092,
+      4.3629,
+      3.6538,
+      5.2444
+     ],
+     "starts_apart": 0.42218,
+     "error_of_that": 0.70472,
+     "halves_apart": -0.0092174,
+     "by_length_of_the_past": [
+      {
+       "cells": [
+        700.0,
+        1225.0
+       ],
+       "lead": NaN,
+       "readings": 0
+      },
+      {
+       "cells": [
+        1225.0,
+        1750.0
+       ],
+       "lead": NaN,
+       "readings": 0
+      },
+      {
+       "cells": [
+        1750.0,
+        2275.0
+       ],
+       "lead": 5.1843,
+       "readings": 452
+      },
+      {
+       "cells": [
+        2275.0,
+        2800.0
+       ],
+       "lead": 5.116,
+       "readings": 1148
+      }
+     ],
+     "ends_reached_by_each_run": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "price_of_cells": 2.1224,
+     "sites_sealed": 6.0963,
+     "busiest_site": 93.438
+    },
+    "both off": {
+     "lead": [
+      6.2882,
+      0.57596
+     ],
+     "each_run": [
+      5.9104,
+      9.6737,
+      8.2096,
+      2.9558,
+      3.8161,
+      4.3536,
+      7.2075,
+      5.5337,
+      4.0301,
+      9.0252,
+      6.6688,
+      8.3993,
+      3.9923,
+      4.8906,
+      10.169,
+      5.7761
+     ],
+     "starts_apart": -0.075499,
+     "error_of_that": 1.1755,
+     "halves_apart": -0.046238,
+     "by_length_of_the_past": [
+      {
+       "cells": [
+        700.0,
+        1225.0
+       ],
+       "lead": NaN,
+       "readings": 0
+      },
+      {
+       "cells": [
+        1225.0,
+        1750.0
+       ],
+       "lead": 5.4307,
+       "readings": 91
+      },
+      {
+       "cells": [
+        1750.0,
+        2275.0
+       ],
+       "lead": 6.983,
+       "readings": 602
+      },
+      {
+       "cells": [
+        2275.0,
+        2800.0
+       ],
+       "lead": 5.9192,
+       "readings": 913
+      }
+     ],
+     "ends_reached_by_each_run": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "price_of_cells": 2.2268,
+     "sites_sealed": 166.4,
+     "busiest_site": 96.28
+    }
+   }
+  }
+ },
+ "exact": {
+  "written once, price 0": {
+   "kinds": 92,
+   "compared": 91,
+   "agree": 91,
+   "largest_difference_percent": 3.8,
+   "mean_square_in_errors": 0.78
+  },
+  "written once, price -1": {
+   "kinds": 92,
+   "compared": 91,
+   "agree": 91,
+   "largest_difference_percent": 7.3,
+   "mean_square_in_errors": 1.27
+  },
+  "rewriting allowed, price 0": {
+   "kinds": 94,
+   "compared": 93,
+   "agree": 93,
+   "largest_difference_percent": 9.88,
+   "mean_square_in_errors": 0.49
+  },
+  "rewriting allowed, price -1": {
+   "kinds": 94,
+   "compared": 93,
+   "agree": 93,
+   "largest_difference_percent": 12.88,
+   "mean_square_in_errors": 0.67
+  }
+ }
+}
