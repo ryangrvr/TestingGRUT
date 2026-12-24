@@ -1,11 +1,10 @@
 // Spaces, each as often as there are ways to build it one cell at a time, held to the counts asked for.
 // A space is a closed three-dimensional space of n cells and m sites. A cell of the world, five sites linked to each other, changes it in one small place: it reads 1 to 4 of its cells and writes the other 4 to 1.
 // A past of a space is everything written before it: one first cell, and then cells that each read what an earlier one wrote. Only who reads what counts, and not the order of writing.
-//   pasts=0  every space counts once. This is a typical space.
-//   pasts=1  a space counts once for each of its pasts.
-//   A past weighs exp(ka sites sealed - kc cells). kc is tuned to hold the number of cells in a past near a target.
-//   once=1   a link, triangle or wall that a past has sealed is never written in it again. once=0: it may be, as long as space itself stays whole.
-// A try changes the space in one small place, and with it every past: a past either writes the cell that makes the change or, if its last cell there made just the opposite change, takes that cell back.
+//   past=0   no pasts: every space counts once. This is a typical space.
+//   past=C   a space counts once for each of its pasts, of between "least" and C cells. A past weighs exp(ka sites sealed - kc cells), and heights learned on the way make all lengths come up about equally often.
+//   once=1   a link, triangle or wall that a past has sealed is never written in it again. once=0: it may be, as long as the space it ends in stays whole.
+// A try changes the space in one small place, and with it its past. The past either writes the cell that makes the change or, if a cell that made just the opposite change is still the last one there, takes that cell back.
 #include <cstdio>
 #include <cstdlib>
 #include <cmath>
