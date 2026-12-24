@@ -1,0 +1,542 @@
+{
+ "gates": {
+  "1 the sampler matches the exact count of every past of up to six cells, with the price of sites off and on": true,
+  "2 it finds the lead of the last test again, within 1 point": true,
+  "3 the runs have settled: two unlike starts agree within 2 points at every size, and at least six of the eight runs reach pasts of the lengths that are read": true,
+  "4 typical spaces from two unlike starts agree within 1 point": true,
+  "5 there is something to keep up with: ordinary space leads typical by at least 10 points more at 2010 cells than at 448": true
+ },
+ "verdict": "falls behind",
+ "does_the_lead_grow_at_all": "not yet known: a lead is still falling as the past gets longer",
+ "levelled_off": {
+  "448": true,
+  "963": false,
+  "2010": true,
+  "longer pasts": true
+ },
+ "keeping_up": {
+  "share_of_the_pull_of_ordinary_space": [
+   0.25658,
+   0.022037
+  ],
+  "at_most": [
+   0.39247,
+   0.016493
+  ],
+  "from_448_to_963": 0.28073,
+  "from_963_to_2010": [
+   0.23681,
+   0.036479
+  ],
+  "growth_of_the_lead": [
+   4.3708,
+   0.37539
+  ],
+  "growth_of_the_lead_of_ordinary_space": 17.035
+ },
+ "readings": {
+  "448": {
+   "cells": 448,
+   "sites": 80,
+   "typical": {
+    "points": 191.89,
+    "error": 0.035275,
+    "starts_apart": -0.0013133
+   },
+   "lead": [
+    2.3149,
+    0.24895
+   ],
+   "read_at_pasts_of": [
+    4.0,
+    6.01
+   ],
+   "each_run": [
+    2.2986,
+    2.5032,
+    3.8157,
+    2.3386,
+    2.3348,
+    1.7813,
+    1.4706,
+    1.9765
+   ],
+   "runs_read": 8,
+   "starts_apart": 0.33003,
+   "fall_with_length": [
+    0.43147,
+    0.12876
+   ],
+   "runs_in_fall": 8,
+   "by_length": [
+    {
+     "cells_of_past_for_each_cell": [
+      2.0,
+      3.0
+     ],
+     "lead": [
+      2.9983,
+      0.29055
+     ],
+     "runs": 7
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      3.0,
+      4.0
+     ],
+     "lead": [
+      2.6134,
+      0.29309
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      4.0,
+      5.0
+     ],
+     "lead": [
+      2.3827,
+      0.22417
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      5.0,
+      6.0
+     ],
+     "lead": [
+      2.2233,
+      0.31655
+     ],
+     "runs": 7
+    }
+   ],
+   "ordinary": {
+    "points": 198.37,
+    "error": 0.02807,
+    "mean_cells": 446.93
+   },
+   "lead_of_ordinary_space": 6.4871,
+   "way_to_ordinary": 0.35685
+  },
+  "963": {
+   "cells": 963,
+   "sites": 160,
+   "typical": {
+    "points": 209.53,
+    "error": 0.047351,
+    "starts_apart": 0.075826
+   },
+   "lead": [
+    4.4673,
+    0.19451
+   ],
+   "read_at_pasts_of": [
+    4.0,
+    6.01
+   ],
+   "each_run": [
+    5.3135,
+    4.8574,
+    4.0999,
+    3.6813,
+    4.4494,
+    4.0001,
+    4.8589,
+    4.4782
+   ],
+   "runs_read": 8,
+   "starts_apart": 0.42615,
+   "fall_with_length": [
+    0.72824,
+    0.18853
+   ],
+   "runs_in_fall": 8,
+   "by_length": [
+    {
+     "cells_of_past_for_each_cell": [
+      2.0,
+      3.0
+     ],
+     "lead": [
+      4.8976,
+      0.2665
+     ],
+     "runs": 4
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      3.0,
+      4.0
+     ],
+     "lead": [
+      5.1189,
+      0.14966
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      4.0,
+      5.0
+     ],
+     "lead": [
+      4.6775,
+      0.17568
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      5.0,
+      6.0
+     ],
+     "lead": [
+      4.3263,
+      0.20515
+     ],
+     "runs": 8
+    }
+   ],
+   "ordinary": {
+    "points": 223.69,
+    "error": 0.022069,
+    "mean_cells": 959.85
+   },
+   "lead_of_ordinary_space": 14.154,
+   "way_to_ordinary": 0.31562
+  },
+  "2010": {
+   "cells": 2010,
+   "sites": 320,
+   "typical": {
+    "points": 223.94,
+    "error": 0.047454,
+    "starts_apart": -0.11983
+   },
+   "lead": [
+    6.6857,
+    0.28096
+   ],
+   "read_at_pasts_of": [
+    4.0,
+    6.01
+   ],
+   "each_run": [
+    5.8059,
+    7.115,
+    5.8086,
+    7.4,
+    8.0115,
+    6.7054,
+    6.1957,
+    6.4437
+   ],
+   "runs_read": 8,
+   "starts_apart": -0.46058,
+   "fall_with_length": [
+    0.29742,
+    0.16883
+   ],
+   "runs_in_fall": 7,
+   "by_length": [
+    {
+     "cells_of_past_for_each_cell": [
+      2.0,
+      3.0
+     ],
+     "lead": [
+      7.3223,
+      0.42659
+     ],
+     "runs": 5
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      3.0,
+      4.0
+     ],
+     "lead": [
+      6.8358,
+      0.27238
+     ],
+     "runs": 7
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      4.0,
+      5.0
+     ],
+     "lead": [
+      6.7905,
+      0.29681
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      5.0,
+      6.0
+     ],
+     "lead": [
+      6.6041,
+      0.28868
+     ],
+     "runs": 8
+    }
+   ],
+   "ordinary": {
+    "points": 247.46,
+    "error": 0.017826,
+    "mean_cells": 2011.9
+   },
+   "lead_of_ordinary_space": 23.522,
+   "way_to_ordinary": 0.28423
+  },
+  "longer pasts": {
+   "cells": 448,
+   "sites": 80,
+   "typical": {
+    "points": 191.81,
+    "error": 0.080064,
+    "starts_apart": -0.17807
+   },
+   "lead": [
+    1.833,
+    0.20361
+   ],
+   "read_at_pasts_of": [
+    9.0,
+    12.01
+   ],
+   "each_run": [
+    1.2605,
+    1.7338,
+    2.1283,
+    1.2281,
+    2.3671,
+    2.1773,
+    1.267,
+    2.5021
+   ],
+   "runs_read": 8,
+   "starts_apart": -0.15461,
+   "fall_with_length": [
+    0.40098,
+    0.23951
+   ],
+   "runs_in_fall": 7,
+   "by_length": [
+    {
+     "cells_of_past_for_each_cell": [
+      2.0,
+      3.0
+     ],
+     "lead": [
+      2.7481,
+      0.18725
+     ],
+     "runs": 6
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      3.0,
+      4.0
+     ],
+     "lead": [
+      2.7047,
+      0.18668
+     ],
+     "runs": 7
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      4.0,
+      5.0
+     ],
+     "lead": [
+      2.1519,
+      0.16177
+     ],
+     "runs": 7
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      5.0,
+      6.0
+     ],
+     "lead": [
+      2.1972,
+      0.13013
+     ],
+     "runs": 6
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      6.0,
+      7.0
+     ],
+     "lead": [
+      2.208,
+      0.20583
+     ],
+     "runs": 7
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      7.0,
+      8.0
+     ],
+     "lead": [
+      1.9451,
+      0.25177
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      8.0,
+      9.0
+     ],
+     "lead": [
+      1.8414,
+      0.25301
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      9.0,
+      10.0
+     ],
+     "lead": [
+      1.739,
+      0.21791
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      10.0,
+      11.0
+     ],
+     "lead": [
+      1.8161,
+      0.20821
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      11.0,
+      12.0
+     ],
+     "lead": [
+      1.7671,
+      0.22415
+     ],
+     "runs": 8
+    }
+   ]
+  },
+  "as in the last test": {
+   "cells": 474,
+   "sites": 82,
+   "typical": {
+    "points": 192.54,
+    "error": 0.098437,
+    "starts_apart": 0.30494
+   },
+   "lead": [
+    2.063,
+    0.25554
+   ],
+   "read_at_pasts_of": [
+    2.6371,
+    4.2294
+   ],
+   "each_run": [
+    0.94402,
+    1.4407,
+    2.3306,
+    2.8327,
+    2.2363,
+    1.9565,
+    1.8492,
+    2.9136
+   ],
+   "runs_read": 8,
+   "starts_apart": -0.44585,
+   "fall_with_length": [
+    0.30558,
+    0.06639
+   ],
+   "runs_in_fall": 8,
+   "by_length": [
+    {
+     "cells_of_past_for_each_cell": [
+      1.0549,
+      1.846
+     ],
+     "lead": [
+      3.2389,
+      0.18066
+     ],
+     "runs": 7
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      1.846,
+      2.6371
+     ],
+     "lead": [
+      3.0495,
+      0.22312
+     ],
+     "runs": 7
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      2.6371,
+      3.4283
+     ],
+     "lead": [
+      2.2087,
+      0.25959
+     ],
+     "runs": 8
+    },
+    {
+     "cells_of_past_for_each_cell": [
+      3.4283,
+      4.2194
+     ],
+     "lead": [
+      2.0077,
+      0.27692
+     ],
+     "runs": 7
+    }
+   ]
+  }
+ },
+ "exact": {
+  "price 0": {
+   "kinds": 92,
+   "compared": 91,
+   "agree": 91,
+   "largest_difference_percent": 1.71,
+   "mean_square_in_errors": 0.82
+  },
+  "price -1": {
+   "kinds": 92,
+   "compared": 91,
+   "agree": 91,
+   "largest_difference_percent": 1.85,
+   "mean_square_in_errors": 1.71
+  }
+ }
+}
