@@ -11,73 +11,9 @@ geometry: margin=0.9in
 toc-depth: 2
 ---
 
-<style>
-html { color: #162126; background: #fff; }
-body {
-  max-width: 49rem; padding: 2rem; margin: auto;
-  font: 1.10rem/1.56 "Latin Modern Roman", Georgia, serif;
-}
-#title-block-header { text-align: left; margin: 0 0 2.5rem; }
-#title-block-header .title {
-  color: #193c3b; font-size: 2.65rem; line-height: 1.09;
-  letter-spacing: -.025em; margin: 0 0 1rem;
-}
-#title-block-header .subtitle { font-size: 1.42rem; color: #364d4c; }
-#title-block-header .author, #title-block-header .date { font-size: 1.04rem; }
-nav#TOC { border-top: 1px solid #a7b7b2; padding-top: 1rem; }
-nav#TOC::before {
-  content: "Contents"; display: block; font-size: 1.8rem;
-  font-weight: bold; color: #193c3b;
-}
-nav#TOC ul { list-style: none; padding-left: 1rem; }
-nav#TOC > ul { padding-left: 0; }
-nav#TOC > ul > li { margin: .3em 0 .65em; }
-nav#TOC > ul > li > a { font-weight: bold; }
-h1, h2, h3, h4 { color: #193c3b; margin: 1.35em 0 .45em; line-height: 1.15; }
-h1 { font-size: 2.15rem; }
-h2 { font-size: 1.55rem; }
-h3 { font-size: 1.15rem; }
-p { margin: .62em 0 .77em; orphans: 3; widows: 3; }
-blockquote {
-  border-left: 2px solid #7d9d95; margin: 1em 0; padding: .05em 1.1em;
-  color: #304744;
-}
-a { color: #235952; text-decoration-thickness: .05em; text-underline-offset: .13em; }
-table { width: 100%; border-collapse: collapse; font-size: .89em; }
-th { text-align: left; background: #eaf0ed; }
-th, td { vertical-align: top; padding: .43em .53em; border-bottom: 1px solid #bdccc6; }
-thead { display: table-header-group; }
-tr { break-inside: avoid; }
-math { font-family: "Latin Modern Math", "DejaVu Math TeX Gyre", math; }
-math[display="block"] { margin: .7em 0; break-inside: avoid; }
-code, pre { font-family: "DejaVu Sans Mono", monospace; font-size: .84em; }
-pre { padding: .6em .8em; background: #f2f5f4; white-space: pre-wrap; overflow-wrap: anywhere; }
-@page {
-  size: Letter; margin: .8in .9in .78in;
-  @bottom-center { content: counter(page); color: #566966; font: 9pt Georgia, serif; }
-}
-@page :first { @bottom-center { content: none; } }
-@media print {
-  html { font-size: 11pt; }
-  body { font-size: 11pt; line-height: 1.45; max-width: none; margin: 0; padding: 0; }
-  #title-block-header { padding-top: 2.04in; margin: 0; break-after: page; }
-  #title-block-header .title { max-width: 5.9in; font-size: 37pt; }
-  #title-block-header .subtitle { font-size: 18pt; }
-  #title-block-header .author, #title-block-header .date { font-size: 12pt; }
-  #TOC { break-after: page; padding-top: .32in; }
-  h1, h2, h3, h4 { break-after: avoid; }
-  section.level1 > h1 { break-before: page; margin-top: .1in; padding-bottom: .12in; border-bottom: 1px solid #a7b7b2; }
-  section.level2 > h2 { break-before: page; margin-top: .1in; }
-  section.level1 > h1 + section.level2 > h2 { break-before: auto; }
-  #TOC + section.level1 > h1 { break-before: auto; }
-  table { break-inside: auto; margin-bottom: .75em; }
-  a { text-decoration: none; }
-}
-</style>
-
 # Abstract
 
-**Current candidate, 25 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. A [reversible return calculation](#when-the-links-return) recovers a complete network after withdrawal but changes the wave already moving through it. A [finite replacement line](#what-a-replacement-must-carry) carries a longer pulse within the 10% tolerance on four new networks. In a [collective test](#when-the-wave-moves-the-network) the wave acts back on each moving link. A strong disturbance turned one pilot around on four networks while distant pulse readings changed by at most 0.121%. A proposed periodic bank paid the stage inertia in two prepared tests. In [repeated service](#can-the-interior-cool-and-keep-a-signal) the original hot banks disrupt renewal. A symmetric extension transports most of a single heat deposit out of the interior and protects quiet renewal on two charts. Both active early pulses miss the distant signal target. On a [finite quantum supply](#can-the-clock-run-on-a-finite-supply) a waiting chamber of the right length cut the moving parts that ever arrive late from 57.9% to 3.4% on four new networks. The chamber was put in by hand, late parts still spoil the signal at their own ends, and repair cannot supply the heat the test asked for. For [gravity](#what-gravity-asks-of-the-network), fixed lattice axes give the tensor wave a mass. In a network whose sites can move, no mass was measurable. With the book's own link rule such a network also holds itself together with no pressure. Its motion, the strength of its binding and the space it moves in are supplied. In the grown networks the mass comes from links that stay as they are while space is sheared, and it survives when they change partners freely. A network [made only of links](#a-space-made-only-of-links) avoids that split but collapses unless its history has a one-way order. That order [follows from the first write](#where-the-one-way-order-comes-from), given cells and one record for each piece. It also takes a pace to give such a world extent, and [a fair lottery supplies one](#pace-without-a-shared-clock) with no shared clock. Worlds with [three dimensions of space](#three-dimensions-of-space) have settled at some prices, and at none of them with ordinary distances. A range of prices fixed in advance gave no verdict, because one of them did not settle. Inside such worlds the rule holds space in shape better than chance would, but not well enough, and most of that holding is still there without the lottery. Spaces with more ways to be built, one cell at a time, do lie farther across, but that pull falls behind as space grows, so alone it cannot give ordinary distances. The cells still supply the dimension, and nothing yet gives time a direction. Sustained cooling and three resolved global lines remain open. The archival edition and previous research alternatives remain identifiable below.
+**Current candidate, 25 December 2026.** A finite population carries signals, protects links and gives an internal record its inertia. The [current working theory](#the-current-working-theory) specifies the shared prediction, the network experiment and a proposed covariant continuum action with a conserved population. The [first comparison on the grown networks][Mobile-Comparison] rejects direct spectral matching at the tested scales. A [later test of wave propagation](#where-does-the-network-behave-like-a-wave-medium) predicts where a local magnetic signal approaches the ordered response after a new link repair rule. A [new mechanical repair rule](#can-the-network-pay-for-its-own-interior) pays for links from finite stock and preserves a prepared equilibrium over a measured interval. A [reversible return calculation](#when-the-links-return) recovers a complete network after withdrawal but changes the wave already moving through it. A [finite replacement line](#what-a-replacement-must-carry) carries a longer pulse within the 10% tolerance on four new networks. In a [collective test](#when-the-wave-moves-the-network) the wave acts back on each moving link. A strong disturbance turned one pilot around on four networks while distant pulse readings changed by at most 0.121%. A proposed periodic bank paid the stage inertia in two prepared tests. In [repeated service](#can-the-interior-cool-and-keep-a-signal) the original hot banks disrupt renewal. A symmetric extension transports most of a single heat deposit out of the interior and protects quiet renewal on two charts. Both active early pulses miss the distant signal target. On a [finite quantum supply](#can-the-clock-run-on-a-finite-supply) a waiting chamber of the right length cut the moving parts that ever arrive late from 57.9% to 3.4% on four new networks. The chamber was put in by hand, late parts still spoil the signal at their own ends, and repair cannot supply the heat the test asked for. For [gravity](#what-gravity-asks-of-the-network), fixed lattice axes give the tensor wave a mass. In a network whose sites can move, no mass was measurable. With the book's own link rule such a network also holds itself together with no pressure. Its motion, the strength of its binding and the space it moves in are supplied. In the grown networks the mass comes from links that stay as they are while space is sheared, and it survives when they change partners freely. A network [made only of links](#a-space-made-only-of-links) avoids that split but collapses unless its history has a one-way order. That order [follows from the first write](#where-the-one-way-order-comes-from), given cells and one record for each piece. It also takes a pace to give such a world extent, and [a fair lottery supplies one](#pace-without-a-shared-clock) with no shared clock. Worlds with [three dimensions of space](#three-dimensions-of-space) have settled at some prices, and at none of them with ordinary distances. A range of prices fixed in advance gave no verdict, because one of them did not settle. Inside such worlds the rule holds space in shape better than chance would, but not well enough, and most of that holding is still there without the lottery. Spaces with more ways to be built, one cell at a time, do lie farther across, but that pull falls behind as space grows, so alone it cannot give ordinary distances. On paper, the rule as first worded cannot be a quantum law. A repaired wording can, and one equation then governs it. That wording [is being tested now](#one-equation-on-paper-and-a-test-under-way) and has no result yet. The cells still supply the dimension, and nothing yet gives time a direction. Sustained cooling and three resolved global lines remain open. The archival edition and previous research alternatives remain identifiable below.
 
 The Grand Responsive Universe Theory (GRUT) investigates how one closed physical world can develop distinguishable, persistent and responsive organizations. Research Edition 1.0 assembles finite quantum constructions, declared classical models, analytical constraints and computational controls. Stationary Hamiltonians show how acquired physical records can alter transport, make internal resources accessible, and support finite renewal. Renewal restores one of two unknown historical classical contents when enough encoded information survives the declared damage. A stationary model joins unmarked graph formation, two paid repairs, and delivery of the restored history through a physical return-and-release sequence. Capacity-conserving systems show how relational boundaries can form while virtual transitions and collective receivers retain access hidden by a graph snapshot. An exact comparison of labelled states and two permutation-restricted descriptions makes the cost and physical meaning of state counting explicit.
 
@@ -218,7 +154,7 @@ Both polarizations passed the prespecified timing test on every new history, inc
 
 The separate growth criterion passed 13 of 16 small and four of eight large fresh histories. Six histories with early damage and one conservative reservation count explain the seven misses. The reservation of eleven involved a redirect forbidden at fixed stock. Counting only allowed redirects kept the upper bound at ten across all 96 supports. This additional audit leaves the original score intact.
 
-![Spectra, growth rates and time tests for the carrier population](../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/result.png)
+![Spectra, growth rates and time tests for the carrier population](https://raw.githubusercontent.com/ryangrvr/TestingGRUT/e6ec1f2b55d9a308f82af8fd431822f7247a22eb/research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/result.png)
 
 [Derivations, calibration, numerical tests and replay][Mobile-Comparison] · [Spectral protocol][Mobile-Protocol] · [Reserved amplitude test][Mobile-Ratio] · [Fresh timing test][Mobile-Timing]
 
@@ -272,7 +208,7 @@ Define **depth** as the fewest hops from the receiver to a site with fewer than 
 
 These are correlated readings within six growth histories. Both largest samples needed more than the earlier allowance of 100 million service units. The increased coverage is a finite trend.
 
-![Spectral weight, local magnetic response and receiver coverage by depth](../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/result.png)
+![Spectral weight, local magnetic response and receiver coverage by depth](https://raw.githubusercontent.com/ryangrvr/TestingGRUT/9d0a22e2de98454002c0641e01c7aca408a65d5d/research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/result.png)
 
 There is a mathematical reason for a well-coordinated interior to approach the ordered answer. When all remaining comparisons are squares, the stationary record differs from the ordered value by at most a constant times an exponential decreasing with depth. On the six validation charts the bound at depth twenty-one was below five parts in a million in record units. The local equations then approach the ordered reading on every fixed observation interval as the distance from incomplete neighborhoods grows. The proof does not determine the two empirical thresholds. It also leaves open how much of a growing sample acquires such an interior. A finite number of retries still permits permanent rejections.
 
@@ -347,7 +283,7 @@ On four fresh histories, the fully coordinated interior disappeared during the f
 
 **What happens to a wave already in flight?** We sent the same neutral pulse through the first withdrawal on each of the four new histories. We followed the current on the changing links without restarting the pulse. The stationary prediction missed by 76–80% across the twelve readings. Every link had returned by the last reading. Even allowing a freely fitted amplitude and travel time left 82–85% spatial error. The medium had done work on the wave, increasing its energy by about one fifth.
 
-![Intervals of complete repair and the distortion of a neutral pulse through the first return](../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/return_result.png)
+![Intervals of complete repair and the distortion of a neutral pulse through the first return](https://raw.githubusercontent.com/ryangrvr/TestingGRUT/609fc044d8550dda0236d70727ec7ac00c450e70/research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/return_result.png)
 
 The calculations distinguish three claims. The ideal gate dynamics are reversible on the prepared branch. The structure can regain its ability to carry a new pulse. The stationary wave law fails during the interruption. Recovering a graph and recovering the field on that graph are different physical requirements.
 
@@ -393,7 +329,7 @@ We let that force act on one isolated track. The pilot starts at full occupation
 
 At the same larger energy of $1/64$, all eight linearly interpolated profiles returned on time. All eight with energy placed in an internal sine mode missed the opening. At $1/16$ the internal disturbance turned the pilot around before it could withdraw completely. The distribution of energy matters even at fixed total energy.
 
-![Wave profile and mechanical return time for one closed track](../research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/gate.png)
+![Wave profile and mechanical return time for one closed track](https://raw.githubusercontent.com/ryangrvr/TestingGRUT/1bf18a7f4cb96a4c8bba452081a1482d74280443/research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/gate.png)
 
 The network trials at this stage prescribed the mechanical motion. The following collective test lets each track exchange work with the field and checks a local bound on that exchange.
 
@@ -435,7 +371,7 @@ The distant receivers sat at least four links from both ends of the disturbed bo
 
 A failure close to a detector can dominate the error on the whole network. In this interval its effect on remote measurements stayed small. A longer test with repeated failures could give a different result.
 
-![Response to one disrupted link and the dependence of energy export on emitter phases](../research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/result.png)
+![Response to one disrupted link and the dependence of energy export on emitter phases](https://raw.githubusercontent.com/ryangrvr/TestingGRUT/4adeb09091ea061313134a10c74121073552541c/research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/result.png)
 
 #### Can the same bank provide the replacement?
 
@@ -670,6 +606,24 @@ This covers one half of a history. A stronger answer, that it would fall behind 
 
 An [earlier try][Size-Report] at three sizes had the same verdict and could not be relied on. Both of its starts were on the same side, and its runs had not settled.
 
+#### One equation on paper, and a test under way
+
+This section holds work without a score. **Nothing in it is a result about our world, and none of it enters the ledger.**
+
+**The first wording has a fault.** From the first write on, and apart from some controls, the worlds above were *written once for ever*. Once a piece is sealed, no later piece may join the same sites. In a quantum law that reads the same in both directions, no combination of pasts may have a negative chance. Under this wording one can be written down, for a space of only 8 cells. So the rule as worded cannot be such a law. An earlier note of the program said that it was, and has been corrected. [Derivation][Paper-Equation]
+
+**A small change repairs it: a piece may not be written again while it is open.** Once it is sealed, a new link between the same two sites is a new link. The first-write theorem allows this, because it speaks of a second write on the same record. Space is still one closed sphere at every stage. Then one equation holds, with no outside clock:
+
+$$
+(S-gM)\,\Psi=0\qquad\text{everywhere except at the first cell.}
+$$
+
+Here $S$ counts the cells of a space, each of which is one open wall of the world. $M$ turns a space into every space that one allowed writing can make of it, and $g$ is the weight of one writing. The time a world spends as a given space is proportional to $\Psi^2$, for spaces with no symmetry of their own. The fair lottery and "every allowed order counts" no longer have to be assumed. They follow if states change linearly and the energy counts open walls. Equations of this kind are well known in quantum gravity. What is new is only that GRUT's own rule failed the test, and how little repairs it. The equation reads the same both ways, so it gives time no direction, and the first cell is still put in by hand.
+
+**The price of sites has no reason yet.** If every piece carries the same weight $w$, that is a price of sites of exactly $6\ln w$. The first-write theorem as it stands gives $w=1$ and so a price of zero, where these worlds become threads. Every world with three dimensions of space that settled had a price below zero. That would need a new premise, and none has been found that does not lean on the results. [Derivation][Paper-Price]
+
+**The repaired wording is being tested now.** The test asks whether its worlds settle into one extended body, whether their distances keep up with ordinary space as space grows, and whether they do better than under the first wording. It uses two prices tried before, −5.5 and −3. The rule for judging it was published before the run began on 25 December 2026. **There is no result yet.** [Charter][Repaired-Test]
+
 #### What this does not give
 
 Two kinds of network have been tested, and each leaves its own debts.
@@ -687,7 +641,7 @@ The metric, the tensor waves and their constraints are supplied, and damping was
 
 - **The dimension is supplied.** It sits inside each cell. Four linked sites give two dimensions of space plus time, and five give three.
 - **Distances are not ordinary.** No kind of world that has settled so far has passed on its middle distance, which grows too slowly at the sizes reached. The rule holds space against chance, and loses ground to ordinary space as worlds grow. The lottery is not what holds it. Spaces with more ways to be built do lie farther across, but that pull falls behind as space grows, so alone it is not enough.
-- **Every order counts.** The pace rests on this premise.
+- **Every order counts.** The pace rests on this premise. It would follow from the [repaired wording](#one-equation-on-paper-and-a-test-under-way), if worlds written that way hold up.
 - **Two prices are chosen.** The price of a cell only sets the size. The price of a site changes what kind of world settles.
 - **Time has no direction.**
 - **No wave has been looked for.** Gravity would have to be a wave in the wiring itself.
@@ -698,37 +652,37 @@ The B/C verdict stands, with zero confirmed novel predictions.
 
 A closed renewal law must show how energy enters a mode that can carry it outward. In the design tested here the work of repair cannot be that energy, because each trip returns what it spends. The law needs a supply with its own account, or a much cheaper cycle. It must also derive the length of the lower chamber, which is now the most exact setting the network asks for. Follow successive repairs without preparing the internal phases anew and measure the net outward flux, signal fidelity and all return costs in the same trajectory. The clock, routes, pressure during withdrawal and magnetic memory still need a common accounting. The three global resonances and the derivation of the neutral continuum action from the network remain open.
 
-For gravity, a network that flows and holds itself together now exists as a model with two supplied rules. Growth cannot produce its motion by letting links change partners, and motion was not the real difficulty. The difficulty is a geometry kept separate from the links. Reading distance from the links alone is the way through, and a first test shows what it takes. The network collapses unless each moment has one before and one after, and even then our runs do not show three dimensions. That order can be derived from the first write, given cells. The pace it needs can come from a fair lottery over open walls, with no shared clock. Three things are still missing. It is not shown that these worlds grow as ordinary spacetime does. No world with three dimensions of space that has settled has ordinary distances, and a range of prices fixed in advance gave no verdict. Something in the rule does resist the crumpling that chance would bring, and it is too weak as it stands. It is not the lottery. A candidate was the number of ways to build a space one cell at a time. It does pull space apart, but it falls behind as space grows, so counting alone cannot give ordinary distances. The rule needs something it does not have, and what that is remains open. And nothing in the rule gives time a direction. Gravity's wave would then have to be a wave in the wiring itself, and none has been shown. Two other questions stand beside it. Gravity has to respond to energy measured from the resting state, and the sound wave has to decouple from matter. [What GRUT still puts in by hand][Mirror-Ledger]
+For gravity, a network that flows and holds itself together now exists as a model with two supplied rules. Growth cannot produce its motion by letting links change partners, and motion was not the real difficulty. The difficulty is a geometry kept separate from the links. Reading distance from the links alone is the way through, and a first test shows what it takes. The network collapses unless each moment has one before and one after, and even then our runs do not show three dimensions. That order can be derived from the first write, given cells. The pace it needs can come from a fair lottery over open walls, with no shared clock. Three things are still missing. It is not shown that these worlds grow as ordinary spacetime does. No world with three dimensions of space that has settled has ordinary distances, and a range of prices fixed in advance gave no verdict. Something in the rule does resist the crumpling that chance would bring, and it is too weak as it stands. It is not the lottery. A candidate was the number of ways to build a space one cell at a time. It does pull space apart, but it falls behind as space grows, so counting alone cannot give ordinary distances. The rule needs something it does not have, and what that is remains open. A [repaired wording](#one-equation-on-paper-and-a-test-under-way) with one equation behind it is under test, and it could still change this. And nothing in the rule gives time a direction. Gravity's wave would then have to be a wave in the wiring itself, and none has been shown. Two other questions stand beside it. Gravity has to respond to energy measured from the resting state, and the sound wave has to decouple from matter. [What GRUT still puts in by hand][Mirror-Ledger]
 
 The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
 
-[Collective-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/REPORT.md
-[Collective-Math]: ../research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/DERIVATION.md
-[Collective-Replay]: ../research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/replay.sh
-[Line-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/REPORT.md
-[Line-Math]: ../research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/DERIVATION.md
-[Line-Reaction]: ../research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/REACTION_RESULT.md
-[Line-Replay]: ../research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/replay.sh
-[Repair-Cycles]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/RETURN.md
-[Repair-Crossing]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/crossing.json
-[Repair-Replay]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/return_replay.sh
-[Repair-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/REPORT.md
-[Repair-Derivation]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/DERIVATION.md
-[Repair-Rule]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/SYMMETRY.md
-[Repair-Return]: ../research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/returns.json
+[Collective-Report]: https://github.com/ryangrvr/TestingGRUT/blob/f54a815375af6092f68bebc8aa0753a44bc8d6eb/research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/REPORT.md
+[Collective-Math]: https://github.com/ryangrvr/TestingGRUT/blob/4adeb09091ea061313134a10c74121073552541c/research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/DERIVATION.md
+[Collective-Replay]: https://github.com/ryangrvr/TestingGRUT/blob/a4592357a40554333b21076799817d7ed18385b0/research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/replay.sh
+[Line-Report]: https://github.com/ryangrvr/TestingGRUT/blob/1bf18a7f4cb96a4c8bba452081a1482d74280443/research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/REPORT.md
+[Line-Math]: https://github.com/ryangrvr/TestingGRUT/blob/1bf18a7f4cb96a4c8bba452081a1482d74280443/research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/DERIVATION.md
+[Line-Reaction]: https://github.com/ryangrvr/TestingGRUT/blob/1bf18a7f4cb96a4c8bba452081a1482d74280443/research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/REACTION_RESULT.md
+[Line-Replay]: https://github.com/ryangrvr/TestingGRUT/blob/1bf18a7f4cb96a4c8bba452081a1482d74280443/research/reality_framework/grut_reciprocal_record_20261215/impedance_matched_return/replay.sh
+[Repair-Cycles]: https://github.com/ryangrvr/TestingGRUT/blob/609fc044d8550dda0236d70727ec7ac00c450e70/research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/RETURN.md
+[Repair-Crossing]: https://github.com/ryangrvr/TestingGRUT/blob/609fc044d8550dda0236d70727ec7ac00c450e70/research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/crossing.json
+[Repair-Replay]: https://github.com/ryangrvr/TestingGRUT/blob/609fc044d8550dda0236d70727ec7ac00c450e70/research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/return_replay.sh
+[Repair-Report]: https://github.com/ryangrvr/TestingGRUT/blob/609fc044d8550dda0236d70727ec7ac00c450e70/research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/REPORT.md
+[Repair-Derivation]: https://github.com/ryangrvr/TestingGRUT/blob/4da5e0c21215db25d1c75b65e25e941b82f9a911/research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/DERIVATION.md
+[Repair-Rule]: https://github.com/ryangrvr/TestingGRUT/blob/ec885e431e6076a5d93796351187a77043a99fa4/research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/SYMMETRY.md
+[Repair-Return]: https://github.com/ryangrvr/TestingGRUT/blob/4da5e0c21215db25d1c75b65e25e941b82f9a911/research/reality_framework/grut_reciprocal_record_20261215/autonomous_emergence/returns.json
 
-[Vacuum-Report]: ../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/REPORT.md
-[Vacuum-Derivation]: ../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/DERIVATION.md
-[Vacuum-Depth]: ../research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/depth.json
+[Vacuum-Report]: https://github.com/ryangrvr/TestingGRUT/blob/6f1cfebf8465f22ffee68adedf55354503b40cd0/research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/REPORT.md
+[Vacuum-Derivation]: https://github.com/ryangrvr/TestingGRUT/blob/6f1cfebf8465f22ffee68adedf55354503b40cd0/research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/DERIVATION.md
+[Vacuum-Depth]: https://github.com/ryangrvr/TestingGRUT/blob/9d0a22e2de98454002c0641e01c7aca408a65d5d/research/reality_framework/grut_reciprocal_record_20261215/emergent_vacuum/depth.json
 
-[Mobile-Comparison]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/REPORT.md
-[Mobile-Protocol]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/PROTOCOL.md
-[Mobile-Ratio]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/HOLDOUT.md
-[Mobile-Timing]: ../research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/TIMING.md
+[Mobile-Comparison]: https://github.com/ryangrvr/TestingGRUT/blob/b91cd2717144c4b3710ee140fbc07a6bf954dad5/research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/REPORT.md
+[Mobile-Protocol]: https://github.com/ryangrvr/TestingGRUT/blob/d774292fc3b92acf23c034a4ebf3086eb7c9a3d3/research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/PROTOCOL.md
+[Mobile-Ratio]: https://github.com/ryangrvr/TestingGRUT/blob/6f7ce32fb2438e7ffac157176f72dd0102fe4699/research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/HOLDOUT.md
+[Mobile-Timing]: https://github.com/ryangrvr/TestingGRUT/blob/31352f7c9abb630b8f641869954f3730a9959a39/research/reality_framework/grut_reciprocal_record_20261215/micro_to_mobile_continuum/TIMING.md
 
-[Common-Stock]: ../research/reality_framework/grut_reciprocal_record_20261215/common_clock/THEORY.md
-[Mobile-Stock]: ../research/reality_framework/grut_reciprocal_record_20261215/common_clock/MOBILE.md
-[Stock-Replay]: ../research/reality_framework/grut_reciprocal_record_20261215/common_clock/REPORT.md
+[Common-Stock]: https://github.com/ryangrvr/TestingGRUT/blob/b91cd2717144c4b3710ee140fbc07a6bf954dad5/research/reality_framework/grut_reciprocal_record_20261215/common_clock/THEORY.md
+[Mobile-Stock]: https://github.com/ryangrvr/TestingGRUT/blob/b91cd2717144c4b3710ee140fbc07a6bf954dad5/research/reality_framework/grut_reciprocal_record_20261215/common_clock/MOBILE.md
+[Stock-Replay]: https://github.com/ryangrvr/TestingGRUT/blob/c91882d3642a26eb34bcad872be76b692dc7a9d0/research/reality_framework/grut_reciprocal_record_20261215/common_clock/REPORT.md
 
 ## The working reciprocal record model
 
@@ -2541,19 +2495,23 @@ The exact occupied matter band supplies the square coupling from the untruncated
 A single action describes a conserved material stock, evolving organization, a strain record and a dynamical Einstein metric. Three material scalars define the material Gram matrix $B^{IJ}=g^{\mu\nu}\partial_\mu X^I\partial_\nu X^J$, the invariant stock density $b=\sqrt{\det B}$, and a unit material velocity. The traceless part of $b^{-2/3}B/2$ is the strain $e$. The symmetric traceless record $Q$ carries a companion excitation. When the stock dilutes, the curvature of the local order potential for $s$ changes sign, and $r=s^2/(1+s^2)$ measures activation of the shear response. The storage energy is $\mu_0 e:e+\mu_1(re-Q):(re-Q)$. The same action makes the record propagate and makes the stress act on the metric. [Action, derivation and verification](https://github.com/ryangrvr/TestingGRUT/blob/fb05ac4d3dae65263ebec22d31910e5af45e4c87/research/reality_framework/grut_covariant_organization_20261212/REPORT.md)
 
 The moving ruler comparison is resolved by taking the Legendre map of the entire matter action. Its derivative invariants are ${\mathcal{I}}^{AB}=q^{ij}\partial_i\phi^A\partial_j\phi^B-y^A y^B$, where $y^A$ is the physical normal derivative. They give the exact continuum identity
-$
+
+$$
 \sum_A h_{p_A}h_{\partial_i\phi^A}
 =q^{ij}\sum_A p_A\partial_j\phi^A .
-$
+$$
+
 At an orthonormal frame this condition on all admitted jets is the infinitesimal boost condition. A fully specified material rest law then fixes its moving completion in the regular first-derivative scalar class. The Einstein and matter generators give the same spatial shift. On 262,144 actually grown records the two loaded normal residuals are $-0.002203$ and $+0.001478$ at fixed canonical momenta. The additive ruler control gives $-0.949425$. The mixed shear reaches roundoff and the mixed dilation residual is $-0.006141$. The material matter terms were discretized on frozen supports. Exact closure applies to the stated continuum action. [Numerical replay](https://github.com/ryangrvr/TestingGRUT/blob/fb05ac4d3dae65263ebec22d31910e5af45e4c87/research/reality_framework/grut_covariant_organization_20261212/results.json) · [Held-out controls](https://github.com/ryangrvr/TestingGRUT/blob/fb05ac4d3dae65263ebec22d31910e5af45e4c87/research/reality_framework/grut_covariant_organization_20261212/followup_results.json)
 
 In the closed expanding comparison the homogeneous ordered fraction grows from $8.9999\times10^{-6}$ to $0.323965$ and stays above $0.2445$ in the declared late interval. A tensor perturbation writes a nonzero $Q$ record. In a separate coherent transport comparison the record packet leaves its initial local region while the total quadratic energy is conserved. This gives local loss of access through redistribution. Complete birth histories retain the separate capacity requirement proved earlier. The phase starts with a supplied continuum and material labels. Formation of the continuum itself remains open.
 
 For frozen homogeneous measurements let $G_0$ and $G_\infty$ be the relaxed and unrelaxed shear moduli, $\Omega_k^2=\Omega^2+c_Q^2k^2$ the independently measured record frequency squared, and $\lambda_\pm$ the two squared tensor frequencies. The predicted relation is
-$
+
+$$
 (\Omega_k^2-\lambda_-)(\lambda_+-\Omega_k^2)
 =\frac{2\Omega^2}{M^2}(G_\infty-G_0).
-$
+$$
+
 Once the shear sector and $M$ are calibrated this relation uses no additional tensor coupling. At the declared frozen crossing the frequencies are $2.30658843$ and $2.31217234$, with equal metric weights. An instantaneous law matched to the relaxed shear strength has one pole at $2.30937307$. A conventional material theory with the same dynamical record obeys the same relation. On the expanding background the frequency separation is below the corresponding Hubble rate and the verified finite-time metric difference is small. Fundamental law selection and an empirical discriminator remain open. **B/C retained at the foundational level.** [Action, derivation and verification](https://github.com/ryangrvr/TestingGRUT/blob/fb05ac4d3dae65263ebec22d31910e5af45e4c87/research/reality_framework/grut_covariant_organization_20261212/REPORT.md)
 
 ### Strain records under dilution
@@ -2860,23 +2818,20 @@ The [S2 reproduction index][S2-replay] pins the C1–C4 commands, archive hashes
 
 ### Turn the single Markdown source into a PDF
 
-The Markdown file includes the manuscript metadata, contents, math, tables and links. It is the maintained source. Pandoc reads the front matter and displays the equations. One portable export uses Pandoc and LibreOffice Writer from the repository root:
+The Markdown file holds the metadata, contents, math, tables and links. It is the maintained source, and it needs nothing else to be read. Its links point to fixed versions, so a copy works outside the repository. The page styling is kept apart, in `books/print.css`. One command makes the PDF:
+
+~~~sh
+sh books/build_pdf.sh
+~~~
+
+It needs Pandoc, Chromium with Playwright, and the Latin Modern fonts. Pagination depends on the fonts and the browser. The equations need no remote script. For a Word file, Pandoc alone is enough:
 
 ~~~sh
 pandoc books/GRUT_WORKING_THEORY.md --from=markdown+gfm_auto_identifiers \
   --to=docx --standalone -o GRUT_WORKING_THEORY.docx
-soffice --headless --convert-to pdf GRUT_WORKING_THEORY.docx
 ~~~
 
-For a browser-print edition with the embedded page styling, generate a standalone HTML file and open it locally. Use the browser's Print to PDF command and enable background colors if desired. The MathML equations need no remote script.
-
-~~~sh
-pandoc books/GRUT_WORKING_THEORY.md --from=markdown+gfm_auto_identifiers \
-  --to=html5 --standalone --section-divs --mathml \
-  -o GRUT_WORKING_THEORY.html
-~~~
-
-Use a filename or metadata that records the source commit when sharing a PDF. Pagination depends on the available fonts and rendering engine. Making scientific changes in the Markdown keeps the reading and archived versions traceable. A commit-pinned PDF is an export of that version.
+Make scientific changes in the Markdown and build the PDF from it. A PDF is an export of the version it was built from. GitHub shows a Markdown file of this size as plain text and shows the PDF as pages.
 
 ### Primary physics references
 
@@ -3096,3 +3051,6 @@ Use a filename or metadata that records the source commit when sharing a PDF. Pa
 [Both-Report]: https://github.com/ryangrvr/TestingGRUT/blob/2aa8c498dfc1edbf2f3f4d85010adceecb97c75a/research/reality_framework/grut_reciprocal_record_20261215/both_sides/REPORT.md
 [Both-Test]: https://github.com/ryangrvr/TestingGRUT/blob/2aa8c498dfc1edbf2f3f4d85010adceecb97c75a/research/reality_framework/grut_reciprocal_record_20261215/both_sides/TEST.md
 [Both-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/2aa8c498dfc1edbf2f3f4d85010adceecb97c75a/research/reality_framework/grut_reciprocal_record_20261215/both_sides/both_sides.json
+[Paper-Equation]: https://github.com/ryangrvr/TestingGRUT/blob/6f6c8f98d268aacf15a66ae7d874d7c671aad955/research/reality_framework/grut_reciprocal_record_20261215/on_paper/EQUATION.md
+[Paper-Price]: https://github.com/ryangrvr/TestingGRUT/blob/6f6c8f98d268aacf15a66ae7d874d7c671aad955/research/reality_framework/grut_reciprocal_record_20261215/on_paper/PRICE.md
+[Repaired-Test]: https://github.com/ryangrvr/TestingGRUT/blob/831124f0a5142be84aa7f4d0400570fa0fea53e3/research/reality_framework/grut_reciprocal_record_20261215/repaired/TEST.md
