@@ -1,14 +1,27 @@
 #!/bin/sh
-# Builds the readable copy of the working theory: sh books/build_pdf.sh [output.pdf]
-# Needs pandoc, Node with Playwright and Chromium, and the Latin Modern fonts (Debian: fonts-lmodern).
+# The PDF of the working theory is only ever built from GRUT_WORKING_THEORY.md. Never edit it, and rebuild it with every change of the text.
+#   sh books/build_pdf.sh               builds GRUT_WORKING_THEORY.pdf
+#   sh books/build_pdf.sh check         says whether that PDF was built from the present text. Fails if not
+# The title page carries a fingerprint of the text and the styling. The check compares it with the files.
+# Building needs pandoc, Node with Playwright and Chromium, and the Latin Modern fonts (Debian: fonts-lmodern). Checking needs pdftotext.
 set -e
-cd "$(dirname "$0")"; out=${1:-GRUT_WORKING_THEORY.pdf}; tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
+cd "$(dirname "$0")"; md=GRUT_WORKING_THEORY.md; pdf=GRUT_WORKING_THEORY.pdf
+mark=$(cat $md print.css | sha256sum | cut -c1-16)
+if [ "$1" = check ]; then
+  if pdftotext -l 1 $pdf - | grep -q "$mark"; then echo "in step: $pdf was built from the present text ($mark)"; exit 0; fi
+  echo "OUT OF STEP: $pdf was not built from the present text ($mark). Run sh books/build_pdf.sh"; exit 1
+fi
+tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 { echo '<style>'; cat print.css; echo '</style>'; } > "$tmp/style.html"
 # pictures come from this repository, at the version the text names
 raw=https://raw.githubusercontent.com/ryangrvr/TestingGRUT
-grep -oE "$raw/[0-9a-f]{40}/[^)]*" GRUT_WORKING_THEORY.md | sort -u | while read -r u; do r=${u#"$raw"/}; mkdir -p "$tmp/$(dirname "$r")"; git show "${r%%/*}:${r#*/}" > "$tmp/$r"; done
-sed "s#$raw/#$tmp/#g" GRUT_WORKING_THEORY.md > "$tmp/book.md"
+grep -oE "$raw/[0-9a-f]{40}/[^)]*" $md | sort -u | while read -r u; do r=${u#"$raw"/}; mkdir -p "$tmp/$(dirname "$r")"; git show "${r%%/*}:${r#*/}" > "$tmp/$r"; done
+sed "s#$raw/#$tmp/#g" $md > "$tmp/book.md"
 pandoc -s --toc --mathml --section-divs -f markdown -H "$tmp/style.html" "$tmp/book.md" -o "$tmp/book.html"
 node -e '
-const {chromium}=require("playwright");(async()=>{const [page_,out]=process.argv.slice(1);const b=await chromium.launch();const p=await b.newPage();
-await p.goto("file://"+page_);await p.evaluate(()=>document.fonts.ready);const lost=await p.evaluate(()=>[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src));if(lost.length)throw Error("missing pictures: "+lost);await p.pdf({path:out,preferCSSPageSize:true,printBackground:true,outline:true,tagged:true});await b.close()})().catch(e=>{console.error(e);process.exit(1)})' "$tmp/book.html" "$out"
+const {chromium}=require("playwright");(async()=>{const [page_,out,mark]=process.argv.slice(1);const b=await chromium.launch();const p=await b.newPage();
+await p.goto("file://"+page_);await p.evaluate(()=>document.fonts.ready);
+const lost=await p.evaluate(()=>[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src));if(lost.length)throw Error("missing pictures: "+lost);
+await p.evaluate(m=>{const e=document.createElement("p");e.className="date";e.textContent="Built from GRUT_WORKING_THEORY.md · text fingerprint "+m;document.querySelector("#title-block-header").append(e)},mark);
+await p.pdf({path:out,preferCSSPageSize:true,printBackground:true,outline:true,tagged:true});await b.close()})().catch(e=>{console.error(e);process.exit(1)})' "$tmp/book.html" $pdf "$mark"
+sh ./build_pdf.sh check

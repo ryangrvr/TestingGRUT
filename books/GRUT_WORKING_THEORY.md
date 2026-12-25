@@ -2831,7 +2831,7 @@ pandoc books/GRUT_WORKING_THEORY.md --from=markdown+gfm_auto_identifiers \
   --to=docx --standalone -o GRUT_WORKING_THEORY.docx
 ~~~
 
-Make scientific changes in the Markdown and build the PDF from it. A PDF is an export of the version it was built from. GitHub shows a Markdown file of this size as plain text and shows the PDF as pages.
+Make changes in the Markdown only, and rebuild the PDF with every change. Its title page carries a fingerprint of the text it was built from. `sh books/build_pdf.sh check` says whether the two still match. GitHub shows a Markdown file of this size as plain text and shows the PDF as pages.
 
 ### Primary physics references
 
