@@ -6,3 +6,5 @@ export OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 python both_sides.py "$1" power
 python both_sides.py "$1" run
 python both_sides.py "$1" score
+python after.py "$1" run
+python after.py "$1" read

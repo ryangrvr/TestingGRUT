@@ -2,6 +2,10 @@
 
 24 December 2026. [Charter, fixed in advance](TEST.md) · [Scores](ways.json) · [Further readings after the score](after.json) · `bash replay.sh scratch`
 
+> **Correction, 25 December 2026.** The leads below are too low, by 0.9 to 1.7 points. The runs had not quite settled. A [better sampler](../both_sides/REPORT.md#checked-after-the-score) gives 2.8 ± 0.2 at 474 cells and 4.5 ± 0.2 at 712, in place of 1.9 and 2.8. With the price of sites off it gives 3.8 ± 0.1 and 5.2 ± 0.2, in place of 2.9 and 4.0.
+>
+> The verdict stands, and the main answer is stronger. Three things said below do not hold: that the larger lead falls as the past gets longer, that one half has a bit less than half the lead of whole histories (it has two thirds), and that nothing can be said about growth with size. The runs with rewriting allowed have not been repeated.
+
 ## Result
 
 **The verdict is "more ways to be built goes with farther across; which part does it is unclear".** All four gates passed. The run was scored once.

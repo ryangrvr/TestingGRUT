@@ -2,6 +2,10 @@
 
 24 December 2026. [Charter, fixed in advance](TEST.md) · [Scores](size.json) · [Further readings after the score](after.json) · `bash replay.sh scratch`
 
+> **Correction, 25 December 2026.** [The test has been repeated](../both_sides/REPORT.md) with a sampler that forgets how it started. Near and far starts now meet at every size, and the leads are 3.8, 6.3, 9.1 and 11.3 points at 448, 963, 2,010 and 4,144 cells. The verdict there is "falls behind", and it can be relied on.
+>
+> One statement below is wrong: that the last test's lead of 2.8 at 474 cells holds from both sides. It is 3.8 ± 0.1 with the price of sites off, and 2.8 ± 0.2 with it on. The old sampler stopped too low from either side.
+
 ## Result
 
 **By the frozen rule the pull of counting ways "falls behind", and whether its lead grows at all is "not yet known".** All five gates passed. The run was scored once, and that verdict stays as it was scored.
