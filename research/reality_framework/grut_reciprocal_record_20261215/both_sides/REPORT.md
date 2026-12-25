@@ -86,7 +86,9 @@ One past is one half of a history. A finished world also has to be taken down ag
 
 The factor of 2.5 in the rule allowed for that. It came from the old leads of one half, which were too low. With the corrected ones, whole histories have **1.5 ± 0.1 times** the lead of one half, at both sizes (4.2 against 2.8, and 6.7 against 4.5).
 
-With 1.5 in place of 2.5, the least favourable reading comes to 0.62 and the measured one to 0.41. So **the two halves together would fall behind too**, if that factor holds in larger spaces. This was worked out after the score, and it is not the frozen answer. It agrees with whole histories measured directly, in the [size report](../size/REPORT.md): they kept 0.23 to 0.47 of the pace, up to about 1,300 cells.
+With 1.5 in place of 2.5, the least favourable reading comes to 0.62 and the measured one to 0.41. So **the two halves together would fall behind too**, if that factor holds in larger spaces. *Corrected later on 25 December:* it does not hold. [Whole histories in the same spaces](../repaired/REPORT.md#whole-histories-hold-space-better-than-one-half-of-a-history-does) have 1.5 times the lead at 448 cells, 1.7 times at 963 and 1.9 times at 2,010. With 2 in place of 1.5, the least favourable reading here comes to 0.82. That still falls behind, with much less to spare.
+
+This was worked out after the score, and it is not the frozen answer. It agrees with whole histories measured directly, in the [size report](../size/REPORT.md): they kept 0.23 to 0.47 of the pace, up to about 1,300 cells.
 
 ## Blindness
 
