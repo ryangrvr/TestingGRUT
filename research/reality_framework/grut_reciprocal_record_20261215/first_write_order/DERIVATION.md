@@ -54,6 +54,8 @@ H = (number of open walls) − g × (sum over all allowed events).
 
 The cost per wall only sets the unit of time. So the clock adds a rule but no number.
 
+*Corrected 25 December 2026:* this is not true of the rule as used here, where a piece may be written only once in all of history. Then what is allowed depends on what has been sealed and not only on space as it is now, and [no quantum law has that form](../on_paper/EQUATION.md). It is true if a piece may not be written again *while it is open*. Every test so far used the first rule, except where rewriting was switched on for comparison, and the results stand as results about that rule.
+
 GRUT already lists [a clock](../no_outside_mirror/LEDGER.md) among its outside references. *Corrected later the same day:* an earlier version said that this clock is shared by the whole world. It is not. Each cell has its own time and compares it only with the cells it touches, and the weight is the same as that of [a fair lottery with no times](../inside_clock/DERIVATION.md).
 
 ## 6. What is not new
