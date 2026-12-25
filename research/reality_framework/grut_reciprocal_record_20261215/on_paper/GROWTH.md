@@ -57,4 +57,6 @@ One sitting. No run is proposed.
 
 **Does the first write make every open piece wait, or only the walls?** The present equation counts open walls, and that was a choice. A space of S cells and V sites has S walls, 2S triangles, S + V links and V sites. If all counted alike, the total would be 4S + 2V. The term would then be there, with no number to choose.
 
+*Answered later on 25 December:* [the first write is silent](WAITING.md). The term is a new input. "No number to choose" was wrong too, because "alike" is itself a choice.
+
 I noticed this after I knew which term was needed, so it is no evidence. If the first write does not say it, the term is a new input, and the route is closed for spacetime unless the rule's own counting supplies it.
