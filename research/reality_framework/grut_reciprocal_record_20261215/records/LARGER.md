@@ -30,3 +30,15 @@ With 24 or 32 kinds of thing held at places and at cells, a crumpled and a stret
 | The beginnings do not meet | Not decided |
 
 Whatever comes out, the number of kinds and the number of places for each cell stay put in by hand, and this is space at one moment.
+
+*Sections 1 to 3 end here and are unchanged.*
+
+## 4. The run was cut off, and how it is finished
+
+26 December 2026, **written and pushed before any distance was looked at.** The run took longer than I had worked out and was stopped at its limit of two hours. No reading had been kept.
+
+- **How far it came.** Each run had saved its space every 2,000 sweeps. The last saved spaces are those at 30,000 of 31,000 sweeps of settling for 24 kinds, and at 20,000 of 24,000 for 32 kinds.
+- **What is done.** Each run [goes on](larger_rest.py) from its last saved space, does the settling that is left and then the 20 readings as planned. The number of sweeps is the frozen one.
+- **What was lost.** The ties, which had not been saved. For a given space the law says how often each set of ties occurs, so they can be drawn again on that space, and this is itself a step of the same rule. I do so for 4,000 sweeps in which only ties change. On a finished space of 8,300 cells their number no longer changed after 500.
+- **What does not change.** The checks, the limits and the table in section 3. With the new option left out, the program gives the same output as before, byte for byte.
+- **Time.** About 50 minutes more, so about three hours in all, and not the hour and a half I had said.
