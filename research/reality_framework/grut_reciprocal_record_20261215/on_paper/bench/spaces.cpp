@@ -1,4 +1,5 @@
 // Every closed three-dimensional space (sphere) with fewer than N sites, those of N sites that one allowed writing reaches from them, and for every space and wall the writings that read that wall
+// The second argument is a number m: at the largest size but one, only spaces with at least m sites of crowd 4 get their writings listed. With 0 all do
 // Output: "s id sites cells symmetries [cells]" for each space, then "w id wall number (walls read, space reached) ..." for each of its walls
 #include <cstdio>
 #include <vector>
@@ -30,6 +31,6 @@ static vector<Wr> writings(const Sp&s,int V){vector<Wr> r;int n=s.size();map<set
     return r;}
 int main(int c,char**v){int N=atoi(v[1]);bool skip=c>2;unordered_map<string,int> id;vector<string> all;vector<int> V;Sp f;for(int i=0;i<5;i++){W w;int k=0;for(int j=0;j<5;j++)if(j!=i)w[k++]=j;f.push_back(w);}auto put=[&](const string&z,int n){auto r=id.emplace(z,int(all.size()));if(r.second){all.push_back(z);V.push_back(n);}return r.first->second;};put(canon(f),5);
     vector<string> lines;
-    for(size_t i=0;i<all.size();i++){Sp s=back(all[i]);int n=V[i];if(n==N&&skip){printf("s %zu %d %zu 0\n",i,n,s.size());continue;}vector<vector<pair<int,int>>> per(s.size());for(auto&w:writings(s,n)){int m=n+(w.k==1)-(w.k==4);if(m>N){continue;}int j=put(canon(w.out),m);for(int a:w.read)per[a].push_back({w.k,j});}
+    for(size_t i=0;i<all.size();i++){Sp s=back(all[i]);int n=V[i];int four=0;{int dg[64]={0};for(auto&c:s)for(int v:c)dg[v]++;for(int v=0;v<n;v++)four+=dg[v]==4;}if((n==N&&skip)||(n==N-1&&four<atoi(v[2]))){printf("s %zu %d %zu 0\n",i,n,s.size());continue;}vector<vector<pair<int,int>>> per(s.size());for(auto&w:writings(s,n)){int m=n+(w.k==1)-(w.k==4);if(m>N){continue;}int j=put(canon(w.out),m);for(int a:w.read)per[a].push_back({w.k,j});}
         int a;canon(s,&a);printf("s %zu %d %zu %d",i,n,s.size(),a);for(auto&c:s)for(int v:c)printf(" %d",v);printf("\n");for(size_t w=0;w<s.size();w++){printf("w %zu %zu %zu",i,w,per[w].size());for(auto&x:per[w])printf(" %d %d",x.first,x.second);printf("\n");}}
     return 0;}

@@ -65,5 +65,5 @@ The bench asks: is there a state that is one at the first cell and obeys the law
 ## 5. What it means
 
 - **Searching among prices and costs is over for this kind of law.** If the argument is right, that is why every test failed on one side or the other.
-- **Shapes alone are probably not enough.** In known exact cases with one dimension less, the links carry something too. That is the [next step](ROUTE.md).
+- **Shapes alone are probably not enough.** In known exact cases with one dimension less, the links carry something too. That is the [next step](ROUTE.md). *Later the same day:* [that did not help](bench/STEP2.md).
 - The B/C verdict stands, with zero confirmed novel predictions.
