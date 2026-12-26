@@ -4,7 +4,7 @@
 
 | | What GRUT brings | What is measured | Where it stands |
 |---|---|---|---|
-| **1. Which way time runs** | No outside mirror, applied to *size* | That there is a direction | **Best lead.** On paper, no data needed |
+| **1. Which way time runs** | No outside mirror, applied to *size* | That there is a direction | **Best lead.** It shows what our law lacks |
 | **2. Is space closed?** | A world with no outside. Our spaces are three-spheres | Curvature | **Can hurt us.** Data lean slightly the other way |
 | **3. The scale of galaxies** | The whole acts on each part | It rises with redshift | Striking, and probably not a change of gravity |
 | **4. Space that remembers** | The first idea of GRUT | How the expansion goes | A worked-out cousin exists, and data do not prefer it |
@@ -18,7 +18,12 @@ The [ledger](../no_outside_mirror/LEDGER.md) says that nothing in our rule gives
 
 **It asks something of us that we do not have.** In their example, the universe must not fall back together. Our finished worlds begin from nothing and end in nothing, and are largest in the middle. Read their way, the middle point is then the largest moment, and those inside would see a universe that shrinks. Ours grows. So either this argument does not carry over, or **GRUT's law must let worlds grow without end.** That can be worked out on paper with the [exact growth law](GROWTH.md) we have.
 
-*What speaks against it.* Size in our worlds is a number of cells, and a number can be counted. It drops out only if no one inside can count it. The [blind spot](../no_outside_mirror/LEDGER.md) says that a mirror which still records cannot show everything, which helps, but it is not the same statement.
+**A first look on paper: as our law stands, the argument does not carry over.** There are two obstacles, and both follow from the [exact balance](GROWTH.md#3-that-it-can-answer) of the growth law. Each writing makes space larger or smaller with equal chance, and a space of S cells sees S writings in a round.
+
+- **Size can be read, from the jitter.** In one round the size changes by about √S, so compared with itself it jitters by about 1/√S. Someone inside who measures the jitter knows S. This fades as the world grows. So size is hidden only from those who live in a large world. That much is mended by itself.
+- **Growth has no inertia.** That space grew in this round says nothing about the next one: the expected change is zero whatever came before. In Einstein's theory the rate of growth lasts, and the friction in the argument acts on that rate. Our law has nothing for it to act on.
+
+**So what is missing has a name: inertia of the size of space.** GRUT has an idea of inertia elsewhere, where a finite stock resists change. Whether held things can give it to space as a whole has not been asked.
 
 ## 2. Is space closed?
 
@@ -64,8 +69,8 @@ Both follow from known physics. GRUT adds a way to say it, and no number.
 
 ## What I would do with this
 
-1. **Take section 1 to paper.** Take the exact growth law, drop the size, and ask whether histories of worlds that grow without end run to one end state from both sides. It uses only our own principle, needs no new number, and can say no. If it holds, a direction of time would come from something we already have.
-2. **Then the test of [the first reading](FIELDS.md#2-a-balance-point-is-not-always-a-failure):** once distances are ordinary, does anything still depend on the number of kinds?
+1. **Ask on paper whether held things give space inertia.** While something is held, a tied link cannot go, so space with much in it changes less easily. Is that only stiffness, or does growth then carry on once it has begun? Without that there is no expansion that lasts, no direction of time by this argument, and no gravity.
+2. **The test of [the first reading](FIELDS.md#2-a-balance-point-is-not-always-a-failure):** once distances are ordinary, does anything still depend on the number of kinds?
 3. **Leave galaxies alone** until there is a mechanism.
 
 No line of the ledger leaves. B/C stands, with zero confirmed novel predictions.
