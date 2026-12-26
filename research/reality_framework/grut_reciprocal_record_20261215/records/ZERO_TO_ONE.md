@@ -30,6 +30,6 @@ If each place keeps [where it had something from](TEST.md), no place sees the wh
 
 ## What this does not say
 
-- Why the chance would not be zero, or where the second place comes from. Contact is given here.
+- Why the chance would not be zero, or where the second place comes from. Contact is given here. [What the missing step would be](FIRST_STEP.md) has been worked out since.
 - The line is a line of states, and not yet a direction in space.
 - It is a small exact remark. It takes no line off the ledger, and B/C stands.

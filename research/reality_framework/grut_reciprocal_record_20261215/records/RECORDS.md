@@ -37,7 +37,7 @@ That is the first write between neighbours, and nothing is added to it. In the s
 
 So this *is* something conserved, as the second row above demands. It sits in no place. It is spread over all the copies there are.
 
-**The price is the first row.** Under this law nothing new can be made.
+**The price is the first row.** Under this law nothing new can be made. *Later the same day:* that is a gap and not only a price, and [there is exactly one step that fills it](FIRST_STEP.md) without risking the last copy.
 
 ## Records that can be made
 
