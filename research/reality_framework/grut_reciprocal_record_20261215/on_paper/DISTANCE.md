@@ -52,4 +52,6 @@ One sitting. No run is proposed.
 
 **Does the repaired rule put any ceiling on the crowd at one site?** That is the property at its smallest width. The cells around a site form a small world of their own, with one dimension less, so the argument of the growth page can be tried there. If nothing steers the crowd, the repaired rule fails this requirement as well, with no run. If something does, the next width can be asked about.
 
+*Answered on 26 December:* [the rule forces no fixed ceiling](CROWD.md), and nothing in it steers the crowd. So it does not supply the property. That does not prove that its spaces must crowd, so "fails with no run" above was too strong.
+
 GRUT has used a ceiling before: a fixed capacity for each constituent (A16 in the book). There it was put in by hand, with a number.
