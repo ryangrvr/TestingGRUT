@@ -92,7 +92,7 @@ So this law can reach far only where space has at least three dimensions. That i
 | A single copy is never lost alone | **Yes** |
 | One equation at every place | **Yes,** on all spaces of at most 8 sites |
 | Far places are tied | **Yes** |
-| Distances stay ordinary | No |
+| Distances stay ordinary | No. [With cells holding as well, nearly](BOTH_HOLD.md#6-the-score) |
 | Size grows like spacetime | Not looked at. In the combined rule it ran away, and nothing here changes that |
 | A record comes out one way | Not said |
 | Nothing added to the ledger | No. The law itself would be one line, where there were two |

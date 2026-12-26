@@ -47,3 +47,51 @@ The two beginnings must meet, within 4 points of distance and 1 of crowd, at all
 **It works** if both 24 and 32 give ordinary distances and nothing held does not.
 
 **What a pass would not mean.** By the older measure, the share of the ordinary pace, 24 kinds stood at about 0.8 in the pilot, because space comes out rounder and more even than a random ordinary one. I report it, but it is not part of the rule. And this is space at one moment. It says nothing about how it grows.
+
+---
+
+*Everything below was written after the score. Sections 1 to 5 are unchanged.*
+
+## 6. The score
+
+[Raw score](both.json). **By the frozen rule it does not pass. 24 kinds pass every check. 32 kinds miss one of four.**
+
+| | 24 of each | 32 of each | Nothing held |
+|---|---|---|---|
+| The two beginnings meet | **Yes**, within 1.4 points | **Yes**, within 1.1 | |
+| 1. Distance gains as before, within 15% | **Yes**, +9% | **No**, +22% | Yes, −14% |
+| 2. No crowding within 8 steps | **Yes** | **Yes** | No |
+| 3. No crowded place | **Yes** | **Yes** | No |
+
+At 8,300 cells the crumpled beginnings stood at 248 to 250 points and the stretched ones at 334. They ended at 280 and 281 for 24 kinds, and at 277 and 278 for 32. Ordinary space is at 292, and crumpled space at 248. So this space is 12 to 15 points more compact than a random ordinary one. The mean crowd is 28.1 and 27.3, where ordinary space has 27.9 and crumpled space 97. For 24 kinds I had written down 16.3 steps, and it came out as 16.5.
+
+**Why 32 missed.** Its distances grew *faster* at the last doubling than at the one before. The power is 0.327. Ordinary space has 0.314 there, and three dimensions give 0.333 in the end. So it is not crumpling. It could have been the beginning of stretching.
+
+**[Read after the score](both_after.json): there is no sign of that.** I looked at the spread of distances, as a share of their mean.
+
+| | 2,010 | 4,144 | 8,300 |
+|---|---:|---:|---:|
+| Ordinary space | 0.335 | 0.333 | 0.333 |
+| 24 of each | 0.31 | 0.30 | 0.31 |
+| 32 of each | 0.30 | 0.29 | 0.30 |
+| Nothing held, crumpled | 0.25 | 0.23 | 0.22 |
+| Stretched, as the runs began | 0.47 | 0.44 | 0.37 |
+
+And from 6 to 12 steps the number of cells grows 7.8 and 7.9 times, at 8,300 cells. In flat space of three dimensions it is 8. In crumpled space it is 19, and in ordinary space 6.9.
+
+**By the older measure,** the share of the ordinary pace from 2,010 to 8,300 cells is 0.87 and 0.85. By the older rule, which asked for 1 within 10%, that falls behind.
+
+## 7. What this says
+
+1. **For the first time here, space comes out close to ordinary from nothing but counting.** Crumpled and stretched beginnings end in the same space. It has no crowded place, and it grows about as space of three dimensions does.
+2. **It takes both.** Places alone stretch it. Cells alone leave the crowd.
+3. **It is a state and not a crossing,** as far as this goes. Kinds from 20 to 32 gave nearly the same space at 2,010 cells.
+4. **It is not settled.** The test as frozen was not passed. The number of kinds that is needed goes up with size at the low end: 16 looked right at 2,010 cells and had stretched at 4,144. 24 and 32 held to 8,300. Whether some number holds for every size is open. One more doubling would test it.
+
+**What is put in by hand** is more than for the law alone: that cells hold as well, that there are about 20 kinds or more, that it is as many at cells as at places, and the number of places for each cell. The four-cornered cells also make space three-dimensional close up. So no line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. And it is space at one moment. How it grows is not touched.
+
+**Earlier work.** One tree on the places and one on the cells of such spaces were [studied in 2025](https://arxiv.org/abs/2507.01604), after a [construction from trees](https://arxiv.org/abs/2203.16105) in 2022. With one of each those authors found crumpled and branched spaces, as we do with few kinds, and a further state when more rules are added. I found no work with many kinds on both, after a short search only.
+
+**A flaw found on the way.** The older samplers took a reading at the moment when the counts asked for were met. That favours spaces that are easy to enter. On tiny spaces it shifts shares by a few per cent. With nothing held, large spaces come out within 0.2 points of the older readings. The sampler here reads once in a sweep and does not have this flaw.
+
+B/C stands, with zero confirmed novel predictions.
