@@ -1,6 +1,6 @@
 # The route past B/C
 
-26 December 2026. A plan, with a pass mark and a stop for each step. Nothing here is a result.
+26 December 2026. A plan, with a pass mark and a stop for each step. Nothing here is a result. *Changed later the same day,* after step 1: it has passed, and step 2 has a stricter pass mark. [Why](bench/STEP1.md)
 
 ## What counts as past B/C
 
@@ -28,8 +28,8 @@ Someone outside the program then has to check it.
 | Step | Pass | If it fails | Time |
 |---|---|---|---|
 | **0. A bench** that says yes or no | Controls pass, at two sizes | | Done. [Four seconds a run](bench/bench.py) |
-| **1. One dimension less.** Cells of four sites, where [exact laws of this kind are known](https://arxiv.org/abs/1304.5983) and links carry something | The bench says yes to a known law | The bench is wrong, or the known laws do not fit our writings | One sitting |
-| **2. Five-site cells.** Give links the same kind of thing to carry | A world begins at 9 sites **and** at 10, and the state is not a product of local weights | After three kinds of thing to carry, the links-only route is closed | A few sittings |
+| **1. One dimension less.** Cells of four sites, where [exact laws of this kind are known](https://arxiv.org/abs/1304.5983) and links carry something | The bench says yes to a known law | The bench is wrong, or the known laws do not fit our writings | [**Passed**](bench/STEP1.md) |
+| **2. Five-site cells.** Give links the same kind of thing to carry | First a known law as a control. Then: a world begins at 9 sites **and** at 10, the state is not a product of local weights, **and more than one state is left on small spaces, more as spaces grow** | After three kinds of thing to carry, the links-only route is closed | A few sittings |
 | **3. Ask the first write, cold:** does it supply what the links carry? | Yes | It is a new line, and is counted as one | One sitting |
 | **4. Count the ledger** | A line leaves and none comes. **That is past B/C by our own rule** | It is a step and no more | One sitting |
 | **5. A small run,** with every number written down first: duration 1/4, space 3/4, a crowd that levels off near 27 | All of them | The law is ruled out | Minutes |
@@ -45,4 +45,4 @@ Someone outside the program then has to check it.
 
 ## How likely is it?
 
-**I do not know, and nobody has done step 2.** It is an open problem for every program that builds spacetime from pieces. In [one well-studied version](https://arxiv.org/abs/0905.1670) the exact form is lost as soon as spacetime is curved. So failure at step 2 is a real possibility, and maybe the likely one. What has changed is the cost of finding out. A law can now be ruled out in seconds and not in hours.
+**I do not know.** Exact laws with five-site cells [are known](https://arxiv.org/abs/hep-th/9301062), but nothing travels in them. One in which something does is an open problem for every program that builds spacetime from pieces, as far as I know. In [one well-studied version](https://arxiv.org/abs/0905.1670) the exact form is lost as soon as spacetime is curved. So failure at step 2 is a real possibility, and maybe the likely one. What has changed is the cost of finding out. A law can now be ruled out in seconds and not in hours.
