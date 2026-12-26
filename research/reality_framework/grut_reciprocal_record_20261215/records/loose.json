@@ -1,0 +1,143 @@
+{
+ "passes": {
+  "1 ties go on without end on a grid of three dimensions": true,
+  "2 and where space itself changes": true,
+  "3 the control ends": true,
+  "4 its own steps get there from blank, within a tenth": true,
+  "5 a blank world begins, with one state and one equation at every place": false,
+  "6 what is over falls like a field without mass, within a fifth": true
+ },
+ "verdict": "does not pass",
+ "three dimensions": {
+  "largest_tree": {
+   "10": 0.733752,
+   "20": 0.7281299999999999,
+   "40": 0.72437675
+  },
+  "starts_differ_by": 0.009270728250181947,
+  "answer": "goes on without end"
+ },
+ "four dimensions": {
+  "largest_tree": {
+   "6": 0.8398515,
+   "12": 0.838338,
+   "18": 0.8377005
+  },
+  "starts_differ_by": 0.008258321440658196,
+  "answer": "goes on without end"
+ },
+ "two dimensions": {
+  "largest_tree": {
+   "32": 0.1783265,
+   "64": 0.0704602,
+   "128": 0.02451615,
+   "256": 0.00773684
+  },
+  "starts_differ_by": 0.061745496038898694,
+  "answer": "ends at some distance"
+ },
+ "three dimensions, a tie counts 0.2": {
+  "largest_tree": {
+   "10": 0.028033299999999997,
+   "20": 0.005575,
+   "40": 0.0009988269999999999
+  },
+  "starts_differ_by": 0.05778841591963843,
+  "answer": "ends at some distance"
+ },
+ "runs of changing space that failed": [],
+ "changing space, the rule": {
+  "largest_tree": {
+   "448": 0.8736458333333333,
+   "963": 0.8704687499999999,
+   "2010": 0.8623828124999999
+  },
+  "starts_differ_by": 0.00969334601621591,
+  "answer": "goes on without end"
+ },
+ "changing space, who started is remembered": {
+  "largest_tree": {
+   "448": 0.6788020833333334,
+   "963": 0.6054166666666667,
+   "2010": 0.49449218749999996
+  },
+  "starts_differ_by": 0.06813489332415656,
+  "answer": "goes on without end"
+ },
+ "by its own steps from blank": {
+  "20": {
+   "largest_tree": 0.678693,
+   "expected": 0.7281299999999999
+  },
+  "10": {
+   "largest_tree": 0.732572,
+   "expected": 0.733752
+  }
+ },
+ "shape": {
+  "3 dimensions": {
+   "measured": 2.368286483220164,
+   "error": 0.07459347743874797,
+   "without_mass": 2.3362624503286598,
+   "with_a_mass_of_a_quarter": 4.936489931623145
+  },
+  "4 dimensions": {
+   "measured": 5.413781060281234,
+   "error": 0.41147199180804667,
+   "without_mass": 5.383576433035478,
+   "with_a_mass_of_a_quarter": 6.483449961899962
+  }
+ },
+ "distances": {
+  "the rule": {
+   "distance": {
+    "448": 192.341515,
+    "963": 210.30905916666666,
+    "2010": 225.70674166666663
+   },
+   "share_of_the_ordinary_pace": 0.07359495665878486,
+   "crowd_at_2010": 57.64007625000001
+  },
+  "who started is remembered": {
+   "distance": {
+    "448": 192.57002874999998,
+    "963": 210.73568833333331,
+    "2010": 225.77534041666667
+   },
+   "share_of_the_ordinary_pace": 0.06414371552403572,
+   "crowd_at_2010": 57.870934999999996
+  }
+ },
+ "small spaces": {
+  "7 sites | what its steps weigh, without pattern": {
+   "begins": true,
+   "left": 5,
+   "of": 10
+  },
+  "7 sites | what its steps weigh, all alike": {
+   "begins": true,
+   "left": 5,
+   "of": 10
+  },
+  "7 sites | control: its share of the open walls": {
+   "begins": true,
+   "left": 5,
+   "of": 10
+  },
+  "8 sites | what its steps weigh, without pattern": {
+   "begins": true,
+   "left": 1,
+   "of": 172
+  },
+  "8 sites | what its steps weigh, all alike": {
+   "begins": true,
+   "left": 1,
+   "of": 172
+  },
+  "8 sites | control: its share of the open walls": {
+   "begins": false,
+   "left": 0,
+   "of": 172
+  }
+ }
+}
