@@ -1,0 +1,397 @@
+{
+ "answers": {
+  "4": "falls behind",
+  "6": "not decided: a check failed",
+  "8": "runs ahead",
+  "16": "not decided: a check failed"
+ },
+ "each": {
+  "4": {
+   "answer": "falls behind",
+   "by_the_rule_without_the_checks": "falls behind",
+   "checks": {
+    "exact counts": true,
+    "typical space as before": true,
+    "the two kinds of start end within 3 points": true,
+    "the later half within 3 points of the earlier": true
+   },
+   "share": [
+    0.4203,
+    0.017801
+   ],
+   "share_of_the_last_doubling": [
+    0.30642,
+    0.039783
+   ],
+   "leads": [
+    3.9514,
+    8.2541,
+    11.064
+   ],
+   "power_each_doubling": [
+    0.28543,
+    0.23635
+   ]
+  },
+  "6": {
+   "answer": "not decided: a check failed",
+   "by_the_rule_without_the_checks": "runs ahead",
+   "checks": {
+    "exact counts": true,
+    "typical space as before": true,
+    "the two kinds of start end within 3 points": true,
+    "the later half within 3 points of the earlier": false
+   },
+   "share": [
+    1.4602,
+    0.043116
+   ],
+   "share_of_the_last_doubling": [
+    1.7622,
+    0.13613
+   ],
+   "leads": [
+    7.4397,
+    15.992,
+    32.149
+   ],
+   "power_each_doubling": [
+    0.34096,
+    0.41774
+   ]
+  },
+  "8": {
+   "answer": "runs ahead",
+   "by_the_rule_without_the_checks": "runs ahead",
+   "checks": {
+    "exact counts": true,
+    "typical space as before": true,
+    "the two kinds of start end within 3 points": true,
+    "the later half within 3 points of the earlier": true
+   },
+   "share": [
+    2.6184,
+    0.15126
+   ],
+   "share_of_the_last_doubling": [
+    2.8501,
+    0.29568
+   ],
+   "leads": [
+    12.222,
+    30.397,
+    56.529
+   ],
+   "power_each_doubling": [
+    0.46671,
+    0.5533
+   ]
+  },
+  "16": {
+   "answer": "not decided: a check failed",
+   "by_the_rule_without_the_checks": "runs ahead",
+   "checks": {
+    "exact counts": false,
+    "typical space as before": true,
+    "the two kinds of start end within 3 points": true,
+    "the later half within 3 points of the earlier": true
+   },
+   "share": [
+    2.7931,
+    0.15802
+   ],
+   "share_of_the_last_doubling": [
+    2.7363,
+    0.28779
+   ],
+   "leads": [
+    25.189,
+    47.365,
+    72.453
+   ],
+   "power_each_doubling": [
+    0.51899,
+    0.53912
+   ]
+  }
+ },
+ "readings": {
+  "448, 0": {
+   "distance": [
+    191.99,
+    0.06706
+   ],
+   "far_less_near": 0.18379,
+   "later_half_less_earlier": [
+    -0.023576,
+    0.068123
+   ],
+   "crowd": [
+    37.59,
+    0.046241
+   ],
+   "from_6_to_12_steps": 2.443
+  },
+  "448, 4": {
+   "distance": [
+    195.94,
+    0.20301
+   ],
+   "far_less_near": -0.1987,
+   "later_half_less_earlier": [
+    -0.068546,
+    0.14797
+   ],
+   "crowd": [
+    32.756,
+    0.050752
+   ],
+   "from_6_to_12_steps": 2.5742
+  },
+  "448, 6": {
+   "distance": [
+    199.43,
+    0.40043
+   ],
+   "far_less_near": -0.47562,
+   "later_half_less_earlier": [
+    -0.045522,
+    0.37717
+   ],
+   "crowd": [
+    30.709,
+    0.063938
+   ],
+   "from_6_to_12_steps": 2.6121
+  },
+  "448, 8": {
+   "distance": [
+    204.21,
+    0.75005
+   ],
+   "far_less_near": 2.2768,
+   "later_half_less_earlier": [
+    -0.61771,
+    0.89794
+   ],
+   "crowd": [
+    28.912,
+    0.09472
+   ],
+   "from_6_to_12_steps": 2.5853
+  },
+  "448, 16": {
+   "distance": [
+    217.18,
+    0.6596
+   ],
+   "far_less_near": 0.58193,
+   "later_half_less_earlier": [
+    -0.67535,
+    0.68994
+   ],
+   "crowd": [
+    25.501,
+    0.038348
+   ],
+   "from_6_to_12_steps": 2.3493
+  },
+  "963, 0": {
+   "distance": [
+    209.53,
+    0.094175
+   ],
+   "far_less_near": -0.061992,
+   "later_half_less_earlier": [
+    -0.001172,
+    0.050093
+   ],
+   "crowd": [
+    48.979,
+    0.038349
+   ],
+   "from_6_to_12_steps": 4.4579
+  },
+  "963, 4": {
+   "distance": [
+    217.78,
+    0.28196
+   ],
+   "far_less_near": 0.32725,
+   "later_half_less_earlier": [
+    0.045154,
+    0.40816
+   ],
+   "crowd": [
+    38.429,
+    0.067173
+   ],
+   "from_6_to_12_steps": 4.5181
+  },
+  "963, 6": {
+   "distance": [
+    225.52,
+    1.0855
+   ],
+   "far_less_near": -0.48988,
+   "later_half_less_earlier": [
+    -0.46066,
+    1.0026
+   ],
+   "crowd": [
+    34.549,
+    0.11399
+   ],
+   "from_6_to_12_steps": 4.1827
+  },
+  "963, 8": {
+   "distance": [
+    239.92,
+    1.1553
+   ],
+   "far_less_near": -1.4897,
+   "later_half_less_earlier": [
+    -0.71136,
+    1.2517
+   ],
+   "crowd": [
+    31.389,
+    0.078272
+   ],
+   "from_6_to_12_steps": 3.53
+  },
+  "963, 16": {
+   "distance": [
+    256.89,
+    0.48649
+   ],
+   "far_less_near": 0.44696,
+   "later_half_less_earlier": [
+    1.0385,
+    1.3559
+   ],
+   "crowd": [
+    27.396,
+    0.02578
+   ],
+   "from_6_to_12_steps": 2.9396
+  },
+  "2010, 0": {
+   "distance": [
+    224.11,
+    0.093389
+   ],
+   "far_less_near": -0.30628,
+   "later_half_less_earlier": [
+    0.1187,
+    0.17859
+   ],
+   "crowd": [
+    62.416,
+    0.018749
+   ],
+   "from_6_to_12_steps": 8.0294
+  },
+  "2010, 4": {
+   "distance": [
+    235.17,
+    0.21233
+   ],
+   "far_less_near": -0.092257,
+   "later_half_less_earlier": [
+    0.71855,
+    0.53278
+   ],
+   "crowd": [
+    43.675,
+    0.11412
+   ],
+   "from_6_to_12_steps": 7.1097
+  },
+  "2010, 6": {
+   "distance": [
+    256.26,
+    0.6076
+   ],
+   "far_less_near": 0.49865,
+   "later_half_less_earlier": [
+    3.3285,
+    2.5326
+   ],
+   "crowd": [
+    36.471,
+    0.082918
+   ],
+   "from_6_to_12_steps": 5.304
+  },
+  "2010, 8": {
+   "distance": [
+    280.64,
+    2.4402
+   ],
+   "far_less_near": 2.9262,
+   "later_half_less_earlier": [
+    -2.8352,
+    2.1745
+   ],
+   "crowd": [
+    32.784,
+    0.078499
+   ],
+   "from_6_to_12_steps": 4.0967
+  },
+  "2010, 16": {
+   "distance": [
+    296.56,
+    2.5832
+   ],
+   "far_less_near": -0.29415,
+   "later_half_less_earlier": [
+    -1.8697,
+    2.0508
+   ],
+   "crowd": [
+    28.483,
+    0.011369
+   ],
+   "from_6_to_12_steps": 3.3115
+  }
+ },
+ "ordinary": {
+  "448": [
+   198.4,
+   0.032659,
+   23.54,
+   2.6479
+  ],
+  "963": [
+   223.69,
+   0.021189,
+   25.356,
+   4.2031
+  ],
+  "2010": [
+   247.44,
+   0.01956,
+   26.604,
+   5.4528
+  ]
+ },
+ "lead_of_ordinary": [
+  6.4132,
+  14.166,
+  23.335
+ ],
+ "power_of_ordinary_space": [
+  0.33052,
+  0.32277
+ ],
+ "exact_check_beyond_five_errors": {
+  "0": 0.0,
+  "1": 0.0,
+  "4": 0.0,
+  "6": 0.0,
+  "8": 0.0,
+  "16": 4.5645e-08
+ }
+}
