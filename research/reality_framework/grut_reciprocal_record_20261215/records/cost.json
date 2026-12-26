@@ -1,0 +1,866 @@
+{
+ "costs": {
+  "source kept": {
+   "control: what its steps weigh | equal steps": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "control: its share of the open walls | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: open walls at the place, which are its cells | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: its links | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: its neighbours that hold | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: whether it holds | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: the places its neighbours had it from | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: how many had it from here | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: the steps that touch it | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: one for each place | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: nothing | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": true,
+     "left": 4,
+     "of": 14
+    },
+    "larger": {
+     "begins": false,
+     "left": 0,
+     "of": 460
+    }
+   },
+   "control: what its steps weigh | steps without pattern": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "control: its share of the open walls | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: open walls at the place, which are its cells | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: its links | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: its neighbours that hold | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: whether it holds | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: the places its neighbours had it from | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: how many had it from here | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: the steps that touch it | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: one for each place | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "pure: nothing | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": true,
+     "left": 4,
+     "of": 14
+    },
+    "larger": {
+     "begins": false,
+     "left": 0,
+     "of": 460
+    }
+   },
+   "mix: between the two controls": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "mix: every count at once": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "from a state: + for each site, + for each cell, - for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: + for each site, - for each cell, + for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: + for each site, - for each cell, - for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: - for each site, + for each cell, + for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: - for each site, + for each cell, - for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: - for each site, - for each cell, + for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: - for each site, - for each cell, - for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: any fixed factors for a site, a cell and a holder": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "signed: minus where the link closes an odd number of triangles | what its steps weigh": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "signed: minus where the link closes an odd number of triangles | its share of the open walls": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "signed: minus where both ends hold from different places | what its steps weigh": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 14
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 460,
+     "left_further_in": 1,
+     "of_further_in": 14,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "signed: minus where both ends hold from different places | its share of the open walls": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "signed: minus for every reconnection | its share of the open walls": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   },
+   "one equation for the plain sum: the place as it is, and after each step that touches it": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 14
+    },
+    "larger": null
+   }
+  },
+  "holding only": {
+   "control: what its steps weigh | equal steps": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "control: its share of the open walls | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: open walls at the place, which are its cells | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: its links | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: its neighbours that hold | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: whether it holds | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: the steps that touch it | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: one for each place | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: nothing | equal steps": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "control: what its steps weigh | steps without pattern": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "control: its share of the open walls | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: open walls at the place, which are its cells | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: its links | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: its neighbours that hold | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: whether it holds | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: the steps that touch it | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: one for each place | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "pure: nothing | steps without pattern": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "mix: between the two controls": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "mix: every count at once": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "from a state: + for each site, + for each cell, - for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: + for each site, - for each cell, + for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: + for each site, - for each cell, - for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: - for each site, + for each cell, + for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: - for each site, + for each cell, - for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: - for each site, - for each cell, + for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: - for each site, - for each cell, - for each that holds": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "from a state: any fixed factors for a site, a cell and a holder": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "signed: minus where the link closes an odd number of triangles | what its steps weigh": {
+    "verdict": "closed: one state",
+    "smaller": {
+     "begins": true,
+     "left": 1,
+     "of": 31,
+     "left_further_in": 1,
+     "of_further_in": 6,
+     "left_where_a_link_is_missing": 1
+    },
+    "larger": {
+     "begins": true,
+     "left": 1,
+     "of": 197,
+     "left_further_in": 1,
+     "of_further_in": 31,
+     "left_where_a_link_is_missing": 1
+    }
+   },
+   "signed: minus where the link closes an odd number of triangles | its share of the open walls": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "signed: minus for every reconnection | its share of the open walls": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   },
+   "one equation for the plain sum: the place as it is, and after each step that touches it": {
+    "verdict": "closed: a blank world cannot begin",
+    "smaller": {
+     "begins": false,
+     "left": 0,
+     "of": 31
+    },
+    "larger": null
+   }
+  }
+ },
+ "near_the_first_control": {
+  "source kept, 7 sites": {
+   "kinds_of_place": 15,
+   "changes_that_still_begin": 15,
+   "kinds_further_in": 0,
+   "changes_further_in": null
+  },
+  "holding only, 8 sites": {
+   "kinds_of_place": 53,
+   "changes_that_still_begin": 47,
+   "kinds_further_in": 8,
+   "changes_further_in": 8
+  },
+  "holding only, 9 sites": {
+   "kinds_of_place": 212,
+   "changes_that_still_begin": 71,
+   "kinds_further_in": 53,
+   "changes_further_in": 24
+  },
+  "source kept, 8 sites": {
+   "kinds_of_place": 151,
+   "changes_that_still_begin": 33,
+   "kinds_further_in": 15,
+   "changes_further_in": 5
+  }
+ }
+}
