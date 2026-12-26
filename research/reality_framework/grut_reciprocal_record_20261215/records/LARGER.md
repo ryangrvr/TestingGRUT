@@ -42,3 +42,5 @@ Whatever comes out, the number of kinds and the number of places for each cell s
 - **What was lost.** The ties, which had not been saved. For a given space the law says how often each set of ties occurs, so they can be drawn again on that space, and this is itself a step of the same rule. I do so for 4,000 sweeps in which only ties change. On a finished space of 8,300 cells their number no longer changed after 500.
 - **What does not change.** The checks, the limits and the table in section 3. With the new option left out, the program gives the same output as before, byte for byte.
 - **Time.** About 50 minutes more, so about three hours in all, and not the hour and a half I had said.
+
+**The scoring program was mended once, before it had given any number.** Check 4 needs all the distances, and the program that counts them listed only those up to 40 steps. At 16,600 cells even ordinary space goes beyond that, and the program stopped by itself. It now lists 120 steps. It also uses four cores. The checks and their limits are the same.
