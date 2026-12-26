@@ -46,3 +46,39 @@ Sizes: up to 7 and 8 sites with the source kept, 8 and 9 without.
 **What would be closed:** the costs in the list. For weights and coefficients without pattern, also almost every other choice of them, since special choices form a thin set. **What would not be closed:** the special choices themselves.
 
 **What I expect:** the plain counts and the mixes cannot begin. The costs from a state begin, and leave one state. For the ones with signs I am not sure, because C does not cover them. For the second question I expect exactly three.
+
+---
+
+*Everything below was written after the score. Sections 1 to 5 are unchanged.*
+
+## 6. The score
+
+[Raw score](cost.json). **Every cost in the list is closed, with the source kept and without.**
+
+| Costs | Does a blank world begin? | States left, of 460 with sources and 197 without |
+|---|---|---:|
+| First control: what its steps weigh | Yes | 1 |
+| Second control: its share of the open walls | No | |
+| All nine plain counts | **No** | |
+| Both mixes | **No** | |
+| All eight costs made from a state | Yes | **1** |
+| Signed, with what the steps weigh | Yes | **1** |
+| Signed, with the open walls | No | |
+| The plain sum | No | |
+
+At the smaller size and with sources, "nothing" still began, with four states. At the larger size it no longer does.
+
+**Read after the score:** by statement A, what remains is steps whose weight depends on the surroundings. So I took costs made from a state with one factor for each site, by its links, whether it holds, and how many had it from it. All factors were without pattern. [One state is left at all four sizes](cost_after.json).
+
+**The second question is not settled, and my expectation was wrong.** I expected exactly three small changes. The ceiling is 5 on the smallest spaces with the source kept, and it was 15 one size earlier. Without sources it is 24, and it was 47. It is still falling. With the source kept I had also missed one that works: a factor for each pair that started together.
+
+## 7. What this says
+
+1. **For laws with one equation at each place, changing the cost does not help.** Plain counts let nothing begin. Every cost found that lets a world begin leaves it one state.
+2. **For most choices this now holds in general.** It covers almost all fixed weights for the eight kinds of step, and almost all factors of the kind just named. Special values form a thin set. Those tried, with signs, are closed as well.
+3. **It is not a proof for the whole class.** Special values, and factors that read further than one site, are open.
+4. **The one state is always as plain as can be.** Under each of these costs it is a product of factors, one for each part of space. It ties distant places together only through the counting of spaces.
+
+**The requirement itself now needs a look.** I asked for more than one state because with one, nothing seemed able to travel. But a beginning is a condition that picks out a state. A world that starts from a given beginning may have just one, and what happens in it would then show as relations inside that state. So "begins" and "more than one state" may be the wrong pair to ask for together. What a world needs may be one state that is not plain. That is a question for paper, and it comes before any further law is tried.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) moves. B/C stands, with zero confirmed novel predictions.
