@@ -44,3 +44,49 @@ Whatever comes out, the number of kinds and the number of places for each cell s
 - **Time.** About 50 minutes more, so about three hours in all, and not the hour and a half I had said.
 
 **The scoring program was mended once, before it had given any number.** Check 4 needs all the distances, and the program that counts them listed only those up to 40 steps. At 16,600 cells even ordinary space goes beyond that, and the program stopped by itself. It now lists 120 steps. It also uses four cores. The checks and their limits are the same.
+
+*Everything below was written after the score.*
+
+## 5. The score
+
+[Raw score](larger.json). **Not decided. The two beginnings did not meet.** The limit was 4 points.
+
+| At 16,600 cells | 24 of each | 32 of each | Ordinary | Nothing held |
+|---|---:|---:|---:|---:|
+| Distance, from crumpled | 299.9 | 296.5 | 314.2 | 257.6 |
+| Distance, from stretched | 307.8 | 300.7 | | |
+| **Apart** | **7.9** | **4.2** | | |
+| Mean crowd, from crumpled and from stretched | 28.10, 28.11 | 27.36, 27.35 | 28.2 | 117 |
+
+With the two beginnings averaged, both numbers of kinds pass checks 1 to 4, and nothing held fails, as it must. But the rule asks for the meeting first, so this does not count. I had expected 303 and 301. The averages are 303.9 and 298.6, and they are averages of two different things.
+
+## 6. Why they did not meet
+
+[Read after the score](larger_after.json) ([program](larger_after.py)).
+
+**Close up they are the same space.** The mean crowd agrees within 0.01, and the number of cells within 8 steps within 1%. What differs is the length of the whole. The spread of distances is 0.30 and 0.35 for 24 kinds, and 0.29 and 0.32 for 32.
+
+**From crumpled, nothing moves any more.** From sweep 10,000 on, 24 kinds stayed between 298.9 and 301.5, and 32 kinds between 295.7 and 297.2.
+
+**From stretched, it was still getting shorter at the end:**
+
+| Sweep | 0 | 4,000 | 8,000 | 12,000 | 16,000 | 20,000 | 24,000 | 28,000 | 30,000 | last reading |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 24 of each | 366.7 | 320.0 | 316.6 | 318.2 | 316.4 | 315.8 | 316.5 | 311.8 | 308.3 | 307.3 |
+| 32 of each | 353.6 | 309.5 | 303.6 | 302.1 | 302.9 | 304.4 | | | | 299.0 |
+
+The last reading is at sweep 36,000 for 24 kinds and at 28,000 for 32.
+
+So the likely reason is that I gave the stretched beginnings too little time. **But this is not shown.** With 24 kinds the space stood between 312 and 321 for 20,000 sweeps before it went down. That could also be a second state that lasts for a while. If so, the number of kinds needed does go up with size.
+
+**A warning, if the lower values are the right ones.** From the crumpled beginnings alone, distance grows with the power 0.289 for 24 kinds and 0.280 for 32 at the last doubling. At the one before it was 0.308 and 0.316. Ordinary space has 0.316, and nothing held 0.142. Check 1 would still pass, at 0.92 and 0.86 where 0.85 is the limit. From 6 to 12 steps the number of cells grows 8.1 and 8.3 times, and it goes up with size. In flat space of three dimensions it is 8. So the space may be slowly falling behind ordinary distances.
+
+## 7. What this says
+
+1. **It is not decided whether this is one state at this size.** Nothing was confirmed, and nothing was closed.
+2. **Close up it holds.** There is no crowded place, from either beginning, up to 16,600 cells.
+3. **What would decide it** is more time for the two stretched beginnings, and only for those. The number of sweeps has to be fixed beforehand, and staying apart has to count as two states. Going on until they meet would prove nothing. That is about two more hours, and it waits for the owner's word.
+
+**Mistakes of mine.** I worked out the time too short, twice: for the computer, and for the stretched space to settle. The readings were kept only in memory. And the program that counts distances stopped at 40 steps.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

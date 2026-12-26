@@ -86,7 +86,7 @@ And from 6 to 12 steps the number of cells grows 7.8 and 7.9 times, at 8,300 cel
 1. **For the first time here, space comes out close to ordinary from nothing but counting.** Crumpled and stretched beginnings end in the same space. It has no crowded place, and it grows about as space of three dimensions does.
 2. **It takes both.** Places alone stretch it. Cells alone leave the crowd.
 3. **It is a state and not a crossing,** as far as this goes. Kinds from 20 to 32 gave nearly the same space at 2,010 cells.
-4. **It is not settled.** The test as frozen was not passed. The number of kinds that is needed goes up with size at the low end: 16 looked right at 2,010 cells and had stretched at 4,144. 24 and 32 held to 8,300. Whether some number holds for every size is open. One more doubling would test it.
+4. **It is not settled.** The test as frozen was not passed. The number of kinds that is needed goes up with size at the low end: 16 looked right at 2,010 cells and had stretched at 4,144. 24 and 32 held to 8,300. Whether some number holds for every size is open. One more doubling would test it. *Added 26 December: [it was run](LARGER.md#5-the-score), and it is not decided. The two beginnings had not met at 16,600 cells.*
 
 **What is put in by hand** is more than for the law alone: that cells hold as well, that there are about 20 kinds or more, that it is as many at cells as at places, and the number of places for each cell. The four-cornered cells also make space three-dimensional close up. So no line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. And it is space at one moment. How it grows is not touched.
 
