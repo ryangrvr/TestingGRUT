@@ -67,7 +67,7 @@ So a world that remembers where things came from forgets that it began far more 
 
 ## What it does not say
 
-- **Why two blanks would do this.** The step is found by elimination. It is the only one that fits, and nothing on the page derives it. The first-write theorem keeps the blank pair fixed.
+- **Why two blanks would do this.** The step is found by elimination. (Since then: it and the first write are [one law](COMBINED.md#1-one-law).) It is the only one that fits, and nothing on the page derives it. The first-write theorem keeps the blank pair fixed.
 - **Where contact comes from.** Two places that touch are still given.
 - **A direction of time.** The step can be undone. If it could not, a world would start and never lose anything, and that would be an arrow. But then it would be put in by hand.
 - In quantum theory a world that starts blank is blank more often than this, though less and less with size: 50%, 31%, 16% and 2% of the time for 2, 4, 6 and 8 places.
