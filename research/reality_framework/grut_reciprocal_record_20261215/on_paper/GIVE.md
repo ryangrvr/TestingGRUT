@@ -45,3 +45,35 @@ All ways to give and receive count the same. One cell gives three times and one 
 **What a pass would not mean.** It would show charges, and not yet light. For light the steps have to be amplitudes, and that is not tested here. It says nothing about gravity, and it is on spaces that stand still.
 
 *Everything below was written after the score.*
+
+## 5. The score
+
+[Raw score](give.json). **It works, on ordinary space and on ours.** Both controls came out as they must.
+
+| | Kept from the smallest to the largest size | | Falls as a field without mass does, 3 to 6 to 12 steps |
+|---|---:|---|---|
+| Ordinary space | 0.98 | **free** | **Yes,** 1.65 ± 0.06, without mass 1.74 |
+| Our spaces, 24 kinds | 0.95 | **free** | **Yes,** 1.58 ± 0.08, without mass 1.59 |
+| Control: a flat sheet | 0.70 | held back | Yes, 0.97 ± 0.02, without mass 0.99 |
+| Control: the diamond grid | 0.98 | free | Yes, 1.77 ± 0.03, without mass 1.90 |
+
+For the sheet I had written down 0.70, and it came out as 0.697.
+
+## 6. What this says
+
+1. **A law with one sentence and no number gives charges, on irregular spaces built from cells.** Places that give too much and places that receive too much move about freely, and pull on each other as opposite charges do. Nothing was tuned, and no end to the force was seen, up to 16,600 cells.
+2. **It needs three dimensions.** On a sheet the two are never free of each other. The [loose-end law](../records/LOOSE_END.md) asked for the same.
+3. **In a closed world the charges add up to nothing.** That follows from the law. Our universe is neutral, as far as anyone can tell, and ordinary physics gives the same reason for a closed one.
+4. **It does not depend much on the space.** Ordinary space and ours, which is shorter by a tenth, behave alike.
+
+**What it is not.**
+- *Not new.* On regular grids all this is known, and the law is known there as the ice rule. I found no one who tried it on random spaces of this kind, after a short search only.
+- *Not light yet.* Charges are shown, and light is not. There is a catch: if the steps are balanced in the way our other laws are, the ripples are known to move too slowly for long waves, and not like light. On the crystal grid [light appears](https://arxiv.org/abs/1105.4196) when that balancing cost is left out.
+- *Not gravity,* and not matter as we know it. These charges have no spin or mass that was looked at.
+- *The spaces were given.* They stood still, and ours have 24 kinds put in by hand. Whether this law can shape space or live on a space that changes is open.
+
+## 7. Next
+
+**Light on our spaces.** Take the steps, turning round a closed line of giving, as amplitudes, with no cost put in. Ask whether the ripples move at one speed, the same in every direction, though the cells lie in no order. A grid has special directions, and short waves of light on it know them. A random space has none. If it works, that is something a grid cannot give. It can say no.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. The law would be a new line, if it is used. B/C stands, with zero confirmed novel predictions.
