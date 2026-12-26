@@ -40,3 +40,5 @@ One new copy takes hold with a chance of about 1 − 1/R. Where places touch onl
 **Let what is held change what is written.** So far space carries the memory, and the memory does nothing to space. A responsive world needs the other half. The simplest form: a place that holds something is written on, or sealed, at a different rate from a blank one. Then what is remembered shapes the space it lives in. On the ledger that costs one number, unless the first write fixes it.
 
 There is a reason to look exactly here. [Growth](../on_paper/GROWTH.md) needs something that steers the size of space, and [distance](../on_paper/DISTANCE.md) needs something that holds back the crowds. The bare rule has neither. **What is held could be that something.** That is a question, and not a claim.
+
+*Looked at the same day:* [what memory does to space](SPACE.md). It turns out there that a law whose steps can all be undone never seals a place that holds something. So such a world is always above the line.
