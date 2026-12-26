@@ -57,4 +57,6 @@ This is what gravity itself would put there. I did not test it. It is settled fo
 
 **I recommend B, and then C.** B is one sitting on paper, and it uses the one theorem that is GRUT's own.
 
+*Later the same day:* [B was tried, and line 12 stays](../CHANCES.md). It was also less new than this page says. That leaves C.
+
 The B/C verdict stands, with zero confirmed novel predictions.

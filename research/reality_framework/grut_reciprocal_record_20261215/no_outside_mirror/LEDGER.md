@@ -105,4 +105,6 @@ The first gate asks for three dimensions of space, and those need four-dimension
 
 **That route has reached its stop.** [No law was found](../on_paper/bench/STEP2.md) that holds exactly at every place, lets a world begin and leaves room for something to happen. With nothing on the links, or one of two values, every law tried either fails, or leaves a single state, or never reconnects space. For lengths on the links others have shown that no local law does it, in the linearised theory. So a network made only of links, with an exact law at every place and a short reach, is closed as a way to strike lines from this page. A law that holds only for wide patches is not ruled out. No line leaves this page.
 
+**The rule for chances was tested against the first write, and line 12 stays.** [On paper](../on_paper/CHANCES.md), the form of the Born rule follows if a record comes out one way or the other, with a chance that the state fixes. The first write does not supply that. It does rule out the one case in which the form would stay open, because a record needs three states and that case has two.
+
 In two dimensions of space plus time a [preferred slicing into moments is not needed](https://arxiv.org/abs/1307.5469), which is a hint that it might one day go.
