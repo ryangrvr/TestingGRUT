@@ -563,6 +563,8 @@ Records do last for a while. A site, once written, stays part of space while cel
 
 **All of this has been [put into one rule][Combined-Page],** with one equation at every place and no shared pace. Checked exactly on small spaces, a blank world begins under it and a single copy is never lost. But only one state is left, the same for every space. So distances are not kept, and the size of space is not steered. Read forward with every step equally likely, space gains at least twice its own size in each unit of time. That is proved. Such a world leaves its beginning for good and has a good chance never to forget, but it does not grow like spacetime. This combination is closed.
 
+**Letting reconnection [depend on what is held][Reconnect-Page] does not free it.** If a law holds for each step by itself, a world that begins blank has exactly one state, whatever condition is put on the steps. That is proved. With the weaker law, one equation at each site, two of three conditions leave one state as well. The third, that both sites hold and had it from different places, is not settled: at most one more state is left on the spaces read, and it differs in a single configuration. Space reconnects freely in all three. So what binds is how the equations tie the configurations together, and not which steps are allowed.
+
 Three dimensions of space need four-dimensional cells. Those worlds did not settle in these tests. [Later they did, at some prices](#three-dimensions-of-space).
 
 #### Pace without a shared clock
@@ -3106,6 +3108,7 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Space-Page]: https://github.com/ryangrvr/TestingGRUT/blob/ebcae6c4fc497c924a072de4aa214c939b54f333/research/reality_framework/grut_reciprocal_record_20261215/records/SPACE.md
 [Start-Page]: https://github.com/ryangrvr/TestingGRUT/blob/ebcae6c4fc497c924a072de4aa214c939b54f333/research/reality_framework/grut_reciprocal_record_20261215/records/FIRST_STEP.md
 [Combined-Page]: https://github.com/ryangrvr/TestingGRUT/blob/ebcae6c4fc497c924a072de4aa214c939b54f333/research/reality_framework/grut_reciprocal_record_20261215/records/COMBINED.md
+[Reconnect-Page]: https://github.com/ryangrvr/TestingGRUT/blob/531ee9763beb3cacb4ba1e2356f0d624c28213ef/research/reality_framework/grut_reciprocal_record_20261215/records/RECONNECT.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
 [Ticket-Score]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/ticket.json
 [Sealing-Page]: https://github.com/ryangrvr/TestingGRUT/blob/884722f3f4a718b09d67627e82170d783a0f0f4a/research/reality_framework/grut_reciprocal_record_20261215/records/SEALING.md
