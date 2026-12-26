@@ -70,7 +70,7 @@ Both follow from known physics. GRUT adds a way to say it, and no number.
 ## What I would do with this
 
 1. *Done, see [INERTIA.md](INERTIA.md).* **Ask on paper whether held things give space inertia.** While something is held, a tied link cannot go, so space with much in it changes less easily. Is that only stiffness, or does growth then carry on once it has begun? Without that there is no expansion that lasts, no direction of time by this argument, and no gravity.
-2. **The test of [the first reading](FIELDS.md#2-a-balance-point-is-not-always-a-failure):** once distances are ordinary, does anything still depend on the number of kinds?
+2. *Set aside with [the line it belongs to](../records/AS_MANY.md#9-what-this-says).* **The test of [the first reading](FIELDS.md#2-a-balance-point-is-not-always-a-failure):** once distances are ordinary, does anything still depend on the number of kinds?
 3. **Leave galaxies alone** until there is a mechanism.
 
 No line of the ledger leaves. B/C stands, with zero confirmed novel predictions.

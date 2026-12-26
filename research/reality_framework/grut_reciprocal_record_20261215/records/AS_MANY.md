@@ -62,3 +62,39 @@ The two are far apart, so the run tells them apart. *What speaks against the smo
 - **What it warns of.** With 48 kinds the number of cells goes up and down freely. With 96 it creeps. So 96 kinds may be too stiff to forget how they began. The rule of section 4 asks for that: the two beginnings have to meet.
 
 *Everything below was written after the score.*
+
+## 7. The score
+
+[Raw score](as_many.json). **Not decided. With 96 kinds the two beginnings did not meet.** The limit was 4 points.
+
+| | 2,010 cells | 4,144 cells |
+|---|---:|---:|
+| 48 kinds, from crumpled and from stretched | 231.1, 231.2 | 249.0, 249.5 |
+| 96 kinds, from crumpled and from stretched | 226.2, 239.2 | 243.8, 262.1 |
+| **96 kinds, apart** | **12.9** | **18.3** |
+| Ordinary space | 247.5 | 270.5 |
+
+96 kinds make space too stiff to forget how it began, in the time given. The averages of 96 mean nothing for that reason, and the gap to 48 in the raw score is not to be read.
+
+## 8. What the 48 kinds say
+
+*Read after the score.* With 48 kinds the two beginnings met within half a point, at both sizes. This is how many points space then lies below ordinary space:
+
+| Kinds | 2,010 cells | 4,144 cells | Lost from the smaller to the larger |
+|---|---:|---:|---:|
+| 24 | 9.1 | 11.8 | 2.7 |
+| 32 | 11.6 | 15.7 | 4.1 |
+| **48** | **16.3** | **21.3** | **5.0** |
+| 48, my forecast of section 2 | 14 | 19.6 | |
+
+- **Up to 48 kinds, more kinds make space shorter, and by a little more than I had forecast.** Space also falls behind faster with size.
+- **Nothing turns towards the smooth, round space of section 5.** If that comes at all, it comes beyond 48. What holds in two dimensions does not show here.
+- From 6 to 12 steps the number of cells already grows 8.3 times at 4,144 cells. In flat space it is 8, and in these spaces it still rises with size.
+
+## 9. What this says
+
+1. **By the rule the version without a number is neither found nor closed.** More time would be needed for 96 kinds, and more for more kinds. That has no end, so I do not propose it.
+2. **For every number of kinds that settles, the number matters.** From 16 to 48 the distance only goes down. 24 is where it crosses ordinary growth, and not the beginning of a range where the number stops to matter.
+3. **I had said that this is the last repair on this line, and it is.** Space from counting ties at places and cells is set aside, with a number put in by hand. It is not closed.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

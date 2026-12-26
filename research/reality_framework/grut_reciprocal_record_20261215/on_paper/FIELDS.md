@@ -41,3 +41,9 @@ Most of what I found that claims a number from pieces of spacetime, with nothing
 **That is the recipe that leads from counting to a measurement:** get spacetime right in four dimensions, find how the vacuum part runs with size, and read off one number. GRUT's version would have held things in place of the number that they set. If its number came out different from theirs, that would be a prediction. We are not near that. We have space at one moment, and not spacetime.
 
 *Everything below was written after the score.*
+
+## 6. How the run came out
+
+[Not decided](../records/AS_MANY.md#7-the-score). With 96 kinds space was too stiff to settle. With 48 it settled, and was shorter still than with 32. So nothing yet points to the smooth space that many fields give in two dimensions, and my first forecast did better than the one from the literature, as far as spaces settled.
+
+The question of section 2 stays a good one, but I do not take it up now. The line it belongs to has been set aside. [What came out of the second reading](INERTIA.md) goes deeper: what our laws lack for gravity.

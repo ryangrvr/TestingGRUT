@@ -89,7 +89,7 @@ So 24 stays put in by hand. The argument is about kinds that fill all of space. 
 2. **With 24 kinds its distances grow like those of ordinary space.** Nothing else here has done that from counting alone.
 3. **But it hangs on the number of kinds.** That is what the frozen table says for this outcome, and the look at all sizes points the same way. A number that has to be right, and that nothing sets, is an input and not a result.
 4. **Larger runs would not help.** They would only show more exactly where the balance lies.
-5. **One version has no number in it: as many kinds as possible.** By section 6 that is also where counting goes if a kind costs little. Since 32 fall behind and 24 do not, I would expect it to fall further behind. It has not been looked at.
+5. **One version has no number in it: as many kinds as possible.** By section 6 that is also where counting goes if a kind costs little. Since 32 fall behind and 24 do not, I would expect it to fall further behind. It has not been looked at. *Added the same day: [it was](AS_MANY.md#7-the-score), and it is not decided. 48 kinds fall further behind, and 96 are too stiff to settle.*
 
 **Mistakes of mine.** I had not worked out how exact check 1 is before I froze it, neither here nor in the two tests before. And I had taken the crumpled beginning with 24 kinds to be at rest.
 
