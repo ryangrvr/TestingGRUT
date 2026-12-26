@@ -77,7 +77,7 @@ At the smaller size and with sources, "nothing" still began, with four states. A
 1. **For laws with one equation at each place, changing the cost does not help.** Plain counts let nothing begin. Every cost found that lets a world begin leaves it one state.
 2. **For most choices this now holds in general.** It covers almost all fixed weights for the eight kinds of step, and almost all factors of the kind just named. Special values form a thin set. Those tried, with signs, are closed as well.
 3. **It is not a proof for the whole class.** Special values, and factors that read further than one site, are open.
-4. **The one state is always as plain as can be.** Under each of these costs it is a product of factors, one for each part of space. It ties distant places together only through the counting of spaces.
+4. **The one state is always as plain as can be.** Under each of these costs it is a product of factors, one for each part of space. It ties distant places together only through the counting of spaces. **Corrected the same day:** with sources kept, the trees tie places together as well, though in this state [only over a step or two](ONE_STATE.md#6-the-score).
 
 **The requirement itself now needs a look.** I asked for more than one state because with one, nothing seemed able to travel. But a beginning is a condition that picks out a state. A world that starts from a given beginning may have just one, and what happens in it would then show as relations inside that state. So "begins" and "more than one state" may be the wrong pair to ask for together. What a world needs may be one state that is not plain. That is a question for paper, and it comes before any further law is tried.
 
