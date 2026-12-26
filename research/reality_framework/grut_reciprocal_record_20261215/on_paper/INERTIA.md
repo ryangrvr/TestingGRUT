@@ -59,6 +59,6 @@ This is not our prediction, and its amount would be a free number. It does fit w
 
 ## 5. The next question
 
-**Can our principle supply the minus sign?** A closed world has no outside to fix a zero of energy (line 3 of the ledger). If the total then has to be exactly nothing, and what is held counts above zero, the motion of space must count below zero, and by the same amount. That is Einstein's law for the expansion, with matter driving it. The idea that the universe adds up to nothing is old and not ours. What can be asked of GRUT is narrower: **is there a law of loose ends in which tying something costs exactly what space gains by growing?** It can be tried on small worlds, exactly, and it can say no.
+**Can our principle supply the minus sign?** A closed world has no outside to fix a zero of energy (line 3 of the ledger). If the total then has to be exactly nothing, and what is held counts above zero, the motion of space must count below zero, and by the same amount. That is Einstein's law for the expansion, with matter driving it. The idea that the universe adds up to nothing is old and not ours. What can be asked of GRUT is narrower: **is there a law of loose ends in which tying something costs exactly what space gains by growing?** It can be tried on small worlds, exactly, and it can say no. *[Tried the same day](MINUS.md): for the world as a whole the principle gives the minus. For an exact law at every place a minus is not enough.*
 
 No line of the ledger leaves. B/C stands, with zero confirmed novel predictions.

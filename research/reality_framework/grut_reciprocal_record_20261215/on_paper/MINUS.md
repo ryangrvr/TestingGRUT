@@ -38,3 +38,26 @@ The loose-end law, one equation at every place, on every space of at most 7 and 
 | More than one for some law | **There is room.** That law is then looked at on larger spaces, before anything is claimed |
 
 *Everything below was written after the score.*
+
+## 5. The score
+
+[Raw score](minus.json). **One state is left at 8 sites, for the whole list.** So by the rule, a minus alone does not free the exact law at every place. At 7 sites every one of the 26 other sizes of the minus leaves the usual five, so none had to go on to 8. This is what I expected.
+
+## 6. What this says
+
+1. **For the world as a whole the principle does what was hoped.** If no outside means a total of nothing, a minus is needed for anything to happen, it has to sit on size, and matter then drives growth as in Einstein's theory. Part A is a reading of the principle, and the rest follows for size alone.
+2. **It explains an old result.** Our laws left one plain state because their costs are sums of squares.
+3. **For every place at once, a minus is not enough.** The equations at different places still leave nothing free. In Einstein's theory they fit together in a special way, and that is what has to be built. It cannot be had by changing signs or weights.
+4. **None of this is new to physics,** and no number comes out.
+
+**So there are two ways on, and they are different theories.**
+
+| | One clock for the whole world | A clock at every place |
+|---|---|---|
+| What it gives | Growth driven by matter, already now, for size alone | Einstein's theory, if it can be built |
+| What it costs | A shared clock (line 5 stays). It would [show up as dark matter without a particle](INERTIA.md#3-the-shared-clock-would-look-like-dark-matter) | No exact law from pieces is known that does it, here or, as far as I know, elsewhere |
+| Can it be measured? | **Perhaps.** Such a part should differ from particles somewhere | No difference from Einstein where we can look |
+
+**The first is the one that could be wrong in a way that shows.** It needs no new law from us, only an answer from what is known: how does the part that comes from a shared clock gather around galaxies, and is that already ruled out? That is a question for reading and paper, and it is the next one I take.
+
+No line of the ledger leaves. B/C stands, with zero confirmed novel predictions.
