@@ -63,7 +63,7 @@ The two beginnings must meet, within 4 points of distance and 1 of crowd, at all
 | 2. No crowding within 8 steps | **Yes** | **Yes** | No |
 | 3. No crowded place | **Yes** | **Yes** | No |
 
-At 8,300 cells the crumpled beginnings stood at 248 to 250 points and the stretched ones at 334. They ended at 280 and 281 for 24 kinds, and at 277 and 278 for 32. Ordinary space is at 292, and crumpled space at 248. So this space is 12 to 15 points more compact than a random ordinary one. The mean crowd is 28.1 and 27.3, where ordinary space has 27.9 and crumpled space 97. For 24 kinds I had written down 16.3 steps, and it came out as 16.5.
+At 8,300 cells the crumpled beginnings stood at 248 to 250 points and the stretched ones at 334. They ended at 280 and 281 for 24 kinds, and at 277 and 278 for 32. Ordinary space is at 292, and crumpled space at 248. So this space is 12 to 15 points more compact than a random ordinary one. *Added 26 December: in section 5 I put this down to its being rounder and more even. [That is wrong](../on_paper/FIELDS.md#3-a-correction-rounder-is-not-shorter). The most even round space is no shorter than a random one.* The mean crowd is 28.1 and 27.3, where ordinary space has 27.9 and crumpled space 97. For 24 kinds I had written down 16.3 steps, and it came out as 16.5.
 
 **Why 32 missed.** Its distances grew *faster* at the last doubling than at the one before. The power is 0.327. Ordinary space has 0.314 there, and three dimensions give 0.333 in the end. So it is not crumpling. It could have been the beginning of stretching.
 
