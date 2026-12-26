@@ -11,7 +11,6 @@ By the [ledger's own rule](../no_outside_mirror/LEDGER.md), one of two things:
 - **A line leaves and none is added.**
 - **A prediction that differs from known physics and can be measured,** fixed before anyone looks.
 
-Someone outside the program then has to check it.
 
 ## Where we stand
 
@@ -36,7 +35,6 @@ Someone outside the program then has to check it.
 | **4. Count the ledger** | A line leaves and none comes. **That is past B/C by our own rule** | It is a step and no more | One sitting |
 | **5. A small run,** with every number written down first: duration 1/4, space 3/4, a crowd that levels off near 27 | All of them | The law is ruled out | Minutes |
 | **6. A number to measure.** The best candidate is how dark energy changes over time | It differs from known physics and from [the related program's number](https://arxiv.org/abs/2408.08963) | No prediction yet | After step 5 |
-| **7. Outside review** | | | Not ours to give |
 
 ## Rules
 
@@ -44,6 +42,7 @@ Someone outside the program then has to check it.
 - Every law is tried at 9 sites and judged at 10.
 - A law that needs a number chosen to make it work adds a line.
 - What failed stays in the table.
+- Nothing goes to outside review until the owner of the program says so.
 
 ## How likely is it?
 

@@ -54,4 +54,4 @@ By the first-write theorem, two states cannot hold a record. So nothing that has
 - **Line 12 stays as it is.** What is left to explain in its last part is that records come out at all, with chances that the state fixes. The square is then forced.
 - **It predicts nothing new.** It is the usual rule.
 - The B/C verdict stands, with zero confirmed novel predictions.
-- **I have no further step that I expect to take a line off the ledger.** The next useful thing is to write up what stands, for outside review.
+- **The gap has a name now:** what makes a record come out one way, and stay.

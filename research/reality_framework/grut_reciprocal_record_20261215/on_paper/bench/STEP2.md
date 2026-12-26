@@ -53,10 +53,9 @@ This is what gravity itself would put there. I did not test it. It is settled fo
 |---|---|---|---|
 | **A** | A law that holds at every place only for wide patches | Not ruled out | It is what other programs have worked on for decades. It needs large worlds, and we have no number to predict first |
 | **B** | **Another line of the ledger: the rule for chances,** part of line 12 | The [first write](../../live_closure/FOUNDATION.md) needs at least three states. The known theorem that fixes the rule for chances, Gleason's, needs at least three dimensions. That may be more than a coincidence | It would shorten a line and not remove it, and it predicts nothing new |
-| **C** | Write up what stands, for outside review | It has to happen anyway | It does not move the theory |
 
-**I recommend B, and then C.** B is one sitting on paper, and it uses the one theorem that is GRUT's own.
+**I recommend B.** It is one sitting on paper, and it uses the one theorem that is GRUT's own.
 
-*Later the same day:* [B was tried, and line 12 stays](../CHANCES.md). It was also less new than this page says. That leaves C.
+*Later the same day:* [B was tried, and line 12 stays](../CHANCES.md). It was also less new than this page says.
 
 The B/C verdict stands, with zero confirmed novel predictions.
