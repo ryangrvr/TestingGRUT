@@ -1,5 +1,6 @@
 // Exact, modulo the prime 2^61 - 1. Input: rows, then "row column value" lines. Column 0 is the first cell.
 // Is there a solution of (matrix) x (state) = 0 with a state that is one at the first cell? Prints: 1 or 0, the rank of the other columns, the number of rows,
+// (with a second argument, also what is left of the equations on those columns, each on a line that starts with r)
 // and with an argument m: how many independent states are left on the first m columns, the small spaces, once all the others are taken out
 #include <cstdio>
 #include <vector>
@@ -19,5 +20,5 @@ int main(int argc,char**argv){int few=argc>1?atoi(argv[1]):0;int n;if(scanf("%d"
     while(q.size()){int j=q.begin()->second;q.erase(q.begin());int b=-1;for(int i:at[j])if(b<0||R[i].size()<R[b].size())b=i;u d=inv(R[b][j]);vector<int> rows(at[j].begin(),at[j].end());vector<pair<int,u>> piv(R[b].begin(),R[b].end());
         auto touch=[&](int k,int i,bool in){if(!k||k==j)return;q.erase({key(k),k});if(in)at[k].insert(i);else at[k].erase(i);if(at[k].size())q.insert({key(k),k});};
         for(int i:rows)if(i!=b){u f=neg(mul(R[i][j],d));for(auto&x:piv){auto it=R[i].find(x.first);u w=mul(f,x.second);if(it==R[i].end()){R[i][x.first]=w;touch(x.first,i,true);}else{it->second=add(it->second,w);if(!it->second){R[i].erase(it);touch(x.first,i,false);}}}}
-        for(auto&x:piv)touch(x.first,b,false);used[b]=1;at[j].clear();rank++;small+=j<few;}
+        for(auto&x:piv)touch(x.first,b,false);used[b]=1;at[j].clear();if(argc>2&&j<few){printf("r");for(auto&x:piv)printf(" %d %llu",x.first,x.second);printf("\n");}rank++;small+=j<few;}
     bool ok=true;for(int i=0;i<n;i++)if(!used[i]&&R[i].count(0))ok=false;printf("%d %d %d %d\n",ok,rank,n,few-small-(ok?0:1));}
