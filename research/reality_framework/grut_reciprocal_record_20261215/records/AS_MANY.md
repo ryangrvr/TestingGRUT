@@ -34,4 +34,23 @@ The two beginnings must meet, within 4 points of distance and 1 of crowd, at bot
 | More than 2 points shorter | **It falls further behind.** There is no version without a number that keeps ordinary distances. This line is then closed as a way to do without an input |
 | More than 2 points longer | **It turns back.** The number matters there too. Nothing is claimed |
 
+*Sections 1 to 4 end here and are unchanged.*
+
+## 5. A second forecast, written while the run was going
+
+26 December 2026. **Written and pushed before any distance was read.** The rule in section 4 stays as it is. I read the literature while waiting, and it speaks against my forecast.
+
+- **What we count has a name.** The ways to lay the ties of one kind are the partition function of a [field theory](https://arxiv.org/abs/cond-mat/0403271). Without ends it is the determinant of the Laplacian, which is what a matter field gives. So K kinds are K matter fields living on space, and one of them has been [put on random spaces like ours](https://arxiv.org/abs/hep-lat/0002015) before.
+- **In two dimensions the answer for many kinds is known.** One kind has central charge −2. When the charge goes to minus infinity, [the wobble of geometry disappears](https://arxiv.org/abs/1209.6031) and space becomes smooth.
+- **In three dimensions the round sphere is a candidate.** It is [a local maximum](https://arxiv.org/abs/math/0103239) of the determinant among smooth spaces. Many kinds favour the largest determinant.
+
+**So the smooth forecast is a round sphere.** How far apart are its cells? I built round spheres [as evenly as I could](even.py). At 4,144 cells they lie 0.6 to 0.9 points above ordinary space, and at 2,010 cells 0.2 to 0.4.
+
+| 96 kinds, points above or below ordinary | 2,010 | 4,144 |
+|---|---:|---:|
+| My forecast of section 2 | −17 | −23.5 |
+| Smooth and round | about 0 | about +1 |
+
+The two are far apart, so the run tells them apart. *What speaks against the smooth one:* 24 and 32 kinds lie 12 and 16 points below, and they moved away from zero and not towards it. The number of places for each cell is held at the value of random spaces, and an evenly built sphere wants more. And that the round sphere is best among smooth spaces does not say that a smooth space is best among all.
+
 *Everything below was written after the score.*
