@@ -683,7 +683,7 @@ A [page on paper][Paper-Growth] now says what growth like spacetime would take. 
 
 And nothing in the rule gives time a direction. Gravity's wave would then have to be a wave in the wiring itself, and none has been shown. Two other questions stand beside it. Gravity has to respond to energy measured from the resting state, and the sound wave has to decouple from matter. [What GRUT still puts in by hand][Mirror-Ledger]
 
-The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
+The present construction supplies the three commuting directions, the scheduler, a background for the impulses, complex quantum composition and Einstein gravity. The rule for quantum chances is supplied too. [Tested against the first write][Paper-Chances], its form follows if a record comes out one way or the other, with a chance that the state fixes. The first write does not say that it does. The earlier photon comparison used a different coupling to ordinary light. It gives no collider prediction for the neutral mobile model. A massless spin-two excitation with universal stress coupling, selection of rank three without supplied axes and deconfinement at fixed microscopic couplings remain independent obligations. The foundational verdict is unchanged.
 
 [Collective-Report]: https://github.com/ryangrvr/TestingGRUT/blob/f54a815375af6092f68bebc8aa0753a44bc8d6eb/research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/REPORT.md
 [Collective-Math]: https://github.com/ryangrvr/TestingGRUT/blob/4adeb09091ea061313134a10c74121073552541c/research/reality_framework/grut_reciprocal_record_20261215/collective_backreaction/DERIVATION.md
@@ -3046,7 +3046,7 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Mirror-Report]: https://github.com/ryangrvr/TestingGRUT/blob/97488caecda2f68dc3713fdceac7730d73fc692a/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/REPORT.md
 [Mirror-Test]: https://github.com/ryangrvr/TestingGRUT/blob/97488caecda2f68dc3713fdceac7730d73fc692a/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/TEST.md
 [Mirror-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/97488caecda2f68dc3713fdceac7730d73fc692a/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/mirror.json
-[Mirror-Ledger]: https://github.com/ryangrvr/TestingGRUT/blob/b7a9e03295afb8652d1ec3cf6b989e9d0febe469/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/LEDGER.md
+[Mirror-Ledger]: https://github.com/ryangrvr/TestingGRUT/blob/d879c13e846dd4c7200c453d03700d039c93872b/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/LEDGER.md
 [Links-Report]: https://github.com/ryangrvr/TestingGRUT/blob/ceeb40bf496409fe6a9f379e600b1393e1a33d94/research/reality_framework/grut_reciprocal_record_20261215/intrinsic_3d_survival/REPORT.md
 [Links-Test]: https://github.com/ryangrvr/TestingGRUT/blob/ceeb40bf496409fe6a9f379e600b1393e1a33d94/research/reality_framework/grut_reciprocal_record_20261215/intrinsic_3d_survival/TEST.md
 [Links-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/ceeb40bf496409fe6a9f379e600b1393e1a33d94/research/reality_framework/grut_reciprocal_record_20261215/intrinsic_3d_survival/space.json
@@ -3090,6 +3090,7 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Paper-Route]: https://github.com/ryangrvr/TestingGRUT/blob/b7a9e03295afb8652d1ec3cf6b989e9d0febe469/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ROUTE.md
 [Paper-Step2]: https://github.com/ryangrvr/TestingGRUT/blob/b7a9e03295afb8652d1ec3cf6b989e9d0febe469/research/reality_framework/grut_reciprocal_record_20261215/on_paper/bench/STEP2.md
 [Paper-Step1]: https://github.com/ryangrvr/TestingGRUT/blob/90ca88f5f46fd2e37831a4e1f9c1cc7400902fc7/research/reality_framework/grut_reciprocal_record_20261215/on_paper/bench/STEP1.md
+[Paper-Chances]: https://github.com/ryangrvr/TestingGRUT/blob/d879c13e846dd4c7200c453d03700d039c93872b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/CHANCES.md
 [Repaired-Test]: https://github.com/ryangrvr/TestingGRUT/blob/831124f0a5142be84aa7f4d0400570fa0fea53e3/research/reality_framework/grut_reciprocal_record_20261215/repaired/TEST.md
 [Repaired-Report]: https://github.com/ryangrvr/TestingGRUT/blob/3df43e8e9171da5943727324e090bd4ed584d5ff/research/reality_framework/grut_reciprocal_record_20261215/repaired/REPORT.md
 [Repaired-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/3df43e8e9171da5943727324e090bd4ed584d5ff/research/reality_framework/grut_reciprocal_record_20261215/repaired/repaired.json
