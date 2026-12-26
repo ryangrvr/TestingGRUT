@@ -555,6 +555,10 @@ Records do last for a while. A site, once written, stays part of space while cel
 
 **The first write has more to give than this rule uses.** In the smallest slot, clearing a record needs the source as much as writing it does. So if a record can serve as the source for the next one, the last copy of anything [cannot be erased][Records-Page]. That is exact, it costs nothing, and it holds in quantum theory too. No single copy holds on. What is written holds on by being written again. The price is that nothing new can be made this way, so the first difference has to be given. If something else can make a record, and unmake it, its mean life is exactly $2^n-1$ makings when it has $n$ places to spread into. Where the places themselves are sealed, a world remembers if each one [passes on what it holds more than once][Sealing-Page] before that, and its places are well in contact. None of this gives time a direction, and the grown worlds do not have it yet. It is a law on paper, and the mathematics is known. That GRUT's first write is such a law is new here.
 
+**One place alone can do nothing, and two in contact make a line.** A single place never changes, however often it tries, because it has no source but itself. Two places in contact have three living states in a row: one holds, both hold, the other holds. So [the step from nothing to something][Zero-Page] comes from contact and not from trying more often. And if the chance of a first difference is not exactly zero, it has to happen only once.
+
+**What is remembered also acts on space.** If every step can be undone, only a blank place can be sealed, so [memory survives][Space-Page] even while space is rewritten. Plain copying does nothing to the shape of space. But the first write leaves the source recoverable. If each record keeps where it came from, a space counts once for each way things could have been passed on through it, and that depends on its whole shape. With one or two things remembered this pull is far too weak to keep distances ordinary. It grows with each further thing, and with four the crowds at single sites nearly stop growing. Whether many things are enough was tested and not decided, because those runs did not settle.
+
 Three dimensions of space need four-dimensional cells. Those worlds did not settle in these tests. [Later they did, at some prices](#three-dimensions-of-space).
 
 #### Pace without a shared clock
@@ -3048,7 +3052,7 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Mirror-Report]: https://github.com/ryangrvr/TestingGRUT/blob/97488caecda2f68dc3713fdceac7730d73fc692a/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/REPORT.md
 [Mirror-Test]: https://github.com/ryangrvr/TestingGRUT/blob/97488caecda2f68dc3713fdceac7730d73fc692a/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/TEST.md
 [Mirror-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/97488caecda2f68dc3713fdceac7730d73fc692a/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/mirror.json
-[Mirror-Ledger]: https://github.com/ryangrvr/TestingGRUT/blob/e4c4d77b77c05324c34f4addc57996ea823ba3a5/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/LEDGER.md
+[Mirror-Ledger]: https://github.com/ryangrvr/TestingGRUT/blob/884722f3f4a718b09d67627e82170d783a0f0f4a/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror/LEDGER.md
 [Links-Report]: https://github.com/ryangrvr/TestingGRUT/blob/ceeb40bf496409fe6a9f379e600b1393e1a33d94/research/reality_framework/grut_reciprocal_record_20261215/intrinsic_3d_survival/REPORT.md
 [Links-Test]: https://github.com/ryangrvr/TestingGRUT/blob/ceeb40bf496409fe6a9f379e600b1393e1a33d94/research/reality_framework/grut_reciprocal_record_20261215/intrinsic_3d_survival/TEST.md
 [Links-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/ceeb40bf496409fe6a9f379e600b1393e1a33d94/research/reality_framework/grut_reciprocal_record_20261215/intrinsic_3d_survival/space.json
@@ -3093,8 +3097,10 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Paper-Step2]: https://github.com/ryangrvr/TestingGRUT/blob/ce09a8f445285c0ad45a5eb42031d94b81e25b68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/bench/STEP2.md
 [Paper-Step1]: https://github.com/ryangrvr/TestingGRUT/blob/90ca88f5f46fd2e37831a4e1f9c1cc7400902fc7/research/reality_framework/grut_reciprocal_record_20261215/on_paper/bench/STEP1.md
 [Paper-Chances]: https://github.com/ryangrvr/TestingGRUT/blob/ce09a8f445285c0ad45a5eb42031d94b81e25b68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/CHANCES.md
-[Records-Page]: https://github.com/ryangrvr/TestingGRUT/blob/e4c4d77b77c05324c34f4addc57996ea823ba3a5/research/reality_framework/grut_reciprocal_record_20261215/records/RECORDS.md
-[Sealing-Page]: https://github.com/ryangrvr/TestingGRUT/blob/e4c4d77b77c05324c34f4addc57996ea823ba3a5/research/reality_framework/grut_reciprocal_record_20261215/records/SEALING.md
+[Records-Page]: https://github.com/ryangrvr/TestingGRUT/blob/884722f3f4a718b09d67627e82170d783a0f0f4a/research/reality_framework/grut_reciprocal_record_20261215/records/RECORDS.md
+[Zero-Page]: https://github.com/ryangrvr/TestingGRUT/blob/884722f3f4a718b09d67627e82170d783a0f0f4a/research/reality_framework/grut_reciprocal_record_20261215/records/ZERO_TO_ONE.md
+[Space-Page]: https://github.com/ryangrvr/TestingGRUT/blob/884722f3f4a718b09d67627e82170d783a0f0f4a/research/reality_framework/grut_reciprocal_record_20261215/records/SPACE.md
+[Sealing-Page]: https://github.com/ryangrvr/TestingGRUT/blob/884722f3f4a718b09d67627e82170d783a0f0f4a/research/reality_framework/grut_reciprocal_record_20261215/records/SEALING.md
 [Repaired-Test]: https://github.com/ryangrvr/TestingGRUT/blob/831124f0a5142be84aa7f4d0400570fa0fea53e3/research/reality_framework/grut_reciprocal_record_20261215/repaired/TEST.md
 [Repaired-Report]: https://github.com/ryangrvr/TestingGRUT/blob/3df43e8e9171da5943727324e090bd4ed584d5ff/research/reality_framework/grut_reciprocal_record_20261215/repaired/REPORT.md
 [Repaired-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/3df43e8e9171da5943727324e090bd4ed584d5ff/research/reality_framework/grut_reciprocal_record_20261215/repaired/repaired.json
