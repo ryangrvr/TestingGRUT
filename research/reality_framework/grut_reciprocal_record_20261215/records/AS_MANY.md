@@ -53,4 +53,12 @@ The two beginnings must meet, within 4 points of distance and 1 of crowd, at bot
 
 The two are far apart, so the run tells them apart. *What speaks against the smooth one:* 24 and 32 kinds lie 12 and 16 points below, and they moved away from zero and not towards it. The number of places for each cell is held at the value of random spaces, and an evenly built sphere wants more. And that the round sphere is best among smooth spaces does not say that a smooth space is best among all.
 
+## 6. One run did not end, and what I do about it
+
+26 December 2026, **written and pushed before any distance was read.** Seven of the eight runs ended. The eighth, 96 kinds at 4,144 cells from a crumpled beginning, stood still for an hour. I started an exact copy, with the same seed, that writes each reading to disk. It stopped at the same place.
+
+- **Why.** A reading counts only if the number of cells is within 1% of 4,144. In this run it went down slowly, from 4,150 to 4,103, and then below the limit, where it stayed. With 96 kinds space changes so little that the number does not come back soon.
+- **What is done.** I take the 29 readings it had made of the 30. Nothing else changes. The missing reading is missing because of a count of cells, and not because of a distance.
+- **What it warns of.** With 48 kinds the number of cells goes up and down freely. With 96 it creeps. So 96 kinds may be too stiff to forget how they began. The rule of section 4 asks for that: the two beginnings have to meet.
+
 *Everything below was written after the score.*
