@@ -58,6 +58,6 @@ The loose-end law, one equation at every place, on every space of at most 7 and 
 | What it costs | A shared clock (line 5 stays). It would [show up as dark matter without a particle](INERTIA.md#3-the-shared-clock-would-look-like-dark-matter) | No exact law from pieces is known that does it, here or, as far as I know, elsewhere |
 | Can it be measured? | **Perhaps.** Such a part should differ from particles somewhere | No difference from Einstein where we can look |
 
-**The first is the one that could be wrong in a way that shows.** It needs no new law from us, only an answer from what is known: how does the part that comes from a shared clock gather around galaxies, and is that already ruled out? That is a question for reading and paper, and it is the next one I take.
+**The first is the one that could be wrong in a way that shows.** It needs no new law from us, only an answer from what is known: how does the part that comes from a shared clock gather around galaxies, and is that already ruled out? That is a question for reading and paper, and it is the next one I take. *[Answered the same day](CHALLENGE.md#4-the-shared-clock-is-not-the-dark-matter-in-our-law): in our law it does not gather at all, and there is far too little of it.*
 
 No line of the ledger leaves. B/C stands, with zero confirmed novel predictions.

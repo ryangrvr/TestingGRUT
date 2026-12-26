@@ -48,7 +48,7 @@ The term E/S acts like matter, and there is no matter in it. It is there because
 
 **Others have found the same.** Theories with one shared time contain a part that [behaves like cold dark matter](https://arxiv.org/abs/0905.3563) (2009). In 2023 it was argued that [quantum gravity itself allows such states](https://arxiv.org/abs/2305.01798), and that they expand the universe just as cold dark matter does. So line 5 of the ledger, the shared clock, is more than a debt. **If nature kept it, it would show up as dark matter that has no particle.**
 
-This is not our prediction, and its amount would be a free number. It does fit with one thing on [the page before](REALITY.md#3-the-scale-of-galaxies): what moves the stars in galaxies looks more like a substance than like a change of gravity. Whether such a part could gather into halos as dark matter does is an open problem in those theories, as I understand it. I have not looked into it further.
+This is not our prediction, and its amount would be a free number. It does fit with one thing on [the page before](REALITY.md#3-the-scale-of-galaxies): what moves the stars in galaxies looks more like a substance than like a change of gravity. Whether such a part could gather into halos as dark matter does is an open problem in those theories, as I understand it. I have not looked into it further. *[Now I have](CHALLENGE.md#4-the-shared-clock-is-not-the-dark-matter-in-our-law): in our law it cannot be the dark matter.*
 
 ## 4. Where it goes wrong
 
