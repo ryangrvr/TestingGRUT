@@ -53,3 +53,50 @@ So this law can reach far only where space has at least three dimensions. That i
 6. The chance that two places share a tree falls to its lasting value as a field without mass does, within a fifth. Without mass the number read is 2.34. With a mass of an eighth it is 3.0.
 
 **What a pass would not mean.** It says nothing about ordinary distances. I read those as well, and expect only a few per cent of the ordinary pace. It says nothing about how the size of space grows. And that ties reach far does not yet show that something moves like light.
+
+---
+
+*Everything below was written after the score. Sections 1 to 5 are unchanged.*
+
+## 6. The score
+
+[Raw score](loose.json). **Five of the six checks pass. As coded, the verdict reads "does not pass", because of check 5.**
+
+| Check | Result |
+|---|---|
+| 1. Three dimensions | **Pass.** The largest tree keeps 73%, 73% and 72% of all places at 10, 20 and 40 wide |
+| 2. Space that changes | **Pass.** 87%, 87% and 86% at 448, 963 and 2,010 cells |
+| 3. The control ends | **Pass.** 2.8%, 0.56%, 0.10% |
+| 4. Its own steps, from blank | **Pass.** 73% at 10 wide, 68% at 20 wide |
+| 5. One state | **Fails at 7 sites, passes at 8** |
+| 6. No mass | **Pass.** 2.37 ± 0.07, where 2.34 is without mass |
+
+**About check 5.** Section 4 speaks of every space of at most 8 sites. There a blank world begins and 1 state of 172 is left. But my script also asked for one state at the smaller size, and there 5 of 10 are left. That was a mistake in the script. Larger spaces only add equations, and [with those of 8 sites added](loose_after.json) the same ten configurations have one state. So the check holds as the page describes it, and fails as I coded it. I leave the raw verdict as it is.
+
+**Also seen:**
+- *Four dimensions:* 84% at every width. *Two:* 18%, 7%, 2.5%, 0.8%. So ties end there, as the theorem says.
+- *The old rule in changing space:* 68%, 61%, 49%. It falls at each size, though by the frozen rule it had not yet ended.
+- *The law's own steps are slow.* At 20 wide three runs gave 68%, 74% and 76%, around the expected 73%.
+- *Distances:* 7% of the ordinary pace, as with one thing before.
+
+## 7. What this says
+
+1. **Beginning from blanks and reaching far do not exclude each other.** What cut the ties was the memory of who started. Without it, one law does both.
+2. **It takes no number,** and it is far from the threshold on every grid tried.
+3. **The tie has no mass, and nothing was tuned for that.** It follows from a symmetry of the law.
+4. **It needs at least three dimensions.** That is the first time in this work that a law for records asks something of the dimension of space. It gives "at least three" and not "exactly three", so [line 1 of the ledger](../no_outside_mirror/LEDGER.md) stays.
+
+| The finish line | Now |
+|---|---|
+| Begins from blanks | **Yes** |
+| A single copy is never lost alone | **Yes** |
+| One equation at every place | **Yes,** on all spaces of at most 8 sites |
+| Far places are tied | **Yes** |
+| Distances stay ordinary | No |
+| Size grows like spacetime | Not looked at. In the combined rule it ran away, and nothing here changes that |
+| A record comes out one way | Not said |
+| Nothing added to the ledger | No. The law itself would be one line, where there were two |
+
+**What it does not show.** A tie without mass is what something moving like light would need, but it is not enough. On a grid of four dimensions the fall is right, 5.4 ± 0.4 where 5.4 is without mass, but that is too coarse to tell. The hidden symmetry is also of an unusual kind, and whether anything that can be observed moves in this way is open.
+
+The mathematics of these forests is not ours. New here is what they are used for, and the one-sentence law whose own steps lead to them. Whether that has been written down before was not searched for. B/C stands, with zero confirmed novel predictions.
