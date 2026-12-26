@@ -45,6 +45,8 @@ Shares are points gained on typical space between two sizes, as a share of what 
 
 **Checks.** The sampler matches the exact counts. The two kinds of start end within 2 points. The later half of the reading is within 2 points of the earlier half. With nothing passed on, typical space comes out as before within 1 point. If one fails, nothing is decided.
 
+**Changed after the run and before any distance was read.** Three of the 200 runs failed, all with 8 things. They never had exactly the number of sites asked for, because with 8 trees a site can hardly ever be taken out. They are run once more, with other seeds and ten times the patience. If one fails again, 8 things are left out and marked "not decided", and "do more things help" is asked from 1 to 2 to 4.
+
 ## Decision
 
 - **If some number of things keeps up,** memory of where things came from is a candidate for what holds space in shape. Then it has to be asked what the number of things is, and whether growth works too.

@@ -17,6 +17,11 @@ def go(j):
     n,K,r=j;m,k=SIZES[n];seed=26120000+1000*N.index(n)+100*THINGS.index(K)+r;q=subprocess.run([f'{OUT}/passed',f'cells={n}',f'sites={m}',f'things={K}',f'warm={WARM}',f'every={EVERY}',f'readings={k}',f'seed={seed}'],input=FIRST if r%2==0 else sphere(m,np.random.default_rng(seed)),capture_output=True,text=True)
     if q.returncode:return (*j,q.stderr[-200:])
     d=subprocess.run([f'{OUT}/reach'],input=q.stdout,capture_output=True,text=True,check=True).stdout;open(f'{OUT}/{n}_{K}_{r}.txt','w').write(d);return (*j,'')
+AGAIN=[(2010,8,1),(963,8,6),(448,8,2)]# these three did not reach the counts asked for. Run again with other seeds and ten times the patience, before any distance was read
+def again(j):
+    n,K,r=j;m,k=SIZES[n];seed=26125000+1000*N.index(n)+100*THINGS.index(K)+r;q=subprocess.run([f'{OUT}/passed',f'cells={n}',f'sites={m}',f'things={K}',f'warm={WARM}',f'every={EVERY}',f'readings={k}',f'seed={seed}','wait=2e8'],input=FIRST if r%2==0 else sphere(m,np.random.default_rng(seed)),capture_output=True,text=True)
+    if q.returncode:return (*j,q.stderr[-200:])
+    open(f'{OUT}/{n}_{K}_{r}.txt','w').write(subprocess.run([f'{OUT}/reach'],input=q.stdout,capture_output=True,text=True,check=True).stdout);return (*j,'')
 def read(n,K,r):return np.array([list(map(float,x.split())) for x in open(f'{OUT}/{n}_{K}_{r}.txt')])
 def mean(x):x=np.array(x,float);return float(x.mean()),float(x.std(ddof=1)/len(x)**.5)
 def exact():# free spaces of at most 7 sites, against the list of all of them, each weighed by its number of spanning trees to the power K
@@ -59,6 +64,8 @@ if __name__=='__main__':
         if not os.path.exists(f'{OUT}/{o}'):subprocess.run(['g++','-O3','-march=native','-std=c++17','-w','-o',f'{OUT}/{o}',src],check=True)
     if MODE=='run':
         with Pool(4) as p:print('failed runs:',[x for x in p.map(go,jobs()) if x[3]])
+    if MODE=='again':
+        with Pool(3) as p:print('still failed:',[x for x in p.map(again,AGAIN) if x[3]])
     if MODE=='score':
-        R=score();t=lambda x:float(f'{x:.5g}') if isinstance(x,(float,np.floating)) else {str(k):t(v) for k,v in x.items()} if isinstance(x,dict) else [t(v) for v in x] if isinstance(x,(list,tuple)) else bool(x) if isinstance(x,np.bool_) else x
+        THINGS=tuple(K for K in THINGS if all(os.path.exists(f'{OUT}/{n}_{K}_{r}.txt') for n in N for r in range(RUNS)));R=score();t=lambda x:float(f'{x:.5g}') if isinstance(x,(float,np.floating)) else {str(k):t(v) for k,v in x.items()} if isinstance(x,dict) else [t(v) for v in x] if isinstance(x,(list,tuple)) else bool(x) if isinstance(x,np.bool_) else x
         json.dump(t(R),open(f'{HERE}/passed.json','w'),indent=1);print(json.dumps(t({k:R[k] for k in('gates','answers','do_more_things_help')}),indent=1))
