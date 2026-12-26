@@ -23,7 +23,7 @@ The [ledger](../no_outside_mirror/LEDGER.md) says that nothing in our rule gives
 - **Size can be read, from the jitter.** In one round the size changes by about √S, so compared with itself it jitters by about 1/√S. Someone inside who measures the jitter knows S. This fades as the world grows. So size is hidden only from those who live in a large world. That much is mended by itself.
 - **Growth has no inertia.** That space grew in this round says nothing about the next one: the expected change is zero whatever came before. In Einstein's theory the rate of growth lasts, and the friction in the argument acts on that rate. Our law has nothing for it to act on.
 
-**So what is missing has a name: inertia of the size of space.** GRUT has an idea of inertia elsewhere, where a finite stock resists change. Whether held things can give it to space as a whole has not been asked.
+**So what is missing has a name: inertia of the size of space.** GRUT has an idea of inertia elsewhere, where a finite stock resists change. Whether held things can give it to space as a whole has not been asked. *Asked the same day:* [they cannot, but the same steps as amplitudes do](INERTIA.md).
 
 ## 2. Is space closed?
 
@@ -69,7 +69,7 @@ Both follow from known physics. GRUT adds a way to say it, and no number.
 
 ## What I would do with this
 
-1. **Ask on paper whether held things give space inertia.** While something is held, a tied link cannot go, so space with much in it changes less easily. Is that only stiffness, or does growth then carry on once it has begun? Without that there is no expansion that lasts, no direction of time by this argument, and no gravity.
+1. *Done, see [INERTIA.md](INERTIA.md).* **Ask on paper whether held things give space inertia.** While something is held, a tied link cannot go, so space with much in it changes less easily. Is that only stiffness, or does growth then carry on once it has begun? Without that there is no expansion that lasts, no direction of time by this argument, and no gravity.
 2. **The test of [the first reading](FIELDS.md#2-a-balance-point-is-not-always-a-failure):** once distances are ordinary, does anything still depend on the number of kinds?
 3. **Leave galaxies alone** until there is a mechanism.
 

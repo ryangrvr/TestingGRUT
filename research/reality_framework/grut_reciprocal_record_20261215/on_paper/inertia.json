@@ -1,0 +1,93 @@
+{
+ "1. largest (growth now x growth later) found, in units of the jitter": 2.2443190263773747e-15,
+ "2a. steps of 1, from one cell": {
+  "0": [
+   1.0,
+   1.0
+  ],
+  "2": [
+   3.0,
+   3.0
+  ],
+  "4": [
+   9.0,
+   9.0
+  ],
+  "8": [
+   33.0,
+   33.0
+  ],
+  "12": [
+   73.0,
+   73.0
+  ]
+ },
+ "2b. steps of 1 and 3, from about 60 cells: size, and second differences": [
+  [
+   60.0,
+   60.237,
+   60.947,
+   62.13,
+   63.787,
+   65.916
+  ],
+  [
+   0.4734,
+   0.4733,
+   0.4733,
+   0.4727
+  ]
+ ],
+ "2c. already growing: size, and (rate of growth)^2 x size": [
+  [
+   60.0,
+   85.7,
+   116.3,
+   151.8,
+   192.0,
+   237.2,
+   287.1,
+   342.0
+  ],
+  [
+   9.252,
+   9.368,
+   9.443,
+   9.496,
+   9.533,
+   9.561
+  ]
+ ],
+ "2d. cells a tenth cheaper, from 10 cells at rest: size, its rate of growth, and where that should settle": [
+  [
+   10.0,
+   10.6,
+   12.4,
+   15.9,
+   21.7,
+   30.8,
+   45.2,
+   67.5,
+   102.0,
+   155.4,
+   238.1
+  ],
+  [
+   0.056,
+   0.161,
+   0.246,
+   0.309,
+   0.353,
+   0.382,
+   0.401,
+   0.413,
+   0.421,
+   0.426
+  ],
+  0.436
+ ],
+ "2e. the same steps as chances, from 60 cells: mean size later, if a last cell cannot go": [
+  60,
+  60.0
+ ]
+}
