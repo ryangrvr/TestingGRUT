@@ -3087,10 +3087,10 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Paper-Distance]: https://github.com/ryangrvr/TestingGRUT/blob/76c41e667f8edc0e6f1d317b65dac1e658746df1/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DISTANCE.md
 [Paper-Crowd]: https://github.com/ryangrvr/TestingGRUT/blob/76c41e667f8edc0e6f1d317b65dac1e658746df1/research/reality_framework/grut_reciprocal_record_20261215/on_paper/CROWD.md
 [Paper-Places]: https://github.com/ryangrvr/TestingGRUT/blob/dac17eb7820932e11ba1c70571ac7cce5d190d2e/research/reality_framework/grut_reciprocal_record_20261215/on_paper/PLACES.md
-[Paper-Route]: https://github.com/ryangrvr/TestingGRUT/blob/b7a9e03295afb8652d1ec3cf6b989e9d0febe469/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ROUTE.md
-[Paper-Step2]: https://github.com/ryangrvr/TestingGRUT/blob/b7a9e03295afb8652d1ec3cf6b989e9d0febe469/research/reality_framework/grut_reciprocal_record_20261215/on_paper/bench/STEP2.md
+[Paper-Route]: https://github.com/ryangrvr/TestingGRUT/blob/ce09a8f445285c0ad45a5eb42031d94b81e25b68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ROUTE.md
+[Paper-Step2]: https://github.com/ryangrvr/TestingGRUT/blob/ce09a8f445285c0ad45a5eb42031d94b81e25b68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/bench/STEP2.md
 [Paper-Step1]: https://github.com/ryangrvr/TestingGRUT/blob/90ca88f5f46fd2e37831a4e1f9c1cc7400902fc7/research/reality_framework/grut_reciprocal_record_20261215/on_paper/bench/STEP1.md
-[Paper-Chances]: https://github.com/ryangrvr/TestingGRUT/blob/d879c13e846dd4c7200c453d03700d039c93872b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/CHANCES.md
+[Paper-Chances]: https://github.com/ryangrvr/TestingGRUT/blob/ce09a8f445285c0ad45a5eb42031d94b81e25b68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/CHANCES.md
 [Repaired-Test]: https://github.com/ryangrvr/TestingGRUT/blob/831124f0a5142be84aa7f4d0400570fa0fea53e3/research/reality_framework/grut_reciprocal_record_20261215/repaired/TEST.md
 [Repaired-Report]: https://github.com/ryangrvr/TestingGRUT/blob/3df43e8e9171da5943727324e090bd4ed584d5ff/research/reality_framework/grut_reciprocal_record_20261215/repaired/REPORT.md
 [Repaired-Scores]: https://github.com/ryangrvr/TestingGRUT/blob/3df43e8e9171da5943727324e090bd4ed584d5ff/research/reality_framework/grut_reciprocal_record_20261215/repaired/repaired.json
