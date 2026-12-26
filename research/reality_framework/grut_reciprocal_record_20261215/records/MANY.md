@@ -21,6 +21,8 @@ As [before](TEST.md#the-rule): **keeps up**, **falls behind**, **runs ahead** or
 
 The last two limits are wider than before, 3 and not 2, because these spaces wander more.
 
+**Changed after the run and before any distance was read.** Two of the 20 runs with 16 things (963 and 448 cells) never had exactly the counts asked for. They are run once more, with other seeds and ten times the patience. If one fails again, 16 things are "not decided".
+
 ## What I have seen, and what I expect
 
 In the pilot I had only gaps and drifts printed. With 4 things the two starts met. With 8 and 16 things, spaces that began as ordinary ones drifted *up*, by 24 and 35 points at 2,010 cells. So I expect: 4 things fall behind, and 8 and 16 run ahead. That would be spaces stretched out like trees or tubes. If so, there is no number of things at which space becomes ordinary by itself. There would only be a change from one wrong kind to the other.

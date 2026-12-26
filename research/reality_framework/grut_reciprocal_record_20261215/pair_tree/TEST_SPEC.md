@@ -28,6 +28,8 @@ If settling fails, it is "not decided". If a control fails, nothing counts.
 5. **"Copies unchanged, or up by two or one" cannot hold on every step.** Each step has its reverse, so copies also go down by one or two.
 6. **A pass would not remove line 1 of the [ledger](../no_outside_mirror/LEDGER.md).** Route 2 says that no cell is written. The rule in the ticket still has five-site cells, and they supply the three dimensions. The number of things is not fixed by anything on the page either.
 
+**Changed after the run and before any distance was read.** Two of the 20 runs with 16 things (963 and 448 cells) never had exactly the counts asked for. They are run once more, with other seeds and ten times the patience. If one fails again, 16 things are "not decided".
+
 ## Controls
 
 - **Baseline:** 1 and 2 things give the same distances as [before](../records/passed.json), within three errors or half a point.

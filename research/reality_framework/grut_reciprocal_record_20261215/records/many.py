@@ -16,6 +16,11 @@ def go(j):
     n,K,r=j;m,warm,every,k,_=SIZES[n];seed=26140000+1000*N.index(n)+100*THINGS.index(K)+r;q=subprocess.run([f'{OUT}/many',f'cells={n}',f'sites={m}',f'things={K}',f'warm={warm}',f'every={every}',f'readings={k}',f'seed={seed}',f'most={m+max(8,m//20)}',f'nu={-2+1.35*K}',f'mu={1.9+.13*K}'],input=FIRST if r%2==0 else sphere(m,np.random.default_rng(seed)),capture_output=True,text=True)
     if q.returncode:return (*j,q.stderr[-200:])
     open(f'{OUT}/{n}_{K}_{r}.txt','w').write(subprocess.run([f'{OUT}/reach'],input=q.stdout,capture_output=True,text=True,check=True).stdout);return (*j,'')
+AGAIN=[(963,16,2),(448,16,3)]# these two never had exactly the counts asked for. Once more with other seeds and ten times the patience, before any distance was read
+def again(j):
+    n,K,r=j;m,warm,every,k,_=SIZES[n];seed=26145000+1000*N.index(n)+100*THINGS.index(K)+r;q=subprocess.run([f'{OUT}/many',f'cells={n}',f'sites={m}',f'things={K}',f'warm={warm}',f'every={every}',f'readings={k}',f'seed={seed}',f'most={m+max(8,m//20)}',f'nu={-2+1.35*K}',f'mu={1.9+.13*K}','wait=2e8'],input=FIRST if r%2==0 else sphere(m,np.random.default_rng(seed)),capture_output=True,text=True)
+    if q.returncode:return (*j,q.stderr[-200:])
+    open(f'{OUT}/{n}_{K}_{r}.txt','w').write(subprocess.run([f'{OUT}/reach'],input=q.stdout,capture_output=True,text=True,check=True).stdout);return (*j,'')
 def mean(x):x=np.array(x,float);return float(x.mean()),float(x.std(ddof=1)/len(x)**.5)
 def exact():# free spaces of at most 7 sites, each weighed by its number of spanning trees to the power K. The price of a site is set so that small and large ones both turn up
     def trees(s):
@@ -59,5 +64,7 @@ if __name__=='__main__':
         if not os.path.exists(f'{OUT}/{o}'):subprocess.run(['g++','-O3','-march=native','-ffast-math','-fno-finite-math-only','-std=c++17','-w','-o',f'{OUT}/{o}',src],check=True)
     if MODE=='run':
         with Pool(4) as p:print('failed runs:',[x for x in p.map(go,jobs()) if x[3]])
+    if MODE=='again':
+        with Pool(2) as p:print('still failed:',[x for x in p.map(again,AGAIN) if x[3]])
     if MODE=='score':
         R=score();t=lambda x:float(f'{x:.5g}') if isinstance(x,(float,np.floating)) else {str(k):t(v) for k,v in x.items()} if isinstance(x,dict) else [t(v) for v in x] if isinstance(x,(list,tuple)) else x;json.dump(t(R),open(f'{HERE}/many.json','w'),indent=1);print(json.dumps(t(R['answers']),indent=1))
