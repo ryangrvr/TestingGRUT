@@ -1,0 +1,115 @@
+{
+ "changed_cost": {
+  "tried": 180,
+  "begin at the smaller size": [],
+  "begin at the larger size": {}
+ },
+ "put_in_the_state": {
+  "source kept, 8 sites | the two hold from each other | in the state, any factor | any fixed factors": {
+   "begins": true,
+   "left": 1,
+   "of": 460
+  },
+  "source kept, 8 sites | the two hold from each other | in the state, minus | +site +cell +holder": {
+   "begins": true,
+   "left": 1,
+   "of": 460
+  },
+  "source kept, 8 sites | one had it from the other | in the state, any factor | any fixed factors": {
+   "begins": true,
+   "left": 1,
+   "of": 460
+  },
+  "source kept, 8 sites | one had it from the other | in the state, minus | +site +cell +holder": {
+   "begins": true,
+   "left": 1,
+   "of": 460
+  },
+  "source kept, 8 sites | both hold | in the state, any factor | any fixed factors": {
+   "begins": true,
+   "left": 1,
+   "of": 460
+  },
+  "source kept, 8 sites | both hold | in the state, minus | +site +cell +holder": {
+   "begins": true,
+   "left": 1,
+   "of": 460
+  },
+  "source kept, 8 sites | both hold from the same place | in the state, any factor | any fixed factors": {
+   "begins": true,
+   "left": 1,
+   "of": 460
+  },
+  "source kept, 8 sites | both hold from the same place | in the state, minus | +site +cell +holder": {
+   "begins": true,
+   "left": 1,
+   "of": 460
+  },
+  "holding only, 9 sites | both hold | in the state, any factor | any fixed factors": {
+   "begins": true,
+   "left": 1,
+   "of": 197
+  },
+  "holding only, 9 sites | both hold | in the state, minus | +site +cell +holder": {
+   "begins": true,
+   "left": 1,
+   "of": 197
+  }
+ },
+ "grid": {
+  "q = 1/1": {
+   "answer": "ends at some distance",
+   "largest_tree": [
+    0.0488527,
+    0.008797385,
+    0.00157595
+   ],
+   "reach_in_steps": 1.6017131556307407,
+   "hold": 0.942395,
+   "trees_per_place": 0.0872708,
+   "same_tree_at_1_2_4_8_16": [
+    0.380394,
+    0.1417715,
+    0.0205409,
+    0.000487038,
+    1.13028e-07
+   ]
+  },
+  "q = 1/4": {
+   "answer": "not decided: the two starts differ",
+   "largest_tree": [
+    0.15207900000000002,
+    0.0337167,
+    0.071482375
+   ],
+   "reach_in_steps": 2.7005098818428475,
+   "hold": 0.942937,
+   "trees_per_place": 0.0317193,
+   "same_tree_at_1_2_4_8_16": [
+    0.4804195,
+    0.2585315,
+    0.09154970000000001,
+    0.0216765,
+    0.009436153
+   ]
+  },
+  "q = 1/16": {
+   "answer": "not decided: the two starts differ",
+   "largest_tree": [
+    0.4424135,
+    0.2070635,
+    0.2957574
+   ],
+   "reach_in_steps": 8.773795597363428,
+   "hold": 0.94356,
+   "trees_per_place": 0.0102055,
+   "same_tree_at_1_2_4_8_16": [
+    0.6088965,
+    0.44506850000000003,
+    0.29664799999999997,
+    0.2019662,
+    0.16758053
+   ]
+  }
+ }
+}
