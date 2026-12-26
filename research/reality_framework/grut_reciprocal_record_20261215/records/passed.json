@@ -1,0 +1,697 @@
+{
+ "gates": {
+  "1 the sampler matches the exact counts within 0.002, for 0, 1, 2, 4 and 8 things": false,
+  "2 the two kinds of start end within 2 points": false,
+  "3 the later half of the reading is within 2 points of the earlier half": false,
+  "4 with nothing passed on, typical space comes out as before, within 1 point": true
+ },
+ "answers": {
+  "1": "not decided: a check failed",
+  "2": "not decided: a check failed",
+  "4": "not decided: a check failed",
+  "8": "not decided: a check failed"
+ },
+ "do_more_things_help": "not decided: a check failed",
+ "each": {
+  "1": {
+   "share": [
+    0.072872,
+    0.0067067
+   ],
+   "share_of_the_last_doubling": [
+    0.11504,
+    0.022667
+   ],
+   "answer": "falls behind",
+   "power_each_doubling": [
+    [
+     0.236,
+     0.0016709
+    ],
+    [
+     0.20464,
+     0.0018407
+    ],
+    [
+     0.1766,
+     0.0018746
+    ],
+    [
+     0.17033,
+     0.0035882
+    ]
+   ],
+   "leads": [
+    [
+     0.92824,
+     0.12102
+    ],
+    [
+     1.3483,
+     0.11468
+    ],
+    [
+     1.7786,
+     0.11354
+    ],
+    [
+     2.4641,
+     0.11876
+    ],
+    [
+     3.7985,
+     0.23725
+    ]
+   ]
+  },
+  "2": {
+   "share": [
+    0.19152,
+    0.0059354
+   ],
+   "share_of_the_last_doubling": [
+    0.28584,
+    0.022825
+   ],
+   "answer": "falls behind",
+   "power_each_doubling": [
+    [
+     0.25265,
+     0.0030948
+    ],
+    [
+     0.20988,
+     0.0031775
+    ],
+    [
+     0.19086,
+     0.0036932
+    ],
+    [
+     0.19831,
+     0.0036588
+    ]
+   ],
+   "leads": [
+    [
+     1.4754,
+     0.1867
+    ],
+    [
+     3.1699,
+     0.18078
+    ],
+    [
+     3.9861,
+     0.17229
+    ],
+    [
+     5.7033,
+     0.22432
+    ],
+    [
+     9.0188,
+     0.15047
+    ]
+   ]
+  },
+  "4": {
+   "share": [
+    0.51941,
+    0.033224
+   ],
+   "share_of_the_last_doubling": [
+    0.53732,
+    0.16259
+   ],
+   "answer": "unclear",
+   "power_each_doubling": [
+    [
+     0.27581,
+     0.0043196
+    ],
+    [
+     0.24866,
+     0.0064589
+    ],
+    [
+     0.26511,
+     0.019553
+    ],
+    [
+     0.23951,
+     0.026631
+    ]
+   ],
+   "leads": [
+    [
+     4.1121,
+     0.16588
+    ],
+    [
+     7.5789,
+     0.30529
+    ],
+    [
+     11.249,
+     0.37467
+    ],
+    [
+     18.338,
+     1.3674
+    ],
+    [
+     24.571,
+     1.3005
+    ]
+   ]
+  },
+  "8": {
+   "share": [
+    0.67756,
+    0.089063
+   ],
+   "share_of_the_last_doubling": [
+    0.23465,
+    0.41931
+   ],
+   "answer": "unclear",
+   "power_each_doubling": [
+    [
+     0.34306,
+     0.027284
+    ],
+    [
+     0.36243,
+     0.041679
+    ],
+    [
+     0.21289,
+     0.063731
+    ],
+    [
+     0.18993,
+     0.068689
+    ]
+   ],
+   "leads": [
+    [
+     13.429,
+     1.563
+    ],
+    [
+     22.042,
+     1.3885
+    ],
+    [
+     34.083,
+     2.736
+    ],
+    [
+     37.395,
+     3.7129
+    ],
+    [
+     40.116,
+     3.1417
+    ]
+   ]
+  }
+ },
+ "power_of_ordinary_space": [
+  0.33217,
+  0.32232,
+  0.31804,
+  0.31531
+ ],
+ "gap_to_the_ordinary_power_over_the_last_two_doublings": {
+  "1": [
+   0.14321,
+   0.0017772
+  ],
+  "2": [
+   0.12209,
+   0.0015283
+  ],
+  "4": [
+   0.064366,
+   0.0094426
+  ],
+  "8": [
+   0.11527,
+   0.029098
+  ]
+ },
+ "readings": {
+  "448, 0": {
+   "distance": [
+    191.88,
+    0.08573
+   ],
+   "far_less_near": 0.12333,
+   "later_half_less_earlier": [
+    -0.10769,
+    0.11538
+   ],
+   "crowd": [
+    37.537,
+    0.046593
+   ],
+   "from_6_to_12_steps": 2.4383
+  },
+  "448, 1": {
+   "distance": [
+    192.81,
+    0.085414
+   ],
+   "far_less_near": -0.043722,
+   "later_half_less_earlier": [
+    0.092887,
+    0.16332
+   ],
+   "crowd": [
+    36.297,
+    0.061843
+   ],
+   "from_6_to_12_steps": 2.4774
+  },
+  "448, 2": {
+   "distance": [
+    193.35,
+    0.16585
+   ],
+   "far_less_near": 0.30949,
+   "later_half_less_earlier": [
+    0.051937,
+    0.10115
+   ],
+   "crowd": [
+    35.18,
+    0.052938
+   ],
+   "from_6_to_12_steps": 2.4963
+  },
+  "448, 4": {
+   "distance": [
+    195.99,
+    0.14201
+   ],
+   "far_less_near": -0.34976,
+   "later_half_less_earlier": [
+    -0.1635,
+    0.20942
+   ],
+   "crowd": [
+    32.819,
+    0.071736
+   ],
+   "from_6_to_12_steps": 2.5767
+  },
+  "448, 8": {
+   "distance": [
+    205.31,
+    1.5607
+   ],
+   "far_less_near": 0.23594,
+   "later_half_less_earlier": [
+    0.82165,
+    1.4199
+   ],
+   "crowd": [
+    28.835,
+    0.18762
+   ],
+   "from_6_to_12_steps": 2.5551
+  },
+  "963, 0": {
+   "distance": [
+    209.52,
+    0.064003
+   ],
+   "far_less_near": 0.0015889,
+   "later_half_less_earlier": [
+    -0.20103,
+    0.11793
+   ],
+   "crowd": [
+    49.0,
+    0.04484
+   ],
+   "from_6_to_12_steps": 4.4559
+  },
+  "963, 1": {
+   "distance": [
+    210.87,
+    0.095155
+   ],
+   "far_less_near": -0.090892,
+   "later_half_less_earlier": [
+    0.039893,
+    0.16707
+   ],
+   "crowd": [
+    46.365,
+    0.075728
+   ],
+   "from_6_to_12_steps": 4.5146
+  },
+  "963, 2": {
+   "distance": [
+    212.69,
+    0.16907
+   ],
+   "far_less_near": -0.15561,
+   "later_half_less_earlier": [
+    -0.38624,
+    0.23457
+   ],
+   "crowd": [
+    43.652,
+    0.11787
+   ],
+   "from_6_to_12_steps": 4.5585
+  },
+  "963, 4": {
+   "distance": [
+    217.1,
+    0.2985
+   ],
+   "far_less_near": -0.52282,
+   "later_half_less_earlier": [
+    -0.56119,
+    0.35146
+   ],
+   "crowd": [
+    38.624,
+    0.08167
+   ],
+   "from_6_to_12_steps": 4.5393
+  },
+  "963, 8": {
+   "distance": [
+    231.56,
+    1.3871
+   ],
+   "far_less_near": -1.017,
+   "later_half_less_earlier": [
+    1.113,
+    2.2328
+   ],
+   "crowd": [
+    31.986,
+    0.1342
+   ],
+   "from_6_to_12_steps": 3.9451
+  },
+  "2010, 0": {
+   "distance": [
+    224.15,
+    0.060003
+   ],
+   "far_less_near": 0.10469,
+   "later_half_less_earlier": [
+    -0.13896,
+    0.13625
+   ],
+   "crowd": [
+    62.524,
+    0.10669
+   ],
+   "from_6_to_12_steps": 8.0297
+  },
+  "2010, 1": {
+   "distance": [
+    225.92,
+    0.09639
+   ],
+   "far_less_near": 0.001593,
+   "later_half_less_earlier": [
+    0.013303,
+    0.12558
+   ],
+   "crowd": [
+    57.603,
+    0.090762
+   ],
+   "from_6_to_12_steps": 7.973
+  },
+  "2010, 2": {
+   "distance": [
+    228.13,
+    0.16151
+   ],
+   "far_less_near": 0.23549,
+   "later_half_less_earlier": [
+    -0.2419,
+    0.19163
+   ],
+   "crowd": [
+    52.823,
+    0.2159
+   ],
+   "from_6_to_12_steps": 7.8324
+  },
+  "2010, 4": {
+   "distance": [
+    235.39,
+    0.36983
+   ],
+   "far_less_near": -0.72157,
+   "later_half_less_earlier": [
+    -0.42896,
+    0.67846
+   ],
+   "crowd": [
+    43.567,
+    0.13627
+   ],
+   "from_6_to_12_steps": 7.0797
+  },
+  "2010, 8": {
+   "distance": [
+    258.23,
+    2.7353
+   ],
+   "far_less_near": -0.83564,
+   "later_half_less_earlier": [
+    10.055,
+    2.0077
+   ],
+   "crowd": [
+    33.929,
+    0.18511
+   ],
+   "from_6_to_12_steps": 5.0968
+  },
+  "4144, 0": {
+   "distance": [
+    236.24,
+    0.0707
+   ],
+   "far_less_near": 0.064082,
+   "later_half_less_earlier": [
+    -0.11475,
+    0.089402
+   ],
+   "crowd": [
+    79.445,
+    0.16496
+   ],
+   "from_6_to_12_steps": 13.299
+  },
+  "4144, 1": {
+   "distance": [
+    238.7,
+    0.095418
+   ],
+   "far_less_near": 0.0068423,
+   "later_half_less_earlier": [
+    -0.38842,
+    0.2387
+   ],
+   "crowd": [
+    70.315,
+    0.17383
+   ],
+   "from_6_to_12_steps": 12.686
+  },
+  "4144, 2": {
+   "distance": [
+    241.94,
+    0.21288
+   ],
+   "far_less_near": 0.18485,
+   "later_half_less_earlier": [
+    -0.61171,
+    0.29444
+   ],
+   "crowd": [
+    61.602,
+    0.34314
+   ],
+   "from_6_to_12_steps": 11.831
+  },
+  "4144, 4": {
+   "distance": [
+    254.58,
+    1.3656
+   ],
+   "far_less_near": -5.6525,
+   "later_half_less_earlier": [
+    -1.0456,
+    1.0634
+   ],
+   "crowd": [
+    46.669,
+    0.26332
+   ],
+   "from_6_to_12_steps": 9.1041
+  },
+  "4144, 8": {
+   "distance": [
+    273.63,
+    3.7122
+   ],
+   "far_less_near": -15.834,
+   "later_half_less_earlier": [
+    8.3372,
+    2.1569
+   ],
+   "crowd": [
+    35.653,
+    0.28967
+   ],
+   "from_6_to_12_steps": 6.5673
+  },
+  "8412, 0": {
+   "distance": [
+    246.96,
+    0.029284
+   ],
+   "far_less_near": 0.079094,
+   "later_half_less_earlier": [
+    -0.08576,
+    0.079593
+   ],
+   "crowd": [
+    99.406,
+    0.23349
+   ],
+   "from_6_to_12_steps": 19.368
+  },
+  "8412, 1": {
+   "distance": [
+    250.76,
+    0.23544
+   ],
+   "far_less_near": -0.43303,
+   "later_half_less_earlier": [
+    -0.71967,
+    0.12457
+   ],
+   "crowd": [
+    82.786,
+    0.56835
+   ],
+   "from_6_to_12_steps": 17.204
+  },
+  "8412, 2": {
+   "distance": [
+    255.98,
+    0.14759
+   ],
+   "far_less_near": -0.22521,
+   "later_half_less_earlier": [
+    -1.5237,
+    0.32236
+   ],
+   "crowd": [
+    68.233,
+    0.22224
+   ],
+   "from_6_to_12_steps": 14.791
+  },
+  "8412, 4": {
+   "distance": [
+    271.53,
+    1.3001
+   ],
+   "far_less_near": -6.6869,
+   "later_half_less_earlier": [
+    -0.50639,
+    0.90864
+   ],
+   "crowd": [
+    48.639,
+    0.2388
+   ],
+   "from_6_to_12_steps": 10.472
+  },
+  "8412, 8": {
+   "distance": [
+    287.08,
+    3.1416
+   ],
+   "far_less_near": -16.552,
+   "later_half_less_earlier": [
+    2.8796,
+    0.90715
+   ],
+   "crowd": [
+    36.907,
+    0.26114
+   ],
+   "from_6_to_12_steps": 7.6973
+  }
+ },
+ "ordinary": {
+  "448": [
+   198.32,
+   0.032151,
+   23.53
+  ],
+  "963": [
+   223.74,
+   0.027091,
+   25.391
+  ],
+  "2010": [
+   247.46,
+   0.022636,
+   26.628
+  ],
+  "4144": [
+   270.47,
+   0.021468,
+   27.361
+  ],
+  "8412": [
+   292.79,
+   0.035548,
+   27.853
+  ]
+ },
+ "lead_of_ordinary": {
+  "448": [
+   6.4439,
+   0.09156
+  ],
+  "963": [
+   14.224,
+   0.069501
+  ],
+  "2010": [
+   23.314,
+   0.06413
+  ],
+  "4144": [
+   34.233,
+   0.073888
+  ],
+  "8412": [
+   45.832,
+   0.046056
+  ]
+ },
+ "largest_miss_in_the_exact_check": 0.025903
+}
