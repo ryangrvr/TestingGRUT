@@ -83,7 +83,7 @@ So the likely reason is that I gave the stretched beginnings too little time. **
 
 ## 7. What this says
 
-1. **It is not decided whether this is one state at this size.** Nothing was confirmed, and nothing was closed.
+1. **It is not decided whether this is one state at this size.** Nothing was confirmed, and nothing was closed. *Added the same day: [with more time the two beginnings met](LONGER.md#4-the-score). 24 kinds pass every check, and 32 miss one.*
 2. **Close up it holds.** There is no crowded place, from either beginning, up to 16,600 cells.
 3. **What would decide it** is more time for the two stretched beginnings, and only for those. The number of sweeps has to be fixed beforehand, and staying apart has to count as two states. Going on until they meet would prove nothing. That is about two more hours, and it waits for the owner's word.
 
