@@ -50,4 +50,4 @@ if __name__=='__main__':
     if MODE=='baseline':
         with Pool(4) as p:print('failed runs:',[x for x in p.map(go,[(n,K,r) for n in reversed(N) for K in(1,2) for r in range(BASE[n][4])]) if x[3]])
     if MODE=='score':
-        R=score();t=lambda x:float(f'{x:.5g}') if isinstance(x,(float,np.floating)) else {str(k):t(v) for k,v in x.items()} if isinstance(x,dict) else [t(v) for v in x] if isinstance(x,(list,tuple)) else x;json.dump(t(R),open(f'{HERE}/ticket.json','w'),indent=1);print(json.dumps(t({k:R[k] for k in('gates','controls','kill','verdict','share_for_16_things')}),indent=1))
+        R=score();t=lambda x:float(f'{x:.5g}') if isinstance(x,(float,np.floating)) else {str(k):t(v) for k,v in x.items()} if isinstance(x,dict) else [t(v) for v in x] if isinstance(x,(list,tuple)) else bool(x) if isinstance(x,np.bool_) else x;json.dump(t(R),open(f'{HERE}/ticket.json','w'),indent=1);print(json.dumps(t({k:R[k] for k in('gates','controls','kill','verdict','share_for_16_things')}),indent=1))

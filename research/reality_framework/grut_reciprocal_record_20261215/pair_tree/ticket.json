@@ -7,4 +7,106 @@
  },
  "controls": {
   "baseline: 1 and 2 things come out as before": true,
-  "exact: the rule for the number of trees agrees with counting, to 1e-10": 
+  "exact: the rule for the number of trees agrees with counting, to 1e-10": true,
+  "wrong parts: with equal counts the numbers of trees differ by 1% or more, so the shape matters": true
+ },
+ "kill": {
+  "share below 0.5 by three errors": false,
+  "the weight does not depend on shape": false
+ },
+ "verdict": "fail",
+ "share_for_16_things": [
+  2.7931,
+  0.15802
+ ],
+ "far_less_near": [
+  0.58193,
+  0.44696,
+  -0.29415
+ ],
+ "crowd_at_2010": 28.483,
+ "crowd_in_ordinary_space": 26.604,
+ "baseline": {
+  "448, 1": {
+   "now": [
+    192.77,
+    0.074386
+   ],
+   "before": [
+    192.81,
+    0.085414
+   ],
+   "agrees": true
+  },
+  "963, 1": {
+   "now": [
+    210.96,
+    0.17927
+   ],
+   "before": [
+    210.87,
+    0.095155
+   ],
+   "agrees": true
+  },
+  "2010, 1": {
+   "now": [
+    225.71,
+    0.16627
+   ],
+   "before": [
+    225.92,
+    0.09639
+   ],
+   "agrees": true
+  },
+  "448, 2": {
+   "now": [
+    193.54,
+    0.093329
+   ],
+   "before": [
+    193.35,
+    0.16585
+   ],
+   "agrees": true
+  },
+  "963, 2": {
+   "now": [
+    212.59,
+    0.13919
+   ],
+   "before": [
+    212.69,
+    0.16907
+   ],
+   "agrees": true
+  },
+  "2010, 2": {
+   "now": [
+    228.18,
+    0.34762
+   ],
+   "before": [
+    228.13,
+    0.16151
+   ],
+   "agrees": true
+  }
+ },
+ "largest_miss_of_the_tree_rule": 4.2188e-15,
+ "equal_counts_different_shape": {
+  "7 sites, 12 cells": [
+   [
+    1.6111,
+    8232,
+    49392
+   ],
+   [
+    1.6667,
+    8575,
+    51450
+   ]
+  ]
+ }
+}
