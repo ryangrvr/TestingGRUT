@@ -44,7 +44,7 @@ The last one is the furthest out. It goes beyond what is accepted, but does not 
 ## 4. What could sink it
 
 - If [light does not run](LIGHT.md) on such a world, the law behind this page is not nature's.
-- If space [cannot be uneven](GLASS.md), this world has to be a fluid, and the count of section 2 would have to hold for cells that come and go.
+- If space [cannot be uneven](GLASS.md) (*not decided by its test*), this world has to be a fluid, and the count of section 2 would have to hold for cells that come and go.
 - If a contact between two things is ever found that can be exactly neutral at the lowest level, the first sentence is wrong.
 
 Meaning is not something a test can give. What a test can do is throw out a wrong picture. That is all the authority this page has.

@@ -82,3 +82,26 @@ The rule of section 5 stays, with one thing added: **the answer may not depend o
 *Expected:* a power of 3.9 and A = 0.23 without order. A little lower for rings as in our law. *It can say no,* as before. If it cannot be read, there is no third try. It takes about 25 minutes and waits for the light test.
 
 *27 December, 03:23 UTC.* The machine restarted about 20 minutes into this test. Nothing had been saved, and nothing had been read. The same test is run again from the start, with the same seeds and the same program. Each reading is now [saved as it comes](glass_again_saved.py).
+
+## 8. The score of the second test
+
+[Raw score](glass_again.json). **Not decided, again for the same reason.** The power came out below 3.5 for both kinds without order.
+
+| Large box | Power | A | Light at 1.42 PeV from Cygnus, cells of Planck size |
+|---|---:|---:|---:|
+| Without order | **3.30** | 0.21 | weakened by e¹⁰⁵ |
+| The same, rings as in our law | **3.27** | 0.19 | by e⁹⁵ |
+| Hidden order | 3.56 | 0.12 | by e⁵⁹ |
+| Crystal | | under 3% of that | |
+
+The other controls hold. The smaller box gives the same A within 3%, and the crystal lets the light through.
+
+**My explanation in section 6 was wrong.** I had said the box made the power too low. In a box more than three times as large it is just as low. I had expected 3.9 and got 3.3.
+
+**What it is instead,** *read after the score.* The waves I can follow are 6 to 12 cells long, and that is too short. From one ripple to the next the power goes from 3.0 at the short end to about 3.4 at the long end, and A keeps growing as waves get longer. That the power becomes 4 for very long waves is [proved](https://www.staff.uni-mainz.de/schirmac/pdf/ganter-schirmacher.pdf) for waves of a simpler sort in a world without order and with short reach. *I should have found that proof before I froze a test of the fourth power at waves this short.* There is no third try.
+
+## 9. What can be said now
+
+- **By my own rule: nothing is ruled out.** The test did not confirm the law I wanted to use.
+- **What was measured** stands: how strongly cells without order scatter waves 6 to 12 cells long, in two sizes of box that agree.
+- **If the proven law holds for light as well,** then my numbers continue to A of about 0.30 without order, 0.27 with rings as in our law and 0.16 with hidden order. Frozen cells of Planck size would then weaken this light by e⁷⁷ to e¹⁴⁸, and it does arrive. That rests on the proof, on a continuation read after the score, and on the light's energy and origin. It is an argument and not a result of this test.

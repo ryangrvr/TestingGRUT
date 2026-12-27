@@ -37,7 +37,7 @@ If every way counts once, spaces with more ways are more common. Which are those
 
 ## 4. What this says
 
-1. **The first half is good.** Contacts can come and go inside the law. That is needed if light [cannot cross a frozen space](GLASS.md), which is still being tested.
+1. **The first half is good.** Contacts can come and go inside the law. That is needed if light [cannot cross a frozen space](GLASS.md#9-what-can-be-said-now). *That was tested twice and is not decided. There is a good argument for it.*
 2. **The second half is a no,** for this law and for counting. Plain giving and receiving carries light and charge, and does not carry shape. That fits the [picture](ONE_PICTURE.md#how-the-rest-follows), where shape was to come from turns *in space*, and not from turns about one axis.
 3. **Not looked at:** the steps as amplitudes. Then it is not the number of ways that decides but how freely a space can change. That could favour other spaces, for better or worse.
 

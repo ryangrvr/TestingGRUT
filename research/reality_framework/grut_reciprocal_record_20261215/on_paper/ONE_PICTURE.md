@@ -52,7 +52,7 @@
 | Balance, from "no place knows its zero" | Proved, if there is a turn between neighbours. That is put in |
 | Charges on irregular spaces | Tested here, passed |
 | A charge is a record that every whole shell holds | Checked here. The law behind it is Gauss's |
-| Light on irregular spaces | Being tested. It needs a number, the cost, that nothing sets |
+| Light on irregular spaces | [Not decided](LIGHT.md#8-the-score-of-the-second-test). It needs a number, the cost, that nothing sets |
 | Growth with the right sign | For size alone |
 | Shape from balance | Known elsewhere. Not tried here |
 | **The law by which shape changes, which would be gravity** | **Missing.** It is the open problem of loop quantum gravity too |
@@ -63,11 +63,11 @@
 
 ## Where it can meet data
 
-If light runs on cells, very short waves should move at a slightly different speed. The brightest gamma-ray burst ever seen shows [no such thing](https://arxiv.org/abs/2402.06009). If the change goes with the square of the energy, that puts the cells below about 3 × 10⁻²⁸ metres, some hundred million times below what colliders reach. The light test will say how large the effect is for our law, and then this is a real bound on it.
+If light runs on cells, very short waves should move at a slightly different speed. The brightest gamma-ray burst ever seen shows [no such thing](https://arxiv.org/abs/2402.06009). If the change goes with the square of the energy, that puts the cells below about 3 × 10⁻²⁸ metres, some hundred million times below what colliders reach. The light test was to say how large the effect is for our law. It [could not be read](LIGHT.md#8-the-score-of-the-second-test), so this is not a bound on it yet.
 
 ## What comes next
 
 1. The light test. If it says no, parts 4 and 7 lose their ground. *It said neither yes nor no, twice, through mistakes in my planning.*
-2. Turns in space on our cells: which small step makes shapes ripple, and does the ripple move like light? That would be a first step to gravity, and it can say no.
+2. Turns in space on our cells: which small step makes shapes ripple, and does the ripple move like light? That would be a first step to gravity, and it can say no. *[First look](COME_AND_GO.md#5-the-same-questions-for-the-turn-in-space), 27 December: contacts can come and go, and counting favours no space, so everything hangs on the law of the steps.*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
