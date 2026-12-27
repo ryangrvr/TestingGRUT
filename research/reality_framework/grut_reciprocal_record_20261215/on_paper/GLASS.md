@@ -80,3 +80,5 @@ Boxes of about 365,000 cells, more than three times as many, with fresh points. 
 The rule of section 5 stays, with one thing added: **the answer may not depend on the box.** Cells without order are done again in the smaller box, from k = 0.6 on, and A has to agree within 20%. Otherwise nothing is said.
 
 *Expected:* a power of 3.9 and A = 0.23 without order. A little lower for rings as in our law. *It can say no,* as before. If it cannot be read, there is no third try. It takes about 25 minutes and waits for the light test.
+
+*27 December, 03:23 UTC.* The machine restarted about 20 minutes into this test. Nothing had been saved, and nothing had been read. The same test is run again from the start, with the same seeds and the same program. Each reading is now [saved as it comes](glass_again_saved.py).
