@@ -52,6 +52,6 @@ I took a region of three four-cells and two routes that get in each other's way.
 3. **What is real is that neighbours disagree.** The four choices of the uncut region are about that. For long waves on regular grids this is [known to be](https://arxiv.org/abs/2203.02409) small, as the square of cell over wave. So it matters where matter sits, and not far away.
 4. **How matter pushes on contacts is still put in.** Those four are part of that question. Loops do not answer it.
 
-*Not checked.* The larger comparisons of the issue, 43 of 48 passed, because their program is not in it. A miss of 12% at a very long wave could come from one nearly flat cell. That is a guess.
+*Not checked at first.* The larger comparisons of the issue, 43 of 48 passed. Their program came later. [Now checked](KINDS_OF_MATTER.md): 43 of 48 holds, and each of the five misses is one flat cell touching itself.
 
 *Limits.* One small region, small changes of flat spacetime, and no amplitudes. No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

@@ -105,7 +105,7 @@ The 1.040 lies outside the 3% as well. Size only would not have passed, even wit
 *What to keep in mind.*
 
 - *It is less of a surprise than it looks.* Far from a push spacetime is flat, and by step 2 of section 2 the law leaves a flat world alone however it is cut. That may be a full proof for links. For size only I have no such argument.
-- *All four directions were alike.* That the ripples run with the speed of light follows when one direction is turned into time. That is the usual way, and it was not tested by itself.
+- *All four directions were alike.* That the ripples run with the speed of light follows when one direction is turned into time. That is the usual way, and it was not tested by itself. *[Tested the same day](KINDS_OF_MATTER.md#6-the-score): it holds.*
 - *It holds for very long pushes.* For short ones the cells show, by a factor of 1.1 to 30 in these boxes.
 - *It is a quiet world, cut in one way.* It is known physics reached from here, and it predicts nothing new.
 

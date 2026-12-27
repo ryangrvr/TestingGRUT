@@ -52,3 +52,31 @@ If the difference sits only at the source, then all kinds of matter have to read
 | Nothing is said | The control is off by less than 1% in speed, or an equation is not solved |
 
 *Expected,* from three pilots: speed off by less than 0.01%, strength by less than 0.1%, both falling by four. The control was off by 6 to 25%. *It can say no.* A flat cell could spoil the strength. One minute.
+
+*Everything below was written after the score.*
+
+## 6. The score
+
+[Raw score](free_ripple.json). **The speed of light. And they read it alike.** All four rows, all 12 spacetimes, and the control fails by 21%.
+
+| At wave number 0.05, off from Einstein's 1 | Speed: middle | worst of 12 | Strength: middle | worst of 12 |
+|---|---:|---:|---:|---:|
+| Joint rule | 0.003% | 0.094% | 0.03% | 0.72% |
+| Each cell for itself | 0.003% | 0.094% | 0.01% | 0.44% |
+| Push by the first, read by the second | 0.003% | 0.094% | 0.02% | 0.62% |
+| Lengths given | 0.001% | 0.003% | 0.006% | 0.02% |
+
+Every one of these falls by 3.6 to 4 when the wave number is halved. So very long ripples run at the speed of light, there are two of them, and every matter tried here reads them with the full strength.
+
+**It was closer than I expected.** I had said below 0.01% and 0.1%. The middle spacetime is well inside that. The worst one is ten times outside, and it came close to the limits of 0.1% and 1%. With other spacetimes the test could have ended as not decided.
+
+*Two things to keep in mind.* The ripple also grows or fades a little on its way, by up to 0.09% in the worst case, because a random cut is not the same when time is turned round. That falls in the same way. And ripples in a world of sizes are up to thirty times further off than with lengths. So short ripples feel that the shapes on two sides of a contact need not agree.
+
+## 7. What this says
+
+1. **Two kinds of matter agree about gravity at a distance.** They differ only in how each touches itself. That is what Einstein's principle of equivalence asks for, here for two rules and for long waves.
+2. **One uncertain point of [the law of the steps](LAW_OF_STEPS.md) is closed.** There I had only argued that ripples run at the speed of light.
+3. **The rule for matter is still put in.** What is left of it is what happens inside a cell or two around a source.
+4. **It may be the wrong question to ask for the right rule.** Here matter is something with a rule for reading lengths. In [our picture](FROM_THE_BETWEEN.md) it is a place where contacts do not balance. Such a place pushes on contacts by itself, and no rule for lengths has to be chosen. What it does under this law is not worked out yet, and that is what I would do next.
+
+It is Einstein's gravity again and predicts nothing new. No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
