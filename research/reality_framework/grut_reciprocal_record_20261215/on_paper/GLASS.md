@@ -1,0 +1,55 @@
+# Is space a glass?
+
+27 December 2026. **Sections 1 to 5 were frozen and pushed before the test was run.** [Test](glass.py). The owner asked for something new. This is a try, and it goes against us as much as for us.
+
+## 1. The question
+
+In our picture light runs on cells that lie in no order. A glass is like that: no order, and nothing moves. Air is uneven too, and so it scatters light, blue more than red. **Then uneven space must scatter light as well,** and the more, the shorter the wave. We see light of the shortest waves from thousands of light years away. So how uneven can space be?
+
+A random arrangement is sometimes offered as a [way out](https://arxiv.org/abs/1405.3297) of the tests of space made of pieces, because its errors average out. For the speed of light they do. For scattering they cannot, because what scatters *is* what is left after averaging.
+
+## 2. On paper
+
+Unevenness on the scale of one cell, without order, scatters a long wave in proportion to the fourth power of its wave number k:
+
+> 1 / (free path) = A · v · k⁴,
+
+with v the volume of a cell, and A a number that only the arrangement of the cells fixes. **A is what has to be worked out.** Nothing in it can be chosen.
+
+**The light to test it with.** The [LHAASO](https://arxiv.org/abs/2310.10100) observatory has seen single photons of 1.42 and 2.48 PeV from a region in Cygnus, about 1.4 kiloparsecs away. If a cell has the volume of a cubic Planck length, the light at 1.42 PeV is weakened by a factor e to the power 490 · A.
+
+## 3. What others have done
+
+- [Bernadotte and Klinkhamer](https://arxiv.org/abs/hep-ph/0610216) (2006) put small fixed defects into smooth space. From the speed of light and from cosmic rays they rule out such space with a single length, even near the Planck length. They also estimate the scattering, with a factor for all defects within a wave acting together. For defects without order I think that factor should not be there, since an even background does not scatter. Then the law is the one above.
+- [Sahlmann](https://arxiv.org/abs/0911.4180) (2009) worked out waves on a random line, in one dimension.
+- Work on [foam](https://arxiv.org/abs/2610.26766) looks at jitter in the phase and in the time of arrival. That is another effect.
+- I found no value of A for a space made of cells in three dimensions, and no use of PeV light for this, after about ten searches. That is not proof that there is none.
+
+## 4. The test
+
+Light on cells, by the plain law: what goes round each ring of walls drives what passes through its walls, and the other way round. It is the long-wave form of [give and receive](GIVE.md). Boxes of about 108,000 cells, closed on themselves. A plane ripple is let go, and its pitch spreads as it scatters. The spread is one over the time it lasts.
+
+- **Without order:** cells between points thrown in at random, four boxes. All rings count alike.
+- **The same with rings as in our law:** a long ring turns less readily. Measured, by 0.65 for each further wall. Two boxes.
+- **Hidden order:** points of a grid, each moved at random by about a quarter of the way to the next. Two boxes.
+- **Control:** the grid itself. It must not scatter.
+
+*Seen before the freeze, in one box of each:* without order, 1/(free path) over v·k⁴ was 0.31, 0.27 and 0.27 for k = 0.49, 0.67 and 0.92. With hidden order it was 0.24, 0.17 and 0.14. The grid did not scatter.
+
+*The four conditions.* **It can change** whether space in our picture may stand still. **I expect** the fourth power and A about 0.28. **It can say no:** another power, or an A below 0.02, would let a glass of Planck size through. **It takes** about a quarter of an hour.
+
+## 5. The rule for the answer
+
+1. The grid scatters less than a twentieth of what cells without order do. If not, nothing is said.
+2. The power is between 3.5 and 4.5, for cells without order, with both kinds of rings.
+3. **A glass of cells of Planck size is ruled out** if light of 1.42 PeV from Cygnus would be weakened by more than e¹⁰, for all three kinds of disorder.
+
+**What it would mean.** It holds if light is carried by the cells, if they are not smaller than the Planck length, and if they stay as they are while light passes. Then one of these must be wrong:
+
+- the cells are a good deal smaller than the Planck length;
+- they lie in perfect order, as in a crystal;
+- **or they are never in one arrangement.** In quantum theory a fluid at rest is in all its arrangements at once, and is the same everywhere. Then there is nothing uneven to scatter from.
+
+So for us it would say: *space has to be melted.* A law by which space changes would not be an extra, to be added later. Light would need it.
+
+*Everything below was written after the score.*
