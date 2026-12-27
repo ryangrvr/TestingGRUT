@@ -69,3 +69,20 @@ This was the [open sore](HEAR_ALIKE.md#6-what-does-not-hold-up-yet). Larger worl
 | **Sheets,** 480 places | **1.20, 1.21** | 2.76, 2.49 | 2.11 | 4.7 |
 
 The distances are those of a space, and at this size a network would be at 0.60 and 0.46. But they grow a little too slowly. My limits for the dimension were 3.7 and 2.7. *Three of the four worlds lie just outside, so the line stays open.* On the way the ratio went 1.12, 1.23, 1.20, 1.17, 1.09 for the first solid. **That is a slow drift, and I cannot rule out that it goes on.**
+
+## 6. Drift, or impatience?
+
+[Checked after the score](grow_up_after.py): the first solid again, from the same beginning, with far more patience from 480 places on.
+
+| Steps of settling | | | | | | |
+|---|---:|---:|---:|---:|---:|---:|
+| 480 places, distance over that of a real space | 1.17 | 1.21 | 1.21 | 1.22 | 1.22 | |
+| 960 places | 1.03 | 1.11 | 1.14 | 1.17 | 1.18 | 1.19 |
+
+**At 480 it stops at 1.22, and at 960 it was still rising toward the same.** The sizes before had 1.23 and 1.20. So the drift was my impatience. With these values the dimension from 240 to 960 places is 3.0. *That was read after the score. The verdict of section 5 stays.*
+
+## 7. A second test, with patience
+
+**This section was frozen and pushed before its test was run.** [Test](grow_up_again.py)
+
+Fresh worlds: one solid up to 960 places and two sheets up to 480. Each size is given time until distances grow by less than 1% in 1,500 steps, or eight times that. *The rule, the limits and the ruler are those of section 4.* With one solid only, the line for solids rests on one world. *Expected:* solids 1.15 to 1.25 times as far as real ones, with a dimension of 2.8 to 3.4. Sheets 1.2 to 1.4, with 1.9 to 2.6. *There is no third try.* About an hour.
