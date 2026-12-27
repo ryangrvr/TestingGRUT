@@ -59,3 +59,26 @@ Nothing is said if the grid does not give light at this cost, if chances give le
 And after the sixth ripple there is no gap, where round space has one of a quarter. So our spaces are lumpy on the largest scale, and hardly get better with size. **The [distances](../records/LONGER.md) did not show this.** It may be why they come out short, but that was not looked at.
 
 *Everything below was written after the score.*
+
+## 6. The score
+
+[Raw score](light.json). **Nothing is said. The runs on the random spaces had not settled.** The rule allows walls to stay fixed by 0.05 at most. They stayed fixed by up to 0.15.
+
+| | Power with size | |
+|---|---:|---|
+| Grid, cost 0.6 | 1.09 ± 0.07 | Light, as it must |
+| Grid, as chances | 1.94 ± 0.02 | Too slow, as it must |
+| Random space, as chances | 2.02 ± 0.02 | Too slow, as it must |
+| **Random space, cost 0.6** | 1.29 ± 0.39 | **Not to be read** |
+
+The method works, and it tells light from the slow law on both kinds of space. What failed is my plan. I had judged the time from one space of 448 cells. At this cost larger random spaces change very slowly, as if they were close to jamming. *I do not extend these runs,* since going on until something comes out proves nothing.
+
+## 7. A second test, at a cost where it settles
+
+**This section was frozen and pushed before its test was run.** [Test](light_again.py)
+
+Close to cost 1 the law changes quickly. In the pilot the runs at cost 0.83 had settled fully, and the families there had a power of 1.18, against 1.85 at cost 1. So I ask the same question at **cost 0.85,** on fresh spaces, with more time and closer steps between the runs side by side. The sizes, the rule of section 4 and its limits are the same. The control is the grid at the same cost.
+
+*Expected,* from the pilot at 0.83: a power with size of 1.06 to 1.15. The slow law has 2.0, so the two are far apart. *It can say no,* and it can again say nothing if the runs do not settle. If that happens there will be no third try of this kind. It takes about 25 minutes and waits for the [glass test](GLASS.md) to end.
+
+*What a pass would mean, and not mean,* is as in section 4. The cost is a number put in by hand.
