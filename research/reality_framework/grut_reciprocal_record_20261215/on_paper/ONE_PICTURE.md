@@ -29,9 +29,9 @@
 | [It takes a third part inside](../live_closure/FOUNDATION.md) to register a difference | Everything between them carries it |
 | Only a record tied to something conserved can last | It is conserved |
 
-*Checked on a space of 8,300 cells.* I put one place out of balance and let everything else turn. Read over a whole shell of cells around it, 2, 4 or 6 steps out, the count was the same **every time**. Over half a shell it said almost nothing: about 1 ± 2, where the whole says 2. **So each whole shell is a full copy, and a part of one is not.**
+*Checked on a space of 8,300 cells.* I put one place out of balance and let everything else turn. Read over a whole shell of cells around it, 2, 4 or 6 steps out, the count was the same **every time**. Over half a shell it said almost nothing: 0.1 to 1.1 on average, give or take 2 to 3, where the whole says 2. **So each whole shell is a full copy, and a part of one is not.**
 
-**6. Three dimensions.** Charges are free only [from three on](GIVE.md#5-the-score). Lines can be knotted only up to three. And only in three are there as many ways to turn as there are directions.
+**6. Three dimensions.** Charges are free only [from three on](GIVE.md#5-the-score). Lines can be knotted in three and in no other number. And only in three are there as many ways to turn as there are directions.
 
 **7. Shape, if the turn is a turn in space.** Let each wall carry the smallest turn there is in space. A cell has four walls, and they must again add up to nothing. Four arrows in space that add up to nothing are the four faces of exactly one solid, a tetrahedron. That was proved in 1897. So **a cell gets a shape from the same balance**. With the smallest turns there are just two, mirror images with volumes of +0.43 and −0.43. *It is the starting point of [loop quantum gravity](https://arxiv.org/abs/gr-qc/9505006), and the cell is its [quantum tetrahedron](https://arxiv.org/abs/gr-qc/9903060).* We arrive at the same door from another side.
 
@@ -63,7 +63,7 @@
 
 ## Where it can meet data
 
-If light runs on cells, very short waves should move at a slightly different speed. The brightest gamma-ray burst ever seen shows [no such thing](https://arxiv.org/abs/2402.06009). If the change goes with the square of the energy, that puts the cells below about 3 × 10⁻²⁸ metres, a billion times below what colliders reach. The light test will say how large the effect is for our law, and then this is a real bound on it.
+If light runs on cells, very short waves should move at a slightly different speed. The brightest gamma-ray burst ever seen shows [no such thing](https://arxiv.org/abs/2402.06009). If the change goes with the square of the energy, that puts the cells below about 3 × 10⁻²⁸ metres, some hundred million times below what colliders reach. The light test will say how large the effect is for our law, and then this is a real bound on it.
 
 ## What comes next
 
