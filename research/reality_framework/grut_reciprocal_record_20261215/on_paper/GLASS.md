@@ -53,3 +53,30 @@ Light on cells, by the plain law: what goes round each ring of walls drives what
 So for us it would say: *space has to be melted.* A law by which space changes would not be an extra, to be added later. Light would need it.
 
 *Everything below was written after the score.*
+
+## 6. The score
+
+[Raw score](glass.json). **Not decided.** The second rule asks for a power between 3.5 and 4.5, and cells without order gave 3.31.
+
+| | Power | A | Light at 1.42 PeV from Cygnus, cells of Planck size |
+|---|---:|---:|---:|
+| Without order | **3.31** | 0.28 | weakened by e¹³⁸ |
+| The same, rings as in our law | 4.20 | 0.15 | by e⁷⁵ |
+| Hidden order | 2.93 | 0.18 | by e⁸⁸ |
+| Crystal | | under 3% of that | |
+
+The size is what I had expected, 0.28. The power is not.
+
+**Why,** *read after the score.* In a closed box ripples have only certain pitches, in steps. If the spread is narrower than a step, a ripple cannot scatter as it would in open space, and the box makes the spread too wide. That was so for the two longest of the five ripples, by 0.6 and 1.1 steps. The other three, at 2 to 19 steps, give a power of 3.86 and a steady A of 0.24, 0.23 and 0.22. In two rows of our law's rings the program had also picked the wrong line. **I should have worked out the steps before the freeze.** This does not change the verdict.
+
+*Which way it points.* If the power really were lower than 4, long waves would scatter *more* than I said, and not less.
+
+## 7. A second test, with boxes that are large enough
+
+**This section was frozen and pushed before its test was run.** [Test](glass_again.py)
+
+Boxes of about 365,000 cells, more than three times as many, with fresh points. Ripples from k = 0.5 to 1.0. **Only those count whose spread is at least 1.5 steps of the box.** The line is looked for only near the speed already known.
+
+The rule of section 5 stays, with one thing added: **the answer may not depend on the box.** Cells without order are done again in the smaller box, from k = 0.6 on, and A has to agree within 20%. Otherwise nothing is said.
+
+*Expected:* a power of 3.9 and A = 0.23 without order. A little lower for rings as in our law. *It can say no,* as before. If it cannot be read, there is no third try. It takes about 25 minutes and waits for the light test.
