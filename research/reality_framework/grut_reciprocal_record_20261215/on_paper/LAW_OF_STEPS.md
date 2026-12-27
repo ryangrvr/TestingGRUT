@@ -159,4 +159,6 @@ The review asks for a principle that chooses. Here is what I can add. [Check](fi
 
 **The next question** is exact and small. With the smallest turns alone the order of steps matters (section 9), so larger turns have to come in. How strongly may they count, so that the order of steps matters less and less, and shape still ripples? The flat law makes the order not matter at all, and has no ripples. Gravity has to lie between.
 
+*A question from [issue 36](TWELVE.md), answered the same day:* the twelve ways to read a length that stay free when cells are cut further are silent. Nothing outside their cell can tell.
+
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. Einstein's law is reached here from contacts, turns and no outside, and these are put in. B/C stands, with zero confirmed novel predictions.
