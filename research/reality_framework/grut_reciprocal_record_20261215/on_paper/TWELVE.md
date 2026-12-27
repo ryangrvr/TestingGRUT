@@ -43,7 +43,7 @@ I took a region of three four-cells and two routes that get in each other's way.
 | Free choices in the two cuts, 5 and 5 | Together **6** are left of 10. The overlap settles 4 |
 | Free choices of the uncut region | **4 before, 4 after.** The overlap settles none |
 
-*So overlapping does settle some, and never contradicts itself.* What it settles is silent anyway. What is not silent, the four of the uncut region, it leaves alone. The counts 5 and 5 are for whole cells. The issue counts 4 for each cut, because it keeps only the pieces around one link.
+*So overlapping does settle some, and never contradicts itself.* What it settles is silent anyway. The four of the uncut region are not silent, all four read something on data the law lets through, and those it leaves alone. The counts 5 and 5 are for whole cells. The issue counts 4 for each cut, because it keeps only the pieces around one link.
 
 ## 6. What this says
 
@@ -52,6 +52,6 @@ I took a region of three four-cells and two routes that get in each other's way.
 3. **What is real is that neighbours disagree.** The four choices of the uncut region are about that. For long waves on regular grids this is [known to be](https://arxiv.org/abs/2203.02409) small, as the square of cell over wave. So it matters where matter sits, and not far away.
 4. **How matter pushes on contacts is still put in.** Those four are part of that question. Loops do not answer it.
 
-*Not checked.* The larger comparisons of the issue, 43 of 48 passed, because their program is not in it. A miss of 12% at a very long wave is what one nearly flat cell can do. That happened in [my first test](LAW_OF_STEPS.md#6-the-score) as well. Whether it is the cause there I do not know.
+*Not checked.* The larger comparisons of the issue, 43 of 48 passed, because their program is not in it. A miss of 12% at a very long wave could come from one nearly flat cell. That is a guess.
 
 *Limits.* One small region, small changes of flat spacetime, and no amplitudes. No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
