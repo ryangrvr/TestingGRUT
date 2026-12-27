@@ -45,3 +45,50 @@ Between yes and no it is not decided. *Nothing is said* about weight if the cont
 *Expected,* from pilots: nothing and light; a crowd; no companions; 0.99, 0.99 and 0.98 of μ. The control weighs 0.2. *It can say no* in each line. Two minutes.
 
 *What it would not mean.* μ is put in by hand, so no particle's mass is explained. The space is quiet and flat, with nothing but the end in it.
+
+*Everything below was written after the score.*
+
+## 5. The score
+
+[Raw score](loose_end.json). **As expected in all four lines,** on every spacetime and every space.
+
+| | |
+|---|---|
+| Hands not turned | **Weighs nothing,** to 15 digits, **and moves with light,** within 0.01% |
+| One hand alone | **A crowd of companions.** 80 states or more where 2 are wanted. I had asked for no more than 80 |
+| Both hands, pointing | **No companions.** 4 states, as wanted |
+| The three masses, hands turned at the rate μ | **Agree for light ends.** At rest 0.994 of μ, by inertia 0.992 to 0.994, by the clock 0.984 to 0.986. All errors halve with μ |
+
+Without balance an end weighs 0.21. **So it is the balance of every place that keeps a loose end light.** Lumps have no such reason, and this is an answer to [the question left open there](LUMPS.md#7-what-this-says-and-what-it-does-not): ends can be light by themselves.
+
+*The bad news in it.* One hand alone does not work on our cells. In nature the weak force acts on left hands only.
+
+## 6. The weak spot: a space that is not quiet
+
+[Checked after the score](loose_end_after.py) ([numbers](loose_end_after.json)). Turn every cell a little against its neighbours, at random, as gravity does. Then what is left of the direction at the next cell is a little less than what was sent, and the balance no longer covers it. **An end then weighs something with no μ put in:** about 11 times the square of the turn, in each of the 8 spacetimes. To keep an electron as light as it is, neighbouring cells may not be turned by more than about 2 × 10⁻¹² of a radian.
+
+That is a threat to the first result. **It is also the owner's idea come true:** here the mass *is* the cost of carrying an orientation on through surroundings that do not quite fit.
+
+## 7. Is that cost a mass?
+
+Only if the three ways to measure it agree. On paper two cases differ:
+
+- **Scrambled per wall.** Each wall turns what goes through by the same amount on average. Then the cost counts the walls passed. Stretch the clock of a region, and an end that lives longer there has passed no more walls. The clock should read **three quarters** of the mass at rest. That would not be a mass.
+- **Scrambled per distance.** The square of the turn grows with the distance gone, as in a random walk. The walls of a cell, each times its distance, always add up to four times its volume, however the world is cut. So the cost is the same for every cutting, and all three should agree. If the square of the turn grows at a rate *c* for each unit of length and each of the six directions, the mass should be **3c.**
+
+The reviewer asks which requirement fixes the answer to the clock. **It is this: how the world is cut is our doing.** What makes a mass has to count own time, and not walls.
+
+## 8. A second test
+
+**This section and section 7 were frozen and pushed before the test was run.** [Test](scrambled.py)
+
+8 fresh spacetimes, both kinds of scrambling at the same strength, *c* = 0.02 and 0.01. **No mass is put in.** The steady twist that is left by chance in so small a box is taken out.
+
+| | |
+|---|---|
+| **By distance: the three masses agree** | At *c* = 0.01, inertia and clock within 5% of the mass at rest, and that within 15% of 3c, on every spacetime |
+| **They do not** | Inertia or clock off by more than 10% |
+| **By walls: the clock reads three quarters** | Between 0.70 and 0.80 on every spacetime |
+| Not decided | Else. *Nothing is said* if the clock is right by walls too |
+
+*Expected,* from four pilots: inertia 0.99 to 1.00, clock 0.98 to 1.00, at rest 0.93 to 1.00 of 3c, because the turns are drawn at random. By walls 0.72 to 0.76. One minute.
