@@ -81,7 +81,7 @@ So the order is:
 1. **Light on cells.** *Done, and not decided: [neither test could be read](LIGHT.md#8-the-score-of-the-second-test).*
 2. **Glass.** *Done, and [not decided](GLASS.md#9-what-can-be-said-now) by the rule. There is a good argument that space cannot lie still without order, and it is not a result.*
 3. **Let contacts come and go,** with balance kept at every place. First question, on small worlds and exact: is there a step that makes or undoes a contact and never leaves a place out of balance? Then: does the world stay whole, or does it fall into pieces? *[Answered the same day](COME_AND_GO.md): yes, there are such steps. But balance alone does not hold space in shape.*
-4. **Turns in space** on the contacts, for shape. *[First look](COME_AND_GO.md#5-the-same-questions-for-the-turn-in-space): contacts can come and go there too. Counting favours no space at all, so the shape has to come from the law of the steps.*
+4. **Turns in space** on the contacts, for shape. *[First look](COME_AND_GO.md#5-the-same-questions-for-the-turn-in-space): contacts can come and go there too. Counting favours no space at all, so the shape has to come from the law of the steps. [That law](LAW_OF_STEPS.md) is size times turn, and in a quiet world it is gravity.*
 
 Step 3 is the one that decides whether there is a theory.
 

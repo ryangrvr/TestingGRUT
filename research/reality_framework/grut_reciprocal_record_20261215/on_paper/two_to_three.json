@@ -1,0 +1,106 @@
+{
+ "seen from outside": {
+  "old": 4,
+  "new": 5,
+  "old_within_new": true,
+  "new_states_that_cannot_be_seen": 3
+ },
+ "strength of old to new, eigenvalues": [
+  0.003472222222222224,
+  0.005208333333333335,
+  0.005208333333333336,
+  0.010416666666666675
+ ],
+ "in ratio to the largest = 18": [
+  6.0,
+  9.0,
+  9.0,
+  18.0
+ ],
+ "cost of keeping what the outside sees, eigenvalues": [
+  7.999999999999998,
+  12.000000000000002,
+  12.000000000000002,
+  18.000000000000007
+ ],
+ "one over them, largest = 18": [
+  8.0,
+  12.0,
+  12.0,
+  18.0
+ ],
+ "states needed that cannot be seen": {
+  "at_the_largest_c": 3,
+  "at_a_smaller_c": 4,
+  "there_are": 3
+ },
+ "a transfer exists": {
+  "nothing_lost": true,
+  "outside_kept": true
+ },
+ "the actions are consistent": true,
+ "old states too": true,
+ "turned over, not mirrored": {
+  "ways": 2,
+  "states_matched": 3,
+  "needed": 3,
+  "trace_on_unseen": [
+   3.0,
+   -1.0,
+   -1.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "trace_on_needed": [
+   3.0,
+   -1.0,
+   -1.0,
+   -0.0,
+   -0.0,
+   -1.0
+  ]
+ },
+ "mirrored as well": {
+  "ways": 0,
+  "states_matched": 0,
+  "needed": 3,
+  "trace_on_unseen": [
+   3.0,
+   3.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   -1.0
+  ],
+  "trace_on_needed": [
+   3.0,
+   -3.0,
+   1.0,
+   -1.0,
+   1.0,
+   -1.0,
+   -0.0,
+   0.0,
+   -0.0,
+   0.0,
+   1.0,
+   -1.0
+  ]
+ },
+ "the overlap step is the same turned and mirrored": true,
+ "with the mirror and time run backwards together": {
+  "all_real": true,
+  "nothing_lost": true,
+  "outside_kept": true,
+  "same_when_turned": true,
+  "same_in_the_mirror": false,
+  "same_in_the_mirror_with_time_backwards": true
+ }
+}

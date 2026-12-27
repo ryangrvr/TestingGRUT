@@ -55,7 +55,7 @@
 | Light on irregular spaces | [Not decided](LIGHT.md#8-the-score-of-the-second-test). It needs a number, the cost, that nothing sets |
 | Growth with the right sign | For size alone |
 | Shape from balance | Known elsewhere. Not tried here |
-| **The law by which shape changes, which would be gravity** | **Missing.** It is the open problem of loop quantum gravity too |
+| **The law by which shape changes, which would be gravity** | [Named and tested](LAW_OF_STEPS.md) for a quiet world, 27 December. **Missing** when all shapes and all cuts count at once. That is the open problem of loop quantum gravity too |
 | **Why a record comes out one way** | **Missing.** A turn can always be undone, and a result cannot. For charge there is half an answer: all places around already hold it, so two different charges [cannot be seen to cancel](https://arxiv.org/abs/gr-qc/9410029) |
 | The particles there are, their masses, the other forces | Missing |
 
@@ -68,6 +68,6 @@ If light runs on cells, very short waves should move at a slightly different spe
 ## What comes next
 
 1. The light test. If it says no, parts 4 and 7 lose their ground. *It said neither yes nor no, twice, through mistakes in my planning.*
-2. Turns in space on our cells: which small step makes shapes ripple, and does the ripple move like light? That would be a first step to gravity, and it can say no. *[First look](COME_AND_GO.md#5-the-same-questions-for-the-turn-in-space), 27 December: contacts can come and go, and counting favours no space, so everything hangs on the law of the steps.*
+2. Turns in space on our cells: which small step makes shapes ripple, and does the ripple move like light? That would be a first step to gravity, and it can say no. *[First look](COME_AND_GO.md#5-the-same-questions-for-the-turn-in-space), 27 December: contacts can come and go, and counting favours no space, so everything hangs on the law of the steps. [That law](LAW_OF_STEPS.md) has been named and tested: in a quiet world it is gravity.*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
