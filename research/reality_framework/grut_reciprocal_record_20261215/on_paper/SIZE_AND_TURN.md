@@ -42,14 +42,14 @@ It is not put in by hand. The ways to put the surface together do not count here
 
 ## 4. Does it come right by itself when contacts are grouped?
 
-That was the reviewer's proposal. A group of contacts turns as a whole by the sum of its contacts, each with its direction. So a folded surface has less turn than its contacts have together. I followed groups of up to 344 contacts.
+That was the reviewer's proposal. A group of contacts turns as a whole by the sum of its contacts, each with its direction. So a folded surface has less turn than its contacts have together. I followed groups of the smallest contacts, up to 344 of them, and for [flat spaces](cuts_by_size.py) up to about 500.
 
 | | Turn of the group over that of its contacts | What it holds over what it must |
 |---|---:|---:|
 | Contacts lie as in a flat space without order | 0.57, at every size | **0.29,** at every size |
 | Nothing keeps contacts in line, every cell in any balanced state | 0.15 at 100 contacts, 0.08 at 340 | **1.4** at 100, **2.5** at 340, and rising |
 
-**It does not.** In line it stays too little. Loose it passes the right amount at some fifty contacts and goes on. The two agree only for a surface folded to just 0.213, and nothing in our law keeps it there. *No rule was frozen for this. Both follow from exact sums, and only the 0.57 is measured.*
+**It does not.** In line it stays too little. Loose it passes the right amount at some fifty contacts, if I carry the row back, and goes on. The two agree only for a surface folded to just 0.213, and nothing in our law keeps it there. *No rule was frozen for this. Both follow from exact sums, and only the 0.57 is measured.*
 
 ## 5. What it rules out
 
@@ -69,11 +69,12 @@ In all our tests [the four directions were alike](LAW_OF_STEPS.md#8-the-score-of
 
 ## 7. The rest of the review
 
-I replayed all of it.
+I ran the programs that came with it, read the proofs, and tried the counterexample on [rings of up to 1025 places](long_ring.py). Its powers go where the reviewer says.
 
 - **October.** The strength of gravity from the particles that are known holds in kind: tiny or negative. In one summary the numbers were [too large by two](../../../../GRUT_III/05_ROAD_TO_COMPLETION.md). It is +1/12 or −1/4, and not +1/6 or −1/2. Corrected there.
+- **Tones and gravity.** I had written that counting the tones and the law of the steps [are the same thing](WORLD_FROM_TONES.md#2-what-is-new-in-it). *That is one assumption too many.* What the tones show is that the bend of space has the same **form** as the law. That the law **is** that count, with nothing else in it, I had not said was assumed. If the law stands by itself, the known particles only correct it, and October is no objection. If it does not, October is the hardest one.
 - **The hum.** I had written that the scrambling by the ripples of space [builds up with distance by itself](MUSIC.md#7-the-hum-of-space-itself). *That does not follow* from every pitch having the same share. In the reviewer's calculation for low pitches the clock reads 0.81 to 0.83, and I get the same from the program. So this is open again, and the 8 Planck masses are a guess about the highest notes.
 - **Worlds from tones.** The reviewer [proved](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8131693906) that the shortcuts of a random network are impossible if all places hear alike at every pitch and the lowest tones are those of a space. *That is the half I could only see in numbers.* The other half is not safe: distances may still grow too fast. My worlds do have weak contacts over long ways, and what they carry grows slowly with size, 14, 17 and 20 at 60, 120 and 240 places.
-- **And a check that nobody had asked the worlds to pass.** How often three walkers meet comes out right within 5% with the rule, and 21% off without it, [in six fresh pairs](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8131815372).
+- **And a check that nobody had asked the worlds to pass.** How often three walkers meet comes out 5% off on average with the rule, and 21% off without it, [in six fresh pairs](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8131815372).
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
