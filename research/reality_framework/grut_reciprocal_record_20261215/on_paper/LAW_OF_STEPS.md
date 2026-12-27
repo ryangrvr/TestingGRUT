@@ -65,3 +65,27 @@ On regular grids both [come out as gravity](https://arxiv.org/abs/2203.02409) fo
 *What it would mean.* The law of the steps gives gravity, with masses that attract and ripples that run at the speed of light, on a spacetime with no order in it. No number is put in, and two sides of a contact need only agree on its size.
 
 *What it would not mean.* This is a quiet world: small ripples on flat spacetime, and one way of cutting it. It does not say what happens when all shapes and all ways of cutting are possible at once. **That sum is the quantum law, and it stays open.** It predicts nothing that Einstein's theory does not.
+
+*Everything below was written after the score.*
+
+## 6. The score
+
+[Raw score](steps.json). **Nothing is said: a check failed.** One of the four boxes of the control was not filled. My program had looked a little too short a way around it for neighbours. The rule voids the test for that, so it is void.
+
+| Very long pushes, Einstein's law is 1 | Ripples of shape | Masses at rest |
+|---|---:|---:|
+| Links, 6 spacetimes | 1.000 to 1.002 | 1.000 to 1.017 |
+| Size only, 6 spacetimes | 1.000 to 1.008 | 0.999 to **1.040** |
+| Uneven steps, the control | −1.5 to 0.9 | −3.0 to 1.6 |
+
+The 1.040 lies outside the 3% as well. Size only would not have passed, even with full boxes. It came from one of the shortest boxes, where a very long push has to be read from pushes that are not long at all.
+
+## 7. A second test
+
+**This section was frozen and pushed before its test was run.** [Test](steps_again.py)
+
+*What is changed.* The boxes are longer: 16 for size only, 18 and 24 for links. The program looks further around. That all 20 boxes are full was checked before the freeze, without reading any answer. The spacetimes are fresh. *What is not changed:* the law, the pushes, the formula and the rule of section 5.
+
+*Three arms.* Links, 10 spacetimes of 648 to 1,152 places. Size only, 6 of 432. Uneven steps, 4 of 432.
+
+*Expected:* within 1% of 1 for both. *It can say no.* If it cannot be read, or one arm is not decided, that stays so, and there is no third try. About six minutes.
