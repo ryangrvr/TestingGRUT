@@ -26,7 +26,7 @@ I wrote that 24 kinds [look like a balance](../records/LONGER.md#5-how-exact-is-
 
 ## 3. A correction: rounder is not shorter
 
-On [an earlier page](../records/BOTH_HOLD.md) I explained why our spaces are shorter than ordinary ones: they come out "rounder and more even". **That is wrong.** I built round spheres [as evenly as possible](../records/even.py). Their cells lie as far apart as in ordinary space, within 1.5 points, at 2,010 to 8,300 cells. Ours with 24 and 32 kinds lie 9 to 17 points below. So something else makes them short, and I do not know what.
+On [an earlier page](../records/BOTH_HOLD.md) I explained why our spaces are shorter than ordinary ones: they come out "rounder and more even". **That is wrong.** I built round spheres [as evenly as possible](../records/even.py). Their cells lie as far apart as in ordinary space, within 1.5 points, at 2,010 to 8,300 cells. Ours with 24 and 32 kinds lie 9 to 17 points below. So something else makes them short, and I do not know what. *Added 27 December: they are [not round](LIGHT.md#5-our-spaces-are-not-round) on the largest scale. Whether that is the reason was not looked at.*
 
 ## 4. A closed world has one state, and that is expected
 
