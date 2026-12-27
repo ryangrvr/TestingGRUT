@@ -78,7 +78,7 @@ And the neighbours that count are 4.0 to 4.3 for each place, where 4 is right. W
 |---|---:|---:|---:|---:|
 | Score | 1.56 | 1.11, 1.22 | 0.78, 0.85 | 0.70 |
 
-All the larger ones were still rising when they stopped, and contacts that are negative were still dying out. *So I cannot tell whether the rule fades with size or the program is too slow.* Things that looked right at small size have [faded before](../records/LONGER.md). **This is the first thing to settle.**
+All the larger ones were still rising when they stopped, and contacts that are negative were still dying out. *So I cannot tell whether the rule fades with size or the program is too slow.* Things that looked right at small size have [faded before](../records/LONGER.md). **This is the first thing to settle.** *[Settled the same day](WORLD_FROM_TONES.md#8-the-score-of-the-second-test): the program was too slow. For worlds that grow it holds up to 960 places.*
 
 **The pitches are put in.** I also tried music with a single number in it: tones that grow as a pure power of the pitch, and nothing taken from any space. In 3 and 4 dimensions distances grew about as they should while the worlds were small. In 1 and 2 they did not. That is [an exploration](one_number.py) and no result. One thing in it is exact and pretty: **with music of dimension *d* each place has *d*(*d* + 4)/4 neighbours.** For a sheet that is 3, and in a sheet of cells without order each cell does touch three.
 

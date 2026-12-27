@@ -17,7 +17,7 @@ More than I had noticed. None of this is new, and none of it was put in for this
 
 ## 2. The review's eight cells
 
-I rebuilt the world of the review: five cells, one of them cut into four. **8 cells, 16 contacts, 96 ways to balance, and each contact points either way in exactly half of them.** That holds. So does the conclusion that phases alone can change what the whole does, while no single contact shows it.
+I rebuilt the world of the review: five cells, one of them cut into four. **8 cells, 16 contacts, 96 ways to balance, and each contact points either way in exactly half of them.** That holds. So does the conclusion that phases alone can change what the whole does, while no single contact shows it. *Added later that day:* the program has since been [posted](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8126214130). It gives the 11.05% and 12.95%, and by my own route the swing between 0 and 100% for the network as a whole is exact.
 
 *What it does not show.* That holds in every quantum system, whatever it is made of. And with one rule for the change the phases mattered, with another they did not. So the example says that rhythm needs a law, and not that rhythm makes space. The review says so too.
 

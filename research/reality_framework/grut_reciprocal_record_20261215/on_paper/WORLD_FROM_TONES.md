@@ -79,10 +79,57 @@ The distances are those of a space, and at this size a network would be at 0.60 
 | 480 places, distance over that of a real space | 1.17 | 1.21 | 1.21 | 1.22 | 1.22 | |
 | 960 places | 1.03 | 1.11 | 1.14 | 1.17 | 1.18 | 1.19 |
 
-**At 480 it stops at 1.22, and at 960 it was still rising toward the same.** The sizes before had 1.23 and 1.20. So the drift was my impatience. With these values the dimension from 240 to 960 places is 3.0. *That was read after the score. The verdict of section 5 stays.*
+**At 480 it stops at 1.22, and at 960 it was still rising toward the same.** It ended at 1.20. The sizes before had 1.23 and 1.20. So the drift was my impatience. With these values the dimension from 240 to 960 places is 3.0. *That was read after the score. The verdict of section 5 stays.*
 
 ## 7. A second test, with patience
 
 **This section was frozen and pushed before its test was run.** [Test](grow_up_again.py)
 
 Fresh worlds: one solid up to 960 places and two sheets up to 480. Each size is given time until distances grow by less than 1% in 1,500 steps, or eight times that. *The rule, the limits and the ruler are those of section 4.* With one solid only, the line for solids rests on one world. *Expected:* solids 1.15 to 1.25 times as far as real ones, with a dimension of 2.8 to 3.4. Sheets 1.2 to 1.4, with 1.9 to 2.6. *There is no third try.* About an hour.
+
+## 8. The score of the second test
+
+[Raw score](grow_up_again.json). **Solids stay a space. Sheets stay a space.**
+
+| | Distance over that of a real space, as the world grows | Dimension | For real ones | For networks |
+|---|---|---:|---:|---:|
+| **Solid,** 60 to 960 places | 1.13, 1.21, 1.22, 1.21, **1.20** | **3.10** | 2.99 | 5.5 |
+| **Sheet,** 60 to 480 | 1.41, 1.34, 1.45, **1.31** | **2.23** | 2.11 | 4.7 |
+| **Another sheet** | 1.33, 1.36, 1.40, **1.31** | **2.23** | 2.11 | 4.7 |
+
+**So the open sore of the page before is closed, for worlds that grow.** From tones that belong to no space, with two rules that say nothing of distance or dimension, comes a world in which distances grow with size as they should. The two kinds have the same number of neighbours, and only the tones differ. One becomes a solid and the other a sheet.
+
+*What to keep in mind.*
+
+- The line for solids rests on one world. The [patience check](grow_up_after.py) of another one ended at 1.20 as well.
+- The grown worlds are a fifth to a third longer than real ones, at every size. I take that for a different length of the yardstick, since their contacts differ in strength. I have not shown it.
+- **It holds for worlds that grow, and not for large ones that start from chaos.** Those freeze with shortcuts in them.
+- *An exact case, looked at on the way:* give only the music of an empty ring of 20 places, and from chaos comes that ring, every contact exact. With larger or higher-dimensional empty worlds the program gets stuck before it finds them.
+- With the music of an empty world the pitches follow from the dimension alone. With solids and sheets without order they were averages over real ones.
+
+## 9. What is put in now
+
+| | In September | Now |
+|---|---|---|
+| Pieces, and who touches whom | Put in | **Follows** from tones that agree, for growing worlds |
+| How many dimensions | Put in | *An argument for three,* from the smallest turn and ends that can part |
+| The law of gravity | Put in | **Follows** twice: as size times turn, and as what is heard in the number of tones |
+| What matter does to space | Put in | **Follows:** misfits pull by their weight |
+| What fixes mass | Put in | *Half.* What a mass is follows. How large it is does not |
+| Turns, and change that is gradual and even | Put in | **Put in** |
+| Which pitches a world without order has | Not seen as an input | **Put in** |
+| Which ends there are, and the other forces | Put in | **Put in** |
+| What happens when all worlds count at once | Put in | **Open** |
+
+*In the "follows" lines the results are for a quiet world, and most of what follows is known physics.*
+
+## 10. Where it can break
+
+1. **The strength of gravity.** If gravity is what the tones add up to, its strength is the sum over all kinds of tones. In October we worked that sum out [for the particles that are known](../../../../GRUT_III/05_ROAD_TO_COMPLETION.md), and it came out tiny or negative. *So either there are more kinds, or the sum is cut off in another way, or the link is wrong.* This is the hardest objection I know.
+2. **One hand alone.** Loose ends come with [a crowd of companions](WHAT_AN_END_WEIGHS.md#5-the-score) unless left and right go together. The weak force tells them apart.
+3. **Mass.** The hum of space gives every end the [same mass, and far too much](MUSIC.md#7-the-hum-of-space-itself).
+4. **The quantum law.** Everything here takes one world at a time.
+
+**Is it a working theory?** It hangs together, it has few inputs, and where it can be checked it gives the known answer. *It has not predicted anything that is not known.* That is what is missing, and points 1 and 3 are where it would have to come from, because there it gives numbers. Today these numbers are wrong or not there.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
