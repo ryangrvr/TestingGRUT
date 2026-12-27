@@ -10,7 +10,7 @@ none, and would contain at least one statement conventional theory leaves free. 
 S_contact)/A is a theorem for free matter loops (minimal scalar 1/48πε², Dirac 1/24πε², conformal scalar 0 after the
 Wald term, Maxwell −1/12πε² after Kabat's term). The coefficients are scheme-dependent; the scheme-free statement is
 S_ent = ¼δ(M_P²)A (Cooperman–Luty). **With Standard-Model content the one-loop induced 1/G is +1/6 (ξ = 0) or
-−1/2 (ξ = 1/6) in units of Λ²/π: tiny or negative.** Sakharov's route does not give G from this field content; the
+−1/2 (ξ = 1/6) in units of Λ²/π: tiny or negative.** *[Correction, 27 December 2026: these are the sums of k₁, as in D12 and RESULTS. In units of Λ²/π the values of 1/G are +1/12 and −1/4. The conclusion is unchanged.]* Sakharov's route does not give G from this field content; the
 finite G needs either a bare term, beyond-Standard-Model content (positive-k₁ species), or a UV completion in which
 S = A/4G is exact (as Ryu–Takayanagi in AdS).
 **Next computation.** None at one loop; the route is closed at this order. What remains is a demand on the UV

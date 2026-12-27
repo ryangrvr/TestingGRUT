@@ -74,7 +74,7 @@ In September sixteen things were listed as supplied and not derived. Here is wha
 
 **The gap is one thing: contacts that come and go.** Now it is given who touches whom. If contacts are what there is, then who touches whom has to be part of the state, and change by turns like the rest.
 
-[Is space a glass?](GLASS.md) says that this is not a matter of taste, if it comes out as I expect. Light could not cross a world whose contacts lie still without order. And here the size of a cell need not stay open. Suppose what a black hole holds is what stands on its surface. Then one contact takes up 4·ln 2 times its bits, about 1.9 to 2.8 Planck areas, and a cell about 1.1 to 1.9 Planck volumes. Nothing is left to choose, and frozen cells of that size would dim the light from Cygnus by about e¹⁵⁰ or more. *That the entropy of a black hole is this is an assumption, and an old one.*
+[Is space a glass?](GLASS.md) says that this is not a matter of taste, if it comes out as I expect. Light could not cross a world whose contacts lie still without order. And here the size of a cell need not stay open. Suppose what a black hole holds is what stands on its surface. Then one contact takes up 4·ln 2 times its bits, about 1.9 to 2.8 Planck areas, and a cell about 1.1 to 1.9 Planck volumes. Nothing is left to choose, and frozen cells of that size would dim the light from Cygnus by about e¹⁵⁰ or more. *That the entropy of a black hole is this is an assumption, and an old one.* *Added later that day: [this size does not fit](SIZE_AND_TURN.md#2-what-i-had-got-wrong) the one that the law of the steps gives, 12.6 Planck areas.*
 
 So the order is:
 

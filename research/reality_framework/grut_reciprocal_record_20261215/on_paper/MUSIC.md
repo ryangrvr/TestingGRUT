@@ -88,7 +88,7 @@ So a space *is* its music, in an exact sense. That says how to write a space dow
 The question of [the page before](WHAT_AN_END_WEIGHS.md#10-what-this-says) was how strongly the ripples of space, which never rest, scramble the direction a loose end carries. It is a question about frequencies. *A rough estimate on paper, not a test:*
 
 - **The hum turns a direction equally at every pitch.** Low tones are stronger, but they turn less. The two cancel.
-- **So the scrambling builds up with distance,** as a random walk does. That is the very condition under which the cost [is a mass](WHAT_AN_END_WEIGHS.md#9-the-score-of-the-second-test). *I had to put that in before. Here it comes by itself.*
+- **So the scrambling builds up with distance,** as a random walk does. That is the very condition under which the cost [is a mass](WHAT_AN_END_WEIGHS.md#9-the-score-of-the-second-test). *I had to put that in before. Here it comes by itself.* **Corrected the same day:** [it does not follow](SIZE_AND_TURN.md#7-the-rest-of-the-review), and for low tones a reviewer finds the contrary.
 - **Nearly all of it comes from the highest notes.** Seven eighths from the top octave alone.
 - **How much?** About 8 Planck masses, if cells are a Planck length across, and less with the cube of their size. For an electron cells would have to be some 6 × 10⁷ Planck lengths across, about 10⁻²⁷ metres.
 

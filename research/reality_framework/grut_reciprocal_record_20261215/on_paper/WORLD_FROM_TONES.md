@@ -102,7 +102,7 @@ Fresh worlds: one solid up to 960 places and two sheets up to 480. Each size is 
 *What to keep in mind.*
 
 - The line for solids rests on one world. The [patience check](grow_up_after.py) of another one ended at 1.20 as well.
-- The grown worlds are a fifth to a third longer than real ones, at every size. I take that for a different length of the yardstick, since their contacts differ in strength. I have not shown it.
+- The grown worlds are a fifth to a third longer than real ones, at every size. I take that for a different length of the yardstick, since their contacts differ in strength. I have not shown it. *Added the same day: it is now [proved](SIZE_AND_TURN.md#7-the-rest-of-the-review) that they cannot get the shortcuts of a network, if some conditions hold for all sizes. That they do not get too long is not proved.*
 - **It holds for worlds that grow, and not for large ones that start from chaos.** Those freeze with shortcuts in them.
 - *An exact case, looked at on the way:* give only the music of an empty ring of 20 places, and from chaos comes that ring, every contact exact. With larger or higher-dimensional empty worlds the program gets stuck before it finds them.
 - With the music of an empty world the pitches follow from the dimension alone. With solids and sheets without order they were averages over real ones.
@@ -125,7 +125,7 @@ Fresh worlds: one solid up to 960 places and two sheets up to 480. Each size is 
 
 ## 10. Where it can break
 
-1. **The strength of gravity.** If gravity is what the tones add up to, its strength is the sum over all kinds of tones. In October we worked that sum out [for the particles that are known](../../../../GRUT_III/05_ROAD_TO_COMPLETION.md), and it came out tiny or negative. *So either there are more kinds, or the sum is cut off in another way, or the link is wrong.* This is the hardest objection I know.
+1. **The strength of gravity.** If gravity is what the tones add up to, its strength is the sum over all kinds of tones. In October we worked that sum out [for the particles that are known](../../../../GRUT_III/05_ROAD_TO_COMPLETION.md), and it came out tiny or negative. *So either there are more kinds, or the sum is cut off in another way, or the link is wrong.* This is the hardest objection I know. *Added the same day: [there is a harder one](SIZE_AND_TURN.md). The smallest contact would have to hold 4.5 bits.*
 2. **One hand alone.** Loose ends come with [a crowd of companions](WHAT_AN_END_WEIGHS.md#5-the-score) unless left and right go together. The weak force tells them apart.
 3. **Mass.** The hum of space gives every end the [same mass, and far too much](MUSIC.md#7-the-hum-of-space-itself).
 4. **The quantum law.** Everything here takes one world at a time.

@@ -14,7 +14,7 @@ One step puts one four-cell onto space. A four-cell has five cells for its sides
 2. **There is no outside.** How we cut an empty flat world into cells is our doing. So such a world has to be at rest however it is cut.
 3. **Then the weight of each contact has to be its size, its area.** *Checked on 200 single steps, exact:* of all ways to give ten weights to ten contacts, one alone lets every small change of shape cost nothing, and it is the ten areas, to fifteen digits. In mathematics this is Schläfli's identity. That it singles out this law was shown for a regular grid [this month](https://arxiv.org/abs/2612.04409).
 
-So the law is not chosen from a list. It has **no number in it.** One unit of size sets what a length is, and that is all. A second number, for empty space itself, is allowed and not needed.
+So the law is not chosen from a list. It has **no number in it.** One unit of size sets what a length is, and that is all. *Corrected the same day: [that is too much](SIZE_AND_TURN.md#2-what-i-had-got-wrong). If sizes are counted in whole turns there is one number, how much tilt goes with one unit of turn. I had set it to 1.* A second number, for empty space itself, is allowed and not needed.
 
 **It is Einstein's law, in the form Regge gave it in 1961.** I did not find a new law of nature. What is ours is the way here: from contacts, turns and no outside.
 
