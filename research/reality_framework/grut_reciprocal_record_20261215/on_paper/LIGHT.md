@@ -82,3 +82,22 @@ Close to cost 1 the law changes quickly. In the pilot the runs at cost 0.83 had 
 *Expected,* from the pilot at 0.83: a power with size of 1.06 to 1.15. The slow law has 2.0, so the two are far apart. *It can say no,* and it can again say nothing if the runs do not settle. If that happens there will be no third try of this kind. It takes about 25 minutes and waits for the [glass test](GLASS.md) to end.
 
 *What a pass would mean, and not mean,* is as in section 4. The cost is a number put in by hand.
+
+## 8. The score of the second test
+
+[Raw score](light_again.json). **Nothing is said again.** Two of the three controls failed.
+
+| | Power with size | |
+|---|---:|---|
+| Grid, cost 0.85 | 1.39 ± 0.02 | **Has to be at most 1.35** |
+| Grid, as chances | 1.97 ± 0.02 | Too slow, as it must |
+| Random space, as chances | 2.06 ± 0.01 | Too slow, as it must |
+| Random space, cost 0.85 | 1.18 ± 0.14 | **Not to be read** |
+
+And the walls on the largest spaces stayed fixed by up to 0.056, where 0.05 is allowed.
+
+**The mistake is mine again, and it is another one.** I moved closer to cost 1 so that the runs would settle, and did not first look at the grid there. So close to cost 1 only very long waves run like light. Shorter ones still follow the slow law, and a grid of 1,728 cells is too small to tell them apart. A cost that is far enough from 1 for light is too slow to settle with this program, and one that settles is too close to 1.
+
+As promised in section 7, **there is no third try of this kind.** Whether giving and receiving carries light on a space without order stays open here. On grids it does, which was known.
+
+*Read after the score, and not a result.* If speed² is a constant plus a part that grows with 1/wavelength², the constant gives the speed of very long waves. On the random spaces that is 0.16 at cost 0.85 and 0.04 at cost 1. That points toward light. But the fit is poor.

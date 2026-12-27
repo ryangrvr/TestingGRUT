@@ -18,7 +18,7 @@
 
 **3. The only small step is a ring.** A step on one wall alone would show where the dial of a place stands. The shortest step that shows nothing goes round a closed ring. So lines close.
 
-**4. Ripples in this are light. Where a line ends there is a charge.** Known on regular grids. On our kind of space charges are [shown](GIVE.md#5-the-score), and light is [being tested](LIGHT.md).
+**4. Ripples in this are light. Where a line ends there is a charge.** Known on regular grids. On our kind of space charges are [shown](GIVE.md#5-the-score), and light is [not decided](LIGHT.md#8-the-score-of-the-second-test): two tests could not be read.
 
 **5. A charge is a record.** This joins the oldest part of GRUT to the newest.
 
@@ -67,7 +67,7 @@ If light runs on cells, very short waves should move at a slightly different spe
 
 ## What comes next
 
-1. The light test. If it says no, parts 4 and 7 lose their ground.
+1. The light test. If it says no, parts 4 and 7 lose their ground. *It said neither yes nor no, twice, through mistakes in my planning.*
 2. Turns in space on our cells: which small step makes shapes ripple, and does the ripple move like light? That would be a first step to gravity, and it can say no.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

@@ -44,3 +44,21 @@ If every way counts once, spaces with more ways are more common. Which are those
 **So the next step is the turn in space.** Each contact then carries the smallest turn there is, and a cell has [two shapes](ONE_PICTURE.md#how-the-rest-follows) and not six ways. The same two questions: can contacts come and go? And which spaces does it favour?
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
+
+## 5. The same questions for the turn in space
+
+*Added the same day.* [Checks](turn_in_space.py) ([numbers](turn_in_space.json), under a second). Now each contact carries the smallest turn there is in space, and a cell balances when its four turns add up to nothing. A cell can do that in exactly 2 ways.
+
+**Can contacts come and go? Yes, and more smoothly than before.** What stands on the outer walls stays as it is, and the walls inside are closed.
+
+| Step | How much of what can stand there survives |
+|---|---|
+| One cell to four, and back | **All of it.** The outside cannot tell which of the two it is |
+| Two to three | **All 4 of 4** |
+| Three to two | 4 of 5. For the fifth a wall would have to carry more than the smallest turn |
+
+**Which spaces does it favour? None at all, and that is exact.** Every cell has 2 ways to balance, whatever it touches. So a space of N cells has 2ᴺ ways, however it is put together. The ordinary, the crumpled and the stretched all have the same number.
+
+> **So counting is finished as a way to give space its shape.** Equal cells do not do it, kinds do it only with a number put in by hand, balance pushes slightly the wrong way, and turns in space do not push at all.
+
+*What is left is the law of the steps.* It has to say with what amplitude two cells become three. For turns in space one such law is known, in [two dimensions of space](https://www.math.stonybrook.edu/~oleg/math/papers/1992-TuraViro.pdf) and in [three](https://arxiv.org/abs/hep-th/9205090). It lets contacts carry larger turns too. But in that law nothing depends on how space is cut up, so in three dimensions no ripple of shape can run in it. **Gravity needs a law that lies next to this one and is not it.** Loop quantum gravity has worked on that for thirty years, and it is not settled. It is now our open problem too.
