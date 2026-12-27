@@ -10,7 +10,7 @@ It has no number in it. The cells of our spaces have four walls, so each cell gi
 
 **Why this form.**
 - A record in GRUT has a [source and a receiver](../live_closure/FOUNDATION.md). The first half of the law says only that.
-- A closed world has no outside from which something could come or to which it could go. The second half says that for every place.
+- A closed world has no outside from which something could come or to which it could go. The second half says that for every place. *Added 27 December: [it follows](ONE_PICTURE.md#how-the-rest-follows) if there is a turn between neighbours and no place knows its own zero.*
 - In the [loose-end law](../records/LOOSE_END.md) ties never close a loop, and it has only trees. Here every line of giving closes. That is the opposite law, and it is a new start and not a repair.
 
 **What it could give.** This is known from others, for regular grids.
