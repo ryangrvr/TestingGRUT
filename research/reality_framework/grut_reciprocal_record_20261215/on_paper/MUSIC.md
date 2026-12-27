@@ -50,3 +50,52 @@ So a space *is* its music, in an exact sense. That says how to write a space dow
 | **Full harmony gives it back** | Above 0.95 on all | Else. *Then nothing is said about the line above* |
 
 *Expected,* from pilots: yes, yes, **no,** yes. I also tried a third rule, that low tones may only make low ones, as they do in a space. It clumped and did not help. It is not in the test. One minute.
+
+*Everything below was written after the score.*
+
+## 5. The score
+
+[Raw score](music.json). The spaces had 77 to 142 cells, not 79 to 140 as I had written.
+
+| | |
+|---|---|
+| **Harmony makes places** | **Yes. 40 of 40.** As many places as tones, every time |
+| **Pitches make neighbours** | **Yes.** No negative contact is left, and 5.8 to 7.2 neighbours count |
+| **Pitches make a space** | **No.** −0.19 to 0.01, where 0 is a network at random and 1 is the space |
+| Full harmony gives it back | Yes, exactly |
+
+**Harmony makes places.** Tones that combine at random, with no places anywhere. Take away only the discord, and there are places: exactly as many as there are tones. None of the 40 beginnings got stuck. *Why it ends in places is a theorem:* if the order of combining never matters, every tone is simply loud here and soft there, and the "here" and "there" are what we call places. *That it always gets there is what the test adds.*
+
+**The number of neighbours can be heard.** If all places are alike, it is the square of the mean pitch over the spread of the pitches, with pitches counted as squares of frequencies. For our spaces that gives exactly 4.
+
+**But it is not a space.** The places are as near to each other as in a network drawn at random. Even the right pitches of a real space do not help. *What is missing is which tones go with which.* That is the same wall as in [counting](COME_AND_GO.md#3-but-balance-alone-does-not-hold-space-in-shape): things and neighbours come cheaply, and shape does not.
+
+## 6. The table of the idea
+
+| | The idea | Where it stands here |
+|---|---|---|
+| **Time** | Repeated oscillation, compared with another | Fits. A world that adds up to nothing has no other time. Not shown to give our time |
+| **Space** | Stable relations between phases | **Half.** Places and neighbours, yes. Distances, no |
+| **Matter** | Lasting, localised resonance | A loose end is a rate. Why it lasts, and which there are, is open |
+| **Energy** | How strongly the tones sound | Known physics |
+| **Gravity** | Changes in the relations that rule the tones | Fits. The law of the steps is a rule for phases |
+| **Creation** | Interference that leaves something stable | **Places come of it when discord dies out.** What makes it die out is put in |
+
+*Sound did shape the real sky.* Waves in the early universe left a [preferred distance between galaxies](https://arxiv.org/abs/astro-ph/0501171). That was sound in matter that was already there, in a space that was already there.
+
+## 7. The hum of space itself
+
+The question of [the page before](WHAT_AN_END_WEIGHS.md#10-what-this-says) was how strongly the ripples of space, which never rest, scramble the direction a loose end carries. It is a question about frequencies. *A rough estimate on paper, not a test:*
+
+- **The hum turns a direction equally at every pitch.** Low tones are stronger, but they turn less. The two cancel.
+- **So the scrambling builds up with distance,** as a random walk does. That is the very condition under which the cost [is a mass](WHAT_AN_END_WEIGHS.md#9-the-score-of-the-second-test). *I had to put that in before. Here it comes by itself.*
+- **Nearly all of it comes from the highest notes.** Seven eighths from the top octave alone.
+- **How much?** About 8 Planck masses, if cells are a Planck length across, and less with the cube of their size. For an electron cells would have to be some 6 × 10⁷ Planck lengths across, about 10⁻²⁷ metres.
+
+So with cells of Planck size this road is closed, as I expected: ends would be far too heavy. With larger cells the hum alone would give a mass like that of an electron. *But then every end would weigh that,* and neutrinos are more than a million times lighter. It cannot be the whole story. The number 8 is good to a factor of a few at best. It depends on where the highest note is cut off.
+
+## 8. What comes next
+
+**One rule is missing, and it can be said in the language of music:** *which tones may go with which.* In a space of three dimensions two low tones make only low ones. I tried that as a rule by itself, before the test, and places clumped. So it is not enough. The law of the steps is a rule for phases that does know about shape. The question is whether it is the rule of harmony that is missing here. If it is, then places, neighbours *and* distances would come out of tones with nothing else put in.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
