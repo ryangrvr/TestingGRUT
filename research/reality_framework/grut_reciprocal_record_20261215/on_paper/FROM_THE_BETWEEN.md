@@ -80,7 +80,7 @@ So the order is:
 
 1. **Light on cells.** Running. If it fails, statement 2 is wrong or not enough.
 2. **Glass.** Queued. If space may lie still, the next step loses its urgency.
-3. **Let contacts come and go,** with balance kept at every place. First question, on small worlds and exact: is there a step that makes or undoes a contact and never leaves a place out of balance? Then: does the world stay whole, or does it fall into pieces?
+3. **Let contacts come and go,** with balance kept at every place. First question, on small worlds and exact: is there a step that makes or undoes a contact and never leaves a place out of balance? Then: does the world stay whole, or does it fall into pieces? *[Answered the same day](COME_AND_GO.md): yes, there are such steps. But balance alone does not hold space in shape.*
 4. **Turns in space** on the contacts, for shape.
 
 Step 3 is the one that decides whether there is a theory.
