@@ -96,6 +96,6 @@ So with cells of Planck size this road is closed, as I expected: ends would be f
 
 ## 8. What comes next
 
-**One rule is missing, and it can be said in the language of music:** *which tones may go with which.* In a space of three dimensions two low tones make only low ones. I tried that as a rule by itself, before the test, and places clumped. So it is not enough. The law of the steps is a rule for phases that does know about shape. The question is whether it is the rule of harmony that is missing here. If it is, then places, neighbours *and* distances would come out of tones with nothing else put in.
+**One rule is missing, and it can be said in the language of music:** *which tones may go with which.* In a space of three dimensions two low tones make only low ones. I tried that as a rule by itself, before the test, and places clumped. So it is not enough. The law of the steps is a rule for phases that does know about shape. The question is whether it is the rule of harmony that is missing here. If it is, then places, neighbours *and* distances would come out of tones with nothing else put in. *[The missing rule turned out to be a simpler one](HEAR_ALIKE.md), the same day: every place hears the same music. It works for small worlds.*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
