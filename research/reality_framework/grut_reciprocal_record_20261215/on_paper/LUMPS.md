@@ -44,3 +44,26 @@ The law says: around every contact the turns add up to nothing. A misfit says by
 *Expected,* from four pilots: yes; below 10⁻¹⁴; within 0.1%. *It can say no:* there may be no such lumps, or a flat cell may spoil them. About two minutes.
 
 *What it would not mean.* The misfits are put in by hand. It does not say why there are any, why a lump holds together in time, how heavy one is, or why weight is positive. Turn all signs round and it weighs −1.
+
+*Everything below was written after the score.*
+
+## 4. The score
+
+[Raw score](lumps.json).
+
+| | |
+|---|---|
+| Can misfits alone weigh something? | **Not decided.** In both tubes on only 6 of 12 spacetimes. I had asked for 10 |
+| Is anything but the weight felt far away? | **No.** All else is below 2 × 10⁻¹⁴ |
+| Two lumps on each other, size only | **Einstein's law.** Worst of 54 pairs 0.19% off, middle 0.01% |
+| The same, with links | **Einstein's law.** Worst 0.004% off |
+
+The control is off by 135%.
+
+*Why the first is not decided.* A lump needs room, and I had not looked at how much. [The same 12 spacetimes](lumps_after.py) with tubes of other widths, only searched for lumps: at 0.95 wide 18 of 24 tubes hold a lump that weighs, at 1.05 wide 22, at 1.1 and 1.15 wide **all 24.** The smallest lump has 21 contacts among 6 places. *Read after the score.*
+
+## 5. A second test
+
+**This section was frozen and pushed before its test was run.** [Test](lumps_again.py)
+
+Tubes 1.1 wide, in 12 fresh and somewhat larger spacetimes of 42 to 53 places. The questions, the rule and its limits are those of section 3. *Expected:* lumps that weigh in both tubes on all 12, and Einstein's law within 0.3%. *There is no third try.* A minute.
