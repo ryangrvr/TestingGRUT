@@ -77,6 +77,6 @@ Every one of these falls by 3.6 to 4 when the wave number is halved. So very lon
 1. **Two kinds of matter agree about gravity at a distance.** They differ only in how each touches itself. That is what Einstein's principle of equivalence asks for, here for two rules and for long waves.
 2. **One uncertain point of [the law of the steps](LAW_OF_STEPS.md) is closed.** There I had only argued that ripples run at the speed of light.
 3. **The rule for matter is still put in.** What is left of it is what happens inside a cell or two around a source.
-4. **It may be the wrong question to ask for the right rule.** Here matter is something with a rule for reading lengths. In [our picture](FROM_THE_BETWEEN.md) it is a place where contacts do not balance. Such a place pushes on contacts by itself, and no rule for lengths has to be chosen. What it does under this law is not worked out yet, and that is what I would do next.
+4. **It may be the wrong question to ask for the right rule.** Here matter is something with a rule for reading lengths. In [our picture](FROM_THE_BETWEEN.md) it is a place where contacts do not balance. Such a place pushes on contacts by itself, and no rule for lengths has to be chosen. What it does under this law is not worked out yet, and that is what I would do next. *[Done the same day](LUMPS.md): it pulls as a mass does, with no rule for lengths.*
 
 It is Einstein's gravity again and predicts nothing new. No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

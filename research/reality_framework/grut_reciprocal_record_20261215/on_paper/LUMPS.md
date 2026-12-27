@@ -67,3 +67,30 @@ The control is off by 135%.
 **This section was frozen and pushed before its test was run.** [Test](lumps_again.py)
 
 Tubes 1.1 wide, in 12 fresh and somewhat larger spacetimes of 42 to 53 places. The questions, the rule and its limits are those of section 3. *Expected:* lumps that weigh in both tubes on all 12, and Einstein's law within 0.3%. *There is no third try.* A minute.
+
+## 6. The score of the second test
+
+[Raw score](lumps_again.json). **All four pass.**
+
+| | |
+|---|---|
+| Can misfits alone weigh something? | **Yes.** In both tubes, on 12 of 12 spacetimes |
+| Is anything but the weight felt far away? | **No.** All else is below 2 × 10⁻¹⁵ |
+| Two lumps on each other, size only | **Einstein's law.** Worst of 108 pairs 0.021% off, middle 0.001% |
+| The same, with links | **Einstein's law.** Worst 0.003% off |
+
+The control is off by 135% again. Of the misfits in these lumps 40 to 48% are of the wrong sign, counted by size.
+
+**So matter needs no rule for lengths.** A lump of contacts that do not add up pulls on others as a mass at rest does, and nobody has told it how. What it weighs follows from its misfits. Whatever else is in it, from far away it is one number.
+
+## 7. What this says, and what it does not
+
+1. **One input goes.** [The rule for matter](KINDS_OF_MATTER.md#7-what-this-says) was put in by hand. In its place there are now misfits. They are put in too, but they belong to the law: they are what it says nothing has.
+2. **It is Einstein's gravity again.** That a source at rest pulls by its weight alone follows from the law and from every place being at rest. The test shows that this holds on a spacetime without order, and when only sizes are shared. I have not seen that published, and have searched only briefly.
+3. **Weight can have either sign.** Nothing here makes it positive. In nature it always is. That is missing.
+4. **It says nothing about which lumps there are.** An estimate, for a lump one Planck length across: an electron would need misfits that leave 10⁻²¹ of a radian, a proton 2 × 10⁻¹⁸. They would have to be that small, or cancel that well. *If sizes come in whole steps, as turns do, small misfits are not natural.* So ordinary particles are not explained by this. They look more like loose ends that weigh almost nothing than like lumps of misfits.
+5. **The other half was not tested:** contacts that do not add up *at a cell,* with spin. The law in its present form cannot hold them.
+
+**The next question** follows from points 4 and 5. Give the law loose ends. A loose end alone should weigh nothing, by the argument in section 1. What does it weigh when it moves? If that comes out small by itself, there is something to say about particles. If not, this road ends at Planck-sized lumps.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

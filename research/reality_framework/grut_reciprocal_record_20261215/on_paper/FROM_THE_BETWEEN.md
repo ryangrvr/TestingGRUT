@@ -63,7 +63,7 @@ In September sixteen things were listed as supplied and not derived. Here is wha
 | A law of chance with its own drift | **Dropped** |
 | Which way time runs, and the beginning | *Half,* for the size of space alone |
 | Why one result comes and not another | *Half.* What a fact is, but not which |
-| What kind of particles the ends of lines are | **Still open** |
+| What kind of particles the ends of lines are | **Still open.** *[Lumps of contacts that do not add up](LUMPS.md) weigh something and pull as they should, but do not explain particles* |
 | **That there are pieces, and who touches whom** | **Still put in. This is space, and it is the great gap** |
 | Gravity | **Still put in** |
 | The numbers of cosmology | **Still put in** |
