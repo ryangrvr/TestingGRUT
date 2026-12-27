@@ -54,3 +54,18 @@ This was the [open sore](HEAR_ALIKE.md#6-what-does-not-hold-up-yet). Larger worl
 | Not decided | Else |
 
 *Expected,* from pilots up to 480: solids 1.1 to 1.2 times as far as in a real space, and a dimension of 2.8 to 3.4. For sheets I have no pilot with the new ruler. Up to an hour.
+
+*Everything below was written after the scores.*
+
+## 5. The scores
+
+**Test one: gravity is heard.** [Raw score](hear_gravity.json). All 10 spaces are within 3.8% of size times turn, always 2 to 4% low as expected, with a correlation of 0.9999. If turns are taken as small the prediction is 22 to 30% off, so it is the exact form that is heard. *Volume alone goes along with it to 0.94, because larger spaces have more joints. The agreement to 4% is what counts.*
+
+**Test two: not decided, for both.** [Raw score](grow_up.json).
+
+| | Distance over that of a real space | Dimension from two doublings | For real ones | For networks |
+|---|---:|---:|---:|---:|
+| **Solids,** 960 places | **1.09, 1.10** | 3.71, 3.72 | 2.95 | 5.4 |
+| **Sheets,** 480 places | **1.20, 1.21** | 2.76, 2.49 | 2.11 | 4.7 |
+
+The distances are those of a space, and at this size a network would be at 0.60 and 0.46. But they grow a little too slowly. My limits for the dimension were 3.7 and 2.7. *Three of the four worlds lie just outside, so the line stays open.* On the way the ratio went 1.12, 1.23, 1.20, 1.17, 1.09 for the first solid. **That is a slow drift, and I cannot rule out that it goes on.**
