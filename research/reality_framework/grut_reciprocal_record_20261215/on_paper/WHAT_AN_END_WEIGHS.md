@@ -92,3 +92,34 @@ The reviewer asks which requirement fixes the answer to the clock. **It is this:
 | Not decided | Else. *Nothing is said* if the clock is right by walls too |
 
 *Expected,* from four pilots: inertia 0.99 to 1.00, clock 0.98 to 1.00, at rest 0.93 to 1.00 of 3c, because the turns are drawn at random. By walls 0.72 to 0.76. One minute.
+
+## 9. The score of the second test
+
+[Raw score](scrambled.json). **By distance: the three masses agree. By walls: the clock reads three quarters.** On all 8 spacetimes.
+
+| At *c* = 0.01 | Scrambled per distance | Scrambled per wall |
+|---|---:|---:|
+| At rest, over 3c | 0.95 to 0.97 | 0.94 to 0.97 |
+| By inertia, over at rest | 0.996 to 1.007 | 0.997 to 1.007 |
+| **By the clock, over at rest** | **0.972 to 0.999** | **0.720 to 0.748** |
+
+## 10. What this says
+
+1. **The owner's idea holds, under one condition.** If staying itself means carrying an orientation on through surroundings that do not quite fit, then the cost of that is a mass, in all three ways of measuring it. *The condition is that the misfit builds up with the distance gone.* Per wall it is no mass.
+2. **In a quiet space the cost is nothing,** because places balance. So here mass is not a property of the end. It says how unquiet the space around it is.
+3. **It is also a length.** The orientation is lost after about 1/(3c). For an electron that has to be 4 × 10⁻¹³ metres, its [Compton length](https://en.wikipedia.org/wiki/Compton_wavelength) divided by 2π. That is the same statement in other words, and no check.
+
+**What it does not do.**
+
+- **It predicts no mass.** The rate *c* is put in, in place of a mass. What is not put in is that the three agree.
+- **Every end would weigh the same.** In nature they do not.
+- **The turns are drawn by hand and stand still.** Nothing here says that gravity scrambles in this way. If it does so at the Planck length with full strength, an end weighs about a Planck mass, and this road is closed.
+- **It leans on both hands going together** (section 3). That is a remedy known from particle physics, and there the same effect is known too: forces give such particles an unwanted mass, which has to be taken away by hand. I have not seen it used to say where mass comes from, or read against the clock. I have searched only briefly.
+
+**The next question can close this road.** The law of the steps has ripples of its own that never rest. How strongly do they scramble a direction? That gives *c* with nothing put in. *I expect far too much:* a Planck mass, not an electron. Then ends can only stay light if the two hands are kept apart, and for that the crowd of section 5 has to be got rid of in another way.
+
+## 11. The review
+
+I replayed the study of [issue 36](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8124830062) in full. **Its numbers hold:** 78 of 120 tubes let weight change while the turning moment is fixed, the weight of a line of spin alone is below 4.7 × 10⁻¹⁴, its turning moment is one half to 14 digits, and the miss of 19.84% is there. It shows for a line of spin put into gravity from outside what section 2 shows for an end that moves: **spin by itself weighs nothing.** The reviewer also notes that lumps have more to them than weight at closer range, such as a turning moment. That is right, and is now said [there](LUMPS.md#6-the-score-of-the-second-test).
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

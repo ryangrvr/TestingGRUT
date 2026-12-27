@@ -81,7 +81,7 @@ Tubes 1.1 wide, in 12 fresh and somewhat larger spacetimes of 42 to 53 places. T
 
 The control is off by 135% again. Of the misfits in these lumps 40 to 48% are of the wrong sign, counted by size.
 
-**So matter needs no rule for lengths.** A lump of contacts that do not add up pulls on others as a mass at rest does, and nobody has told it how. What it weighs follows from its misfits. Whatever else is in it, from far away it is one number.
+**So matter needs no rule for lengths.** A lump of contacts that do not add up pulls on others as a mass at rest does, and nobody has told it how. What it weighs follows from its misfits. Whatever else is in it, from far away it is one number. *Added the same day, after a [review](WHAT_AN_END_WEIGHS.md#11-the-review): that holds for the leading part. Closer in, a lump can also turn space around it, as a spinning body does.*
 
 ## 7. What this says, and what it does not
 
@@ -91,6 +91,6 @@ The control is off by 135% again. Of the misfits in these lumps 40 to 48% are of
 4. **It says nothing about which lumps there are.** An estimate, for a lump one Planck length across: an electron would need misfits that leave 10⁻²¹ of a radian, a proton 2 × 10⁻¹⁸. They would have to be that small, or cancel that well. *If sizes come in whole steps, as turns do, small misfits are not natural.* So ordinary particles are not explained by this. They look more like loose ends that weigh almost nothing than like lumps of misfits.
 5. **The other half was not tested:** contacts that do not add up *at a cell,* with spin. The law in its present form cannot hold them.
 
-**The next question** follows from points 4 and 5. Give the law loose ends. A loose end alone should weigh nothing, by the argument in section 1. What does it weigh when it moves? If that comes out small by itself, there is something to say about particles. If not, this road ends at Planck-sized lumps.
+**The next question** follows from points 4 and 5. Give the law loose ends. A loose end alone should weigh nothing, by the argument in section 1. What does it weigh when it moves? If that comes out small by itself, there is something to say about particles. If not, this road ends at Planck-sized lumps. *[Answered the same day](WHAT_AN_END_WEIGHS.md): in a quiet space it weighs nothing, because places balance.*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
