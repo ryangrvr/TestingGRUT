@@ -65,7 +65,7 @@ In all our tests [the four directions were alike](LAW_OF_STEPS.md#8-the-score-of
 
 ## 6. What comes next
 
-**The law of the steps in real time, with the number 0.391 and nothing else put in.** Two questions can be answered exactly for small worlds. Is there still a smallest step that treats [all five cells alike](LAW_OF_STEPS.md#9-the-smallest-step-and-a-review)? And does a cut weigh nothing when its contacts are *not* taken to stand by themselves? The second can say no, and then the first sentence and the law of the steps cannot both be true. *Added on 28 December: [it does say no](WHAT_OTHERS_FOUND.md#6-what-the-reviewer-found-meanwhile) for contacts that are turns, at 0.391. There is [another kind of contact](WHAT_OTHERS_FOUND.md#1-a-contact-may-be-a-boost-and-not-a-turn) for which no number is needed.*
+**The law of the steps in real time, with the number 0.391 and nothing else put in.** Two questions can be answered exactly for small worlds. Is there still a smallest step that treats [all five cells alike](LAW_OF_STEPS.md#9-the-smallest-step-and-a-review)? And does a cut weigh nothing when its contacts are *not* taken to stand by themselves? The second can say no, and then the first sentence and the law of the steps cannot both be true. *Added on 28 December: [it does say no](WHAT_OTHERS_FOUND.md#6-what-the-reviewer-found-meanwhile) for contacts that are turns, at 0.391. There is [another kind of contact](WHAT_OTHERS_FOUND.md#1-a-contact-may-be-a-boost-and-not-a-turn) for which no number is needed. The law [holds in real time](REAL_TIME.md#6-the-scores).*
 
 ## 7. The rest of the review
 

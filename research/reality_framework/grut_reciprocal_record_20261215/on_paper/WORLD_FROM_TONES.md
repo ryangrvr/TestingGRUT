@@ -123,6 +123,8 @@ Fresh worlds: one solid up to 960 places and two sheets up to 480. Each size is 
 
 *In the "follows" lines the results are for a quiet world, and most of what follows is known physics.*
 
+*Added on 28 December: [the theory as it stands now](REAL_TIME.md#9-the-theory-now), in real time.*
+
 ## 10. Where it can break
 
 1. **The strength of gravity.** If gravity is what the tones add up to, its strength is the sum over all kinds of tones. In October we worked that sum out [for the particles that are known](../../../../GRUT_III/05_ROAD_TO_COMPLETION.md), and it came out tiny or negative. *So either there are more kinds, or the sum is cut off in another way, or the link is wrong.* This is the hardest objection I know. *Added the same day: [there is a harder one](SIZE_AND_TURN.md). The smallest contact would have to hold 4.5 bits.*

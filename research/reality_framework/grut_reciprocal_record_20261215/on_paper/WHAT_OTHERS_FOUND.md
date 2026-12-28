@@ -45,7 +45,7 @@ A turn comes back to where it was. A change of speed, a *boost*, does not. In Oc
 - What we wrote in October says [black holes swallow exactly as Einstein says](../../../../GRUT_III/03_PREDICTIONS_AND_FALSIFIERS.md). So a theory with whole steps contradicts our own older one. The boost agrees with it.
 - That such steps also give echoes after two black holes merge is [disputed](https://arxiv.org/abs/2201.03245).
 
-*I lean to the boost.* It needs no number, and it fits October. But then it predicts nothing here that Einstein does not.
+*I lean to the boost.* (Later that day: [both are right](REAL_TIME.md#1-in-real-time-there-are-two-kinds-of-contact), and a horizon is made of boosts.) It needs no number, and it fits October. But then it predicts nothing here that Einstein does not.
 
 ## 3. Matter on the parts of space themselves
 
@@ -97,7 +97,7 @@ I had asked [whether a cut still costs nothing](SIZE_AND_TURN.md#6-what-comes-ne
 ## 7. What I would do next, in this order
 
 1. **The law of the steps with boosts.** *It can say no:* the count e^(2π × size) has to hold for cells that touch each other, and not only for one round black hole. The reviewer's control comes first.
-2. **Matter on the parts, in place of the loose end.** Does it have weight, and does it bend space by the right amount? The loose end passed that. If this one does not, it is out.
+2. **Matter on the parts, in place of the loose end.** Does it have weight, and does it bend space by the right amount? The loose end passed that. If this one does not, it is out. *Done the same day: [it weighs as light does](REAL_TIME.md#6-the-scores).*
 3. **What harmony says about the pitches** for worlds without order. This is the slow one.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

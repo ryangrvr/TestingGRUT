@@ -72,3 +72,70 @@ The law has square roots in it, and in real time these go bad: the size of a con
 *Expected:* yes, the worst near 10%, for contacts. *It is less of a test than the first.* That such fields come out right for finer and finer cells is proven in mathematics. It checks that what we use is that field, and how fast it gets there. *Half a minute.*
 
 **What follows without a test.** Slow all clocks alike, and all its notes fall alike. So the weight of this matter, as a clock feels it, *is* its energy, exactly, on any space. And since the pull it exerts is the same number read the other way, that is its energy too.
+
+## 6. The scores
+
+[Raw score of the first test](real_time.json). **The law of the steps gives Einstein's law in real time,** for links and for contacts that agree only on size. [Raw score of the second](parts_weigh.json). **Matter on the parts weighs as light does.**
+
+| First test, longest wave | Links | Size only |
+|---|---:|---:|
+| Usual miss | 0.01% | 0.01% |
+| Worst miss, of 66 readings each | 0.56% | 0.14% |
+| Falls at each doubling of the wave by | 4.0, 3.6 | 4.0, 3.1 |
+| Speed of a ripple, usual miss | 0.006% | 0.004% |
+| Speed of a ripple, worst miss | **0.24%** | 0.05% |
+| So the speed is | **not decided** | **that of light** |
+| Contact nearest to a light ray, 0 is on it | 0.000009 | 0.00002 |
+
+- The control is off by 100%. One world in each arm failed a check and is not read. Two were allowed.
+- **For links the speed is not decided.** My limit was 0.1% and one world was over it. There is no second test. *Looked at [afterwards](real_time_after.py):* in that world the miss falls to 0.01% for waves four times as long. So I think it is light, and the score stays.
+
+| Second test, answer to a mass, 500 places | Measured | Exact |
+|---|---:|---:|
+| Numbers on places | 1.05 | 1 |
+| Numbers on contacts | 0.47 | 0.5 |
+| Numbers on walls | 0.99 | 1 |
+
+The worst miss is 8%, and it falls from 31% at 125 places. Slow clocks alone and stretched rulers alone come out right as well. *For contacts it is a half because these fields have a direction, and a turn by a right angle costs them half.* Light is a field of this kind.
+
+## 7. What this settles
+
+1. **The weak spot is closed for a quiet world.** Time need not be a direction of space for the law to hold.
+2. **The clash of [the page before last](SIZE_AND_TURN.md) is gone, for large contacts.** The contacts of a horizon lie in space. They are boosts, they hold what they must, and no number is put in. *Two things are taken over from others:* the count of boosts, and that a horizon holds what it does.
+3. **Matter on the parts can take the place of the [loose end](WHAT_AN_END_WEIGHS.md).** It has weight, and the hum of space cannot give it a mass. *What gives it one is open.*
+
+## 8. What I found on the way, and it is a problem
+
+In 4 of 24 further worlds the answer had spikes: at some waves it became very large. With time like space there were none in 24. So I counted, on fresh worlds, [how many ways to change a world cost almost nothing](own_notes.py) ([numbers](own_notes.json)):
+
+| 8 worlds of each size | 16 places | 32 | 48 |
+|---|---:|---:|---:|
+| **Time like space:** ways that lower the sum | 16, always | 32, always | 48, always |
+| Ways that cost nearly nothing, beside the six long waves | 0 | 0 | 0 |
+| **Real time:** ways that lower the sum | about 133 of 238 | 264 of 478 | 389 of 718 |
+| Ways that cost nearly nothing, beside the six long waves | 1.9 | 4.4 | 6.9 |
+
+**With time like space it is exactly one for each place,** in all 24 worlds. That is how much of a place's own size can swell. All else costs something, and there is a gap.
+
+**In real time there is no gap.** The ways that cost nearly nothing grow with the world, so a large one is full of them. *They are short notes of its own, about as short as the cells.* Some may be ordinary short ripples. I cannot tell them apart yet.
+
+*What it means, as I read it.* In a world cut in one fixed way, a long ripple can lose itself in these short notes, and change its pitch, because the cut is without order in time too. But light reaches us from the far end of the sky with its pitch in order. That is the same trouble as [with glass](GLASS.md), and worse. **So a real world cannot be one fixed cut.** Either all cuts count at once, or the cut must not matter exactly, and not only for long waves. *How strong the effect is I have not worked out.*
+
+## 9. The theory now
+
+1. **There is no outside.** Nothing may depend on how one looks, counts, cuts or names.
+2. **What there is are contacts.** One that lies in space is a boost and has any size. One that reaches through time is a turn and has its size in whole steps.
+3. **A world is a set of tones that agree.** That gives places, neighbours and distances.
+4. **A change counts as size times turn.** That is gravity, *and now also in real time.*
+5. **Matter** is numbers on the parts of space, and places where the turns do not add up.
+
+| Open | Where it stands |
+|---|---|
+| All cuts at once | **The main question now.** Section 8 says that it cannot be put off |
+| How large contacts are | A horizon does not tell |
+| What gives mass, one hand alone, three families | Not touched here |
+| The pitches | Put in |
+
+**What next.** *Does the answer still depend on the cut if a few cuts of the same piece of spacetime are added up?* For a small piece that can be done exactly, and [the reviewer's way of moving a cut](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8132988383) is the control. If adding up makes it worse, the theory has no quantum law of this kind.
+
+*It is known physics reached from here. It predicts nothing new.* No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
