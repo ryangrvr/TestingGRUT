@@ -2,7 +2,7 @@
 title: Grand Responsive Universe Theory
 subtitle: A Working Framework for Physical Organization, Historical Identity, and Emergent Causal Structure
 author: D. Ryan Grover for the GRUT research program
-date: Living manuscript after Research Edition 1.0-r2 · 26 December 2026
+date: Living manuscript after Research Edition 1.0-r2 · 28 December 2026
 lang: en-US
 documentclass: book
 classoption: [oneside, openany]
@@ -25,6 +25,31 @@ The pre-spatial candidate compares assembly-first and differentiation-first rout
 A covariant continuum candidate now puts organization, a retained strain record and geometric response in one action. Its density-driven transition develops finite shear stiffness. A coupled Legendre map makes matter and moving rulers carry the same normal energy current required by the spacetime constraint algebra. The action fixes a relation between independently readable shear moduli and a pair of tensor poles in a frozen regime. The graph replay tests coarse local response on already formed supports. The material constitutive law and the microscopic origin of the continuum remain distinct questions. [Action, derivation and verification](https://github.com/ryangrvr/TestingGRUT/blob/fb05ac4d3dae65263ebec22d31910e5af45e4c87/research/reality_framework/grut_covariant_organization_20261212/REPORT.md)
 
 ## The current working theory
+
+### The one model
+
+*28 December 2026, evening. This is the present form of the theory. [The full account with all calculations][Model-Page].*
+
+**What there is.** Pieces of space, parted by walls. A wall has a side that gives and a side that receives. A side is made of halves, and their number is the size of the wall. *In each piece all sides together are zero.* Pieces and walls have no names.
+
+**The law.** A piece can be zero in several ways. The strength of a step is the overlap of the ways before and after. A history is a product of such overlaps, summed over every size that is not seen from outside. *Nothing depends on how we cut.*
+
+**What is put in:** halves, the difference between giving and receiving, zero in each piece, that no cut matters, and one unit of size.
+
+**What follows, exactly, in a world with two directions of space:**
+
+- Four sides that are zero are the walls of one body. Its volume is the difference that the order of two contacts makes.
+- The overlap of two ways to be zero is, for large sides, the cosine of *size times turn.* That is Einstein's law in the form of Regge. It had been put in before.
+- The weights of the sizes are forced. Each counts as often as it has ways to be told.
+- Matter is a turn that does not close. It bends space by the same law, without a second number.
+
+**In our world,** with three directions of space, the same law has been tested for large sizes and in real time. In a test fixed in advance a body broke in two, a ripple carried the news, and it left a lasting mark. The pull of masses at rest foretold that mark to 0.3 percent at worst, with nothing to adjust, and the ripple came with the speed of light.
+
+**The missing equation.** For small sizes in our world the weights are not known. The smallest case has been worked out. All that separates it from the finished theory is one factor, which says how deep a new place lies in the sphere through five others. It cannot belong to any single piece. This is the open question of the whole field.
+
+**Is it ours?** The road is, the place is not. This is the theory of spin networks and spin foams, reached from other sentences. What is added is that *nothing may depend on where we cut or stop* is taken at its word for matter too, and then 48 ends balance 12 forces and make three families. That count is to first order.
+
+**How it can be refuted.** By an axion, by a fourth light neutrino, by a further family or force, by ripples of gravity with another speed or with more than two shapes. *There is no finding that only this theory foretells, and nothing it foretells has been confirmed that was not known.*
 
 ### The whole on one page
 
@@ -62,6 +87,8 @@ A covariant continuum candidate now puts organization, a retained strain record 
 **No two alike.** [Can one rule replace what was put in by hand?][Alike-Page] Let the sign turn round if two places exchange their names. Then no two can be the same, which is Pauli's rule. With as few halves as it allows, each place is as rich as the world is large. And, as the project's reviewer found, places keep apart in exactly the way that had been written into the law before. So two assumptions became one. *But the filled world is a single state, in which nothing can ever happen.* It takes more halves than the least. Then one place can set another in motion, in an exact calculation with 30 and 55 places, if halves are handed over. If they go one at a time, everybody gets the same and nobody is a neighbour. If no number of halves is preferred, a few partners appear again. In a test fixed in advance four of them felt 40 percent of a small push at 140 places and 38 percent at 385, and they were exchanged for others in time. *Still open here:* the sign has no reason yet, and the sphere of all turns is still the stage that comes with the halves.
 
 **Both in one world.** [Do exclusion and nearness go together?][Joint-Page] The project's reviewer first showed that the plainest test could not have told near from opposite, whatever the law. With one unit more it can. In an exact calculation with 30 places, fixed in advance, no two were alike and halves were handed over with no number preferred. The second place to be set in motion was near the first 1.47 times as often as it would be blindly, and 1.78 times as often as on the opposite side. The sign weakens nearness and does not undo it. *It is not a sharp neighbourhood.* In 18 of 100 cases the second place lies in the room of four around the first, where 12 or 13 would come by chance. That it takes the free number of halves held for the strength of the law that had been fixed, and not at twice that strength.
+
+**Is there a speed?** [In the worlds on the sphere of turns there is.][Speed-Page] The project's reviewer foretold that a crowding spreads with one speed for all patterns, and showed how a false speed can come about without anything travelling. A first test failed by its own rule, because it was read after small differences had run away. A second one, fixed in advance and read earlier, found the speeds of four patterns within 6 percent of the one foretold, for 285 and for 506 places, and a pulse that arrives in time. Two further questions of that test were not decided. *These worlds are not the one model.* In them nothing adds up to zero, and such a wave carries news but no gravity.
 
 *There is no confirmed prediction that is ours alone.* The older models follow below, and the steps above are told in full further on.
 
@@ -3228,16 +3255,18 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Links-Page]: https://github.com/ryangrvr/TestingGRUT/blob/aa95803f6701fa5e656cf3c90f0244a9cf120a58/research/reality_framework/grut_reciprocal_record_20261215/on_paper/LETTING_GO.md
 [Fact-Page]: https://github.com/ryangrvr/TestingGRUT/blob/d87f9791d8cf38d0c62bc88b922f6a862920ed68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/LASTING_FACT.md
 [Round-Page]: https://github.com/ryangrvr/TestingGRUT/blob/d87f9791d8cf38d0c62bc88b922f6a862920ed68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/GOING_ROUND.md
-[Whole-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_WHOLE.md
-[Holds-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_A_PLACE_HOLDS.md
-[Sound-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/SOUND_OF_ZERO.md
-[Three-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_TWO_THREE.md
-[Link-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_A_LINK_IS.md
-[Receiving-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/GIVING_AND_RECEIVING.md
-[Moving-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/MOVING_NEIGHBOURS.md
-[Alike-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/NO_TWO_ALIKE.md
-[Joint-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/BOTH_IN_ONE.md
-[Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/7566b8b174bc16db5ef663476ef48e18728a1c0c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
+[Whole-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_WHOLE.md
+[Holds-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_A_PLACE_HOLDS.md
+[Sound-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/SOUND_OF_ZERO.md
+[Three-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_TWO_THREE.md
+[Link-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_A_LINK_IS.md
+[Receiving-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/GIVING_AND_RECEIVING.md
+[Moving-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/MOVING_NEIGHBOURS.md
+[Alike-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/NO_TWO_ALIKE.md
+[Joint-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/BOTH_IN_ONE.md
+[Model-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_ONE_MODEL.md
+[Speed-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/IS_THERE_A_SPEED.md
+[Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/225550cdb9c6f393bb6a5f73348d16c30868df5b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
 [Ticket-Score]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/ticket.json
