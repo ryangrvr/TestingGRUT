@@ -37,7 +37,7 @@ A is k − 3n/4. [Against brute force](giving_and_receiving.py) for two to five 
 
 [Exact, for all 24 networks of links among four places:](shapes_cost_nothing.py) B has the same mean value in every one of them, 3n/4. A only counts how many places are linked to themselves. *The reason is simple.* Two giving halves are never in the same link, and so in a network of links they know nothing of each other.
 
-**So a ring, a set of pairs and a tangle cost the same.** Nothing in this law could prefer a space.
+**So a ring, a set of pairs and a tangle cost the same.** Nothing in this law could prefer a space. *Corrected the same day:* the heading says too much. The *mean* cost is the same, and the law still tells shapes apart. The reviewer [showed](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8160592081) that its fluctuations differ, and I have [checked it](MOVING_NEIGHBOURS.md#1-a-correction-the-law-does-feel-shapes).
 
 *Besides, with one giving and one receiving half a place has at most two partners.* Such links can form rings and nothing else. A space would need more halves in each place. The proofs of section 2 hold for those as well.
 
@@ -108,12 +108,12 @@ It never falls below 0.75. And by section 2 it is the same at all times. *Whoeve
 
 - **One giving and one receiving half have four states, and they are the four numbers of a turn.** *Settled* is the turn that does nothing.
 - With k halves on each side, all alike, a place has (k+1)² states. *That is the k-th entry in the list of all turns.*
-- **If a place may have any number up to m, it holds a spot on the sphere of all turns.** How alike two such spots are depends on nothing but the turn between them. The more halves, the sharper the spot, and the more of them can be told apart:
+- **If a place may have any number up to m, it holds a spot on the sphere of all turns.** How alike two such spots are depends on nothing but the turn between them. The more halves, the sharper the spot, and the more different things a place can hold: *(Corrected the same day. The last row counts these. The spots themselves overlap a little, so that fewer than that can be told apart without error.)*
 
 | Halves on each side, up to | 1 | 2 | 4 | 6 | 12 |
 |---|---:|---:|---:|---:|---:|
 | How wide a spot is, in degrees | 136 | 89 | 54 | 39 | 21 |
-| Spots that can be told apart | 5 | 14 | 55 | 140 | 819 |
+| Different things it can hold | 5 | 14 | 55 | 140 | 819 |
 
 *It is [the same list](SOUND_OF_ZERO.md#1-the-reviewers-route) as that of the tones.* So the list of all turns is what giving and receiving halves can hold, if a place may have as many as it likes. **This gives a reason for the list that does not come from any space.** The mathematics is known. In gauge theories on a lattice such a thing sits on every link. *What is new here is only what it is used for.*
 
