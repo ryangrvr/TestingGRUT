@@ -92,7 +92,7 @@ In this theory gravity and the forces come out of one sum. **So they have to ask
 | **The forces,** in the way of Pati and Salam, three choices of further fields | 2 to 6 × 10¹⁵ |
 | The same, [as published](https://arxiv.org/abs/1507.08161), up to | 6 × 10¹⁶ |
 
-**They miss each other by a factor of 100 to 3,000.** With the known particles alone the three forces do not even meet among themselves. My first line agrees with the published one, 2.4 and 2.5 × 10¹⁵, so I trust the sums. One can save it by letting the sum end in a way that counts gravity 10,000 to 10 million times stronger. *That is a number put in by hand to hide a miss, and I do not do it.*
+**Corrected the same day: [the miss is 16 to 410](DOORS.md#5-door-d-the-wrong-number-was-partly-my-mistake).** I had set the height of the sum to one, and the forces fix it. *What I had written:* they miss each other by a factor of 100 to 3,000. With the known particles alone the three forces do not even meet among themselves. My first line agrees with the published one, 2.4 and 2.5 × 10¹⁵, so I trust the sums. One can save it by letting the sum end in a way that counts gravity 10,000 to 10 million times stronger. *That is a number put in by hand to hide a miss, and I do not do it.*
 
 *This is good and bad.* Bad, because as it stands the theory is wrong here. Good, because for the first time it is wrong **by a number** and at a known place. In section 3 I called the strength of gravity "the right size". Taken alone it is. Together with the forces it is not.
 
@@ -109,7 +109,7 @@ In this theory gravity and the forces come out of one sum. **So they have to ask
 | Space from tones | For worlds that grow, up to 960 places | Which pitches: put in |
 | Gravity | Law, sign, light speed, real time for long waves | Its strength does not fit the forces |
 | Waves | Not lost at any pitch | |
-| Matter | Weight, no mass from the hum, the pattern of one family | What gives mass. One hand alone. Why three families |
+| Matter | Weight, no mass from the hum, the pattern of one family | What gives mass. One hand alone. Why three families. *[Two of these have an open door now](DOORS.md)* |
 | All worlds at once | The question is well put: a sum over all *D* | Not worked out, least of all in real time |
 | Horizons | Right in the drawing, for large contacts | To be found again from the tones |
 

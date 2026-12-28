@@ -12,7 +12,7 @@
 
 ## 2. Two things that were put in, and may not have to be
 
-**Three dimensions.** Until now the pitches had to say how many dimensions there are. An argument from sentence 2:
+**Three dimensions.** *Added on 28 December: there is [a shorter argument](DOORS.md#2-door-a-why-three), and it gives exactly three.* Until now the pitches had to say how many dimensions there are. An argument from sentence 2:
 
 - *Not more than three.* A loose end that carries the smallest turn has two states. For something with two states there are exactly **three** directions in which it can point so that none is a mixture of the others. That is a fact about such things and not about space: there are three independent turns, and there is no fourth. So in a space of four dimensions there would be a direction in which the smallest end cannot point, and it could not go there.
 - *Not less than three.* In a flat sheet the ends of lines [hold on to each other](GIVE.md#5-the-score). They are free only from three dimensions on.
