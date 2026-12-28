@@ -80,3 +80,33 @@ Among [worlds made of finitely many places](exact_worlds.py) I looked for those 
 - **"If order matters they find the turns":** at least three quarters of the six. *"They do not":* at most one quarter.
 
 *Expected* from pilots: **twice no.** They fall to two, or get stuck at three. Where order must matter they cheat, with a circle that has a few kinks in it. *Five minutes.*
+
+## 7. The score
+
+[Raw score](one_two_three.json). **Listening in threes stops at four: no. If order matters they find the turns: no.**
+
+| Equal tones, at the clearest jump | Worlds |
+|---|---|
+| Three laws, 80 places | 4, 4, 4, 4 |
+| Three laws, 55 places, two moves | 1, 3, 3, 4 |
+| Three laws, 55 places, three moves | 2, 2, 3, 4 |
+| With order, 55 and 48 places | 1, 2, 2, and 2, 2, 2 |
+
+One of twelve passed the rule, and three quarters were needed. *Where order must matter they cheat,* as expected, with slightly kinked circles. One is not even in one piece.
+
+**But I had expected the wrong thing at 80 places.** There all four have four tones, and none has five. They fail the rule because the four are not equal enough: apart by 6, 10, 14 and 23 percent. Under the law for pairs alone 12 of 16 worlds of that size had five.
+
+*Is it a torus?* That has four equal tones too, and it even passes the exam. [But one of the nine products is missing](torus_or_turns.py) on a torus. Here the weakest is 0.58 to 0.76 of the others, as in a real solid. The exam gives 0.60 to 0.72, where a real solid has 0.61 and a network 0.35. **So these four lie as turns do.** *That was seen after the score and proves nothing yet.*
+
+## 8. A second test: does it stay at four? *(frozen)*
+
+**This section was pushed before its test was run.** [Program](stays_at_four.py). *I have not looked at any world of 120 places.*
+
+*What is done.* The same worlds with two moves and new seeds. At 120 places six with the law of three and four without it, at 80 places eight with it.
+
+*A world counts as one of turns* if exactly four tones are alike within 30 percent, the next is at least 1.4 times as high, the weakest of the nine products is at least half of the others, and the exam is at least half way from networks to real solids of that size.
+
+- **At 80, "three shuts out five":** at least six of the eight are worlds of turns, and at most one has five tones or more. *"It does not":* four or more have five, or at most two are worlds of turns.
+- **At 120, "it stays at four":** at least five of six are worlds of turns. *"It does not":* at most two. *Nothing is said* if three of the four without the law of three are too.
+
+*Expected:* yes at 80. At 120 I do not know. The theorem of section 2 says four or eight for two independent moves. But it speaks of smooth worlds, and these are rough. *If they go on to five or six, this road ends.*
