@@ -55,3 +55,51 @@ If the law is the same forwards and backwards in time, then "ahead" and "behind"
 *Rule for a wild world* (restlessness 1.2). **"Only a solid keeps it":** a sheet of 32 loses it within 100 rounds, and a solid of 16 keeps it over 1,500. Else what comes out.
 
 *Expected:* the first from a pilot. *The second I have not looked at.* From what is known about such worlds I expect that only the solid keeps it. *Two minutes.*
+
+## 6. The score
+
+[Raw score](going_round.json). **Quiet world: it lasts where there is room. Wild world: only a solid keeps it.** Both as expected, and the second had not been looked at before.
+
+| Rounds until half have lost it | Length 8 | 12 | 16 | 32 | 64 |
+|---|---:|---:|---:|---:|---:|
+| **Quiet,** a row | 3 | | 3 | 4 | 4 |
+| **Quiet,** a sheet | 9 | | 125 | **over 1500** | |
+| **Quiet,** a solid | **over 1500** | **over 1500** | **over 1500** | | |
+| **Wild,** a row | 3 | | 3 | 3 | 3 |
+| **Wild,** a sheet | 4 | | 6 | 9 | |
+| **Wild,** a solid | 120 | **over 1500** | **over 1500** | | |
+
+*In a row there is always one weak place where it can break,* so length does not help. In a sheet the break has to run across, and in a solid all the way round, and that gets harder with size.
+
+*This is known physics.* It is how a current in a ring of superfluid goes on for years. What is new here is only what we use it for.
+
+*The run with eight contacts* I have repeated as well, with the reviewer's program: 0.10897 and 0.20880, as stated.
+
+## 7. What lasts
+
+Putting the last pages together:
+
+| What is to be remembered | Lasts | |
+|---|---|---|
+| **Who** it was | Never | [Names are ours](LETTING_GO.md#5-the-score) |
+| **How much** energy | Always | But that is [no message](LASTING_FACT.md#1-the-hint-is-shut) |
+| A **yes** | From two dimensions on | |
+| A **direction** | From three on | [Section 6 there](LASTING_FACT.md#6-two-reasons-for-three) |
+| **How often** it goes round | In a sheet if it is quiet, in a solid even if it is wild | *This page* |
+
+> **What lasts is what can be counted, or what too many hold to turn back.** *And in a wild world both need three dimensions, as soon as directions or phases are what is held.*
+
+It answers half of the reviewer's question. *A phase comes about by itself, and it becomes permanent if it closes on itself, with room around it.*
+
+*What is still missing:*
+- The six and eight contacts have no loops of this kind and no room. **This is not shown in the world of moving links.**
+- The phases here are laid on places that are given. Where places come from is [another page](WORLD_FROM_TONES.md).
+- *How does it start to go round?* I put it in.
+
+## 8. Next: the same with turns
+
+Here each place had one phase. **Our contacts are turns, and turns are different.** If something is turned once all the way round, that cannot be undone smoothly. If it is turned *twice,* it can. That is known, and it is the reason why there are halves at all. So for turns there is no "how often". There is only **once or not at all,** *a yes or a no.*
+
+If that holds in a restless solid, then **the only lasting fact that can be made of turns is one bit,** and it is the same bit that makes [the smallest turn a half](WHY_ZERO_SPLITS.md#1-if-zero-has-parts-must-they-differ-from-zero). It can be tested in the same way: once round should last, and twice should come undone. *It can say no.*
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

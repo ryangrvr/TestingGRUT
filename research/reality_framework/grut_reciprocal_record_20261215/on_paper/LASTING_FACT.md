@@ -74,6 +74,6 @@ These are two different arguments. One is about memory, the other about what a c
 
 *How does a temporary distinction become a lasting fact?* **By becoming too large to turn back, in a world with room enough for that.** The act of writing makes it, being held by many keeps it, and the dimensions decide whether many are enough.
 
-*What the six contacts still lack* is therefore plain: numbers, and three directions to lay them in. **Next:** does the pitch of the even and the odd come together when the reviewer's world of links gets larger? If it does not, that world cannot have facts, however large.
+*What the six contacts still lack* is therefore plain: numbers, and three directions to lay them in. **Next:** does the pitch of the even and the odd come together when the reviewer's world of links gets larger? If it does not, that world cannot have facts, however large. *Answered the same day by the reviewer: from six contacts to eight [it moves further apart](GOING_ROUND.md#1-what-was-found).*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
