@@ -44,3 +44,70 @@ Three things follow, all exact:
 - *"It does not":* the chance is below 0.5, or the comparison is above −0.5 where it should be −1.
 
 *Expected:* it survives, since the links are slow there. *One run, about a minute.*
+
+## 4. The score
+
+[Raw score](turn_among_moving_links.json). **It survives.**
+
+| At twice the time of writing | Wanted | Found |
+|---|---:|---:|
+| Same pattern of links | at least 0.8 | **0.87** |
+| Comparison, other pair settled | at least 0.9 | **0.9999** |
+| Comparison, other pair unsettled | at most −0.9 | **−0.9999** |
+| Lost to the fifth way | at most 0.05 | **0.00002** |
+
+*[Looked at after the score](turn_among_moving_links_after.json).* The pattern is lost long before the turn is. After fifteen times as long the same pattern is found in 36 of 100 cases, **but where it is found the turn is still in it,** with −0.86. If the links are twice as restless the turn is blurred after nine times as long, and at four times it is gone after two or three.
+
+*What the test does not show:* why the links should be slow. That is put in.
+
+## 5. Which halves touch?
+
+If links are settled pairs and moves are contacts, one question is left, and it has always been answered by hand. [Three simple answers](links_are_zeros.py), tried on three places in a ring, fail:
+
+- **Only halves that are linked touch.** Then nothing changes. They are settled already.
+- **Only the two halves of a place touch.** Then each place settles with itself, and the world falls apart into places that have nothing to do with each other.
+- **All givers touch all receivers alike.** Then no shape is better than another.
+
+*So I asked it the other way round.* Nothing outside prefers one half over another. **What laws are there at all that do not know the halves by name?** Not only contacts, but any quantum rule, with as many halves at once as one likes. [Counted exactly](no_names.py) for up to eight halves:
+
+| The world is zero and is made of | Laws | Does order matter? | Can a place change in itself? |
+|---|---:|---|---|
+| **Halves, and nothing else** | **1** | – | – |
+| Halves that sit together in places | 2 to 5 | never | never |
+| **Places with a half that gives and a half that receives** | **4 to 16** | **yes** | **yes** |
+
+**The one law in the first line is that nothing happens.** That holds for any number of halves. It follows from a [known theorem](https://arxiv.org/abs/2201.10209) (Schur and Weyl): seen from the names, all the ways to be zero are a single thing that cannot be divided. *We had found this for [the simplest contacts](RECORD_IN_ZERO.md#2-why-just-these-touches): no neighbours, no time. Now it holds for every law there can be.*
+
+In the second line a law can tell places apart from what is not a place. But it cannot tell the two halves of one place apart, and so *how settled they are never changes.* Nothing can be written there.
+
+**Only when a place both gives and receives, and these are two different things, does a zero come to life.** With two such places every turn is allowed.
+
+## 6. What it means
+
+> **Zero that prefers nothing, and is nothing but halves, stands still for ever. It takes places, and it takes giving and receiving.**
+
+*Giving and receiving* is [one of our oldest rules](GIVE.md). We had it because the whole must add up. Here it has a second reason: without the difference between the two nothing could happen at all. *And the arrow on a link is that difference.*
+
+**What this changes in the map:**
+
+- *The two halves of the story are one kind of thing.* Networks are zeros, and their moves are contacts. That no longer has to be put in twice.
+- *Places cannot be left out.* I had hoped that they come out of the tones. Something that gathers halves has to be there before anything happens.
+- *The three directions of the smallest zero are not the directions of space.* They are the three ways to pair four halves. That takes back a hope from [the page before](ONE_TWO_THREE.md#11-the-contacts-do). The argument about [before and after](ONE_TWO_THREE.md#4-before-and-after) stands as it was, for moves that carry everyone equally far.
+
+**What it does not say:**
+
+1. That such a world becomes a space. The laws of the third line have not been tried on anything large.
+2. That it must be halves. With larger pieces, or if something else than zero is kept, the count is different.
+3. The second and third line are counted for up to eight halves, not proved for all numbers.
+4. The [world of moving links](LETTING_GO.md) does not fall under the first line. There the pattern of links is a thing of its own beside the halves. *Whether it may be that is now a real question,* for if links are settled pairs it is not.
+5. Our large cooled worlds are not quantum worlds. They count pictures, and there are more pictures than worlds.
+
+## 7. The next question
+
+The third line is short enough to write down. Two laws in it are the simplest, and their order matters: *how settled each place is within itself,* and *how far all giving halves together are from zero.* Neither knows a name, a neighbour or a distance.
+
+> **What does a world do that has only these two?** Does it write? Do some places come to be nearer to each other than others, though the law knows no near?
+
+*If yes, neighbours would come from nothing but giving and receiving.* If all places stay equally near for ever, then nearness has to be put in, and we would know it.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

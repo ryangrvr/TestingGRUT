@@ -169,7 +169,7 @@ I looked for it far away, and it was in step 1. [Exact](contacts_are_turns.py):
 
 *None of the mathematics is new.* That exchanges of four spins reach all turns of a yes or no is [used in quantum computing](https://arxiv.org/abs/quant-ph/0309002). What is ours is the place it has in the story.
 
-**What it does not say.** These are directions in which *the state of a zero* can change. That they are the directions of space is von Weizsäcker's step, and it is still a step. And with six halves there are 24 directions and not three. [Our first record needed six.](RECORD_IN_ZERO.md) (There the halves are called contacts. Here a contact is what happens between two of them.) *So three belongs to the smallest zero, and why a large world should keep to it is open.*
+**What it does not say.** These are directions in which *the state of a zero* can change. That they are the directions of space is von Weizsäcker's step, and it is still a step. *Since then: [in our worlds they are something else](WHAT_A_LINK_IS.md#2-what-turns-and-into-what), namely the three ways to pair four halves.* And with six halves there are 24 directions and not three. [Our first record needed six.](RECORD_IN_ZERO.md) (There the halves are called contacts. Here a contact is what happens between two of them.) *So three belongs to the smallest zero, and why a large world should keep to it is open.*
 
 **The next question** follows from that, and the reviewer had asked for the same thing from the other side: *links that carry turns.* Let every link of a world carry the turn that such a small zero can make, and let a half go round. Then ask what holds it together.
 
