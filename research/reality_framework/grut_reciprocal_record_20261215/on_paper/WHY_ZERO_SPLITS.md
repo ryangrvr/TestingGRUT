@@ -45,10 +45,10 @@ We have a rule for that: [a cut costs nothing](SIZE_AND_TURN.md#3-the-test-is-ou
 |---|---:|
 | Smallest contacts, in a row | exactly 1/2 |
 | Contacts of all sizes, in a row | 74% |
-| Smallest contacts, without names | 88% |
-| All sizes, without names | 95% |
+| Smallest contacts, each number divided by the ways to order it | 88% |
+| All sizes, the same | 95% |
 
-**It is never certain, whichever way one counts. But it is not unlikely either.** The one half is pretty, and it depends on giving the contacts an order. Without names, which is what we ask for elsewhere, it is 88%. *So counting does not force zero to split.* I had hoped it would.
+**It is never certain, whichever way one counts. But it is not unlikely either.** The one half is pretty, and it depends on giving the contacts an order. Divided by the ways to order them it is 88%. *I had called that "without names". The reviewer [pointed out](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8136914838) that it is not: it only gives each number a smaller weight. Contacts that truly have no names, and nothing else to tell them apart, could not add up to zero at all.* *So counting does not force zero to split.* I had hoped it would.
 
 One thing in it is robust: if it does split in a row, there is no usual size. The mean number of contacts grows without end the further one counts.
 
@@ -60,6 +60,6 @@ Ours is now this:
 
 > **There are turns, and nothing outside prefers one over another.**
 
-From that follow: no contact is silent, a zero with parts is split all the way, its whole is settled while its parts are not, and that it was ever whole is no fact.
+From that follow: no contact is silent, a zero with parts is split all the way, its whole is settled while its parts are not, and that it was ever whole is no fact. *The same day: [a zero of six contacts can even write a record](RECORD_IN_ZERO.md).*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
