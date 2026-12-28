@@ -102,7 +102,7 @@ The parts have never been on stage together. In steps 1 to 5 something happens, 
 | Six or eight contacts | Up to 960 places |
 | Lives on contacts | Says that [contacts are only a drawing](TONES_NOT_CELLS.md) |
 
-*The last line is a plain contradiction, and it is the most important one we have.* Section 7 is a first bridge. It carries a direction over a space that was grown, and no more. **Not one scene shows a world that grows its own space by writing its own records.** That is the film. Everything else is a part of it.
+*The last line is a plain contradiction, and it is the most important one we have.* Section 7 is a first bridge. It carries a direction over a space that was grown, and no more. **Not one scene shows a world that grows its own space by writing its own records.** That is the film. Everything else is a part of it. *Added the same day: [there is now a world with both](ONE_FILM.md). It grows, writes and remembers. It does not yet do the one by means of the other.*
 
 **Three more things that do not fit yet:**
 - **Even or uneven?** A perfectly even world [stands still](RECORD_IN_ZERO.md#2-why-just-these-touches). Memory [asks for even rings](GOING_ROUND.md#4-what-would-make-it-last-exact). *The way out may be:* the whole is even, and its parts are not. In the world of moving links that works. In the large world nobody has shown it.
@@ -127,6 +127,6 @@ If the whole is right, then these are **not** there: a fourth family, a further 
 
 ## 11. The next scene
 
-**Let the links that move be heard.** Take the reviewer's world of moving links, and add the one rule that made spaces out of tones: *every place shall hear the same music.* Then ask three things of one and the same world. Does it become a space? Does it write? Does it keep what it wrote? *If all three are yes, the two halves are one film. If the first is no, they are two films,* and I would have to choose.
+**Let the links that move be heard.** Take the reviewer's world of moving links, and add the one rule that made spaces out of tones: *every place shall hear the same music.* Then ask three things of one and the same world. *([Done the same day](ONE_FILM.md#5-the-score): three times yes, if the music is given as well. The rule alone is not enough.)* Does it become a space? Does it write? Does it keep what it wrote? *If all three are yes, the two halves are one film. If the first is no, they are two films,* and I would have to choose.
 
 No line of the ledger leaves. B/C stands, with zero confirmed novel predictions.
