@@ -96,7 +96,7 @@ def starts(j):
     while time.time()-t<80:
         for k in range(100):(w.wander if k%4==0 else w.move)(T,rng)
         S.append((w.E/n,product(w.A,q),o.hops(w.A)))
-    S=np.array(S);h=len(S)//6;return j,len(S)*100,out+[tuple(S[i*h:(i+1)*h].mean(0).round(3).tolist()) for i in range(6)]
+    S=np.array(S);v=len(S)//6;return j,len(S)*100,out+[tuple(S[i*v:(i+1)*v].mean(0).round(3).tolist()) for i in range(6)]
 if __name__=='__main__' and ARG[1]=='starts':
     with o.Pool(4) as p:
         for r in p.imap(starts,[('turns',z,how,1,.05) for z in(6,4) for how in('real','grown')]):print(*r[0],'moves',r[1],r[2],flush=True)# cost, multiplication, steps, in six stretches of time

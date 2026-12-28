@@ -115,7 +115,7 @@ The parts have never been on stage together. In steps 1 to 5 something happens, 
 
 1. There are turns, and quantum rules for them.
 2. Nothing outside prefers one over another.
-3. The list of pitches. *([Now one sentence](WHAT_A_PLACE_HOLDS.md#6-what-it-means): all turns, each as often as it has ways to be told.)*
+3. The list of pitches. *([Now one sentence](WHAT_A_PLACE_HOLDS.md#6-what-it-means): all turns, each as often as it has ways to be told. And [why that list](SOUND_OF_ZERO.md): nothing is preferred, and nothing jumps.)*
 4. At least the strong, the weak and the electric force, and sets of 16.
 5. A quiet beginning.
 

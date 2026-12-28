@@ -78,7 +78,7 @@ Directions are not among them. One cannot add two directions and get a third. *T
 ## 7. What it does not say
 
 1. **An ordinary memory does not shape the space.** That was the question asked, and the answer is no. Only what *makes* the music shapes it. *A fact, once written, lies in the world like a stone.* Matter that bends space is not in this world at all.
-2. **Turns are the weak side.** 0.47 and then about 0.5 of the way is half a space. The four lowest tones are not clearly apart from the next ones, as they are in a real solid. And how evenly the places hear them is hardly better than without a list, 0.18 against 0.23, where a real solid has 0.09. *That every place holds a turn is roughly true for turns. It is nearly true for directions.*
+2. **Turns are the weak side.** 0.47 and then about 0.5 of the way is half a space. The four lowest tones are not clearly apart from the next ones, as they are in a real solid. And how evenly the places hear them is hardly better than without a list, 0.18 against 0.23, where a real solid has 0.09. *That every place holds a turn is roughly true for turns. It is nearly true for directions.* **Corrected the same day:** for turns it was too much said. The reviewer asked whether the products of the four tones [are what they are among turns](SOUND_OF_ZERO.md#5-what-else-i-had-wrong-they-do-not-hold-a-turn-yet), and they hardly are.
 3. **One sentence is still put in:** that the music of the world is the list of all turns. It is shorter than a list, and von Weizsäcker's thought. It is not derived.
 4. **"A sphere" is put in as well,** by asking that every place hears one set of lowest tones equally loud. There are other things that can be added and undone, a torus for instance, or the turns of the strong force. The table says something about spheres only.
 5. **It is a closed world,** a three-sphere. [Data lean slightly the other way](REALITY.md). If space turns out to be open, this falls.
@@ -92,6 +92,6 @@ The [five things that are put in](THE_WHOLE.md#9-what-has-to-be-put-in-all-of-it
 
 > *Why should a world hear all turns, each as often as it can be told?*
 
-There is a hint. This is what one hears of a thing about which **nothing is known:** each way as likely as any other. *Zero that prefers nothing.* If the list of all turns is only the sound of having no preference, the sentence is not put in any more. **It would be the same sentence with which everything began.** That is to be shown and not to be hoped.
+There is a hint. This is what one hears of a thing about which **nothing is known:** each way as likely as any other. *Zero that prefers nothing.* If the list of all turns is only the sound of having no preference, the sentence is not put in any more. **It would be the same sentence with which everything began.** That is to be shown and not to be hoped. *[Looked into the same day](SOUND_OF_ZERO.md#2-what-i-had-wrong-no-preference-is-not-enough): no preference alone is not enough. It takes "and nothing jumps" as well.*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

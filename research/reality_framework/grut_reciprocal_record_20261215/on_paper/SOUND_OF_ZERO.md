@@ -22,7 +22,7 @@ I had hoped that the list is what one hears if nothing is preferred. *It is not.
 | Small steps, three kinds | 2.67 | 4.99 to 5.00 | 7.99 to 8.00 | 11.64 to 11.66 |
 | A jump to anywhere | 1 | 1 | 1 | 1 |
 
-*So the sentence becomes: nothing is preferred, and nothing jumps.* The second half resembles something we had, [that something is always on its way](THE_WHOLE.md#2-the-whole-in-ten-steps). That is a likeness and not a proof.
+*So the sentence becomes: nothing is preferred, and nothing jumps.* The second half resembles something we had, [that something is always on its way](THE_WHOLE.md#2-the-story-in-ten-steps). That is a likeness and not a proof.
 
 ## 3. Who does the comparing?
 
@@ -46,7 +46,7 @@ The reviewer showed that a world where each place has four contacts cannot have 
 
 ## 5. What else I had wrong: they do not hold a turn yet
 
-The reviewer also gave an exam: do the four lowest tones *multiply* as turns do? Their products, two by two, should be the next nine tones. 1 is all.
+The reviewer also gave an exam. On the sphere of all turns the products of the four lowest tones, two by two, are the next nine tones. *Is it so here?* 1 is all. (It asks if places lie as on that sphere. It does not ask if what they hold can be combined as turns can.)
 
 | [At 140 places](six_contacts.py) | Grown | A real solid | A network |
 |---|---:|---:|---:|
@@ -54,7 +54,7 @@ The reviewer also gave an exam: do the four lowest tones *multiply* as turns do?
 | Turns, six contacts | 0.38 | 0.80 | 0.21 |
 | Directions, four contacts | 0.67 | 0.85 | 0.15 |
 
-**So "every place holds a turn" was too much said.** They hold something with the right distances. It does not multiply like a turn. And it is not that they are stuck. A real space of turns, put under the same law, [comes down](six_contacts.py) from 0.76 to 0.41 and stays there, and a grown one is at 0.40. *The law does not ask for more.* The section on [what a place holds](WHAT_A_PLACE_HOLDS.md#6-what-it-means) is corrected.
+**So "every place holds a turn" was too much said.** They hold something with the right distances. It does not lie as turns do. And it is not that they are stuck. A real space of turns, put under the same law, [comes down](six_contacts.py) from 0.76 to 0.41 and stays there, and a grown one is at 0.40. *The law does not ask for more.* The section on [what a place holds](WHAT_A_PLACE_HOLDS.md#6-what-it-means) is corrected.
 
 ## 6. Listening in pairs
 
@@ -69,7 +69,7 @@ In the pilots a network without any space was cooled slowly under it. **And its 
 
 *I did not believe it,* since a world in clumps would do the same. Three clumps have two such tones, and five have four. But then the places would sit on a few spots, and [they do not](round_worlds.py). Pairs at nearly the same spot: 15 percent with two alike (a circle has 17, clumps 33), 9 with three (7 and 25), 6 or 7 with four (3 and 20). *The last ones are a little lumpy.*
 
-Worlds that are **grown** from ten places under this law went elsewhere, all seven that were tried: into two halves, a yes or a no.
+Worlds that are **grown** from a few places under this law went elsewhere, all seven that were tried: into two halves, a yes or a no. *[Looked at again](round_worlds_grown.py) while the test ran:* the halves have 40 and 40 places, or 39 and 41, with 8 of 160 links between them. Without the list of turns grown worlds came apart altogether.
 
 ## 7. The test *(frozen)*
 
@@ -83,3 +83,55 @@ Worlds that are **grown** from ten places under this law went elsewhere, all sev
 - **"They choose turns":** among the round ones of the twelve at least three quarters have four tones alike. *"They do not":* at most half.
 
 *Expected:* they become round, and they do **not** choose turns. *Six minutes.*
+
+## 8. The score
+
+[Raw score](round_worlds.json). **Worlds become round by themselves: yes. They choose turns: no.**
+
+| | Worlds | Round | Tones alike |
+|---|---:|---:|---|
+| **Law for places and pairs, no list,** 55 places | 8 | **8** | 2, 2, 3, 3, 3, 3, 3, 4 |
+| **The same,** 80 places | 4 | **4** | 4, 4, 5, 5 |
+| With the list of turns as well, 55 places | 8 | 8 | 2, and seven times 3 |
+| **Law for places only,** with or without the list | 8 | **0** | |
+
+*Looked at after the score* ([numbers](round_worlds_more.json)): twelve more at 80 places, all of them round. **Ten have five tones alike and two have four.** So it is four in 4 of 16. The number grows with the world, and it does not stop at four.
+
+*And the exam of section 5,* for the four worlds that did find four: **0.65, 0.64, 0.56 and 0.50.** Real solids of that size have 0.64, between 0.55 and 0.69. Networks have 0.35, between 0.33 and 0.38. **So where there are four, the places do lie as on the sphere of turns,** nearly as well as in a real solid. Under the law for places alone they did not, even with the list.
+
+## 9. What it means
+
+**Roundness does not have to be put in.** It follows from listening in pairs. The links are by chance, nothing says what a space is, and out of it comes a world in which no direction is better than another, to within 3 or 4 percent. *That is the "no preference" of step 1, and here it is a result and not a wish.*
+
+**Three dimensions do not follow from it.** The list of turns did not help either: with it seven of eight had three tones, which is a sphere of two dimensions. *This is the plain failure of the day.*
+
+**And it is not yet a space.** Only its lowest tones are round. The steps from place to place are 0.3 to 0.4 of the way from a network to a real solid. In that respect the worlds of [the page before](WHAT_A_PLACE_HOLDS.md) were better.
+
+## 10. One, two, three
+
+There is an order in this, and I only saw it at the end:
+
+| Who listens | The law | What it leaves |
+|---|---|---|
+| **One** place | Every place hears the same | Any even world, networks too |
+| **Two** places | Alike pairs are alike at every pitch | Round worlds, of any dimension |
+| **Three** places | *From a to b as from c to **a fourth*** | **Only a circle, or turns** |
+
+The third line has not been tried. *But it is what makes a turn a turn.* One can take the turn that leads from a to b and do the same one from c. Then one must arrive at some place. On a sphere with three or with five tones no such rule exists that is smooth, can be undone and holds everywhere. It exists for two tones, the circle, and for four, the turns. [That theorem](https://arxiv.org/abs/1612.06373) was already in [the table](WHAT_A_PLACE_HOLDS.md#6-what-it-means) that ends at three dimensions.
+
+It is also what the reviewer's comparison does, *one turn and then another,* and what a place needs for [a record](NOTHING.md), which takes three. In a world of links it would be a **ring of four:** a, b, the fourth, c. *Rings of four have turned up here again and again without our knowing why.*
+
+**So the next question can be tested:**
+
+> *Does a world that also listens in threes stop at four tones?*
+
+If yes, the three dimensions come from one, two, three, and from nothing else. *If it goes on to five, this road ends, and I will say so.*
+
+## 11. What has to be put in now
+
+- That one hears at all, at some heights of pitch, and that like is compared with like.
+- That nothing jumps.
+- For the reviewer's route: that links carry turns, and that a half goes round.
+- *And still:* the forces, a quiet beginning, and quantum rules for the whole. These worlds are cooled, they do not live in time.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
