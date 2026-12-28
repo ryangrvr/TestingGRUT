@@ -1,0 +1,72 @@
+{
+ "readings along any direction": {
+  "0.5": [
+   -0.5,
+   0.5
+  ],
+  "1": [
+   -1.0,
+   0.0,
+   1.0
+  ],
+  "1.5": [
+   -1.5,
+   -0.5,
+   0.5,
+   1.5
+  ]
+ },
+ "two halves of zero": {
+  "0.5": {
+   "ways": 1,
+   "bits_hidden_in_a_half": 1.0,
+   "the_most_there_can_be": 1.0,
+   "bits_hidden_in_the_whole": 0.0
+  },
+  "1": {
+   "ways": 1,
+   "bits_hidden_in_a_half": 1.584962500721156,
+   "the_most_there_can_be": 1.584962500721156,
+   "bits_hidden_in_the_whole": 0.0
+  },
+  "1.5": {
+   "ways": 1,
+   "bits_hidden_in_a_half": 1.9999999999999996,
+   "the_most_there_can_be": 2.0,
+   "bits_hidden_in_the_whole": 0.0
+  }
+ },
+ "ways to be zero with 0, 2, 4 ... contacts": [
+  1,
+  1,
+  2,
+  5,
+  14,
+  42,
+  132,
+  429,
+  1430
+ ],
+ "share of the whole zero, if all ways up to that many count alike": [
+  1.0,
+  0.5,
+  0.25,
+  0.11111,
+  0.04348,
+  0.01538,
+  0.00508,
+  0.0016,
+  0.00049
+ ],
+ "chance that zero stays whole, if a cut costs nothing": {
+  "smallest_contacts_in_a_row": 0.4999999999999888,
+  "all_sizes_in_a_row": 0.7387961250362853,
+  "smallest_without_names": 0.8847066188402913,
+  "all_sizes_without_names": 0.9498442564910705
+ },
+ "mean number of contacts, counted up to 20, 2000, 2 million": {
+  "20": 2.4482870108161032,
+  "2000": 34.34387627117826,
+  "2000000": 1127.0165692275766
+ }
+}

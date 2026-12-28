@@ -4,7 +4,7 @@
 
 ## 1. The thought
 
-[Give and receive](GIVE.md) says that between two neighbours one gives and the other receives. There is no third case. **A contact cannot be silent.** And every place adds up to nothing.
+[Give and receive](GIVE.md) says that between two neighbours one gives and the other receives. There is no third case. **A contact cannot be silent.** And every place adds up to nothing. *Added on 28 December: that no contact is silent [follows](WHY_ZERO_SPLITS.md#1-if-zero-has-parts-must-they-differ-from-zero), if the smallest turn is a half.*
 
 So take both halves at their word:
 
