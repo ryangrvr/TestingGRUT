@@ -110,3 +110,67 @@ One of twelve passed the rule, and three quarters were needed. *Where order must
 - **At 120, "it stays at four":** at least five of six are worlds of turns. *"It does not":* at most two. *Nothing is said* if three of the four without the law of three are too.
 
 *Expected:* yes at 80. At 120 I do not know. The theorem of section 2 says four or eight for two independent moves. But it speaks of smooth worlds, and these are rough. *If they go on to five or six, this road ends.*
+
+## 9. The score of the second test
+
+[Raw score](stays_at_four.json). **At 80, three shuts out five: no. At 120, it stays at four: not decided.**
+
+| | Equal tones | Worlds of turns |
+|---|---|---:|
+| Law of three, 80 places | 2, and six times 3, and one that fell apart | **0 of 8** |
+| Law of three, 120 places | 4, 4, 4, 5, 5, 5 | **3 of 6** |
+| *Without it,* 120 places | 7, 7, 7 and at least 8 | 0 of 4 |
+
+*The hint from section 7 did not survive.* Four out of four at 80 places was chance. New seeds gave three tones.
+
+**The three at 120 that did find four are the best turns we have had:** alike within 3 percent, and 0.80 to 0.82 in the exam, where a real solid of that size has 0.64. *But the other three have five.* The law of three pulls the number down from seven or eight to four or five. It does not hold it at four.
+
+*The reason is in the costs,* and it was there to be seen before. In all worlds with two moves:
+
+| Equal tones | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|
+| Cost per place | 0.03 | 0.25 to 0.36 | 0.48 to 0.60 | 0.67 to 0.73 |
+
+**Fewer is cheaper, always. The cheapest world is the circle.** Four is a place where a cooling world gets stuck, and not one that it looks for.
+
+## 10. This road ends here
+
+I had written that I would say so if it went on to five, and it did in three of six. *Listening in ones, twos and threes makes worlds round. It does not make them three-dimensional.* More laws of this kind could be tried until one gives four. That would be fitting and not finding.
+
+**What stays:**
+
+1. **Order needs a third direction** (section 4). If moves can be undone, if the same move carries everyone equally far, and if it matters which comes first, then there are at least three directions, and the smallest such closed world is that of the turns. *This is a proof and not a simulation.*
+2. **Balance gives moves** (section 2). Where each place gives as much as it receives, the links are moves already.
+3. **Worlds of turns exist and hold.** The one with 48 places is hard as a crystal. *Cooling does not find it.* It has to begin as one.
+
+**What the proof does not say:**
+
+- *Why order should matter.* That a world could not tell otherwise what came first is a reason and not a derivation. It also holds only if everything that happens is such a move. A record that is written beside the moves could keep the order in another way.
+- *Why there are not more than three.* It gives the smallest number. Something with more could be put on top.
+- *Why our space looks flat.* In a flat space it does not matter in which order one walks. In a world of turns it does, by an amount that shrinks with the size of the world. [Nobody has seen it](REALITY.md), so the world would have to be very large. But then the exact worlds of section 5 are out, for they have no more than 120 places.
+
+**So the next question is not one for more cooling.** *What in our own story makes order matter?*
+
+## 11. The contacts do
+
+I looked for it far away, and it was in step 1. [Exact](contacts_are_turns.py):
+
+| Halves that together are zero | Ways to be zero | Does the order of contacts matter? | Directions that contacts reach together |
+|---|---:|---|---:|
+| Two | 1 | *Nothing can happen* | 0 |
+| **Four** | **2** | **Yes** | **3, and they are all turns of a yes or no** |
+| Six | 5 | Yes | 24 |
+
+**The smallest zero that can be otherwise has four halves. It can be in two ways, and its contacts are turns, in exactly three directions.** There are three kinds of contact, 12, 23 and 13. They stand at 120 degrees to each other, and *all three together do nothing.* The first two span a plane, and the difference of their orders stands at right angles to it. That is section 4, without anything having been put in for it.
+
+*And the other two assumptions of section 4 come along.* What a contact does can be done for a shorter time, and it can be undone. And between quantum moves there is a measure of distance for which the same move carries everything equally far. So for this smallest zero all three hold.
+
+**It also gives the yes or no of [von Weizsäcker](https://arxiv.org/abs/quant-ph/0309183) an origin.** He started from something that can be in two ways, and took its turns to be space. *Here that something is the first zero that can be different at all.*
+
+*None of the mathematics is new.* That exchanges of four spins reach all turns of a yes or no is [used in quantum computing](https://arxiv.org/abs/quant-ph/0309002). What is ours is the place it has in the story.
+
+**What it does not say.** These are directions in which *the state of a zero* can change. That they are the directions of space is von Weizsäcker's step, and it is still a step. And with six halves there are 24 directions and not three. [Our first record needed six.](RECORD_IN_ZERO.md) (There the halves are called contacts. Here a contact is what happens between two of them.) *So three belongs to the smallest zero, and why a large world should keep to it is open.*
+
+**The next question** follows from that, and the reviewer had asked for the same thing from the other side: *links that carry turns.* Let every link of a world carry the turn that such a small zero can make, and let a half go round. Then ask what holds it together.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

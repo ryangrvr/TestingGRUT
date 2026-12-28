@@ -125,7 +125,7 @@ It is also near to what the reviewer's comparison does, *one turn and then anoth
 
 > *Does a world that also listens in threes stop at four tones?*
 
-If yes, the three dimensions come from one, two, three, and from nothing else. *If it goes on to five, this road ends, and I will say so.*
+If yes, the three dimensions come from one, two, three, and from nothing else. *If it goes on to five, this road ends, and I will say so.* **[Tested the same day](ONE_TWO_THREE.md#10-this-road-ends-here): this road ends.** Something better was found beside it.
 
 ## 11. What has to be put in now
 
