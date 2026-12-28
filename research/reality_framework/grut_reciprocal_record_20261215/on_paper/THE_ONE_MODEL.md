@@ -31,13 +31,13 @@ With that every page falls into its place.
 4. **Nothing depends on how we cut.**
 5. One unit of size.
 
-*That is all for a world with two directions of space and time. For ours a sixth is needed, and it is missing. See section 7.*
+*That is all for a world with two directions of space and time. For ours a sixth is needed, and it is missing. See section 8.*
 
 ## 3. What follows, exactly
 
 [All of it can be recalculated in seconds.](one_model.py)
 
-**A piece of space comes out of zero.** Four arrows that add up to nothing are the walls of just one body. That is a [theorem of Minkowski](https://arxiv.org/abs/1009.3402) from 1897. *An arrow of a half has three directions, and so has the body.* The [smallest zero that can be otherwise](ONE_TWO_THREE.md#11-the-contacts-do) has four halves. It is the smallest piece of space, with four walls of one half each. Its two ways are its two volumes, +0.433 and −0.433.
+**A piece of space comes out of zero.** Four arrows that add up to nothing are the walls of just one body. That is a [theorem of Minkowski](https://arxiv.org/abs/1009.3402) from 1897. *An arrow of a half has three directions, and so has the body.* The [smallest zero that can be otherwise](ONE_TWO_THREE.md#11-the-contacts-do) has four halves. It is the smallest piece of space, with four walls of one half each. Its two ways differ in the sign of the volume: one is the mirror image of the other.
 
 **The third direction is the volume.** I had found that the difference between "first this contact, then that" and the other order stands at right angles to both, and did not know what it was. *It is the volume of the piece,* to 16 digits. **Before and after make room.**
 
@@ -92,3 +92,63 @@ The reviewer asks if one and the same law lets someone inside write a difference
 - *Nothing is said* if more than two worlds fail the checks.
 
 *Expected* from two pilots: yes twice. The mark was within 0.5 percent, and the speed within 0.03. *Two minutes.*
+
+## 7. The score
+
+[Raw score](end_to_end.json). **Yes, twice.** All 12 spacetimes passed the checks.
+
+| 72 readings | Usually off by | At worst |
+|---|---:|---:|
+| **The mark that stays, against what the pull foretells** | **0.004%** | **0.3%** |
+| A part of the mark that should not be there | 0.006% | 0.2% |
+| The ripple's speed against that of light | 0.0004% | 0.02% |
+| The pull of a resting mass against Newton's | 0.0007% | 0.004% |
+
+**So one law writes, sends and remembers.** Space without order, cut at random, carries the news of a body that broke, and keeps a mark of it for ever. From the pull of a mass at rest one can say beforehand how large that mark will be. *Nothing was adjusted.*
+
+*What it does not say.* This is Einstein's law, and that it keeps such marks has been known since 1974. The test shows that **our** law has it, at large sizes and for weak ripples. The reader is not itself made of halves. It is a push in the calculation.
+
+## 8. The missing equation
+
+In two directions of space and time, sentence 4 fixes everything. *In three it does not.* There ripples run, and what happens in one body depends on what happens far off. Whoever cuts a body into smaller ones cuts through ripples as well. Then [one can show](https://arxiv.org/abs/1404.5288) that **no weight that stands on each body by itself makes the cut invisible,** not even for weak ripples.
+
+> **The missing equation is the weight of the parts in three directions of space.** It has to give size times turn for large sizes. It has to make every cut invisible. *And it cannot belong to the single parts.* It must belong to what is between them.
+
+*This is where everybody stands who goes this way.* [Reviews](https://arxiv.org/abs/2211.09578) call it the open question of the field. We have come to it from our own sentences and have no answer. **I could have written down a weight and called it the solution. It would have failed at the next cut.**
+
+*One thing it settles.* The reviewer asked what forces the kinds of turns to count alike. It is sentence 4: a comparison made in two steps must be the same as one made at once. That leaves only "counts fully" or "does not count". *It holds if all sizes are allowed in between.* If the number of halves is kept fixed, as in the worlds on the sphere, it does not hold any more. That is one more reason why those were not the world.
+
+## 9. Is it ours?
+
+**The road is ours, the place is not.** A piece of space as four sides that are zero, overlaps as steps, weights from gluing: that is the theory of *spin networks and spin foams,* which goes back to Penrose, Ponzano and Regge and is being worked on by many. [Oriti's form of it](https://arxiv.org/abs/1110.5606) also treats the pieces as things without names. *I did not steer towards it.* I came there because each thing I had put in by hand turned out to be a part of it. That speaks for the sentences. **It does not make GRUT a new theory of gravity.**
+
+*What is added* is that sentence 4 is taken at its word for matter as well. **Nothing may depend on where we stop listening,** and so [matter and forces have to balance](WHERE_WE_STOP.md): 48 ends for 12 forces, three families. I have not found this put together with the pieces of space elsewhere. *The two uses of the sentence have not been derived from one another.* In the model an end is a side that nobody closes. Why there are 16 kinds of them, and just those forces, it does not say.
+
+## 10. How it can be refuted
+
+The balance of section 9 is a count to first order, with gravity's own ripples left out. **If it holds, each of these findings would end it:**
+
+| Finding | Why | Who is looking |
+|---|---|---|
+| **An axion** | *New here.* It is a field that is protected by a shift, and so it cannot hold on to the bend of space. It would weigh as much as one more end: 49 for 12 | Searches for dark matter, now |
+| A field that drove a swift growth at the beginning | The same, unless it holds on with just 1/6 | The search for ripples from the beginning. *If gravity alone can drive it, this does not count* |
+| A light neutrino without a weak charge, beyond three | 49 for 12 | Neutrino experiments |
+| A fourth family, a further force, the simplest superpartners | [The table](WHERE_WE_STOP.md#5-what-must-not-be-found) | Colliders |
+| Ripples of gravity with another speed, or with more than two shapes | The law itself | Detectors, now. *Nothing found* |
+| A lasting mark that is not what the masses foretell | The law itself | About 2,000 mergers are needed |
+
+*And one number is on the edge.* The [rule for masses](DOORS.md#4-door-c-mass) gave 59 or 104 thousandths of an electronvolt for the three neutrinos together. The newest limits from the sky are [53](https://www.osti.gov/servlets/purl/2572646) to [64](https://arxiv.org/abs/2612.25042). **So 104 is shut, and 59 hangs by a thread.** Below 58 the measured differences themselves would be in trouble, so this would not be a verdict on us alone.
+
+**There is no finding that only this theory foretells.** Each line above is shared with others, or is a finding that must *not* be made. The reviewer asked for a number that sets the model apart. *I do not have one, and I will not make one up.* It would have to come out of the missing equation.
+
+## 11. The weakest point
+
+*Sentence 4 carries everything, and in our world I can only show that it is not yet fulfilled.* The model is finished in a world with two directions of space. In ours it is right for large sizes, and open for small ones.
+
+**The strongest result:** space, its volume, the law of its steps, the weights and the pull of matter come out of one sentence, *all together is zero,* and a second, *nothing depends on how we cut.* Four things that I had put in by hand are now worked out from these: the law of the steps, the weights, the third direction of a contact, and how matter enters.
+
+## 12. What comes next
+
+The missing equation, and nothing else. *There is one thing known about it that sounds like our first pages:* it belongs to what is between the parts. The first step is small and can be calculated. **Take the smallest cut that goes wrong, for weak ripples, and see what the weight between the parts must look like there.** If it has a simple form, that is a lead. If it does not, I will write that down.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves for our world. B/C stands, with zero confirmed novel predictions.
