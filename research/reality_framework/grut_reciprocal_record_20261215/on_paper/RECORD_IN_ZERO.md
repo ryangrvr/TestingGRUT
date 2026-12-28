@@ -26,7 +26,7 @@ There are 156 patterns in which six contacts can touch, apart from names. I trie
 | Better than 80 in 100 | 72 more |
 
 - **The reviewer's pattern is the only one with the fewest touches.** Two contacts touch each other, and each touches two more. *It is the smallest shape in which two places have three neighbours each.*
-- **The four dead ones** are: nobody touches, all touch all, one touches all others, and all but one touch all. *Perfect evenness is one of them.* If all contacts ask the same of each other, the sum is fixed because the whole is zero, and time stands still.
+- **The four dead ones** are: nobody touches, all touch all, one touches all others and they do not touch, and five touch each other while the sixth is left out. *Perfect evenness is one of them.* If all contacts ask the same of each other, the sum is fixed because the whole is zero, and time stands still.
 - **So nobody has to arrange it.** Almost any unevenness will do, and 94 of 156 write a fair record without being chosen for it.
 
 > **No neighbours, no time.** *In a zero that is even all through, nothing can happen.*
@@ -52,3 +52,29 @@ With six contacts the record is written, and then unwritten, for ever. The world
 *Rule.* **"Quiet room makes it last":** with 14 further contacts at least 45 in 100 in quiet surroundings, at least 10 more than with 6, at least 15 more than in restless ones, and those below 35. **"It does not":** quiet and restless differ by less than 5. Else "not decided". *Nothing is said* if the writer is not kept or the sums are not exact.
 
 *Expected,* from pilots with 8 and 10: quiet 40 to 55 and rising slowly, restless 25 to 30. *It can say no:* the trend may stop, and I could not see beyond 10 at these settings. *Two minutes.*
+
+## 5. The score
+
+[Raw score](record_lasts.json). **Not decided.** With more quiet room the record holds better, but by 7 in 100 and not by the 10 I had asked for.
+
+| How much of the record is there in the long run | 6 further contacts | 10 | 14 |
+|---|---:|---:|---:|
+| **Quiet surroundings** | 41% | 45% | **48%** |
+| **Restless surroundings** | 25% | 26% | **28%** |
+| *The worst moment, quiet* | *10%* | *19%* | *28%* |
+
+All checks passed. *Quiet and restless are apart by 21 in 100, at all three settings.* I do not run it again with a softer rule.
+
+*Read after the score:*
+- **It never goes quite blank again.** In the smallest world the record nearly vanishes from time to time. The more room there is, the less it does, in quiet and restless surroundings alike.
+- **Even the weak record says something.** If the source is blank, the receiver is never written, exactly. So 28 in 100 against none is still a trace.
+- In quiet surroundings without end it should settle at 67 to 76 in 100, for these settings. That is worked out from the lowest state of the whole and not from the run. Worlds of this size are far from it.
+
+**So what makes a record last, as far as this goes:** a writer that is touched only as a whole, room to give something away to, and quiet in that room. *None of this is new physics.* It is known that writing for good costs something that has to go somewhere. What is ours is that it can all happen inside a whole that is zero.
+
+## 6. What is left
+
+1. **Why is the room quiet at the start?** That is the old question of why the beginning was orderly. Nothing here answers it.
+2. **Why is there unevenness?** Section 2 says that almost any will do, and that none will not. The next step would be to make *who touches whom* a part of the zero as well, and not something given to it. Then the whole can prefer nothing while every part of it is uneven.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
