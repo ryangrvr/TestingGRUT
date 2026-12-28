@@ -129,6 +129,6 @@ A law without names cannot change what happens if two places exchange their name
 
 > **If exchanging two places turns the sign round, do richness and distance come by themselves?** And is there a reason in our story for the sign? A place with one half more on one side than on the other would have it.
 
-*If yes, two of the assumptions of section 5 fall away.* If the neighbours are lost, since places that only avoid each other do not push each other, a cost is still needed, and we would know what it is for.
+**[Answered in part the same day](NO_TWO_ALIKE.md#9-what-has-been-replaced-and-what-has-not).** *If yes, two of the assumptions of section 5 fall away.* If the neighbours are lost, since places that only avoid each other do not push each other, a cost is still needed, and we would know what it is for.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

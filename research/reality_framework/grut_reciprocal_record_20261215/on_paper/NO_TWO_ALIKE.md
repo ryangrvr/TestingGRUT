@@ -68,3 +68,57 @@ and there are no longer four ways to pass something on, but **as many as there a
 - *"New partners take over":* a new one feels at least 3 times as much as an old one and as some other place. *"No":* at most 1.5 times.
 
 *Expected:* I do not know. *A few minutes.*
+
+## 8. The scores
+
+**A. One place sets another in motion: yes.** ([Raw score](no_two_alike.json))
+
+| Places | With the handing over, at most | On average later | With the motion alone |
+|---:|---:|---:|---:|
+| 30 | **0.48** | 0.19 | 0 |
+| 55 | **0.28** | 0.12 | 0 |
+
+*It becomes less with size,* at the same strength of the law. And it goes to all alike: the strength at the giver is 2 + 2/(m+1) times the mean and no more. At 385 places the four nearest get at most 0.02 of it.
+
+**B. If nothing prefers how many go over at once: three times yes.** ([Raw score](any_number.json))
+
+| Four partners' share of all that is felt | 14 | 30 | 55 | **140** | **385** |
+|---|---:|---:|---:|---:|---:|
+| **Any number of halves, none preferred** | *0.57* | *0.47* | *0.42* | **0.40** | **0.38** |
+| One half at a time | | | | 0.04 | 0.01 |
+| The cost F, put in by hand | *0.84* | *0.86* | *0.87* | 0.89 | 0.89 |
+| By chance | 0.31 | 0.14 | 0.07 | 0.03 | 0.01 |
+
+*In italics: the pilots. The second and third line are from the last page.*
+
+The share falls at first and then stays. Partners are the same in 0.32 of cases after half a crossing and in 0.01 to 0.03 after eight. A new partner feels 0.065, an old one 0.007 to 0.010, some other place 0.002 to 0.005.
+
+*The neighbourhood is softer than with F.* A few partners get two fifths, and the rest goes far, in small parts.
+
+## 9. What has been replaced, and what has not
+
+| Put in by hand on the last page | Now |
+|---|---|
+| Places are rich | **Follows,** if no two can be alike |
+| They keep apart | **Follows,** in just the same way |
+| The comparison is sharp | **Follows,** if no number of halves is preferred, though it is less sharp |
+| Being alike costs something, so that places feel each other | *Still put in.* It is now the handing over of halves, with a strength that is free |
+| The sphere of all turns | *Still put in,* with the halves |
+| Definite spots | *Still put in,* in test B |
+
+**In their place stand three things:** the sign, more halves than the least, and once again *nothing is preferred.*
+
+**What this does not show:**
+
+1. *The two tests have not been joined.* A has the sign and only the blunt handing over. B has the sharp one and not the sign. **Whether neighbours are found in one world that has both is open.** The sign keeps places apart, and just where they are near the handing over works most. *They could get in each other's way.*
+2. The sign has no reason yet in our story. A place with as many giving as receiving halves would not have it.
+3. In the filled world nothing happens. *Who gives the first more?* That is the old question of the quiet beginning, in a sharper form.
+4. Nothing is remembered yet.
+
+## 10. The next question
+
+> **One world with both:** no two alike, and halves handed over with no number preferred. Does the place that is set in motion lie near the one that moved it?
+
+*It can be calculated exactly for 14 and 30 places.* If yes, a world of halves with neighbours stands on four sentences: *all together is zero, nothing is preferred, no two are alike, and there is more than the least.* If no, exclusion and nearness do not go together in this way, and the cost has to be something else.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
