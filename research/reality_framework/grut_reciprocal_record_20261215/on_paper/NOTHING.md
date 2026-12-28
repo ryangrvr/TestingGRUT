@@ -74,3 +74,24 @@ That two are not enough and three are is [a theorem](../live_closure/FOUNDATION.
 *So it does begin as a flicker, and becomes lasting as more and more holds it.* The row is a simple picture, chosen by me. That more holders make it more lasting is general.
 
 **What this does not say.** It does not say why there is a rule by which nothing can go over into something. That is assumed. And it does not say what the fundamental parts are. This section is a reading of a theorem, and not a new result.
+
+## 6. The first line
+
+*Added on 28 December, after the owner's next thought:* the something would have to be organized in one, by different parts that allow one dimension.
+
+**What a line needs is a "between".** With one part there is none. With two there is none either: swap them, and nothing has changed. *With three different parts one of them can stand between the other two.* That is the least that makes a line.
+
+**The three states of the first record are such a line already:** nothing, something, held. Something stands between, because nothing cannot be held without first being something. In the [proof](../live_closure/FOUNDATION.md) that is the state that is missing. *So the first line is not one in space. It is an order,* first this, then that. If one reads it so, "before and after" comes ahead of "here and there".
+
+**The parts have to be different, or the line has to close.** In a row the ends are not like the middle. If all parts are to be alike, as [every place hears the same](HEAR_ALIKE.md) asks, only a ring will do. The smallest ring has three parts as well.
+
+**One dimension cannot last by itself.** Two exact reasons:
+
+| | A row | A ring | A sheet of N places | A solid of N places |
+|---|---:|---:|---:|---:|
+| Contacts that must break to part it in two halves | 1 | 2 | grows like N^(1/2) | grows like N^(2/3) |
+
+- What is held in a row is lost with one break. *Only from two dimensions on does more size make it safer.*
+- In one dimension nothing can turn. It can only go back and forth. A turn needs two dimensions, and [only in three](DOORS.md#2-door-a-why-three) are there as many turns as directions.
+
+**What this does not say.** Why an order should become a space. That step is missing, and I do not have it. This section is a way to read what we had. It is no new result.
