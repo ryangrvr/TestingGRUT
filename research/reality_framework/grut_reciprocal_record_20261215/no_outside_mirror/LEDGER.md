@@ -109,4 +109,6 @@ The first gate asks for three dimensions of space, and those need four-dimension
 
 **The three-sphere was looked at on 28 December, and it stays put in.** [On paper](../on_paper/WHAT_A_PLACE_HOLDS.md) small worlds of moving links became spaces of nearly three dimensions when their only music was the list of all turns. That is one sentence in place of a list of numbers, but the sentence is not derived. No line leaves this page.
 
+**What a law without names cannot do, 28 December.** [On paper](../on_paper/GIVING_AND_RECEIVING.md#2-what-no-law-without-names-can-do) such a law can neither make a difference between names nor remove one. So it makes no neighbours from an even start, and a nearness that can change has to be in what the places hold. That is a condition on whatever is to strike line 1. No line leaves this page.
+
 In two dimensions of space plus time a [preferred slicing into moments is not needed](https://arxiv.org/abs/1307.5469), which is a hint that it might one day go.

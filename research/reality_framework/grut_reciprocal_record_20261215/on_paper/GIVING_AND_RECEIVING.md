@@ -75,3 +75,59 @@ It never falls below 0.75. And by section 2 it is the same at all times. *Whoeve
 - *"A shape once made is kept":* late, 2 answers at least 1.5 times as strongly as 3, which is opposite, and 3 at least 1.3 times as strongly as a place outside the ring, in at least four of six. *"No":* below 1.2 or below 1.1 in at least four.
 
 *Expected:* it passes, yes. It is kept, no. The law makes neighbours, no. A marked partner stays nearer, yes. The shape I do not know. *A few minutes.*
+
+## 7. The scores
+
+[Raw score](giving_and_receiving.json).
+
+| Question | Verdict | |
+|---|---|---|
+| Does a message pass? | **Yes** | All others together tell the cases apart by 0.18 to 0.58 |
+| Is it kept? | **No** | The late mean differs by 0.0001 or less |
+| Does the law make neighbours? | **No** | 2 and 3 answer alike, to all digits |
+| Does a marked partner stay nearer? | **Not decided** | It answers 4.9 to 36 times as strongly, but the control failed once |
+| Is a shape kept, once it is made? | **Yes** | In all six worlds |
+
+**On writing.** The message goes to everybody at once and to nobody in particular. A single receiver never sees more than 0.05 of it at 16 places and 0.03 at 24. *The larger the world, the less each one learns.* If the messages also differ in what the law keeps for ever, a receiver reads a lasting difference of 0.008 to 0.023. *That is no writing.* It was there from the start and has only spread.
+
+**On the marked partner.** I had demanded that the question alone, with the answer no, leaves 2 and 3 within a factor of 1.5. In one of six worlds 2 then answered 0.63 times as strongly as 3, where 0.67 was the limit. *So the question itself makes a small difference, and the rule says "not decided".* What is certain is what section 2 proves: who is who did not change by more than a part in a million million.
+
+**On the shape.** The next one in the ring answers 1.7 to 5.1 times as strongly as the one opposite, and that one 1.4 to 2.7 times as strongly as an outsider. The law did not make this, and does not take it away.
+
+## 8. What it means
+
+**1. Memory: only of who is who.** It is perfect, and it is dead. What lasts was never written, and what is written does not last. *With a closed and finite world and a law without names this cannot be otherwise.*
+
+**2. Neighbours: they are history and not law.** Something has to happen between two of them, and the law without names never brings that about by itself. *Once it has happened, it is never undone.*
+
+**3. Space: not here.** All shapes cost the same, and only rings could be formed.
+
+*And yet the law does make something.* It is the law of **two atoms and the distance between them.** All places together act as one arrow, with one length and one direction. *From giving and receiving comes one relationship, of the whole with itself. It does not come apart into many.*
+
+**What would be needed, and what we have for it.** By section 4 a nearness that can change must be in what the places hold, and two halves are too few to hold it. [Exact](hold_its_where.py):
+
+- **One giving and one receiving half have four states, and they are the four numbers of a turn.** *Settled* is the turn that does nothing.
+- With k halves on each side, all alike, a place has (k+1)² states. *That is the k-th entry in the list of all turns.*
+- **If a place may have any number up to m, it holds a spot on the sphere of all turns.** How alike two such spots are depends on nothing but the turn between them. The more halves, the sharper the spot, and the more of them can be told apart:
+
+| Halves on each side, up to | 1 | 2 | 4 | 6 | 12 |
+|---|---:|---:|---:|---:|---:|
+| How wide a spot is, in degrees | 136 | 89 | 54 | 39 | 21 |
+| Spots that can be told apart | 5 | 14 | 55 | 140 | 819 |
+
+*It is [the same list](SOUND_OF_ZERO.md#1-the-reviewers-route) as that of the tones.* So the list of all turns is what giving and receiving halves can hold, if a place may have as many as it likes. **This gives a reason for the list that does not come from any space.** The mathematics is known. In gauge theories on a lattice such a thing sits on every link. *What is new here is only what it is used for.*
+
+## 9. What it does not say
+
+1. *That the world must be like this.* A law could know names, or a mark could be made from outside. Both are against our first sentence.
+2. *That nothing can last in an infinite world,* or in one that is open. The proofs about messages need a finite one.
+3. *That halves in larger number find their places.* That they can hold a spot is exact. Whether they spread, and stay near to whom they are near, has not been tried. **And the sphere of turns is then the space, put in with the halves.** That is [von Weizsäcker's thought](WHAT_A_PLACE_HOLDS.md#2-the-music-is-a-list-of-turns) again.
+4. The scores are for one law and three values of b.
+
+## 10. The next question
+
+> **Let a place have as many halves as it likes.** The law shall know no names, and only ask how large the turn is from one place to another. Do the places spread out, so that each has its own spot? Do they have neighbours that can change? *And does it cost the world something to hold so much?*
+
+If yes, there is a world with places, neighbours and motion, made of nothing but halves that give and receive. If they all fall on one spot, or no spot stays sharp, giving and receiving are not enough.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

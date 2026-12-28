@@ -108,6 +108,6 @@ The third line is short enough to write down. Two laws in it are the simplest, a
 
 > **What does a world do that has only these two?** Does it write? Do some places come to be nearer to each other than others, though the law knows no near?
 
-*If yes, neighbours would come from nothing but giving and receiving.* If all places stay equally near for ever, then nearness has to be put in, and we would know it.
+**[Answered the same day](GIVING_AND_RECEIVING.md#8-what-it-means): it does not.** *If yes, neighbours would come from nothing but giving and receiving.* If all places stay equally near for ever, then nearness has to be put in, and we would know it.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
