@@ -76,14 +76,24 @@ The sum over tones adds to the strength of gravity, and what it adds grows with 
 
 **What a thing is by itself weighs as much as what it shares.** I began this month with [a principle about the between](FROM_THE_BETWEEN.md), and this may be its plainest form. *I have not derived it.* The three rows are different sums, and that one sentence covers them could be a gift of language. What speaks for it is that two of the three are exact, or as exact as one can measure.
 
-## 7. What is figured out, and what is not
+## 7. Why these forces? A first step
+
+A set of 16 does not allow just any forces. I went [through all](which_forces.py) that such a set allows and that contain the ones we know, up to the largest, SO(10). There are eight sizes. *How many families would balance each?*
+
+| Force carriers | 12, ours | 13 | 15 | 19 | 21 | 24, SU(5) | 25 | 45 |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Families** | **3** | 3.25 | 3.75 | 4.75 | 5.25 | **6** | 6.25 | 11.25 |
+
+**Only two come out whole:** ours with three, and SU(5) with six. There are not six families, at least not light ones. *So if there is a set of 16, if it holds at least the forces we see, and if the balance is exact, then our forces and three families are the smallest world there can be, and nearly the only one.* Why a set of 16, and why at least these forces, is still put in. The 16 itself comes from [matter on the parts of space](WHAT_OTHERS_FOUND.md#3-matter-on-the-parts-of-space-themselves), if others are right about that.
+
+## 8. What is figured out, and what is not
 
 | | |
 |---|---|
 | **Has an answer now** | Why three dimensions. Why three families, *given the forces*. Why the rule for masses holds at rest and not for quarks. Why gravity's strength need not fit the forces |
 | **Has half an answer** | The masses of the leptons: one scale and one turn are left. One hand alone: in empty space |
-| **Has none** | **Why these 12 forces.** The masses of quarks. The mass of the Higgs. The strengths of the forces. Which pitches a world has. The sum over all worlds in real time |
+| **Has none** | **Why at least these forces.** The masses of quarks. The mass of the Higgs. The strengths of the forces. Which pitches a world has. The sum over all worlds in real time |
 
-**You asked me to figure it all out. I have not.** The question that carries most now is *why these forces.* If the 12 came out of something of ours, the three families would come with them.
+**You asked me to figure it all out. I have not.** The question that carries most now is *why at least these forces.* If the strong and the weak force came out of something of ours, the rest of section 7 would follow.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
