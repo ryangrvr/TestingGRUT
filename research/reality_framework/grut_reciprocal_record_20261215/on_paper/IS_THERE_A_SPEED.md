@@ -32,3 +32,21 @@ The sphere is closed. A pulse that starts at one spot runs over it in all direct
 - **"One speed only if all kinds count alike":** the speeds of the four patterns differ by at most 12%. If the third kind counts half, only the third changes, as it should. With [the cost put in by hand](MOVING_NEIGHBOURS.md), where the kinds count differently, they differ by at least 20%. *"No":* there too they differ by at most 12%.
 
 *Expected:* four times yes. *Some minutes.*
+
+## 5. The score
+
+[Raw score](is_there_a_speed.json). **Not decided, no, no, not decided.**
+
+*The verdicts stand.* What went wrong can be seen in [the single worlds](is_there_a_speed_runs.json). Up to a time of about 2.8 all eight follow the wave that the reviewer foretold, one like the other, and the copies in which the push goes over only once show nothing of the kind. **After that small differences run away.** A push of one part in a hundred thousand has become tens of thousands of times as large at time 4. *That is the butterfly of chaos, and it is in every crowd of this kind.* I had read just there, from 2.4 to 3.6, and for the slowest pattern up to 4.
+
+*The three faster patterns were read before that.* Their speeds were 0.94 to 0.98 in all worlds, and with the third kind counting half only the third had changed.
+
+## 6. The test again *(frozen)*
+
+**This section was pushed before its test was run.** [Program](a_speed_again.py). *It is a second try, and to be read as one.* New seeds, at 285 places and at 506, a size I have not looked at. All is read before a time of 2.4.
+
+- *The pitch* is taken from the time after which the world is back for the first time, which is half a swing.
+- *The pulse* is taken from the hollow at 60 and 90 degrees and from the crest that runs before it at 150 and 180.
+- **The limits are the same as in section 4.** Only for the cost put in by hand I ask that the speeds differ by at least 12%, and not 20. In section 5 they had differed by 6 to 13%, less than in the pilot.
+
+*Expected:* yes three times, and for the last I am not sure.
