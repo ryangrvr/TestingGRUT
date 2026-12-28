@@ -45,7 +45,7 @@ A covariant continuum candidate now puts organization, a retained strain record 
 
 **The first scene with several parts at once** passed a test fixed in advance. Worlds grown from tones alone were given a direction to remember. They kept it as long as the space they had become, within 5 percent at 240 places. A test of whether one full turn is remembered while two come undone was not decided.
 
-**The hole in the middle.** In the first six steps things happen and there is no space. In the next two there is a space and nothing happens in it. And the first speak of contacts, while the seventh says that contacts are only a drawing. No calculation yet shows a world that grows its own space by writing its own records.
+**The hole in the middle.** In the first six steps things happen and there is no space. In the next two there is a space and nothing happens in it. [One world with both][Film-Page] now exists. Its links carry arrows and move, every place gives as much as it receives, and the only law is that all places hear the same given music. It grows place by place. In a test fixed in advance it did three things at once. It became a space, a solid or a sheet as the music had it, two thirds and four fifths of the way from a network to a real one. It wrote the direction of its first ten places into places that were born blank. And it kept what it held nearly as long as a real space with fixed links. *What this does not show is as important.* Without the music there is no space, and the music is put in. A plain network writes and keeps as well, so here memory does not need the space. And the links do not feel what the places hold. So the world does not yet grow its space by writing its records. One thing was learned on the way: a world keeps its first record only if it grows everywhere at once.
 
 *There is no confirmed prediction that is ours alone.* The older models follow below, and the steps above are told in full further on.
 
@@ -3212,7 +3212,8 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Links-Page]: https://github.com/ryangrvr/TestingGRUT/blob/aa95803f6701fa5e656cf3c90f0244a9cf120a58/research/reality_framework/grut_reciprocal_record_20261215/on_paper/LETTING_GO.md
 [Fact-Page]: https://github.com/ryangrvr/TestingGRUT/blob/d87f9791d8cf38d0c62bc88b922f6a862920ed68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/LASTING_FACT.md
 [Round-Page]: https://github.com/ryangrvr/TestingGRUT/blob/d87f9791d8cf38d0c62bc88b922f6a862920ed68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/GOING_ROUND.md
-[Whole-Page]: https://github.com/ryangrvr/TestingGRUT/blob/e4c3b21f3fd6fb1dd109048211b68d2a3aab073e/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_WHOLE.md
+[Whole-Page]: https://github.com/ryangrvr/TestingGRUT/blob/4273f04ce14449f4f30132704b66015a3b54618a/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_WHOLE.md
+[Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/4273f04ce14449f4f30132704b66015a3b54618a/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
 [Ticket-Score]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/ticket.json
