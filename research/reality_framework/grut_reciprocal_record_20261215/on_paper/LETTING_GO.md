@@ -43,3 +43,44 @@ If the record is not kept by staying together, perhaps it is kept by **letting g
 *Rule.* **"It lets go and remembers":** in at least one setting the same three pairs are apart in 30 of 100, and the receiver is right in 80 of 100 of these. **"It forgets":** in all settings they are apart in fewer than 5 of 100, and the receiver differs by less than 5 in 100 between source on and off. Else "not decided".
 
 *Expected,* from pilots at other settings: **it forgets.** They were apart in 1 of 100, and the receiver stood at 0.41 and 0.39, where chance gives 0.40. *It can say otherwise:* with slow links, which I have not looked at, there may be time to part. *A minute and a half.*
+
+## 5. The score
+
+[Raw score](letting_go.json). **It forgets.** In all ten settings.
+
+| In the long run | Found | Asked for, to call it a memory |
+|---|---:|---:|
+| The same three pairs apart, best of ten settings | 0.8 in 100 | 30 |
+| Receiver settled, source on, range | 39 to 42 | |
+| Receiver settled, source off, range | 38 to 40 | |
+| Largest trace of the source in the receiver | **2.5** | 5 or more |
+| Chance | 40 | |
+
+*So my guess was wrong.* A written record does not make its writer let go. There are 4,464 ways to lay the links and one of them is the one I hoped for. Links that can move wander off into all the others, and take the record along.
+
+## 6. What does remember
+
+*This was read after the score. It is a hint and not a result.*
+
+Look at the kind of shape, and not at who is in it. With the reviewer's rule and slow links:
+
+| In the long run, slow links | Source on | Source off |
+|---|---:|---:|
+| **The same double star,** the same six in the same roles | 2% | 1% |
+| **Any double star** | **62%** | **36%** |
+
+**The one we started with is lost. The kind stays, and it still tells whether there was something to write.** With faster links the gap is smaller, 22 against 15. If every link exchanges, it goes the other way at most prices, so this hangs on the rule.
+
+*It fits the first sentence.* In a world that prefers nobody, "which of the six" is a name, and [names are ours](DOORS.md). A record made of names was never safe there. **What can last is what can be said without names:** a shape, a count, a size. What keeps it here is the sharing-out of energy, which cannot change in a closed world.
+
+## 7. Where this leaves the question
+
+> *Can the act of recording stabilize the relationships that made it possible?*
+>
+> **The act, yes. The finished record, no.** And what survives is the kind of relationship, and not who was in it.
+
+**Next:** a record that is written in a *shape* from the start. The source is a shape, the receiver is a shape, and no one is named. Six are too few for that, because two shapes have to fit side by side. *It can be asked with ten or twelve,* and it can say no.
+
+*What is assumed in this world:* one arrow more in or out at each place, the rule for a third, the price of a link, and how the state is prepared. Those are the reviewer's own words, and they stand.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

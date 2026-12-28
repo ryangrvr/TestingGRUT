@@ -75,6 +75,6 @@ All checks passed. *Quiet and restless are apart by 21 in 100, at all three sett
 ## 6. What is left
 
 1. **Why is the room quiet at the start?** That is the old question of why the beginning was orderly. Nothing here answers it.
-2. **Why is there unevenness?** Section 2 says that almost any will do, and that none will not. The next step would be to make *who touches whom* a part of the zero as well, and not something given to it. Then the whole can prefer nothing while every part of it is uneven.
+2. **Why is there unevenness?** Section 2 says that almost any will do, and that none will not. The next step would be to make *who touches whom* a part of the zero as well, and not something given to it. Then the whole can prefer nothing while every part of it is uneven. *Done the same day by the reviewer: [it works](LETTING_GO.md), with assumptions, and it does not remember who was in it.*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
