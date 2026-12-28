@@ -48,3 +48,29 @@ The last one is the furthest out. It goes beyond what is accepted, but does not 
 - If a contact between two things is ever found that can be exactly neutral at the lowest level, the first sentence is wrong.
 
 Meaning is not something a test can give. What a test can do is throw out a wrong picture. That is all the authority this page has.
+
+## 5. The first record
+
+*Added on 28 December, after a thought of the owner:* nothing kept realizing that it was something, with no record of it, again and again, until the realization could hold. **What we have proven fits that, with one change.**
+
+**Count the states.**
+
+| States | What there can be | What becomes of it |
+|---:|---|---|
+| 1 | Nothing | Nothing |
+| 2 | Nothing, and something | It can only go back and forth. *No trace can be left* |
+| **3** | Nothing, something, and **something that is held** | **The first record** |
+
+That two are not enough and three are is [a theorem](../live_closure/FOUNDATION.md), for a world that can be run backwards and has nothing outside it.
+
+**The change: the tries cannot add up.** If no try leaves a record, then a first, a second and a third try are the same thing. 0 × 1, 0 × 2 and 0 × 3 are all 0. *So "how many times?" has no answer, and there was no waiting,* because nothing was there to count or to wait. It is enough that a third state is possible at all. Seen from inside, the first try that holds is the first that ever was.
+
+**What does add up is holding.** Let the states stand in a row: nothing, something, held once, held twice, and so on, each going over into the next and back. For how much of the time is it nothing again? [Exactly](first_record.py) 1.5 divided by one more than the number of states:
+
+| States in the row | 2 | 3 | 10 | 30 | 100 |
+|---|---:|---:|---:|---:|---:|
+| Nothing again | 50% | 38% | 14% | 5% | 1.5% |
+
+*So it does begin as a flicker, and becomes lasting as more and more holds it.* The row is a simple picture, chosen by me. That more holders make it more lasting is general.
+
+**What this does not say.** It does not say why there is a rule by which nothing can go over into something. That is assumed. And it does not say what the fundamental parts are. This section is a reading of a theorem, and not a new result.
