@@ -60,7 +60,7 @@ If the record is not kept by staying together, perhaps it is kept by **letting g
 
 ## 6. What does remember
 
-*This was read after the score. It is a hint and not a result.*
+*This was read after the score. It is a hint and not a result.* **Shut the same day:** the reviewer showed that [it was only energy](LASTING_FACT.md#1-the-hint-is-shut).
 
 Look at the kind of shape, and not at who is in it. With the reviewer's rule and slow links:
 
@@ -79,7 +79,7 @@ Look at the kind of shape, and not at who is in it. With the reviewer's rule and
 >
 > **The act, yes. The finished record, no.** And what survives is the kind of relationship, and not who was in it.
 
-**Next:** a record that is written in a *shape* from the start. The source is a shape, the receiver is a shape, and no one is named. Six are too few for that, because two shapes have to fit side by side. *It can be asked with ten or twelve,* and it can say no.
+**Next:** a record that is written in a *shape* from the start. The source is a shape, the receiver is a shape, and no one is named. Six are too few for that, because two shapes have to fit side by side. *(That was wrong: [six are enough](LASTING_FACT.md#2-a-message-made-of-relationships).)* *It can be asked with ten or twelve,* and it can say no.
 
 *What is assumed in this world:* one arrow more in or out at each place, the rule for a third, the price of a link, and how the state is prepared. Those are the reviewer's own words, and they stand.
 

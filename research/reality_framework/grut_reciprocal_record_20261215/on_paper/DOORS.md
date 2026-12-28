@@ -26,7 +26,7 @@
 | Directions | 1 | 2 | **3** | 4 | 5 |
 | Turns | 0 | 1 | **3** | 6 | 10 |
 
-**Three, and no other number.** *The count is old. That our contact needs it I had not seen.* In more dimensions a turn can still be tied to a direction by extra rules. Here no extra rule is asked for. **What would shut it:** a contact that works with two separate things on it.
+**Three, and no other number.** *The count is old. That our contact needs it I had not seen.* In more dimensions a turn can still be tied to a direction by extra rules. Here no extra rule is asked for. **What would shut it:** a contact that works with two separate things on it. *Added the same day: [a second reason](LASTING_FACT.md#6-two-reasons-for-three), from memory, gives at least three.*
 
 ## 3. Door B: one hand alone
 
