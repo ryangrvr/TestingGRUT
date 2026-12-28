@@ -53,6 +53,8 @@ The sum over tones adds to the strength of gravity, and what it adds grows with 
 
 ## 5. What must not be found
 
+*Corrected on 28 December, at night:* these lines rest on one number only, the strength of gravity. [Taken at its word the step fails for other numbers](WHICH_CUT.md#9-what-i-take-back), so they are not consequences of our first sentence.
+
 *This is the part I like best.* The balance is easily upset. **So the theory now forbids things:**
 
 | Must not exist, at any pitch | Because |

@@ -30,6 +30,7 @@ With that every page falls into its place.
 3. In every piece all together is zero.
 4. **Nothing depends on how we cut.**
 5. One unit of size.
+6. *Added on the same night:* **both sides of a wall see the same shape,** for our world. [The seven places](WHICH_CUT.md#1-seven-places) showed that size alone is not enough.
 
 *That is all for a world with two directions of space and time. For ours a sixth is needed, and it is missing. See section 8.*
 
@@ -68,9 +69,9 @@ where the turns are those of the body with these edges, and V is its volume. *Si
 
 ## 5. Gravity
 
-*In two directions of space and time the model is finished.* All sums can be done, the weights are fixed, matter bends space, and there is no gravity over a distance and no ripple, as Einstein's law has it there too.
+*In two directions of space and time the model is finished.* The sums over a cut can be done and the weights are fixed (*corrected:* for whole worlds [the sums need care](https://arxiv.org/abs/0803.3319) and do not always exist), matter bends space, and there is no gravity over a distance and no ripple, as Einstein's law has it there too.
 
-*In our world,* with three directions of space, I have the law for large sizes: size times turn, and contacts that agree only on their size. [Tested in real time](REAL_TIME.md#6-the-scores) on spacetimes without order it gives Einstein's answer to every kind of push, within 0.14 percent at worst, and ripples with the speed of light within 0.05 percent.
+*In our world,* with three directions of space, I have the law for large sizes: size times turn, and contacts that agree only on their size. (*Corrected on the same night:* [that version is out.](WHICH_CUT.md#2-what-the-sentence-asks-for) It gives Einstein's law for long waves, but it depends on how one cuts. Contacts have to agree on their shape. That version had passed the test in real time as well, except that its speed was not decided.) [Tested in real time](REAL_TIME.md#6-the-scores) on spacetimes without order it gives Einstein's answer to every kind of push, within 0.14 percent at worst, and ripples with the speed of light within 0.05 percent.
 
 ## 6. Write, send, read *(frozen)*
 
@@ -104,6 +105,8 @@ The reviewer asks if one and the same law lets someone inside write a difference
 | The ripple's speed against that of light | 0.0004% | 0.02% |
 | The pull of a resting mass against Newton's | 0.0007% | 0.004% |
 
+*Corrected on the same night.* The reviewer [found two gaps](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8166432467) in this test. It compares sizes without their sign, so that a mark the wrong way round would have passed. And at the pitches where it was read the law does not say what is cause and what effect. The numbers stand for what they are, the answer of the law to these pushes. *What follows here is shown only by [the new test](WHICH_CUT.md#8-the-scores).*
+
 **So one law writes, sends and remembers.** Space without order, cut at random, carries the news of a body that broke, and keeps a mark of it for ever. From the pull of a mass at rest one can say beforehand how large that mark will be. *Nothing was adjusted.*
 
 *What it does not say.* This is Einstein's law, and that it keeps such marks has been known since 1974. The test shows that **our** law has it, at large sizes and for weak ripples. The reader is not itself made of halves. It is a push in the calculation.
@@ -122,15 +125,15 @@ In two directions of space and time, sentence 4 fixes everything. *In three it d
 
 **The road is ours, the place is not.** A piece of space as four sides that are zero, overlaps as steps, weights from gluing: that is the theory of *spin networks and spin foams,* which goes back to Penrose, Ponzano and Regge and is being worked on by many. [Oriti's form of it](https://arxiv.org/abs/1110.5606) also treats the pieces as things without names. *I did not steer towards it.* I came there because each thing I had put in by hand turned out to be a part of it. That speaks for the sentences. **It does not make GRUT a new theory of gravity.**
 
-*What is added* is that sentence 4 is taken at its word for matter as well. **Nothing may depend on where we stop listening,** and so [matter and forces have to balance](WHERE_WE_STOP.md): 48 ends for 12 forces, three families. I have not found this put together with the pieces of space elsewhere. *The two uses of the sentence have not been derived from one another.* In the model an end is a side that nobody closes. Why there are 16 kinds of them, and just those forces, it does not say.
+*What is added* is that sentence 4 is taken at its word for matter as well. **Nothing may depend on where we stop listening,** and so [matter and forces have to balance](WHERE_WE_STOP.md): 48 ends for 12 forces, three families. (*Withdrawn on the same night as a consequence of the model, see [here](WHICH_CUT.md#9-what-i-take-back). What stays is a balance of numbers.*) I have not found this put together with the pieces of space elsewhere. *The two uses of the sentence have not been derived from one another.* In the model an end is a side that nobody closes. Why there are 16 kinds of them, and just those forces, it does not say.
 
 ## 10. How it can be refuted
 
-The balance of section 9 is a count to first order, with gravity's own ripples left out. **If it holds, each of these findings would end it:**
+The balance of section 9 is a count to first order, with gravity's own ripples left out. **If it holds, each of these findings would end it:** *(Corrected on the same night. The line on axions is wrong, and the others that rest on the count are weaker than I thought. [Why.](WHICH_CUT.md#9-what-i-take-back))*
 
 | Finding | Why | Who is looking |
 |---|---|---|
-| **An axion** | *New here.* It is a field that is protected by a shift, and so it cannot hold on to the bend of space. It would weigh as much as one more end: 49 for 12 | Searches for dark matter, now |
+| ~~An axion~~ | *Withdrawn.* An axion can be the phase of a field that holds on to the bend of space with just 1/6. Then it does not upset the count | |
 | A field that drove a swift growth at the beginning | The same, unless it holds on with just 1/6 | The search for ripples from the beginning. *If gravity alone can drive it, this does not count* |
 | A light neutrino without a weak charge, beyond three | 49 for 12 | Neutrino experiments |
 | A fourth family, a further force, the simplest superpartners | [The table](WHERE_WE_STOP.md#5-what-must-not-be-found) | Colliders |
@@ -162,6 +165,6 @@ The balance of section 9 is a count to first order, with gravity's own ripples l
 
 No part can answer that. A part has only five corners, and five places always lie on a sphere. *It is a matter between the parts.* That there is a factor of this kind, and that no weight of single parts can take it away, was [shown in 2014](https://arxiv.org/abs/1404.5288). I found the form above by guessing and then checking, and I have not seen it written so plainly. *It may well have been.*
 
-**What it suggests.** Our spacetimes [were always cut so](REAL_TIME.md) that no place lies inside the sphere of a body it does not belong to. Then the depth has one sign everywhere, and for given places there is only one cut. *So "nothing depends on how we cut" becomes "nothing depends on where we put the places",* and the weight that is missing is one for each place, made of its depths. **Whether such a weight exists for all places at once is the missing equation in a smaller form.** That is what I work on next.
+**What it suggests.** Our spacetimes [were always cut so](REAL_TIME.md) that no place lies inside the sphere of a body it does not belong to. Then the depth has one sign everywhere, and for given places there is only one cut. *So "nothing depends on how we cut" becomes "nothing depends on where we put the places",* and the weight that is missing is one for each place, made of its depths. **Whether such a weight exists for all places at once is the missing equation in a smaller form.** That is what I work on next. *[Done in part on the same night.](WHICH_CUT.md#4-one-formula-for-all-of-them)*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves for our world. B/C stands, with zero confirmed novel predictions.

@@ -1,6 +1,6 @@
 # Which cut?
 
-28 December 2026. The [one model](THE_ONE_MODEL.md) stands on the sentence *nothing depends on how we cut.* The reviewer has [put it to the test](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8166578189) with a world of seven places, and it failed. He has also shown that [my test of the lasting mark](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8166432467) would have passed a wrong answer, and that [my reason against axions](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8166596810) does not hold. *He is right in all three.* Sections 1 to 4 are exact. **Sections 5 and 7 were frozen and pushed before their tests were run.**
+28 December 2026. The [one model](THE_ONE_MODEL.md) stands on the sentence *nothing depends on how we cut.* The reviewer has [put it to the test](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8166578189) with a world of seven places, and it failed. They have also shown that [my test of the lasting mark](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8166432467) would have passed a wrong answer, and that [my reason against axions](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8166596810) does not hold. *They are right in all three.* Sections 1 to 4 are exact. **Sections 5 and 7 were frozen and pushed before their tests were run.**
 
 ## 1. Seven places
 
