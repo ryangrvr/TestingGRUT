@@ -56,7 +56,7 @@ The third yes is narrow: the difference between near and opposite is 1.60 times 
 *Looked at after the score* ([numbers](both_in_one_after.json)): four strengths of the law from a quarter to twice, and four spans of time.
 
 - **Near against blind** lies between 1.27 and 1.64 with any number, and between 0.99 and 1.25 with one half. *That holds everywhere I looked.*
-- **Near against opposite** is not as clear. At twice the strength it is 1.15 to 1.42 with any number and 1.48 to 1.62 with one half. *There the order is turned round, and the third yes would have been a no.* It holds for the strength that was fixed, and for weaker ones nearly always.
+- **Near against opposite** is not as clear. At twice the strength it is 1.15 to 1.42 with any number and 1.48 to 1.62 with one half. *There the order is turned round, and the third yes would have been a no.* At half the strength and at the one that was fixed, any number is ahead at all times. At a quarter the two are about even.
 - With the other sign of the law near is still more frequent than blindly, 1.25 times, but hardly more than opposite.
 
 ## 6. What it means
