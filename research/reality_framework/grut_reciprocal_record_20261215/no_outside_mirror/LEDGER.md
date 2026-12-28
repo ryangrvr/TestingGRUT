@@ -107,4 +107,6 @@ The first gate asks for three dimensions of space, and those need four-dimension
 
 **The rule for chances was tested against the first write, and line 12 stays.** [On paper](../on_paper/CHANCES.md), the form of the Born rule follows if a record comes out one way or the other, with a chance that the state fixes. The first write does not supply that. It does rule out the one case in which the form would stay open, because a record needs three states and that case has two.
 
+**The three-sphere was looked at on 28 December, and it stays put in.** [On paper](../on_paper/WHAT_A_PLACE_HOLDS.md) small worlds of moving links became spaces of nearly three dimensions when their only music was the list of all turns. That is one sentence in place of a list of numbers, but the sentence is not derived. No line leaves this page.
+
 In two dimensions of space plus time a [preferred slicing into moments is not needed](https://arxiv.org/abs/1307.5469), which is a hint that it might one day go.

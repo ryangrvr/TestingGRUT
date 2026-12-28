@@ -1,5 +1,5 @@
-"""A road that was tried and did not hold. For WHAT_A_PLACE_HOLDS.md, section 2. Places hold a turn, a direction or a phase. Links join like with like, by the sum over all turns up to a last one. No two places may be alike. In the first rounds it looks like a space. Later the shortcuts come.    python two_roads_pilot.py"""
-import sys,os,time;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));sys.argv=['x','n'];import one_film as o;np=o.np
+"""A road that was tried and did not hold. For WHAT_A_PLACE_HOLDS.md, section 2. Places hold a turn, a direction or a phase. Links join like with like, by the sum over all turns up to a last one. No two places may be alike. In the first rounds it looks like a space. Later the shortcuts come.    python two_roads_pilot.py         the first rounds\npython two_roads_pilot.py long    left alone for longer, from two opposite starts"""
+import sys,os,time;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));LONG='long' in sys.argv;sys.argv=['x','n'];import one_film as o;np=o.np
 from scipy.sparse.csgraph import connected_components
 # D: how many numbers it takes to say what a place holds. 1 a phase, 2 a direction, 3 a turn
 SH={3:lambda L:(L+1)*(L+2)*(2*L+3)//6,2:lambda L:(L+1)**2,1:lambda L:2*L+1}
@@ -59,6 +59,29 @@ def run(j):
         w.places(rng,.6*w.N**(-1/D)*2);w.links(rng,30*w.N)
         if s in(sw//2,sw-1):out.append(look(w))
     return j,out,round(time.time()-t)
+def series(j):
+    D,L,start,seed,sw=j;t=time.time();rng=np.random.default_rng(seed);w=W(D,L,rng,True,True);w.feel=False
+    for _ in range(15):w.places(rng,1.2*w.N**(-1/D))# places alone first, so that no two are alike
+    if start=='near':# links between the nearest, as far as two in and two out allow
+        K=w.K;
+        for T in np.geomspace(1,.02,30):
+            for _ in range(20*w.N):
+                i,k=rng.integers(len(w.L),size=2);a,b=w.L[i];c,d=w.L[k]
+                if len({a,b,c,d})<4 or w.A[a,d] or w.A[c,b]:continue
+                X=w.x@w.x.T if _==0 else X;g=(X[a,d]+X[c,b]-X[a,b]-X[c,d])/T*3
+                if g>=0 or rng.random()<np.exp(g):
+                    for x,y,v in((a,b,0),(c,d,0),(a,d,1),(c,b,1)):w.A[x,y]=w.A[y,x]=v
+                    w.L[i],w.L[k]=(a,d),(c,b)
+    w.feel=True;out=[]
+    for s in range(sw):
+        w.places(rng,1.2*w.N**(-1/D));w.links(rng,20*w.N)
+        if s%5==4:q=look(w);out.append((q['between'],q['music'][3],q['parts'],q['sum']))
+        if time.time()-t>50:break
+    z=np.array(out,float);h=len(z)//4;return j,w.N,len(z)*5,[tuple(z[i*h:(i+1)*h].mean(0).round(2)) for i in range(4)],round(time.time()-t)
+if __name__=='__main__' and LONG:
+    with o.Pool(4) as p:
+        for r in p.imap(series,[(3,6,'far',1,400),(3,6,'near',2,400),(2,11,'far',1,400),(2,11,'near',2,400)]):print(r[0],[tuple(map(float,x)) for x in r[3]],flush=True)# how far from a network to a real space, music at the fourth height over that of a real space, parts, length of the sum, in four stretches of time
+    sys.exit()
 if __name__=='__main__':
     J=[(3,4,True,True,1,60),(2,7,True,True,1,60),(1,27,True,True,1,60),(3,4,True,False,1,60),(3,4,False,True,1,60),(3,6,True,True,1,40),(2,11,True,True,1,40)]
     with o.Pool(4) as p:

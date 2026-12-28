@@ -40,3 +40,58 @@ So the two questions meet. What a place holds is made by the links. The links ar
 - *"Places keep what they hold only in a space":* how alike any two places are, compared before and after the exchange, agrees by at least 0.5 with either list, and by at least 0.3 more than without. 1 is all, 0 is nothing. *"No":* one of them is less than 0.1 above.
 
 *Expected* from two pilots of each: yes and yes. Turns 0.41 and 0.44 of the way, directions 0.85 and 0.80, no list −0.09. Kept: 0.74 and 0.61, 0.96 and 0.97, against 0.03 and 0.09. *Turns are the weak side of it, and it could fail there. Two minutes.*
+
+## 5. The scores
+
+**A. [An ordinary memory does not shape the space.](two_memories.json)** The steps differ by 0.3 and 0.7 percent, the lowest pitch by 5 percent, in worlds of 160 places. The links did feel it: they joined like with like more often. *It made no difference to the shape.*
+
+**B. [The list makes the space: yes. Places keep what they hold only in a space: yes.](holds_a_turn.json)**
+
+| At 140 places, four worlds each | All turns | All directions | No list |
+|---|---:|---:|---:|
+| Dimension, from 50 places on | **2.8** | **2.2** | 3.7 |
+| *The same for real solids and sheets* | *2.6* | *2.1* | |
+| How far from a network to a real space | **0.47** | **0.79** | −0.06 |
+| **What places hold of each other, after every link was exchanged twice** | **0.64** | **0.96** | **0.05** |
+
+*[Looked at after the score](holds_a_turn_after.py):*
+
+- **Was it fair?** Without a list a few more links had changed for good. So the same again, stopped when exactly as many of the first links were left, 45 percent ([numbers](holds_a_turn_fair.json)). Kept with turns 0.66 to 0.73, with directions 0.70 to 0.90, without a list 0.08 to 0.14. *It was fair.*
+- **Does it last as the world grows?** Four worlds of turns up to 204 places ([numbers](holds_a_turn_bigger.json)). They are 0.48 to 0.58 of the way, more than at 140, and keep 0.80 to 0.83.
+
+## 6. What it means
+
+**Memory does need the space, if what is remembered is where one stands to the others.** That was missing in One film, where a plain network remembered just as well. There all places held *the same.* Here every place holds something of its own, and it means something only towards the others. In a network this is gone when the links are gone. **In a space the links can be exchanged again and again, and most of it is still there.** *So a space is what a web of relationships must be if they are to outlast the single links that carry them.*
+
+**The music is no longer a list we took from somewhere.** It is one sentence: *all turns, each as often as it has ways to be told.* The three dimensions are in it. The set of turns has three, since a turn takes three numbers to say, and so the world has three. With directions in place of turns it has two.
+
+**Why turns and not directions?** *Here zero comes back.* If a whole is to add up to nothing, then what the places hold must be such that it can be added and undone. Among all spheres just three can do that. *This is [known since the 1940s](https://arxiv.org/abs/1612.06373):*
+
+| What is held | It is | Dimensions |
+|---|---|---:|
+| Yes or no | Two points | 0 |
+| How far round | A circle | 1 |
+| **A turn** | **The three-sphere** | **3** |
+
+Directions are not among them. One cannot add two directions and get a third. *There is no 2, and nothing above 3.* So zero, then a going-round, then a space of three dimensions, and it ends there. **That is the order in which the idea was first told here, from nothing to one dimension to a world.** It is a third argument for three, besides [the two we had](LASTING_FACT.md#6-two-reasons-for-three), and it needs neither of them.
+
+## 7. What it does not say
+
+1. **An ordinary memory does not shape the space.** That was the question asked, and the answer is no. Only what *makes* the music shapes it. *A fact, once written, lies in the world like a stone.* Matter that bends space is not in this world at all.
+2. **Turns are the weak side.** 0.47 and then about 0.5 of the way is half a space. The four lowest tones are not clearly apart from the next ones, as they are in a real solid. And how evenly the places hear them is hardly better than without a list, 0.18 against 0.23, where a real solid has 0.09. *That every place holds a turn is roughly true for turns. It is nearly true for directions.*
+3. **One sentence is still put in:** that the music of the world is the list of all turns. It is shorter than a list, and von Weizsäcker's thought. It is not derived.
+4. **"A sphere" is put in as well,** by asking that every place hears one set of lowest tones equally loud. There are other things that can be added and undone, a torus for instance, or the turns of the strong force. The table says something about spheres only.
+5. **It is a closed world,** a three-sphere. [Data lean slightly the other way](REALITY.md). If space turns out to be open, this falls.
+6. It is not a quantum world, and it has no matter and no light.
+
+## 8. Where that leaves us
+
+The [five things that are put in](THE_WHOLE.md#9-what-has-to-be-put-in-all-of-it) become *four and a sentence.* The third was a list of pitches. The first says that there are turns, and the list now follows from it, if the sentence holds.
+
+**The next question is then very clear:**
+
+> *Why should a world hear all turns, each as often as it can be told?*
+
+There is a hint. This is what one hears of a thing about which **nothing is known:** each way as likely as any other. *Zero that prefers nothing.* If the list of all turns is only the sound of having no preference, the sentence is not put in any more. **It would be the same sentence with which everything began.** That is to be shown and not to be hoped.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

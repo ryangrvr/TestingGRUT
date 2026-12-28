@@ -18,7 +18,7 @@
 | 4 | **Something is always on its way** | What holds a relationship together is [the writing, and not the written](LETTING_GO.md#2-what-holds-the-double-star-together). A [phase](GOING_ROUND.md#2-what-this-phase-is) is a change under way | *Exact,* in small worlds |
 | 5 | **It needs room to last** | A row forgets. A yes needs two dimensions, a [direction](LASTING_FACT.md#6-two-reasons-for-three) three, and in a wild world so does [a going-round](GOING_ROUND.md#6-the-score) | *Known physics,* tested here for our use |
 | 6 | **So space has three dimensions** | And only in three are there [as many turns as directions](DOORS.md#2-door-a-why-three), which a contact needs | *Two arguments* that meet |
-| 7 | **Space is music** | A world is [tones that agree](WORLD_FROM_TONES.md). Places and distances follow. [Cells are only a drawing](TONES_NOT_CELLS.md) | *Tested,* for worlds that grow. The pitches are put in |
+| 7 | **Space is music** | A world is [tones that agree](WORLD_FROM_TONES.md). Places and distances follow. [Cells are only a drawing](TONES_NOT_CELLS.md) | *Tested,* for worlds that grow. The pitches were put in. *Since then:* [the list of all turns is enough](WHAT_A_PLACE_HOLDS.md) |
 | 8 | **Its bending is gravity** | A change counts as [size times turn](LAW_OF_STEPS.md). That is Einstein's law, [in real time as well](REAL_TIME.md) | *Tested,* for long waves |
 | 9 | **Matter and forces balance** | Nothing may depend on [where we stop listening](WHERE_WE_STOP.md). Then 12 forces ask for exactly three families | *Exact count,* to first order, with things left out |
 | 10 | **What a thing is weighs as much as what it shares** | The hop of an end, the masses of electron, muon and tau, matter against forces: [one half each](WHERE_WE_STOP.md#6-one-rule-three-places) | *Seen three times,* not derived |
@@ -115,7 +115,7 @@ The parts have never been on stage together. In steps 1 to 5 something happens, 
 
 1. There are turns, and quantum rules for them.
 2. Nothing outside prefers one over another.
-3. The list of pitches.
+3. The list of pitches. *([Now one sentence](WHAT_A_PLACE_HOLDS.md#6-what-it-means): all turns, each as often as it has ways to be told.)*
 4. At least the strong, the weak and the electric force, and sets of 16.
 5. A quiet beginning.
 

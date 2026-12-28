@@ -82,7 +82,7 @@ The hole in the middle is no longer empty. *There is a world in which things hap
 
 > *Let the links feel what the places hold.* Then ask whether a world that has something to remember becomes a different space from one that has nothing.
 
-If it does, memory shapes space, and that would be ours. If it does not, space is a stage and nothing more. *That can be tested in this same world, and it takes minutes.*
+If it does, memory shapes space, and that would be ours. If it does not, space is a stage and nothing more. *That can be tested in this same world, and it takes minutes.* **[Done the same day](WHAT_A_PLACE_HOLDS.md#5-the-scores):** an ordinary memory does not shape the space. But places keep what they hold of each other only in a space, and the music can be one sentence in place of a list.
 
 And above it stands the question that has been there since the first page on tones: **where does the music come from?**
 
