@@ -77,3 +77,68 @@ A cut by **empty spheres** is one in which no place lies inside the sphere of a 
 *What is put in:* which way cause goes. That is one sign, and the law does not choose it. *The sheet is flat, and so the mark does not get weaker with distance. A small source has not been tried.*
 
 *Expected* from one pilot: yes.
+
+## 8. The scores
+
+**No jump if shapes agree: yes.** [Raw score](no_jump.json), 60 worlds.
+
+| How far the answers of the outside differ | Two for four, 28 worlds | Three for three, 32 worlds |
+|---|---:|---:|
+| **Shapes agree** | 0.000001, at most 0.0006 | 0.0000008, at most 0.00005 |
+| Only sizes agree | 0.08, at most 7 | 0.10, at most 9 |
+| *Shapes agree, real time* | 0.000005, at most 0.0006 | **0.002, at most 0.10** |
+
+*The first number is the middle one.* What is left with shapes is of the size of the push, a millionth. The last line is what I had said beforehand: in real time the exchange of three for three jumps.
+
+**Cause first: yes.** [Raw score](cause.json).
+
+| 12 worlds, distances 30, 45 and 60 | Wanted | Found |
+|---|---:|---:|
+| The mark that stays, with its sign | +0.5 | **+0.4998 to +0.5002** |
+| Before the news can arrive | 0 | at most 0.005 |
+| Half of the change, off the time of light | 0 | at most 0.03 |
+| Drift afterwards | 0 | at most 0.001 |
+| Controls that pass, of 15 | 0 | **0** |
+
+11 of 12 worlds were good. In the twelfth the mark was right as well, but it has *a note of its own* at short waves, with a swing of about ten steps, where the two shapes of a ripple mix. Einstein's law has no such note. It is a small world of 16 places. *What such notes mean I do not know.*
+
+**So the mark is there, with the right sign, after its cause and not before, and it stays.** That repairs what was missing in [the first test](THE_ONE_MODEL.md#7-the-score). It is still weak ripples, a flat source, and a chosen direction of cause.
+
+## 9. What I take back
+
+1. **Contacts that agree only on their size.** That version is out, by the reviewer's seven places.
+2. **Axions.** I had written that finding one would end the theory. The reviewer has a counterexample: an axion can be the phase of an ordinary field. That field can hold on to the bend of space with just the strength that does not upset the count.
+3. **Three families as a consequence.** I had derived them from *nothing depends on where we stop listening.* That step was taken at its word for one number only:
+
+| With 48 ends, 12 forces and one Higgs | Sum | |
+|---|---:|---|
+| The strength of gravity | **0** | *I had used this one* |
+| The energy of empty space | −68 | I had named it, and gone round it |
+| The square of the bend of space | **+292** | *I had not looked* |
+
+*In the last line every kind of matter counts with the same sign.* So it can never be zero, whatever matter there is. **Taken at its word the sentence would forbid all matter.** Then one has to say why it should hold for the strength of gravity alone, and I cannot. *48 ends for 12 forces stays as a balance that is found, and is not explained.* With it all that rested on it is no longer foretold: no fourth family, no further force, no fourth light neutrino. The reviewer adds that putting parts together says nothing about how many kinds there are, since any number of copies goes together as well as one.
+
+**That leaves the theory without matter content.** It says how matter enters, as a turn that does not close, and not which.
+
+## 10. Where this leaves the one model
+
+*Stronger:*
+- There is one law for our world, and no longer two versions. It is the one with shapes.
+- It is known exactly what a cut can change: curvature squared, times one number. Where time is like space, there is one cut for given places, and it changes over without a jump.
+- News travels with light, in the right order, and leaves its mark.
+
+*Weaker:*
+- One more thing has to be put in: that both sides see the same shape.
+- The families are no longer explained.
+
+*Open:*
+- **In real time there is no cut without a jump.** Turning time at the end goes round this, and does not solve it.
+- **More places.** The outside no longer notices which cut is used, but it does notice how many places there are, by curvature squared. *"Nothing depends on how we cut" is fulfilled for the cut, and not for the places.*
+- I had hoped that the cut by empty spheres is also the one that costs least. *With 7 and 8 places it always was so, with 9 often not.* So the law does not choose it by itself.
+- The weights for small sizes.
+
+## 11. What comes next
+
+*The one thing that was put in tonight should be the next to go.* **What does it mean for halves that two pieces see the same shape at a wall?** A wall between two pieces has three edges, and a shape is two numbers more than a size. In a piece made of halves these two numbers cannot both be known at once, since [the order of two contacts matters](ONE_TWO_THREE.md#4-before-and-after). So the two sides cannot agree exactly, but only as well as that allows. *That may say how large the smallest curvature is.* It can be calculated for small pieces.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
