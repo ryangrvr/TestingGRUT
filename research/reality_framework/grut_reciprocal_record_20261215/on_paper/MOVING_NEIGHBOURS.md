@@ -66,3 +66,69 @@ A place is at a turn x, and it moves. *Nothing tells it who is near.* The law ha
 - **"New partners take over":** after two crossings one looks who has come among the four most alike and who has left. *A little later, and with a fresh push,* a new one feels at least 5 times as much as an old one and as some other place, at both sizes. *"No":* at most twice as much.
 
 *Expected:* three times yes. *A few minutes.*
+
+## 7. The scores
+
+[Raw score](moving_neighbours.json). **Three times yes.**
+
+| What four partners have felt, of all that was felt | 14 places | 55 | **140** | **385** |
+|---|---:|---:|---:|---:|
+| **Rich world** | *0.84* | *0.87* | **0.89** | **0.89** |
+| Poor world | *0.84* | *0.45* | 0.26 | 0.13 |
+| Blunt world | | | 0.04 | 0.01 |
+| By chance | 0.31 | 0.07 | 0.03 | 0.01 |
+
+*In italics: the pilots.*
+
+| Rich world | 140 | 385 |
+|---|---:|---:|
+| Same partners after half a crossing | 0.37 | 0.37 |
+| after two | 0.13 | 0.13 |
+| after eight | 0.03 | 0.02 |
+| A **new** partner feels | **0.134** | **0.117** |
+| An old one | 0.008 | 0.014 |
+| Some other place | 0.003 | 0.000 |
+
+**So a world with a law that knows no names can have neighbours, and they change.** Each place has a few, as many in a large world as in a small one. They come and go, and who has come near is the one who answers. Nobody keeps a list.
+
+**It takes two things, and each alone is not enough.** Places must be rich enough to hold where they are, *and* the comparison must be sharp. In the poor world the neighbours dissolve as the world grows. In the blunt one there never were any.
+
+## 8. Is it fair to speak of a spot and a motion?
+
+The tests treat every place as if it had a definite spot. [For two places](two_places_exactly.py) one can solve the same law as a quantum thing, exactly, and compare. They come towards each other from 69 degrees, turn round and go apart:
+
+| Halves on each side, on average | Nearest | Spread there | *With a definite spot* |
+|---:|---:|---:|---:|
+| 2 | 44° | 26° | *20°* |
+| 9 | 31° | 14° | *20°* |
+| 29 | 24° | 7° | *20°* |
+| 94 | 21° | 4° | *20°* |
+
+**With about thirty halves or more it is fair.** With nine the places are blurred as widely as they are apart. *That is more than the tests assumed.* There a place in the world of 140 has up to six on each side in what the cost compares. To move as it did there it would have to have several times as many. *So the rich world must be richer still, or it is a quantum world, and that has not been solved.*
+
+## 9. What it means
+
+**1. Nearness is likeness.** Two places are neighbours if they hold nearly the same turn. That answers the question of the last page: *relationships that are marks on names are frozen, and those that are held can move.*
+
+**2. A large world needs rich places.** Each must hold more, the more places there are, as the third root of their number. *In a world of finite pieces with a fixed number of halves in each, space cannot grow without end. At some size the neighbours dissolve.*
+
+**3. Holding a spot means moving.** Halves are motion. So a world with sharp places is never at rest.
+
+**What it does not say:**
+
+- **Space does not come out of nothing here.** The reviewer asked if this is a derivation, or space put in under another name. *It is the second as to the stage, and the first as to the neighbourhoods.* The sphere of all turns comes with the halves, with its three dimensions, and I put the halves in. Who is near to whom, that there are few of them and that they change, was not put in.
+- *That two places cost something if they are alike* was put in, and so was that the comparison is sharp. Section 3 gives a reason for a blunt one only.
+- *Nothing is remembered here yet.* These worlds have neighbours. Whether a record lasts among neighbours that come and go is open.
+- It is a closed world, a three-sphere, as in [Reality](REALITY.md).
+
+## 10. The next question
+
+Two things were put in by hand: that alike places cost something, and that places are rich. *Both might be one.*
+
+A law without names cannot change what happens if two places exchange their names. For places that are all of one kind there are just two simple cases: nothing happens, **or the sign turns round.** In the second case *no two places can be alike at all.* That is the rule by which matter does not fall together. Then the places fill up the list of all turns from below, one after the other, and [each has to be as rich as the world is large](stock.py): 644 halves on each side for 140 places, and 2640 for 385. Nobody has to set it.
+
+> **If exchanging two places turns the sign round, do richness and distance come by themselves?** And is there a reason in our story for the sign? A place with one half more on one side than on the other would have it.
+
+*If yes, two of the assumptions of section 5 fall away.* If the neighbours are lost, since places that only avoid each other do not push each other, a cost is still needed, and we would know what it is for.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

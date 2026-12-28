@@ -128,6 +128,6 @@ It never falls below 0.75. And by section 2 it is the same at all times. *Whoeve
 
 > **Let a place have as many halves as it likes.** The law shall know no names, and only ask how large the turn is from one place to another. Do the places spread out, so that each has its own spot? Do they have neighbours that can change? *And does it cost the world something to hold so much?*
 
-If yes, there is a world with places, neighbours and motion, made of nothing but halves that give and receive. If they all fall on one spot, or no spot stays sharp, giving and receiving are not enough.
+**[Tried the same day](MOVING_NEIGHBOURS.md#7-the-scores): yes, if places are rich, the comparison is sharp, and alike places cost something.** If yes, there is a world with places, neighbours and motion, made of nothing but halves that give and receive. If they all fall on one spot, or no spot stays sharp, giving and receiving are not enough.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
