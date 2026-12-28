@@ -71,3 +71,62 @@ The parts have never been on stage together. In steps 1 to 5 something happens, 
 *Rule.* **"It remembers like the space it became":** for both kinds and all three sizes the time is between 0.75 and 1.33 of that in the real one. **"It does not":** that holds in no more than two of the six. Else "not decided". *Nothing is said* if the network at 240 is just as near for both kinds, for then the time tells nothing.
 
 *Expected,* from one pilot of each: yes. For solids 47, 76, 142 rounds against 43, 61, 172, and for sheets 31, 44, 81 against 31, 45, 83. *It can say no.* The network I have not looked at. *Three minutes.*
+
+## 7. The score of the first scene
+
+[Raw score](tones_remember.json). **It remembers like the space it became.** All six within the limits.
+
+| Rounds until half is forgotten | Grown from tones | Real space | Network |
+|---|---:|---:|---:|
+| **Solid,** 60 places | 45 | 49 | 53 |
+| 120 | 67 | 70 | 88 |
+| **240** | **152** | **160** | 174 |
+| **Sheet,** 60 places | 39 | 36 | 47 |
+| 120 | 49 | 56 | 95 |
+| **240** | **80** | **82** | 184 |
+
+**The music decides how well a world remembers.** Solids and sheets have the same number of contacts, and nobody told these worlds which they were to be. *From tones came neighbours, from neighbours came a space, and the space with more directions kept a direction twice as long.*
+
+*To keep in mind:* for solids the network is nearly as close, so that half of the test says little. The half that counts is the sheets, where a network remembers more than twice as long. The worlds are small. What they are to remember was put in, and the restlessness too.
+
+## 8. The director's notes
+
+**What works together.** *Nothing outside* runs through every scene. Zero, the first record, the even ring, the tones that are heard alike, the balance of matter and forces: each time a preference is forbidden, and each time something definite follows. That is rare, and it is the best thing here.
+
+**Where the film has a hole.** There are two halves.
+
+| The first half | The second half |
+|---|---|
+| Contacts, zero, records, links that move | Tones, space, gravity, matter |
+| **Things happen, and there is no space** | **There is space, and nothing happens in it** |
+| Six or eight contacts | Up to 960 places |
+| Lives on contacts | Says that [contacts are only a drawing](TONES_NOT_CELLS.md) |
+
+*The last line is a plain contradiction, and it is the most important one we have.* Section 7 is a first bridge. It carries a direction over a space that was grown, and no more. **Not one scene shows a world that grows its own space by writing its own records.** That is the film. Everything else is a part of it.
+
+**Three more things that do not fit yet:**
+- **Even or uneven?** A perfectly even world [stands still](RECORD_IN_ZERO.md#2-why-just-these-touches). Memory [asks for even rings](GOING_ROUND.md#4-what-would-make-it-last-exact). *The way out may be:* the whole is even, and its parts are not. In the world of moving links that works. In the large world nobody has shown it.
+- **Quiet or restless?** Records last in quiet. The reasons for three dimensions need restlessness. *Both can be true at once,* but why the beginning was quiet is open.
+- **Wave or cell?** Real time is solved for long waves only.
+
+**What I would cut.** The masses of quarks, the mass of the Higgs, the dark matter. We have nothing of our own to say about them yet. *And I would not build on step 10* until one of its three cases is derived.
+
+## 9. What has to be put in, all of it
+
+1. There are turns, and quantum rules for them.
+2. Nothing outside prefers one over another.
+3. The list of pitches.
+4. At least the strong, the weak and the electric force, and sets of 16.
+5. A quiet beginning.
+
+*Five, as I count, and some of them hide more than one thing.* The first is most of quantum theory. How many states a boost has, and that places ask their near neighbours, is borrowed along the way. Five days ago it was a page of [fifteen, and a list of numbers](../no_outside_mirror/LEDGER.md). That page was made for the older models, and its rule stands: a line leaves only if a law of nature is reached without it. *So this is a shorter list and not yet a success.*
+
+## 10. How one could catch it
+
+If the whole is right, then these are **not** there: a fourth family, a further force without its matter, the simplest superpartners, neutrinos without a right hand. The masses of the three neutrinos add up to 59 or 104 thousandths of an electronvolt, if they follow step 10. *Others say parts of this too.* There is no number yet that only we predict.
+
+## 11. The next scene
+
+**Let the links that move be heard.** Take the reviewer's world of moving links, and add the one rule that made spaces out of tones: *every place shall hear the same music.* Then ask three things of one and the same world. Does it become a space? Does it write? Does it keep what it wrote? *If all three are yes, the two halves are one film. If the first is no, they are two films,* and I would have to choose.
+
+No line of the ledger leaves. B/C stands, with zero confirmed novel predictions.
