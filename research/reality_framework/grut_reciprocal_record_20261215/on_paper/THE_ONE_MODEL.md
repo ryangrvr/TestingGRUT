@@ -147,8 +147,21 @@ The balance of section 9 is a count to first order, with gravity's own ripples l
 
 **The strongest result:** space, its volume, the law of its steps, the weights and the pull of matter come out of one sentence, *all together is zero,* and a second, *nothing depends on how we cut.* Four things that I had put in by hand are now worked out from these: the law of the steps, the weights, the third direction of a contact, and how matter enters.
 
-## 12. What comes next
+## 12. The smallest cut that goes wrong
 
-The missing equation, and nothing else. *There is one thing known about it that sounds like our first pages:* it belongs to what is between the parts. The first step is small and can be calculated. **Take the smallest cut that goes wrong, for weak ripples, and see what the weight between the parts must look like there.** If it has a simple form, that is a lead. If it does not, I will write that down.
+*I did not want to leave this as a next step.* Put one new place inside a body, so that it falls into parts. In a finished theory nobody could tell. How the law answers to that can be [worked out exactly](smallest_cut.py). Of the new edges only one combination is not a mere shift of the new place. *Its stiffness is*
+
+| Directions of space and time | Stiffness | Holds for |
+|---|---|---|
+| **Three,** where all is finished | the whole / (24 × the product of the parts) | 400 bodies by chance, to 10 digits |
+| **Four,** ours | the whole² × **depth** / (192 × the product of the parts) | 400 bodies by chance, to 10 digits |
+
+*"The whole" and "the parts" are volumes.* In three directions there is nothing else, and weights that stand on each body take it away. **In four there is one thing more:** the *depth* of the new place in the sphere through the five old ones, radius² − distance². It is zero if all six places lie on one sphere.
+
+> **All that separates the finished theory from ours is, in this smallest case, one question: do six places lie on one sphere?**
+
+No part can answer that. A part has only five corners, and five places always lie on a sphere. *It is a matter between the parts.* That there is a factor of this kind, and that no weight of single parts can take it away, was [shown in 2014](https://arxiv.org/abs/1404.5288). I found the form above by guessing and then checking, and I have not seen it written so plainly. *It may well have been.*
+
+**What it suggests.** Our spacetimes [were always cut so](REAL_TIME.md) that no place lies inside the sphere of a body it does not belong to. Then the depth has one sign everywhere, and for given places there is only one cut. *So "nothing depends on how we cut" becomes "nothing depends on where we put the places",* and the weight that is missing is one for each place, made of its depths. **Whether such a weight exists for all places at once is the missing equation in a smaller form.** That is what I work on next.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves for our world. B/C stands, with zero confirmed novel predictions.

@@ -50,3 +50,28 @@ The sphere is closed. A pulse that starts at one spot runs over it in all direct
 - **The limits are the same as in section 4.** Only for the cost put in by hand I ask that the speeds differ by at least 12%, and not 20. In section 5 they had differed by 6 to 13%, less than in the pilot.
 
 *Expected:* yes three times, and for the last I am not sure.
+
+## 7. The second score
+
+[Raw score](a_speed_again.json). **The wave: yes. A pulse travels: yes. It is handed on: not decided. One speed only if all kinds count alike: not decided.**
+
+| Speed of the pattern, over the one foretold | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| 285 places | 0.98 | 0.96 | 0.94 | 0.98 |
+| 506 places | 0.99 | 0.97 | 0.95 | 0.95 |
+| *The third kind counts half, 285 and 506* | 0.99 | 0.96 | **0.67, 0.68** | 0.99, 0.95 |
+
+| The pulse | 60° | 90° | 150° | 180° |
+|---|---:|---:|---:|---:|
+| 285 places, at time | 1.14 | 1.74 | 1.66 | 1.82 |
+| 506 places | 1.12 | 1.72 | 1.66 | 1.82 |
+| Foretold | 1.08 | 1.64 | 1.68 | 1.84 |
+
+*At 60 and 90 degrees this is the hollow, at 150 and 180 the crest that runs before it.*
+
+**So there is a speed.** It is the same for long and for short patterns and for both sizes, and the time a pulse takes tells how far off a place is. *That is a distance read from a message.* The reviewer foretold it from the equations, with no number to adjust.
+
+- *Handed on:* on the opposite side the push that goes over only once makes 0.34 and 0.17 of the crest. The limit was a third. The larger the world, the less it is.
+- *The last question:* if the third kind counts half, just the third pattern is slower, by the right amount. But with the cost put in by hand the speeds differ by only 13 and 7%. *So nearly one speed is not rare.* Exactly one follows only if all kinds count alike.
+
+**What it is worth.** These are worlds on a given sphere, with definite spots, in a crowd that is chaotic. [The one model](THE_ONE_MODEL.md#1-what-i-had-been-reading-wrongly) says why they are not our world: such a wave carries news, and it does not carry gravity.

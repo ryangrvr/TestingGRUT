@@ -83,6 +83,8 @@ The third yes is narrow: the difference between near and opposite is 1.60 times 
 
 In a space a cause does not reach everything at once. It goes from neighbour to neighbour, and that takes time. *That would be more than nearness.* It would make a distance out of a time.
 
+**[Answered](IS_THERE_A_SPEED.md#7-the-second-score): there is.**
+
 > **Is there a speed?** If one place is pushed, does it take longer until those far away feel it, and in step with how far they are? Is the speed the same in a small world and in a large one, when it is counted in rooms?
 
 *This can be tried in the rich worlds, where it takes minutes.* The weak long tails of the handing over go to everybody at once. So it can fail.

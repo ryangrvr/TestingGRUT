@@ -111,4 +111,6 @@ The first gate asks for three dimensions of space, and those need four-dimension
 
 **What a law without names cannot do, 28 December.** [On paper](../on_paper/GIVING_AND_RECEIVING.md#2-what-no-law-without-names-can-do) such a law can neither make a difference between names nor remove one. So it makes no neighbours from an even start, and a nearness that can change has to be in what the places hold. That is a condition on whatever is to strike line 1. No line leaves this page.
 
+**The one model, 28 December.** [On paper](../on_paper/THE_ONE_MODEL.md) the law of the steps, the weights and the way matter enters follow from two sentences, for a world with two directions of space. For ours one equation is missing, and so no line leaves this page.
+
 In two dimensions of space plus time a [preferred slicing into moments is not needed](https://arxiv.org/abs/1307.5469), which is a hint that it might one day go.

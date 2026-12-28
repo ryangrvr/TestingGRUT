@@ -2,6 +2,9 @@
 
 28 December 2026. The owner asked to step back and see how all the parts could work together. This page is the map. *It says of each step how firm it is, and it says where the map has holes.* Section 4 holds one test. It was frozen and pushed before it was run.
 
+
+**Since the evening of the same day there is a shorter account: [the one model](THE_ONE_MODEL.md).** It says what the states and the law are, what is put in, and where the steps below belong.
+
 ## 1. One sentence
 
 > **Nothing is outside. So the whole is zero, all differences are inside, and what lasts is what can be counted without naming anyone.**
