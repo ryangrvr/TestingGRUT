@@ -122,4 +122,6 @@ The reviewer asks which requirement fixes the answer to the clock. **It is this:
 
 I replayed the study of [issue 36](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8124830062) in full. **Its numbers hold:** 78 of 120 tubes let weight change while the turning moment is fixed, the weight of a line of spin alone is below 4.7 × 10⁻¹⁴, its turning moment is one half to 14 digits, and the miss of 19.84% is there. It shows for a line of spin put into gravity from outside what section 2 shows for an end that moves: **spin by itself weighs nothing.** The reviewer also notes that lumps have more to them than weight at closer range, such as a turning moment. That is right, and is now said [there](LUMPS.md#6-the-score-of-the-second-test).
 
+*Added on 28 December:* there is [another kind of matter](WHAT_OTHERS_FOUND.md#3-matter-on-the-parts-of-space-themselves), on the places, contacts, walls and cells themselves. The hum of space cannot give it a mass. Whether it has weight is the next thing to test.
+
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
