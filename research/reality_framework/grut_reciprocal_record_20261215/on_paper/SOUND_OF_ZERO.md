@@ -101,11 +101,11 @@ Worlds that are **grown** from a few places under this law went elsewhere, all s
 
 ## 9. What it means
 
-**Roundness does not have to be put in.** It follows from listening in pairs. The links are by chance, nothing says what a space is, and out of it comes a world in which no direction is better than another, to within 3 or 4 percent. *That is the "no preference" of step 1, and here it is a result and not a wish.*
+**Roundness does not have to be put in.** It follows from listening in pairs. The links are by chance, nothing says what a space is, and out of it comes a world in which no direction is better than another, to within 5 percent. *That is the "no preference" of step 1, and here it is a result and not a wish.*
 
 **Three dimensions do not follow from it.** The list of turns did not help either: with it seven of eight had three tones, which is a sphere of two dimensions. *This is the plain failure of the day.*
 
-**And it is not yet a space.** Only its lowest tones are round. The steps from place to place are 0.3 to 0.4 of the way from a network to a real solid. In that respect the worlds of [the page before](WHAT_A_PLACE_HOLDS.md) were better.
+**And it is not yet a space.** Only its lowest tones are round. At 80 places the steps from place to place are only 0.2 to 0.4 of the way from a network to a real solid. In that respect the worlds of [the page before](WHAT_A_PLACE_HOLDS.md) were better.
 
 ## 10. One, two, three
 
@@ -115,11 +115,11 @@ There is an order in this, and I only saw it at the end:
 |---|---|---|
 | **One** place | Every place hears the same | Any even world, networks too |
 | **Two** places | Alike pairs are alike at every pitch | Round worlds, of any dimension |
-| **Three** places | *From a to b as from c to **a fourth*** | **Only a circle, or turns** |
+| **Three** places | *From a to b as from c to **a fourth*** | **Only a yes or no, a circle, or turns** |
 
-The third line has not been tried. *But it is what makes a turn a turn.* One can take the turn that leads from a to b and do the same one from c. Then one must arrive at some place. On a sphere with three or with five tones no such rule exists that is smooth, can be undone and holds everywhere. It exists for two tones, the circle, and for four, the turns. [That theorem](https://arxiv.org/abs/1612.06373) was already in [the table](WHAT_A_PLACE_HOLDS.md#6-what-it-means) that ends at three dimensions.
+The third line has not been tried. *But it is what makes a turn a turn.* One can take the turn that leads from a to b and do the same one from c. Then one must arrive at some place. On a sphere with three or with five tones no such rule exists that is smooth, can be undone and holds everywhere. It exists for one tone, the yes or no, for two, the circle, and for four, the turns. [That theorem](https://arxiv.org/abs/1612.06373) was already in [the table](WHAT_A_PLACE_HOLDS.md#6-what-it-means) that ends at three dimensions.
 
-It is also what the reviewer's comparison does, *one turn and then another,* and what a place needs for [a record](NOTHING.md), which takes three. In a world of links it would be a **ring of four:** a, b, the fourth, c. *Rings of four have turned up here again and again without our knowing why.*
+It is also near to what the reviewer's comparison does, *one turn and then another.* In a world of links it would be a **ring of four:** a, b, the fourth, c.
 
 **So the next question can be tested:**
 
