@@ -26,6 +26,29 @@ A covariant continuum candidate now puts organization, a retained strain record 
 
 ## The current working theory
 
+### The whole on one page
+
+*28 December 2026. This is the shortest account of where the theory stands. [The map with all links][Whole-Page] says of each step how firm it is.*
+
+**Nothing is outside. So the whole is zero, all differences are inside, and what lasts is what can be counted without naming anyone.**
+
+1. *Zero splits,* because the smallest turn is a half and never reads zero. Exact, given that there are turns.
+2. *It is written down.* Six contacts that add up to zero can hold a first record. Exact.
+3. *There is before and after,* ahead of any space. A reading.
+4. *Something is always on its way.* What holds a relationship is the writing, and not the written. Exact, in small worlds.
+5. *It needs room to last.* A direction, or a going-round in a wild world, lasts only from three dimensions on. Known physics, tested for this use.
+6. *So space has three dimensions.* Only there are as many turns as directions. Two arguments that meet.
+7. *Space is music.* Places and distances follow from tones that agree. Tested for worlds that grow. The pitches are put in.
+8. *Its bending is gravity.* Size times turn, which is Einstein's law. Tested for long waves, in real time as well.
+9. *Matter and forces balance,* since nothing may depend on where one stops listening. Then the known forces ask for three families. A count to first order, with things left out.
+10. *What a thing is weighs as much as what it shares.* Seen in three places, and not derived.
+
+**The first scene with several parts at once** passed a test fixed in advance. Worlds grown from tones alone were given a direction to remember. They kept it as long as the space they had become, within 5 percent at 240 places. A test of whether one full turn is remembered while two come undone was not decided.
+
+**The hole in the middle.** In the first six steps things happen and there is no space. In the next two there is a space and nothing happens in it. And the first speak of contacts, while the seventh says that contacts are only a drawing. No calculation yet shows a world that grows its own space by writing its own records.
+
+*There is no confirmed prediction that is ours alone.* The older models follow below, and the steps above are told in full further on.
+
 ### A physical account of a second encounter
 
 Two systems interact, separate and meet again. For the first encounter to change the second, something must retain a difference and couple it back to what arrives. The cost of that difference matters. A relationship that uses its constituents to carry a history has fewer ways to rearrange them and a measurable resistance to changing the response they carry.
@@ -3189,6 +3212,7 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Links-Page]: https://github.com/ryangrvr/TestingGRUT/blob/aa95803f6701fa5e656cf3c90f0244a9cf120a58/research/reality_framework/grut_reciprocal_record_20261215/on_paper/LETTING_GO.md
 [Fact-Page]: https://github.com/ryangrvr/TestingGRUT/blob/d87f9791d8cf38d0c62bc88b922f6a862920ed68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/LASTING_FACT.md
 [Round-Page]: https://github.com/ryangrvr/TestingGRUT/blob/d87f9791d8cf38d0c62bc88b922f6a862920ed68/research/reality_framework/grut_reciprocal_record_20261215/on_paper/GOING_ROUND.md
+[Whole-Page]: https://github.com/ryangrvr/TestingGRUT/blob/e4c3b21f3fd6fb1dd109048211b68d2a3aab073e/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_WHOLE.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
 [Ticket-Score]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/ticket.json
