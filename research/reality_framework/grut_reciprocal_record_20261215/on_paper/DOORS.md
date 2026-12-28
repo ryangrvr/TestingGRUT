@@ -45,16 +45,18 @@ On cells one hand alone brings companions: 16 states instead of 2 on an even lat
 
 Three masses drawn at random come this near about once in 70,000 times. Put the other way round, the rule gives the tau from the other two: **1776.969 MeV.** Measured is 1776.93 ± 0.09, and [Belle II alone](https://arxiv.org/abs/2305.19116) has 1777.09 ± 0.14.
 
-**Whose is this?** The relation between the three masses was found by [Koide in 1981](https://arxiv.org/abs/hep-ph/0505220), and there is no accepted explanation. *What I have not seen elsewhere is that it is the same sentence as the hop of a single end:* one plus a pointing of unit length, for two states and for three. **I have not derived it.** Why the pointing has unit length I do not know, in either case.
+**Whose is this?** The relation between the three masses was found by [Koide in 1981](https://arxiv.org/abs/hep-ph/0505220), and there is no accepted explanation. What I add is that it is the same sentence as the hop of a single end: one plus a pointing of unit length, for two states and for three.
 
 **A first reason.** Let the table be *to go and to come back:* first a table from here to there, then the same one in reverse. And let no name be preferred in it, so that its entries are drawn at random alike. [Then, exactly and for any number of families](there_and_back.py):
 
 > on average, the mean square of the pitches is **twice** the square of their mean. *That is own = shared.*
 
-*So the rule is what "no names" gives, if one lets going and coming back make the root of mass.* I have not seen this said. **But it holds on average only.** For three families a single draw scatters between 0.47 and 0.66, and nature sits at 0.500002. So something has to make it sharp. That is what is missing, and it is a better question than the one I began with.
+*So the rule is what "no names" gives, if one lets going and coming back make the root of mass.* I have not seen this said. **But it holds on average only.** For three families a single draw scatters between 0.47 and 0.66, and nature sits at 0.500002. So something has to make it sharp.
+
+**What could make it exact.** [Kleppe](https://arxiv.org/abs/2612.28491) showed it on 16 December, and I read it only after writing the lines above. If own part and shared part are both made from *one thing with two states,* they are equally large, always, with nothing to tune. **In our theory an end is just that:** the smallest thing that can turn, and it has two states. The pointing of such a thing always has length one. *So the hop has unit pointing because an end is a two-state thing, and the table of electron, muon and tau has it if it is made from one end as well.* [Checked](one_end.py): from one such thing the own part is 0.5 in 100,000 of 100,000 draws. **That is a possible reason, and not a proof.** It says how the table would have to be made. It does not say why it is made so, or why three families stand to each other like three directions around a point.
 
 *What speaks against it:*
-- **Quarks do not follow it.** Their own part is 0.38 and 0.45.
+- **Quarks do not follow it, and that is worse than it looks.** Their own part is 0.38 and 0.45. Made from one end it is 0.5, and from several ends it can only be *more*. So no table of this kind gives the quarks. They need something else, or the reason is wrong.
 - It holds for masses as they are measured at rest. At high energy it is 0.499, and one would expect a deep rule to hold there. [One proposal](https://arxiv.org/abs/0903.3640) mends this with further forces.
 - The odds are not fair odds. The relation is known *because* it is striking.
 - One number is left, a turn of 0.222225 ± 0.000006. That is 2/9 as far as one can see. I have no reason for it.
@@ -98,7 +100,7 @@ For pure music, in which the number of tones grows as a power *d* of the pitch, 
 2. *A contact is one thing* gives three dimensions.
 3. *Own = shared* is the hop of an end, and it is the pattern of electron, muon and tau.
 
-The third is the most promising door I know. It joins something we use to something that is measured to six digits and unexplained. **The question is now sharp.** *Going and coming back without names gives the rule on average. What makes it exact?* If an answer follows from "no outside", masses follow for the leptons, up to one scale and one turn, and the quarks must show why they differ. If none does, it stays a coincidence of words.
+The third is the most promising door I know. It joins something we use to something that is measured to six digits and unexplained. **The question is now sharp.** *Is the table that joins the three families made from one end?* If that follows from what we have, the masses of the leptons follow, up to one scale and one turn. Then the quarks have to show what makes them different, and they lie on the wrong side. If it does not follow, it stays a coincidence of words.
 
 *I also want to say what I did not do.* I did not switch off the checks. Three of eight doors are shut because of them, and one of my own errors was found. The doors that are left are worth more for it.
 
