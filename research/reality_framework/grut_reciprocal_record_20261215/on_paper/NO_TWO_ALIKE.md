@@ -119,6 +119,6 @@ The share falls at first and then stays. Partners are the same in 0.32 of cases 
 
 > **One world with both:** no two alike, and halves handed over with no number preferred. Does the place that is set in motion lie near the one that moved it?
 
-*It can be calculated exactly for 14 and 30 places.* If yes, a world of halves with neighbours stands on four sentences: *all together is zero, nothing is preferred, no two are alike, and there is more than the least.* If no, exclusion and nearness do not go together in this way, and the cost has to be something else.
+*It can be calculated exactly for 14 and 30 places.* **[Done the same day: yes, though not sharply.](BOTH_IN_ONE.md#5-the-score)** If yes, a world of halves with neighbours stands on four sentences: *all together is zero, nothing is preferred, no two are alike, and there is more than the least.* If no, exclusion and nearness do not go together in this way, and the cost has to be something else.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

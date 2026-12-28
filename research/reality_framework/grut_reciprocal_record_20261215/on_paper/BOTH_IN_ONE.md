@@ -37,3 +37,54 @@ With two units more than the least, two raised places are always in the same she
 These are for the sign of the law under which it costs something to be alike. *The other sign is reported and has no verdict.*
 
 *Expected:* yes to the first. The others I hope for and do not know. *Two minutes.*
+
+## 5. The score
+
+[Raw score](both_in_one.json). **Three times yes.**
+
+| 30 places, three units more | Any number of halves | One half at a time |
+|---|---:|---:|
+| A second place is raised, on average | **0.31** | 0.31 |
+| **Near the first,** if so | **0.184** | 0.149 |
+| Blindly it would be | 0.125 | 0.126 |
+| On the opposite side | **0.103** | 0.099 |
+| Near, against blind | **1.47** | 1.19 |
+| Near, against opposite | **1.78** | 1.51 |
+
+The third yes is narrow: the difference between near and opposite is 1.60 times as large as with one half at a time, and 1.5 were needed.
+
+*Looked at after the score* ([numbers](both_in_one_after.json)): four strengths of the law from a quarter to twice, and four spans of time.
+
+- **Near against blind** lies between 1.27 and 1.64 with any number, and between 0.99 and 1.25 with one half. *That holds everywhere I looked.*
+- **Near against opposite** is not as clear. At twice the strength it is 1.15 to 1.42 with any number and 1.48 to 1.62 with one half. *There the order is turned round, and the third yes would have been a no.* It holds for the strength that was fixed, and for weaker ones nearly always.
+- With the other sign of the law near is still more frequent than blindly, 1.25 times, but hardly more than opposite.
+
+## 6. What it means
+
+**Exclusion and nearness go together.** That was the doubt: the sign keeps places apart just where handing over works best. *It weakens nearness and does not undo it.* The sign alone would push the second place to the other side. The handing over brings it back, and further.
+
+**So there is one world, calculated exactly and without a definite spot for anything, in which being near counts.** What goes into it:
+
+> *Nothing is preferred. No two are alike. There is more than the least.* And halves that give and receive.
+
+*All together is zero* has not been used here. The push that starts it gives the whole a direction.
+
+**How much is it?** Not a sharp neighbourhood. In 18 of 100 cases the second place is in the room of four around the first, where 12 or 13 would come by chance. *In 82 of 100 it is somewhere else.* In the large worlds with definite spots four partners had 40 percent. Whether 30 places are too few for more, or the sign takes it away, I do not know.
+
+## 7. What it does not show
+
+1. One size. At 14 places near against blind was 1.27, and here it is 1.47. *Two sizes are not a trend.*
+2. That a particular place has moved another. The reading cannot say who was first.
+3. That neighbours *stay* for a while and are then exchanged. That has been shown only for worlds with definite spots.
+4. A reason for the sign, and where the more than the least comes from.
+5. *The sphere of all turns is still the stage,* and it came with the halves.
+
+## 8. The next question
+
+In a space a cause does not reach everything at once. It goes from neighbour to neighbour, and that takes time. *That would be more than nearness.* It would make a distance out of a time.
+
+> **Is there a speed?** If one place is pushed, does it take longer until those far away feel it, and in step with how far they are? Is the speed the same in a small world and in a large one, when it is counted in rooms?
+
+*This can be tried in the rich worlds, where it takes minutes.* The weak long tails of the handing over go to everybody at once. So it can fail.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
