@@ -23,7 +23,7 @@
 | 6 | **So space has three dimensions** | And only in three are there [as many turns as directions](DOORS.md#2-door-a-why-three), which a contact needs. *Since then:* [if it matters what comes first, two directions are not enough](ONE_TWO_THREE.md#4-before-and-after) | *Two arguments* that meet, and a third that is a proof from three assumptions |
 | 7 | **Space is music** | A world is [tones that agree](WORLD_FROM_TONES.md). Places and distances follow. [Cells are only a drawing](TONES_NOT_CELLS.md) | *Tested,* for worlds that grow. The pitches were put in. *Since then:* [the list of all turns is enough](WHAT_A_PLACE_HOLDS.md) |
 | 8 | **Its bending is gravity** | A change counts as [size times turn](LAW_OF_STEPS.md). That is Einstein's law, [in real time as well](REAL_TIME.md) | *Tested,* for long waves |
-| 9 | **Matter and forces balance** | Nothing may depend on [where we stop listening](WHERE_WE_STOP.md). Then 12 forces ask for exactly three families | *Exact count,* to first order, with things left out |
+| 9 | **Matter and forces balance** | Nothing may depend on [where we stop listening](WHERE_WE_STOP.md). Then 12 forces ask for exactly three families | *Exact count,* to first order, with things left out *Withdrawn as a consequence on 28 December, at night: [it holds for one number and fails for others](WHICH_CUT.md#9-what-i-take-back)* |
 | 10 | **What a thing is weighs as much as what it shares** | The hop of an end, the masses of electron, muon and tau, matter against forces: [one half each](WHERE_WE_STOP.md#6-one-rule-three-places) | *Seen three times,* not derived |
 
 ## 3. How the parts hold each other
