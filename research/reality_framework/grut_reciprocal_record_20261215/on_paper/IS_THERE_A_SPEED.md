@@ -4,7 +4,7 @@
 
 ## 1. How one can be fooled
 
-In [the worlds with halves handed over in any number](NO_TWO_ALIKE.md#5-if-nothing-prefers-how-many) every place acts on every other at once, though weakly if they are far apart. Ask "when has it felt more than so and so much?", and it takes longer the farther away it is. *That looks like a speed, and nothing has travelled.* It gives itself away: with a bar 16 times higher the delay is twice as long. The reviewer gives the exact strength of what goes over at once. [Checked:](is_there_a_speed.py) it is right to about one percent for short times.
+In [the worlds with halves handed over in any number](NO_TWO_ALIKE.md#5-if-nothing-prefers-how-many) every place acts on every other at once, though weakly if they are far apart. Ask "when has it felt more than so and so much?", and it takes longer the farther away it is. *That looks like a speed, and nothing has travelled.* It gives itself away: with a bar 16 times higher the delay is twice as long. The reviewer gives the exact strength of what goes over at once. [Checked:](is_there_a_speed.py) it holds for short times, to 10 percent at a time of 0.1 and to 2.5 percent at 0.05.
 
 **So a bar is no good.** One has to look for something that arrives *at a certain time,* whatever the bar, and that is not there without the places in between.
 
