@@ -56,7 +56,7 @@ Three masses drawn at random come this near about once in 70,000 times. Put the 
 **What could make it exact.** [Kleppe](https://arxiv.org/abs/2612.28491) showed it on 16 December, and I read it only after writing the lines above. If own part and shared part are both made from *one thing with two states,* they are equally large, always, with nothing to tune. **In our theory an end is just that:** the smallest thing that can turn, and it has two states. The pointing of such a thing always has length one. *So the hop has unit pointing because an end is a two-state thing, and the table of electron, muon and tau has it if it is made from one end as well.* [Checked](one_end.py): from one such thing the own part is 0.5 in 100,000 of 100,000 draws. **That is a possible reason, and not a proof.** It says how the table would have to be made. It does not say why it is made so, or why three families stand to each other like three directions around a point.
 
 *What speaks against it:*
-- **Quarks do not follow it, and that is worse than it looks.** Their own part is 0.38 and 0.45. Made from one end it is 0.5, and from several ends it can only be *more*. So no table of this kind gives the quarks. They need something else, or the reason is wrong.
+- **Quarks do not follow it, and that is worse than it looks.** Their own part is 0.38 and 0.45. Made from one end it is 0.5, and from several ends it can only be *more*. So no table of this kind gives the quarks. They need something else, or the reason is wrong. *Added the same day: [there may be a good reason](WHERE_WE_STOP.md#3-what-makes-quarks-different) why the rule is not about quarks at all.*
 - It holds for masses as they are measured at rest. At high energy it is 0.499, and one would expect a deep rule to hold there. [One proposal](https://arxiv.org/abs/0903.3640) mends this with further forces.
 - The odds are not fair odds. The relation is known *because* it is striking.
 - One number is left, a turn of 0.222225 ± 0.000006. That is 2/9 as far as one can see. I have no reason for it.
@@ -71,6 +71,8 @@ Three masses drawn at random come this near about once in 70,000 times. Put the 
 *Nothing else fits.* So the sum is 59 or 104, and not 70 or 90. The present limit from the sky is [64](https://arxiv.org/abs/2503.14744), with assumptions, and the first order is now slightly favoured. **What would shut it:** a sum clearly between, or above, or a tau mass off 1776.97 by more than its error. *Others have used the relation for neutrinos too, so this is not new.* And 59 is hardly more than the least that is possible, 58.7. So a hit would prove little.
 
 ## 5. Door D: the wrong number was partly my mistake
+
+*Added the same day: it need not be a miss at all, [if gravity is not made from the tones](WHERE_WE_STOP.md#2-the-strength-of-gravity-and-why-three-families).*
 
 [I had written](TONES_NOT_CELLS.md#8-where-it-gives-a-number-and-the-number-is-wrong) that gravity and the forces miss each other by 100 to 3,000. I had let the sum over tones start at height one. **But the forces fix that height.** Done right, a simple law comes out:
 

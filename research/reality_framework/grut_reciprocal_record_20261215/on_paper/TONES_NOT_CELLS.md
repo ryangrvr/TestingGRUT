@@ -98,6 +98,8 @@ In this theory gravity and the forces come out of one sum. **So they have to ask
 
 ## 9. The theory now
 
+*Changed the same day in one point: [the tones leave gravity alone](WHERE_WE_STOP.md). That goes back to our own law, and the miss of section 8 is gone with it.*
+
 1. **There is no outside.** Nothing may depend on how one looks, counts, cuts or names. *Now this holds exactly, and not only for long waves.*
 2. **A world is finitely many tones that agree.** Places, neighbours and distances follow. Cells and contacts are a drawing.
 3. **The tones are tones of matter,** which lives on all parts of space alike.
