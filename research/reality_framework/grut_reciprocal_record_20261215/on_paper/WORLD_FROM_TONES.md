@@ -123,7 +123,7 @@ Fresh worlds: one solid up to 960 places and two sheets up to 480. Each size is 
 
 *In the "follows" lines the results are for a quiet world, and most of what follows is known physics.*
 
-*Added on 28 December: [the theory as it stands now](REAL_TIME.md#9-the-theory-now), in real time.*
+*Added on 28 December: [the theory as it stands now](TONES_NOT_CELLS.md#9-the-theory-now), with tones alone and without cells.*
 
 ## 10. Where it can break
 

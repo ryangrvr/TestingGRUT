@@ -119,9 +119,11 @@ In 4 of 24 further worlds the answer had spikes: at some waves it became very la
 
 **In real time there is no gap.** The ways that cost nearly nothing grow with the world, so a large one is full of them. *They are short notes of its own, about as short as the cells.* Some may be ordinary short ripples. I cannot tell them apart yet.
 
-*What it means, as I read it.* In a world cut in one fixed way, a long ripple can lose itself in these short notes, and change its pitch, because the cut is without order in time too. But light reaches us from the far end of the sky with its pitch in order. That is the same trouble as [with glass](GLASS.md), and worse. **So a real world cannot be one fixed cut.** Either all cuts count at once, or the cut must not matter exactly, and not only for long waves. For links [others have shown](https://arxiv.org/abs/1404.5288), for small changes, that the law itself passes for some changes of the cut, but that no way of counting with a short reach does. So the first is what I would try. *How strong the effect is I have not worked out.*
+*What it means, as I read it.* In a world cut in one fixed way, a long ripple can lose itself in these short notes, and change its pitch, because the cut is without order in time too. But light reaches us from the far end of the sky with its pitch in order. That is the same trouble as [with glass](GLASS.md), and worse. **So a real world cannot be one fixed cut.** Either all cuts count at once, or the cut must not matter exactly, and not only for long waves. For links [others have shown](https://arxiv.org/abs/1404.5288), for small changes, that the law itself passes for some changes of the cut, but that no way of counting with a short reach does. So the first is what I would try. *How strong the effect is I have not worked out.* **[Now I have](TONES_NOT_CELLS.md#7-the-scores):** strong enough to rule out fixed cells of Planck size.
 
 ## 9. The theory now
+
+*This was overtaken the same day: [the theory without cells](TONES_NOT_CELLS.md#9-the-theory-now).*
 
 1. **There is no outside.** Nothing may depend on how one looks, counts, cuts or names.
 2. **What there is are contacts.** One that lies in space is a boost and has any size. One that reaches through time is a turn and has its size in whole steps.

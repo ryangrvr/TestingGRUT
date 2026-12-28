@@ -1,5 +1,7 @@
 # Is space a glass?
 
+*Added on 28 December: in real time it is worse, and now measured. [A fixed cut loses light](TONES_NOT_CELLS.md#7-the-scores) that does reach us.*
+
 27 December 2026. **Sections 1 to 5 were frozen and pushed before the test was run.** [Test](glass.py). The owner asked for something new. This is a try, and it goes against us as much as for us.
 
 ## 1. The question

@@ -60,3 +60,61 @@ If a space has only finitely many tones, up to some highest pitch, then a set of
 *Rule.* **"Light hears gravity, with the sign it needs":** all 12 are within 6%, all are negative, and they go together with the prediction better than 0.97. **"It does not":** off by 25% on average, or together worse than 0.7. Else "not decided".
 
 *Expected:* yes, within 2%. *It can say no:* the joints are sharp, and a field with a direction may hear more at a sharp joint than the formula has. *Half a minute.*
+
+## 7. The scores
+
+[Raw score of the first test](fixed_cut.json). **It is lost,** ripples and light alike. [Raw score of the second](light_hears.json). **Light hears gravity, with the sign it needs.**
+
+| What is lost in a fixed cut | Ripples | Light |
+|---|---:|---:|
+| *c*, in *c a² k³* | 0.124 ± 0.005 | 0.117 ± 0.005 |
+| The same for all wavelengths within | 2% | 3% |
+| The same for three smearings within | 8% | 2% |
+| Control: fades by | 7.6 | 4.9 |
+
+**What that means for places one Planck length apart.** Green light would not notice, not even across the whole sky. But light of 10 TeV would lose two thirds of its energy in 14 light minutes. *Such light was [seen from a burst](https://arxiv.org/abs/2310.08845) about two billion light years away.* To let it through, places would have to be ten million times closer than a Planck length. **So the world is not cut into cells of Planck size in one fixed way.** That holds if light lives on the cells as here, and if nothing in the law makes up for it. *It is the clearest argument against a picture of our own that we have had.*
+
+| What light hears at the joints, 12 spaces | |
+|---|---:|
+| Worst miss from the exact number | 1.3% |
+| Goes together with it | 0.9996 |
+| Louder than plain tones by | 3.0 |
+
+All matter on the parts together, four plain sets and two of light, then hears bends with the sign that makes masses attract. *To keep in mind:* only 7 of the 12 spaces have different sets of joints, because small gluings repeat. And the exact number is known mathematics. What was open is whether light on real glued cells follows it.
+
+## 8. Where it gives a number, and the number is wrong
+
+In this theory gravity and the forces come out of one sum. **So they have to ask for the same highest pitch.** [Worked out](highest_pitch.py) from the measured strengths, with nothing fitted ([numbers](highest_pitch.json)):
+
+| | Highest pitch, in GeV |
+|---|---:|
+| **Gravity,** if the sum ends in a plain way | 7.7 × 10¹⁸ |
+| **The forces,** in the way of Pati and Salam, three choices of further fields | 2 to 6 × 10¹⁵ |
+| The same, [as published](https://arxiv.org/abs/1507.08161), up to | 6 × 10¹⁶ |
+
+**They miss each other by a factor of 100 to 3,000.** With the known particles alone the three forces do not even meet among themselves. My first line agrees with the published one, 2.4 and 2.5 × 10¹⁵, so I trust the sums. One can save it by letting the sum end in a way that counts gravity 10,000 to 10 million times stronger. *That is a number put in by hand to hide a miss, and I do not do it.*
+
+*This is good and bad.* Bad, because as it stands the theory is wrong here. Good, because for the first time it is wrong **by a number** and at a known place. In section 3 I called the strength of gravity "the right size". Taken alone it is. Together with the forces it is not.
+
+## 9. The theory now
+
+1. **There is no outside.** Nothing may depend on how one looks, counts, cuts or names. *Now this holds exactly, and not only for long waves.*
+2. **A world is finitely many tones that agree.** Places, neighbours and distances follow. Cells and contacts are a drawing.
+3. **The tones are tones of matter,** which lives on all parts of space alike.
+4. **The law is a sum over the tones.** For long waves it is size times turn, which is gravity.
+5. **Forces are what it takes when names differ from place to place.**
+
+| | Works | Does not, or open |
+|---|---|---|
+| Space from tones | For worlds that grow, up to 960 places | Which pitches: put in |
+| Gravity | Law, sign, light speed, real time for long waves | Its strength does not fit the forces |
+| Waves | Not lost at any pitch | |
+| Matter | Weight, no mass from the hum, the pattern of one family | What gives mass. One hand alone. Why three families |
+| All worlds at once | The question is well put: a sum over all *D* | Not worked out, least of all in real time |
+| Horizons | Right in the drawing, for large contacts | To be found again from the tones |
+
+**It is not all working.** The parts now fit one sentence each, and the worst fault of the last page is gone. *Most of what is left is where the approach of Connes and Chamseddine has been stuck for years as well,* so I should not promise it falls quickly.
+
+**What next.** The two highest pitches. In our form matter lives on *all* parts of space, and theirs does not. So the other fields that come along are not the same, and those decide where the forces meet. *Which fields come with matter on the parts can be worked out on paper, with no choice left.* Then the number is what it is.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
