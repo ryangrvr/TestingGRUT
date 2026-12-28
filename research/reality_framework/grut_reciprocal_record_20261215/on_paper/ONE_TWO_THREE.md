@@ -64,7 +64,7 @@ Among [worlds made of finitely many places](exact_worlds.py) I looked for those 
 | **Turns** | **48** | **6** | **4** | always |
 | **Turns** | **120** | 12 | **4** | always |
 
-*There are no larger ones made of turns,* apart from thin ones that are circles with something added. The law for two holds within 0.01 to 0.05 in all of these, also in the torus. *It is weaker than I thought.*
+*Corrected while the test ran:* this list was too short. [A wider search](exact_worlds_all.py) finds more in which order matters. **Turns that do not notice a full turn added,** with 12, 24 or 60 places and *nine* equal tones. Eight turns with six contacts and four equal tones. And some small, dense ones that are not turns, for instance one with 20 places and ten contacts, in which 18 tones are alike. So an exact small world in which order matters is not always one of turns. *The argument of section 4 is about small moves, and such worlds have none.* No exact world of turns with a sign has more than 120 places, apart from thin ones that are circles with something added. The law for two holds within 0.01 to 0.05 in all of these, also in the torus. *It is weaker than I thought.*
 
 **The one with six contacts,** as many as [three dimensions ask for](SOUND_OF_ZERO.md#4-how-many-contacts-does-a-place-need), has 48 places. And it is [hard as a crystal](exact_worlds_stay.py): at a restlessness of 0.6 not one link changed in 32,000 moves, where a circle has long become soft. It melts at about 1.2. *48 is also the number of ends of matter in [Where we stop listening](WHERE_WE_STOP.md). I know of no reason why the two should be the same, and I use it for nothing.*
 
