@@ -43,3 +43,31 @@ If something is turned all the way round *once,* this cannot be undone smoothly.
 *Rule,* for the solid. **"Once is remembered, twice comes undone":** at all three degrees, the sign that belongs to once is still turned in 90 of 100, and of twice less strain is left than half of what once has. **"It is not so":** once is lost everywhere, or twice stays everywhere. Else "not decided".
 
 *Expected,* from a small pilot: yes. *It can say no:* at length 12 twice may get stuck, and the pilot had length 8 and 400 rounds. *Two minutes.*
+
+## 5. The score of the joint
+
+[Raw score](once_or_twice.json). **Not decided.**
+
+| What is left in the solid | Restlessness 0.3 | 0.5 | 0.7 |
+|---|---:|---:|---:|
+| **Turned once:** still so | 100% | 100% | 100% |
+| **Turned twice:** strain left, over that of once | 0.16 | 0.11 | **0.75** |
+| Turned twice: now turned *once* | 0% | 1% | **75%** |
+
+Once is always kept. At the two lower degrees twice comes undone, as expected. At the highest it did not, by my rule: in three of four worlds something was left.
+
+*Read after the score:* what was left is **exactly one.** One of the two rounds had broken off, and the other could then not be undone. Three quarters of the strain of once in three quarters of the worlds. *So in no case did two stay two.* What remains is always a yes or a no. I had not thought of that way, so the rule did not allow for it, and the verdict stays.
+
+*In a row* nothing is kept, and in a sheet once is kept if it is quiet enough.
+
+## 6. The scene in the middle *(frozen)*
+
+**This section was pushed before its test was run.** [Test](tones_remember.py)
+
+The parts have never been on stage together. In steps 1 to 5 something happens, but there is no space. In steps 7 and 8 there is a space, but nothing happens in it. *Here is a first scene with both.*
+
+*What is done.* Worlds are grown **from tones alone,** once from the tones of solids and once from those of sheets, 60, 120 and 240 places. Nobody tells them who is whose neighbour. Then each place gets a direction, all the same, and follows its neighbours as strongly as its contacts are strong. *How long does such a world remember,* against a real space of the same kind, and against a network that has the same contacts at random? Four worlds of each kind.
+
+*Rule.* **"It remembers like the space it became":** for both kinds and all three sizes the time is between 0.75 and 1.33 of that in the real one. **"It does not":** that holds in no more than two of the six. Else "not decided". *Nothing is said* if the network at 240 is just as near for both kinds, for then the time tells nothing.
+
+*Expected,* from one pilot of each: yes. For solids 47, 76, 142 rounds against 43, 61, 172, and for sheets 31, 44, 81 against 31, 45, 83. *It can say no.* The network I have not looked at. *Three minutes.*
