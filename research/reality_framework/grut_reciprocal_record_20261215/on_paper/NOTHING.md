@@ -95,3 +95,23 @@ That two are not enough and three are is [a theorem](../live_closure/FOUNDATION.
 - In one dimension nothing can turn. It can only go back and forth. A turn needs two dimensions, and [only in three](DOORS.md#2-door-a-why-three) are there as many turns as directions.
 
 **What this does not say.** Why an order should become a space. That step is missing, and I do not have it. This section is a way to read what we had. It is no new result.
+
+## 7. Seen from above
+
+*Added on 28 December, after the owner's next thought:* one dimension could be a toybox for a higher one, which sees the whole of it from above.
+
+**To see a whole line at once one has to be beside all of it. And "beside" is a second direction.** But there is no outside. So whoever looks is made of parts as well, and can fail like them. *Which kind of viewer helps a line to remember?* [A toy](toybox.py) ([numbers](toybox.json)): a line has to keep one single yes. At every step each part slips with a chance of 5 in 100, viewers too. How many steps until half of 400 worlds no longer know?
+
+| Who helps | Line of 9 | of 25 | of 81 |
+|---|---:|---:|---:|
+| Nobody: each asks its two neighbours in the row | 81 | 98 | 169 |
+| One viewer who sees it all, and can slip | under 20 | under 20 | under 20 |
+| One viewer who sees it all, and never slips | 11,000 | over 20,000 | over 20,000 |
+| As many viewers as places, each sees it all, all can slip | 5,700 | over 20,000 | over 20,000 |
+| **A sheet:** each asks only two neighbours, *one in each direction* | 370 | 13,000 | **over 20,000** |
+
+- **One view from above is worse than none.** If the one who sees everything slips, all is lost at once.
+- **The perfect viewer works, but there is none.** It would have to stand outside.
+- **Many who check each other do work.** If each can touch only a few, they have to lie side by side. *That is a second direction.* In the sheet every part asks as few neighbours as in the row, and the memory lasts longer the larger it is.
+
+**So this is a possible reason why an order becomes a space:** what is to last must be held, the holders must be held, and with few contacts for each that takes more than one direction. *It is a toy.* That a sheet can remember and a row with simple rules cannot has been known since the 1970s. A row can do it with a very complicated rule. What is ours is only the use of it here. It gives two directions at least, and not three.
