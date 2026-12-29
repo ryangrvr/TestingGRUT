@@ -78,3 +78,72 @@ Cells A and B have the same ten sizes. *Which one does the rule find?*
 - *"Gluing alone is deaf":* for the same pairs its likeness is always at least 0.85. *"No":* 0.5 or less in the middle.
 
 *Expected:* four times yes. *I am least sure of the turn for the flat ones.*
+
+## 7. The scores
+
+| Question | Answer |
+|---|---|
+| Does the rule find the body? | **yes** |
+| Does it turn as foretold? | **yes** |
+| Do neighbours hear the shape? | **not decided** |
+| Is gluing alone deaf? | **yes** |
+
+**Test 1.** [Raw score](no_body.json)
+
+| | Allowed | Found |
+|---|---:|---:|
+| Squared edges off, in the middle | 2% | **0.7%** |
+| 19 of 20 are off by at most | 10% | **6.4%** |
+| *If one took an even body instead* | | 11.4% |
+| Parts off in the mean square, of the height | 10% | **7.8%** |
+| The worst of the sixteen | 25% | **15.6%** |
+| The best factor for all turns | 0.985 to 1.015 | **0.999** |
+| *If nothing turned* | | 72% |
+
+| Ten sizes | Roundness | Edges off | Foretold | Found |
+|---|---:|---:|---:|---:|
+| 26 28 26 26 28 28 28 30 30 30 | 0.97 | 0.5% | 0.003 | **0.035** |
+| 30 30 30 30 26 30 28 28 30 26 | 0.83 | 0.9% | 0.149 | **0.166** |
+| 28 26 30 28 28 30 26 26 30 30 | 0.85 | 0.8% | 0.346 | **0.367** |
+| 30 28 30 30 28 28 26 28 26 26 | 0.95 | 1.2% | 0.040 | **0.003** |
+| 26 30 30 30 26 28 28 28 28 26 | 0.92 | 0.7% | 0.139 | **0.108** |
+| 30 26 26 26 28 26 30 30 26 30 | 0.77 | 1.1% | 0.114 | **0.129** |
+| 28 30 30 28 26 30 26 28 28 26 | 0.88 | 1.9% | 0.144 | **0.126** |
+| 28 26 26 26 30 30 30 28 26 26 | 0.96 | 0.3% | 0.174 | **0.139** |
+| 32 38 34 38 34 34 38 38 30 38 | 0.75 | 1.0% | 0.064 | **0.052** |
+| 36 34 30 34 36 30 32 32 34 32 | 0.91 | 0.5% | 0.366 | **0.386** |
+| 30 32 30 34 36 32 34 32 38 38 | 0.91 | 0.4% | 0.210 | **0.242** |
+| 32 38 38 32 30 38 30 30 34 34 | 0.50 | 0.5% | 0.370 | **0.429** |
+| 32 30 32 32 34 36 34 38 38 36 | 0.90 | 0.4% | 0.086 | **0.087** |
+| 34 36 34 38 38 34 32 36 32 38 | 0.70 | 0.3% | 0.370 | **0.408** |
+| 30 32 36 38 30 38 38 38 38 30 | 0.75 | 1.6% | 0.060 | **0.090** |
+| 38 36 30 34 32 34 30 38 38 30 | 0.63 | 1.2% | 0.217 | **0.246** |
+
+**Test 2.** [Raw score](neighbours.json) *Not decided, by my own limit:* of the ten pairs that are far apart, one has a likeness of 0.34, and I had allowed 0.30.
+
+| Likeness of the shared piece | Shapes nearly the same | Shapes far apart, middle | Far apart, most |
+|---|---:|---:|---:|
+| **The rule** | 0.73 to 0.99 | **0.11** | 0.34 |
+| Gluing alone | | **0.97** | 0.98 |
+
+The logarithm of the likeness goes with the distance, with a correlation of 0.93. *Read after the score:* the rule passes the shape on, and not as sharply as I had expected. That stays a reading.
+
+## 8. What has been reached
+
+**Ten sizes go in, and a body in four dimensions comes out.** Nobody has told the rule which body, and it has no number to choose. It finds the ten edges, and it swings with the turns of that body. *With this the hole of the last page is closed.*
+
+**And the state of least disagreement is needed.** The gluing rule alone does not care what shape a neighbour wants. With it, two cells that want different shapes hardly fit together. *That is what was missing in [the seven places](WHICH_CUT.md#1-seven-places):* agreement on the shape, and not only on the size. There it had been put in by hand.
+
+*What it does not show:*
+- **The sizes are given.** Why walls should have these sizes the rule does not say.
+- Only cells were taken that have a body at all. For ten sizes without a body the pieces settle too, with somewhat more disagreement, and I do not know what such a cell means.
+- Large walls, 26 to 38 halves. For small ones the rule gives flat cells.
+- In the calculation all five pieces have the same handedness. For large walls that is the case with least disagreement near an even body, and in between I have assumed it.
+- **Two bodies with the same ten sizes** are not kept apart below thousands of units, and above that the rule would drop one.
+- That each piece can be asked about the shape of its walls [is known](https://arxiv.org/abs/0802.0864), and the measure used here is the reviewer's.
+
+## 9. What comes next
+
+There were three things to show: *that geometry comes out, that it is passed on, and that gravity stays when the cuts change.* The first is shown for one cell. The second is seen and formally open. **The third has not been touched with this rule.** Since large walls can be calculated now, the seven places are within reach: the same small world, cut in two ways, with this rule in every cell. *I still expect a difference,* since the turns count once and the spread is what it is.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
