@@ -1,6 +1,7 @@
 """The fifth proposition in the smallest closed world. Matter runs in closed rounds, and the only thing that counts are the changes of the walls that end there. Six cells, fifteen pieces, twenty walls, two sizes of wall. Every history is summed, none is left out. For WHAT_IS_PASSED_ON.md.
 python passed_on.py check    against an integral that knows nothing of cells
 python passed_on.py run      the frozen sums; writes passed_on_runs.json
+python passed_on.py rest     the larger walls, by a faster way to the same sums
 python passed_on.py score    once; writes passed_on.json"""
 import sys,os,json,math,time,itertools as it;from functools import lru_cache
 ARG12=list(sys.argv);sys.argv=['x','n'];HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE)
@@ -44,14 +45,15 @@ def cell(c,size,pas,end,rule):# what one cell does, in the ways of its five piec
                 M=EPS(t.shape[i+1]);M=M.T if c<e else M# begin: the inverse, end: itself. First index: the lower neighbour
                 t=np.moveaxis(np.tensordot(M,t,(0,i+1)),0,i+1)
         T.append(t);sub.append('VWXYZ'[k]+''.join(l));ds.append(t.shape[0]);Rs.append((F,shares(J,Xs,t.shape[0]) if rule!='glue' else None))
-    y=np.einsum(','.join(sub)+'->VWXYZ',*T,optimize='greedy')
+    y=np.einsum(','.join(sub)+'->VWXYZ',*T,optimize=('greedy',1e9))
     if rule=='glue':return y
     if not abs(y).max()>1e-13:return (y,y) if rule=='two' else y
-    H=np.zeros((int(np.prod(ds)),)*2);on=lambda M,k:np.kron(np.kron(np.eye(int(np.prod(ds[:k]))),M),np.eye(int(np.prod(ds[k+1:]))))
+    H=np.zeros((int(np.prod(ds)),)*2);one_={};on=lambda M,k:np.kron(np.kron(np.eye(int(np.prod(ds[:k]))),M),np.eye(int(np.prod(ds[k+1:]))))
     for (i,a),(j,b) in it.combinations(enumerate(O),2):
         for f in O:
             if f in(a,b):continue
-            A=on(Rs[i][1][Rs[i][0].index(b),Rs[i][0].index(f)],i)-on(Rs[j][1][Rs[j][0].index(a),Rs[j][0].index(f)],j);H+=A@A/30
+            p,q=Rs[i][1][Rs[i][0].index(b),Rs[i][0].index(f)],Rs[j][1][Rs[j][0].index(a),Rs[j][0].index(f)];one_[i]=one_.get(i,0)+p@p/30;one_[j]=one_.get(j,0)+q@q/30;H-=np.kron(np.kron(np.kron(np.kron(np.eye(int(np.prod(ds[:i]))),p),np.eye(int(np.prod(ds[i+1:j])))),q),np.eye(int(np.prod(ds[j+1:]))))/15
+    for i,p in one_.items():H+=on(p,i)
     w,v=np.linalg.eigh(H);z=v.T@y.ravel();n=np.linalg.norm(z);k=0
     while k<len(w):# level by level, a level with all its states
         m=k
@@ -76,7 +78,7 @@ def total(rounds,even,odd,weight=None,end=1,rule='glue',each=False):# the whole 
     for z in sheets(rounds,end):
         n=np.where(z,odd,even);C=[look(c,tuple(int(n[tri(c,a,b)]) for a,b in it.combinations(O[c],2)),T.get(c),end,rule) for c in range(6)]
         if any(x is None for x in C):v=0.
-        else:nm=dict(zip(LINKS,'abcdefghijklmno'));v=float(np.einsum(','.join(''.join(nm[tuple(sorted((c,e)))] for e in O[c]) for c in range(6))+'->',*C,optimize='greedy'))*float(np.prod([weight(int(k)) for k in n]))
+        else:nm=dict(zip(LINKS,'abcdefghijklmno'));v=float(np.einsum(','.join(''.join(nm[tuple(sorted((c,e)))] for e in O[c]) for c in range(6))+'->',*C,optimize=('greedy',1e9)))*float(np.prod([weight(int(k)) for k in n]))
         S+=v;L.append((int(z.sum()),v))
     return (S,L) if each else S
 if __name__=='__main__' and ARG12[1:]==['check']:
@@ -100,6 +102,15 @@ def sizes_for(c,pas,end,even,odd):# all ways in which the ten walls of a cell ca
     for z in it.product((0,1),repeat=10):
         if all(sum(x for x,p in zip(z,P) if e in p)%2==(end%2 if pas and e in pas else 0) for e in O):out.append(tuple(odd if x else even for x in z))
     return out
+def whole(a):
+    rule,k,even,odd,end=a;s,L=total(ROUNDS[k],even,odd,end=end,rule=rule,each=True);D={}
+    for n,v in L:D.setdefault(n,[0,0.,0.])[0]+=1;D[n][1]+=v;D[n][2]+=abs(v)
+    return f'{rule}, {k}',dict(sum=s,by_odd_walls={str(n):D[n] for n in sorted(D)})
+def faster(even,odd,end,cores):# the same sums, shared out
+    from multiprocessing import Pool
+    with Pool(cores) as p:T=dict(p.imap_unordered(one_cell_job,[(c,s_,q,end) for c,q in PASS for s_ in sizes_for(c,q,end,even,odd)],chunksize=2))
+    TABLE.clear();TABLE.update(T);sheets([],1)
+    with Pool(cores) as p:return dict(p.imap_unordered(whole,[(r,k,even,odd,end) for k in('both','long','A','B','none') for r in('glue','least')],chunksize=1))
 def sums(even,odd,end,pool):
     TABLE.clear();TABLE.update(dict(pool.imap_unordered(one_cell_job,[(c,s_,p,end) for c,p in PASS for s_ in sizes_for(c,p,end,even,odd)],chunksize=4)));R={}
     for rule in('glue','least'):
@@ -117,6 +128,10 @@ if __name__=='__main__' and ARG12[1:]==['run']:
     with Pool(4) as p:
         for even,odd in((2,1),(2,3)):
             for end in(1,2):t=time.time();A[f'{even},{odd},{end}']=sums(even,odd,end,p);print(even,odd,end,'done %.0fs'%(time.time()-t),flush=True);json.dump(A,open(f'{HERE}/passed_on_runs.json','w'),indent=1)
+    print('all done')
+if __name__=='__main__' and ARG12[1:]==['rest']:# the first version was too slow for the larger walls. The same numbers must come out for the smaller ones
+    A=json.load(open(f'{HERE}/passed_on_runs.json'));t=time.time();N=faster(2,1,1,4);print('smaller walls once more: largest difference %.1e'%max(abs(N[k]['sum']/A['2,1,1'][k]['sum']-1) for k in N),'%.0fs'%(time.time()-t),flush=True)
+    for end in(1,2):t=time.time();A[f'2,3,{end}']=faster(2,3,end,4);print(2,3,end,'done %.0fs'%(time.time()-t),flush=True);json.dump(A,open(f'{HERE}/passed_on_runs.json','w'),indent=1)
     print('all done')
 if __name__=='__main__' and ARG12[1:]==['score']:
     A=json.load(open(f'{HERE}/passed_on_runs.json'));K={}
