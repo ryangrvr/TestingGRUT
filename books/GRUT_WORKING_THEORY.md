@@ -34,7 +34,7 @@ A covariant continuum candidate now puts organization, a retained strain record 
 
 **The law.** A piece can be zero in several ways. The strength of a step is the overlap of the ways before and after. A history is a product of such overlaps, summed over every size that is not seen from outside. *Nothing depends on how we cut.*
 
-**What is put in:** halves, the difference between giving and receiving, zero in each piece, that no cut matters, and one unit of size. *Corrected on 29 December:* that no cut matters [cannot hold exactly in our world][Else-Page]. A closed world would then have only fifteen numbers, and there would be no ripples. It can hold from afar. For our world also that both sides of a wall see the same shape.
+**What is put in:** halves, the difference between giving and receiving, zero in each piece, that no cut matters, and one unit of size. *Corrected on 29 December:* that no cut matters probably [cannot hold exactly in our world][Else-Page]. There is an argument for this, and no proof. It can hold from afar. For our world also that both sides of a wall see the same shape.
 
 **What follows, exactly, in a world with two directions of space:**
 
@@ -53,7 +53,7 @@ A covariant continuum candidate now puts organization, a retained strain record 
 
 **Gravity elsewhere.** [A mass is put somewhere, and its pull is measured elsewhere, with the space between divided in two different ways.][Else-Page] From six steps on, both divisions gave the pull of gravity to within 0.05 percent, in eight worlds and a test fixed in advance. (A first run said nothing, because of a fault in one division.) Close to the mass the division can be noticed. *This was a check that had to be passed, and other laws pass it too.* The calm world, the mass and good cells were put in. The law has not been asked whether it makes such a world by itself.
 
-**What no outside requires.** If the world has no outside, what everything shares cannot act. That holds for the energy of empty space. The equation for it is [known](https://arxiv.org/abs/1309.6562), and GRUT would give it a reason. *But in its simplest form it says that the expansion is slowed, and it is seen to speed up.* So the first sentence of GRUT meets a measured fact here, and fails in its simplest form. What drives the expansion in a world without an outside is the next question.
+**Its own volume.** [Does the law fix the volume of a closed universe, or what it costs to change it?][Volume-Page] The project's reviewer asked this, and showed that an earlier edition had been wrong to say that dark energy cannot be constant. Six cells were joined into a universe without an outside, with the actual rule. The answer is neither. The volume is free, and its price is nought, to 0.0003 in units in which 1 would be natural. (A first run had a mistake in the joining and was repeated.) *That is Einstein's law without a cosmological constant. Under it matter can only slow the expansion, and the expansion is seen to speed up. So the law, as it stands, does not describe the expansion of our universe.* Being closed gives far too little. The jitter of the pieces would need places a tenth of a millimetre apart, and gravity has been measured below that. What is left is a scatter in the number of places, an idea that others had long ago, or one number put in by hand.
 
 **The missing equation.** For small sizes in our world the weights are not known. The smallest case has been worked out. All that separates it from the finished theory is one factor, which says how deep a new place lies in the sphere through five others. It cannot belong to any single piece. This is the open question of the whole field.
 
@@ -3274,13 +3274,14 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Moving-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/MOVING_NEIGHBOURS.md
 [Alike-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/NO_TWO_ALIKE.md
 [Joint-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/BOTH_IN_ONE.md
-[Model-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a58a7debd132a6632a773a62f5a5cf64aa014140/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_ONE_MODEL.md
+[Model-Page]: https://github.com/ryangrvr/TestingGRUT/blob/202be1841ee439ff3199ae736b6bb2854535e44c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_ONE_MODEL.md
 [Speed-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/IS_THERE_A_SPEED.md
 [Cut-Page]: https://github.com/ryangrvr/TestingGRUT/blob/20072ca93937d9ef8ea24cb6628f1c5baf003609/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHICH_CUT.md
 [Shapes-Page]: https://github.com/ryangrvr/TestingGRUT/blob/20072ca93937d9ef8ea24cb6628f1c5baf003609/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DO_SHAPES_AGREE.md
 [Turn-Page]: https://github.com/ryangrvr/TestingGRUT/blob/9154b5fcdb03c3ed68c2c8452c31a259467a389f/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DOES_IT_TURN.md
 [Body-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a58a7debd132a6632a773a62f5a5cf64aa014140/research/reality_framework/grut_reciprocal_record_20261215/on_paper/NO_BODY_GIVEN.md
-[Else-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a58a7debd132a6632a773a62f5a5cf64aa014140/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ELSEWHERE.md
+[Else-Page]: https://github.com/ryangrvr/TestingGRUT/blob/202be1841ee439ff3199ae736b6bb2854535e44c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ELSEWHERE.md
+[Volume-Page]: https://github.com/ryangrvr/TestingGRUT/blob/202be1841ee439ff3199ae736b6bb2854535e44c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ITS_OWN_VOLUME.md
 [Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
