@@ -109,3 +109,24 @@ They take two such glued worlds and join them at every wall. For given sizes the
 *Einstein's law.* 12 other worlds, waves twice as short as before, the longest left out. The rule of section 7 stays word for word.
 
 *Expected:* yes and yes.
+
+## 10. The second scores
+
+**The best state: yes, as foretold.** [Raw score](shapes_more.json)
+
+| Halves | Foretold | Found |
+|---|---:|---:|
+| 14 | 0.09108 | 0.09116 |
+| 16 | 0.08157 | 0.08163 |
+
+*That is within 0.1 percent.* So shapes *can* agree better and better, in step with size.
+
+**Einstein's law: not decided, again.** [Raw score](soft_again.json) At the longest wave it is off by at most 0.85 percent, but in one world of 12 the miss did not fall fast enough.
+
+## 11. A finer ruler *(frozen)*
+
+**This section was pushed before its test was run.** [Program](soft_fine.py)
+
+I did not want to ask until the answer suits me, and so I have looked for the cause. In very flat pieces large numbers have to cancel, and 16 digits are not enough for that. With 18 digits, and an answer that is improved until it stands still, the worlds of the first test that broke the rule keep it: the miss falls by four at each step, 0.0093, 0.0023, 0.00058. *So the ruler was at fault.*
+
+The test is asked a last time with the finer ruler, with 12 new worlds. *The rule of section 7 stays word for word.* If it is not kept now, the answer is that it is not kept.
