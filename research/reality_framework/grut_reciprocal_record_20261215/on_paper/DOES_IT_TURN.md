@@ -27,7 +27,7 @@ A body with five corners in four dimensions. The four walls of one piece have K 
 
 Between 3 and 8 halves there is no order to be seen. From 9 on there is. For equal walls the part almost vanishes near 8 and is largest near 12. *From the height and the start of the swing in ten pilots I can foretell all others.* These ten are off by 4 percent of the height. If nothing turned, they would be off by 44. If all turns are multiplied by one factor, between a half and one and a half, the best factor is 0.993.
 
-*What did not fit:* a body with J = 10 and K = 14. It is flat, and there the neighbouring states hold more of the gluing rule than the lowest one. With differences of four halves it is right in three of five cases. **So I claim it only for bodies that are not far from even.**
+*What did not fit:* a body with J = 10 and K = 14. It is flat, and there the neighbouring states hold more of the gluing rule than the lowest one. With differences of four halves it is right in three of five cases. (*Corrected after the push:* there are four such cases. Two are right within 5 percent of the height, one is off by 21, and this one by 81.) **So I claim it only for bodies that are not far from even.**
 
 ## 5. Twelve other bodies *(frozen)*
 
@@ -56,3 +56,50 @@ Between 3 and 8 halves there is no order to be seen. From 9 on there is. For equ
 *"No":* off by 30 percent or more. *Nothing is said* if the twelve values are so alike that no swing can be seen.
 
 *Expected:* yes.
+
+## 6. The score
+
+**Size times turn is there: yes.** [Raw score](the_turn.json)
+
+| J | K | Foretold | Found |
+|---:|---:|---:|---:|
+| 12 | 10 | 0.287 | **0.301** |
+| 12 | 14 | 0.097 | **0.112** |
+| 13 | 11 | 0.196 | **0.204** |
+| 13 | 13 | 0.378 | **0.395** |
+| 13 | 15 | 0.206 | **0.230** |
+| 14 | 12 | 0.086 | **0.083** |
+| 14 | 14 | 0.348 | **0.362** |
+| 14 | 16 | 0.294 | **0.325** |
+| 15 | 13 | 0.031 | **0.044** |
+| 15 | 15 | 0.286 | **0.294** |
+| 16 | 16 | 0.197 | **0.199** |
+| 17 | 17 | 0.089 | **0.085** |
+
+| | Allowed | Found |
+|---|---:|---:|
+| Off in the mean square, of the height | 10% | **4.0%** |
+| The worst of the twelve | 25% | **8.2%** |
+| The best factor for all turns | 0.985 to 1.015 | **1.000** |
+| *If nothing turned* | | 52% |
+
+*Read after the score:* with height and start fitted to these twelve, they are off by only 0.7 percent. So the size of the swing was not quite settled in the pilots, and the turns were.
+
+## 7. What has been reached
+
+**For one cell there is now a rule that does both.** It gives shapes that agree better and better with size, and it turns as gravity asks. It has no number that could be chosen. *With the gluing rule alone we had the turn without the shapes. With the state of least disagreement alone we had the shapes without the turn.*
+
+*What is ours in it, and what is not.* That size times turn is inside the gluing rule was [known](https://arxiv.org/abs/0912.4907), for sharp pieces that are set by hand. That one should ask for shapes that agree as well as possible is [known too](https://arxiv.org/abs/2004.07013). *That the state of least disagreement can take the place of the pieces set by hand I have not found anywhere.* I have looked only briefly, and it does not surprise in hindsight: a state that comes close to the right body should see what the right body sees. **It is a repair of our rule and not a new law of nature.**
+
+*What it does not show:*
+- **It is one cell.** Whether many of them, joined, still follow Einstein's law has not been calculated with this rule.
+- The turns count once, g = 1. Then two ways to cut [still differ by 20 percent](DO_SHAPES_AGREE.md#5-what-the-spread-does-to-gravity) at the smallest scale. *This rule does not cure that.*
+- The swing is a cosine and not a turning pointer. The body and its mirror image are both in it, with equal parts. That is usual for rules of this kind, and it is not understood here either.
+- Bodies that are nearly even, walls from 9 to 17 halves, and time like space.
+- For small walls, below 9 halves, no turn can be seen. *There this rule says something else, and I do not know what.*
+
+## 8. What comes next
+
+**Join the cells.** Two cells share a piece, and there two sides can agree perfectly, as the reviewer has shown. So the first question is the seven places, with this rule in every cell: *do the two cuts still differ by 20 percent, or by less?* The estimate of 20 percent took the sharpest single pieces. In this rule the five pieces of a cell are entangled, and that makes the spread smaller in some directions and larger in others. If the difference stays, something has to give a small g, or the sentence *nothing depends on how we cut* holds for long waves only.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

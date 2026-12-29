@@ -30,7 +30,7 @@ With that every page falls into its place.
 3. In every piece all together is zero.
 4. **Nothing depends on how we cut.**
 5. One unit of size.
-6. *Added on the same night:* **both sides of a wall see the same shape,** for our world. [The seven places](WHICH_CUT.md#1-seven-places) showed that size alone is not enough. *29 December:* [the gluing rule does not give it by itself.](DO_SHAPES_AGREE.md)
+6. *Added on the same night:* **both sides of a wall see the same shape,** for our world. [The seven places](WHICH_CUT.md#1-seven-places) showed that size alone is not enough. *29 December:* [the gluing rule does not give it by itself.](DO_SHAPES_AGREE.md) [It does for one cell, if the pieces also disagree as little as they can.](DOES_IT_TURN.md)
 
 *That is all for a world with two directions of space and time. For ours a sixth is needed, and it is missing. See section 8.*
 
