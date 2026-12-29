@@ -100,7 +100,7 @@ A cut by **empty spheres** is one in which no place lies inside the sphere of a 
 | Drift afterwards | 0 | at most 0.001 |
 | Controls that pass, of 15 | 0 | **0** |
 
-11 of 12 worlds were good. In the twelfth the mark was right as well, but it has *a note of its own* at short waves, with a swing of about ten steps, where the two shapes of a ripple mix. Einstein's law has no such note. It is a small world of 16 places. *What such notes mean I do not know.*
+11 of 12 worlds were good. In the twelfth the mark was right as well, but it has *a note of its own* at short waves, with a swing of about ten steps, where the two shapes of a ripple mix. Einstein's law has no such note. It is a small world of 16 places. *What such notes mean I do not know.* (*Corrected on 29 December:* [it is no note but a soft spot.](BY_ITSELF.md#2-two-corrections-to-the-last-page))
 
 **So the mark is there, with the right sign, after its cause and not before, and it stays.** That repairs what was missing in [the first test](THE_ONE_MODEL.md#7-the-score). It is still weak ripples, a flat source, and a chosen direction of cause.
 

@@ -57,6 +57,8 @@ I had left that open. **At a fixed number of places it cannot, if walls are larg
 | 34 | 4.11 | 0.53 | 0.39 |
 | 46 | 5.87 | 0.56 | 0.35 |
 
+*Corrected later the same day:* the strengths are those of a single cell. For all five together the largest at large volume is [0.18 of that at 1.2](BY_ITSELF.md#2-two-corrections-to-the-last-page), before any weight for the walls.
+
 *What this is not:* a probability. These are strengths of single histories. They can cancel when they are summed, and I have not summed them. Only cells with ten equal new walls have been looked at.
 
 ## 7. The answer
@@ -73,7 +75,7 @@ I had left that open. **At a fixed number of places it cannot, if walls are larg
 
 *The second and third line hold for every law that is Einstein's from afar.* Nothing of ours is in them.
 
-**With this all roads to dark energy that I could find in the present law are closed.** It gives none by itself. Being closed gives too little. The jitter would have been seen in the laboratory. The count of places does not hold the volume, and so the causal-set argument does not carry over. *What is left is one number put in by hand, as in Einstein's theory, or a new sentence.* **GRUT has no mechanism for the expansion that is observed.**
+**With this I have found no road to dark energy in the present law.** (*Corrected later the same day:* I had written that all are closed. That is not proven.) It gives none by itself. Being closed gives too little. The jitter would have been seen in the laboratory. The count of places does not hold the volume, and so the causal-set argument does not carry over. *What is left is one number put in by hand, as in Einstein's theory, or a new sentence.* **GRUT has no mechanism for the expansion that is observed.**
 
 ## 8. What this says about the whole road
 
