@@ -71,3 +71,41 @@ They take two such glued worlds and join them at every wall. For given sizes the
 *Rule, for g = 1.* **"Einstein's law stays":** for the longest wave the answer is off by at most 5 percent in every world, and the miss falls with the square of the pitch or nearly so (power at least 1.8). *"No":* off by more than 20 percent in the middle.
 
 *Expected* from two pilots: yes.
+
+## 8. The scores
+
+[Raw score of the pieces](shapes_large.json), [raw score of gravity](soft_world.json).
+
+| Question | Answer |
+|---|---|
+| Can shapes agree better with size? | **not decided** |
+| Does the advantage of entanglement stay? | **yes** |
+| Does the gluing rule make them agree? | **no** |
+| Do the rules of the gravity kind? | **no** |
+| Does Einstein's law stay? | **not decided** |
+
+| How far shapes disagree. Pieces by chance: 0.72 to 0.78 | 4 halves | 8 | 12 | 20 |
+|---|---:|---:|---:|---:|
+| The best of all | 0.191 | 0.138 | 0.103 | |
+| The best without entanglement | 0.211 | 0.166 | 0.119 | |
+| **The gluing rule** | 0.567 | 0.588 | 0.601 | **0.615** |
+| **Gravity kind, both worlds alike** | 0.666 | 0.838 | | |
+| Gravity kind, one to three | 0.634 | 0.780 | | |
+
+**The two rules do not make shapes agree. They get worse with size.** The gravity kind is even worse than chance (0.90 at 10 halves). *I took that for a mistake of mine at first.* But with one of its two worlds empty it gives the gluing rule to 12 digits. The reason is another one: its weight moves to *flat* pieces. The square of their volume falls from 0.35 of the even body to 0.07. That flat pieces win in rules of this kind [has been known since 2002](https://arxiv.org/abs/gr-qc/0208010).
+
+*The two that are not decided:*
+- **The best state** fell to 0.68 from 6 to 12 halves, and I had asked for 0.6. *My limit was too narrow.* I could have known that from the numbers without entanglement, which I had.
+- **Einstein's law** was off by at most 0.4 percent for the longest wave, but the miss did not fall evenly there. That is rounding: if I shake the last digit of the numbers, the longest wave changes by up to a half, and the others do not change.
+
+*Both answers stay as they are.* I ask again, with other cases and a rule that is fixed beforehand.
+
+## 9. Asked again *(frozen)*
+
+**This section was pushed before its tests were run.**
+
+*The best state.* From the sizes 8 to 12 and the far value 0.770/j one can foretell the next: **0.0911** for 14 halves and **0.0816** for 16. *"Yes":* both within 3 percent. *"No":* 0.095 or more at 16.
+
+*Einstein's law.* 12 other worlds, waves twice as short as before, the longest left out. The rule of section 7 stays word for word.
+
+*Expected:* yes and yes.

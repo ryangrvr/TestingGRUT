@@ -1,7 +1,9 @@
 """Five pieces of space that close up, four walls each of J halves, every wall shared by two. How well can the sides of all ten walls agree on their shape when J grows? For DO_SHAPES_AGREE.md. The slow way for small sizes is shapes_agree.py; here the glued state is a sum of products of six-numbers.
 python shapes_large.py check    against the slow way
 python shapes_large.py run      the frozen test, writes shapes_large_runs.json
-python shapes_large.py score    once; writes shapes_large.json"""
+python shapes_large.py score    once; writes shapes_large.json
+python shapes_large.py more     the second frozen test, some minutes; writes shapes_more_runs.json
+python shapes_large.py last     once; writes shapes_more.json"""
 import sys,os,json,math,time,itertools as it
 import numpy as np
 from scipy.sparse.linalg import LinearOperator,eigsh
@@ -76,3 +78,11 @@ if __name__=='__main__' and argv[1]=='score':
     B={J:A['best',J] for J in(6,8,10,12)};q={J:b['best']/b['apart'] for J,b in B.items()};r=B[12]['best']/B[6]['best'];G=[R('gravity alike',4,8),R('gravity one to three',4,8)]
     V=dict(shapes_can_agree_better=say(r),advantage_of_entanglement_stays='yes' if abs(q[12]-3**.5/2)<=.02 else 'no' if q[12]>=.95 else 'not decided',the_gluing_rule_makes_them_agree=say(R('glued',4,20)),the_gravity_kind_of_rule_makes_them_agree='yes' if max(G)<=.6 else 'no' if min(G)>=.8 else 'not decided')
     json.dump(dict(verdicts=V,best={J:dict(best=b['best'],apart=b['apart'],ratio=q[J],best_times=b['best']*(J+1)/2) for J,b in B.items()},rules={f'{k}, {J}':a['value'] for (k,J),a in sorted(A.items()) if k!='best'},uneven=max(a.get('uneven',0) for a in A.values())),open(f'{HERE}/shapes_large.json','w'),indent=1);print(json.dumps(json.load(open(f'{HERE}/shapes_large.json')),indent=1))
+FORETOLD=lambda J:(4/27**.5-.65/((J+1)/2))/((J+1)/2)# the far value, and one number read from the sizes 8 to 12
+if __name__=='__main__' and argv[1]=='more':
+    from multiprocessing import Pool
+    with Pool(2) as p:A=p.map(job,[('best',16),('best',14)],chunksize=1)
+    json.dump(A,open(f'{HERE}/shapes_more_runs.json','w'),indent=1);print('done',len(A),'longest',round(max(a['seconds'] for a in A)))
+if __name__=='__main__' and argv[1]=='last':
+    A={a['halves']:a for a in json.load(open(f'{HERE}/shapes_more_runs.json'))};off={J:a['best']/FORETOLD(J)-1 for J,a in A.items()};V='yes' if max(map(abs,off.values()))<=.03 else 'no' if A[16]['best']>=.095 else 'not decided'
+    json.dump(dict(agreement_gets_better_as_foretold=V,sizes={J:dict(foretold=FORETOLD(J),best=a['best'],off=off[J],apart=a['apart'],ratio=a['best']/a['apart']) for J,a in A.items()}),open(f'{HERE}/shapes_more.json','w'),indent=1);print(open(f'{HERE}/shapes_more.json').read())
