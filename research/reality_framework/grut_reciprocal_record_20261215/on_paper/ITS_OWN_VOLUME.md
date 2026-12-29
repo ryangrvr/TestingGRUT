@@ -26,7 +26,7 @@ The reviewer's [two universes](https://github.com/ryangrvr/TestingGRUT/issues/36
 | Closed universe | Factor of the joining | Its phase |
 |---|---:|---:|
 | all 30 | 0.58 | 0.00 |
-| 30 and 26 | 0.51 | 0.01 from a half turn |
+| 30 and 26 | 0.51 (*corrected in section 6:* 0.54) | 0.01 from a half turn |
 
 **So a uniform energy would weigh the two differently, and our law does not forbid it.** In the smallest units one has a volume of 178.9 and the other of 155.4. An energy C everywhere changes their relative weight by 23.5 times C in the exponent. *That what everything shares cannot act is therefore not a consequence of our law. It is a further assumption.* The sentence in the ledger holds for a change that all *histories* share, and energy everywhere is not such a change.
 
@@ -70,3 +70,39 @@ Such phases are not possible in an even universe, because there it goes over int
 - *"There is a price":* the best one is 0.02 or more, and it fits within 0.3.
 
 *Expected* from four pilots: no price.
+
+## 8. The last score
+
+**No price of volume in the joining: yes.** [Raw score](closed_uneven.json) In twelve closed universes without symmetry, with volumes from 95 to 348, the phases are off nought by 0.014 in the mean square and by 0.05 at most. The best price is **0.000.** With a price of 0.02 they would be off by 0.88.
+
+## 9. The answer
+
+> **Our law determines neither the volume of a closed spacetime nor what it costs to change it.**
+
+- **The cost is nought,** as far as I can measure it: at most 0.0003 in units in which 1 would be natural. *That is Einstein's law without a cosmological constant.*
+- **The volume is free.** Nothing holds it. If each wall counts as often as it has ways, larger universes weigh more and more, and the sum over sizes does not settle.
+- *Nought by its form, and not by a principle.* Nothing in the four sentences forbids a price. The reviewer is right that this would be a further assumption.
+
+**And this has a consequence that can be compared with the sky.** Under Einstein's law without a price of volume, ordinary matter can only slow the expansion. *It is seen to speed up.* **So GRUT's law, as it stands, does not describe the expansion of our universe.** This does not rest on the extra assumption of the last page. It rests on the law itself, and on the step from single cells to a whole world, which has been [put in](ELSEWHERE.md#9-what-this-does-not-mean) and not derived.
+
+## 10. Where a price could come from
+
+*Estimates on paper, no simulation.* What is seen is 2.8 · 10⁻¹²² in the smallest units.
+
+| Origin | What it gives | Against what is measured |
+|---|---|---|
+| The law itself | 0 | The expansion would slow down |
+| The world is closed, so its volume is finite, and volume and price cannot both be sharp | about 10⁻²⁴² | 120 powers of ten too small |
+| The jitter of the pieces, one unit of it for each place | as seen, if places are 0.09 mm apart | **Not possible.** Then [the pull would differ](ELSEWHERE.md#8-the-score) by some ten percent at two steps, 0.2 mm. [It was measured down to 0.05 mm](https://arxiv.org/abs/2002.11761) and is right |
+| The number of places scatters by chance, as √N | about 10⁻¹²¹ | **The right order.** [Known for long](https://arxiv.org/abs/astro-ph/0209274) and not ours. Data [do not decide yet](https://arxiv.org/abs/2307.13743) |
+| One number put in by hand | as seen | Fits, and explains nothing |
+
+The second and third road are closed by these estimates, as far as an estimate can close them. *The third one joins two of our own results:* how the pull differs close to the mass, and that no price is in the law.
+
+**The fourth is the only one that has the right size without a number to choose.** There volume is counted in places, and a count by chance is never sharper than its square root. *I have thrown the places by chance in all our worlds, and never asked whether the law does so.*
+
+## 11. The next question
+
+**Does the law leave the number of places free, and if so, how much does it scatter?** If it is fixed, or does not scatter as √N, the fourth road is closed too. Then the only thing left is one number put in by hand, as in Einstein's theory. It can be asked of a closed universe of a few cells, which can now be calculated: *one cell can be divided into five by putting a place into it. What weight does the rule give to the two?*
+
+The ledger gets one line more to think about, and none leaves: *what volume costs.* B/C stands, with zero confirmed novel predictions.

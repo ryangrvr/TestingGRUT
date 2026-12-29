@@ -27,6 +27,8 @@ Four sentences, and nothing is added to them:
 
 ## 3. Exactly independent of the division, and with ripples: that cannot be
 
+*Corrected on the same night: this is an argument and not a proof, and the road is not closed. [What is missing.](ITS_OWN_VOLUME.md#1-what-i-take-back)*
+
 Our fourth input was *nothing depends on how we cut.* **Taken exactly it is wrong for our world.** This is why.
 
 Take a closed space. The smallest way to divide it is into five pieces with ten walls. Suppose the law gave exactly the same for every division, also for every division of the space itself. Then each state of a finely divided space can be carried over to the space of five pieces and back again, and nothing is lost. *So the whole world would have as many ways to be as five pieces have.* These are ten sizes and five shapes: **fifteen numbers for the whole world.** But ripples of space can run in every direction and with every length, each by itself. That is far more than fifteen.
@@ -39,7 +41,7 @@ It fits what is known. The gluing rule alone *is* [exactly independent of the di
 
 ## 4. Why it can be so from afar
 
-Let two divisions of the same space answer a wave. If both are right for long waves, their difference is smooth in the wave number. *And a smooth difference stays where the mass is.* Only a part that grows without end for long waves reaches far. So what decides is one number for each division, the strength of that part. It has to be the same, and it has to be the one of gravity. **I do not assume it. It is measured.**
+Let two divisions of the same space answer a wave. If both are right for long waves, their difference is smooth in the wave number. *And a smooth difference stays where the mass is* (corrected: it can have a tail that fades). Only a part that grows without end for long waves reaches far. So what decides is one number for each division, the strength of that part. It has to be the same, and it has to be the one of gravity. **I do not assume it. It is measured.**
 
 ## 5. The test *(frozen)*
 
@@ -97,6 +99,8 @@ Let two divisions of the same space answer a wave. If both are right for long wa
 
 ## 10. What a world without an outside requires
 
+*Corrected on the same night: the sign below holds for one stripped-down model and not for our four sentences. [Here is what the law itself says.](ITS_OWN_VOLUME.md#9-the-answer)*
+
 This is the question that GRUT began with. I have gone through what we have on it.
 
 | What "no outside" requires | Is it ours? | Where it stands |
@@ -120,6 +124,6 @@ This is the question that GRUT began with. I have gone through what we have on i
 
 ## 11. The next question
 
-One, and not several: **what drives the expansion in a world without an outside?** Shared energy cannot. What is left over must be something that is *not* shared, and changes with time. Then dark energy cannot be constant, and that is measured now. *Either the four sentences give its size and its change, or this road is closed as well.* It can be begun on paper, with one closed world and no cells.
+One, and not several: **what drives the expansion in a world without an outside?** Shared energy cannot. What is left over must be something that is *not* shared, and changes with time. Then dark energy cannot be constant, and that is measured now. (*Withdrawn on the same night. [That does not follow.](ITS_OWN_VOLUME.md#1-what-i-take-back)*) *Either the four sentences give its size and its change, or this road is closed as well.* It can be begun on paper, with one closed world and no cells.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
