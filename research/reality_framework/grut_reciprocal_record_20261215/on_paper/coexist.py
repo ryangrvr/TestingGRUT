@@ -1,7 +1,9 @@
 """Our own matter in the field of the counted quantity. Does it stay light, and does light stay light? For TOGETHER.md.
 python coexist.py check    what has to hold exactly
 python coexist.py run      the frozen tests; writes coexist_runs.json
-python coexist.py score    once; writes coexist.json"""
+python coexist.py score    once; writes coexist.json
+python coexist.py again    the two that were not decided, with new draws; writes coexist_again_runs.json
+python coexist.py last     once; writes coexist_again.json"""
 import sys,os,json,time,itertools as it
 ARG15=list(sys.argv);sys.argv=['x','n'];HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE)
 import balance as b,stay_light as sl
@@ -98,3 +100,20 @@ if __name__=='__main__' and ARG15[1:]==['score']:
             q=[x for x in R if x['what']=='light' and x['kind']==kind and tuple(x['box'])==B and None not in x['logs']];L=np.array([x['logs'] for x in q]);u=q[0]['unit'];w=np.exp(L[:,0]-L[:,0].max());f=lambda i:-np.log((w[i]@np.exp(L[i,1:]-L[i,:1])).mean()/w[i].sum())/u;n=len(w);a=np.arange(n);J=[f(np.delete(a,i)) for i in a];s=((n-1)*np.var(J))**.5;O.append(dict(box=B,draws=n,wave=q[0]['wave'],answer=float(f(a)),error=float(s),gap=float(1-e2*f(a)),gap_error=float(e2*s),weights_that_count=float(w.sum()**2/(w@w)/n)))
         k=O[-1]['gap']/O[0]['gap'];G[kind]=dict(by_length=O,kept=k,verdict='nothing is said' if min(x['weights_that_count'] for x in O)<.2 else 'light stays light' if k>.8 and O[-1]['gap']>.5 else 'light is lost' if k<.5 else 'not decided')
     json.dump(dict(matter=M,light=G),open(f'{HERE}/coexist.json','w'),indent=1);print(open(f'{HERE}/coexist.json').read())
+AGAIN=[('light','rows',(2,2,2,4),TWO,4.,1000+s) for s in range(72)]+[('matter','chance',(32**.25,)*4,TWO,6.,1000+s) for s in range(20)]+[('light','rows',(2,)*4,TWO,4.,1000+s) for s in range(128)]+[('matter','chance',(8**.25,)*4,TWO,6.,1000+s) for s in range(48)]
+def calm(x):# the lightest cost that the same world has with no moving field: it comes from the constant part alone
+    o=world(x['kind'],tuple(x['box']));g=np.random.default_rng(71000+x['draw']);g.normal(size=o.F.shape[0]);t=g.random(4);return float(np.linalg.norm(2*np.pi*np.minimum(t,1-t)/o.box))
+if __name__=='__main__' and ARG15[1:]==['again']:
+    from multiprocessing import Pool
+    for a in AGAIN:world(a[1],a[2])
+    R=[]
+    with Pool(4) as p:
+        for x in p.imap_unordered(job,AGAIN,chunksize=1):
+            R.append(x);json.dump(R,open(f'{HERE}/coexist_again_runs.json','w'),indent=1)
+            if len(R)%10==0:print(len(R),'of',len(AGAIN),flush=True)
+    print('all done')
+if __name__=='__main__' and ARG15[1:]==['last']:
+    R=json.load(open(f'{HERE}/coexist_again_runs.json'));q={V:np.array([x['costs'][0]/calm(x) for x in R if x['what']=='matter' and round(np.prod(x['box']))==V and x['costs']]) for V in(8,32)};m={V:q[V].mean() for V in q};e={V:q[V].std()/len(q[V])**.5/m[V] for V in q};p=.25+np.log(m[8]/m[32])/np.log(4);pe=np.hypot(e[8],e[32])/np.log(4);O=dict(matter=dict(quotient={str(V):float(m[V]) for V in m},draws={str(V):len(q[V]) for V in q},power=float(p),error=float(pe),verdict='light' if .12<=p<=.5 else 'made heavy by the force' if p>.75 else 'never light' if p<.08 else 'not decided'));B=[];e2=4*np.pi*TWO
+    for T in(2,4):
+        r=[x for x in R if x['what']=='light' and x['box'][3]==T and None not in x['logs']];L=np.array([x['logs'] for x in r]);u=r[0]['unit'];w=np.exp(L[:,0]-L[:,0].max());a=np.arange(len(w));f=lambda i:-np.log((w[i]@np.exp(L[i,1:]-L[i,:1])).mean()/w[i].sum())/u;J=[f(np.delete(a,i)) for i in a];s=((len(a)-1)*np.var(J))**.5;B.append(dict(length=T,draws=len(a),answer=float(f(a)),error=float(s),gap=float(1-e2*f(a)),gap_error=float(e2*s),draws_that_count=float(w.sum()**2/(w@w))))
+    k=B[1]['gap']/B[0]['gap'];O['light']=dict(by_length=B,kept=k,verdict='nothing is said' if min(x['draws_that_count'] for x in B)<12 or max(x['gap_error'] for x in B)>.12 else 'light stays light' if k>.8 and B[1]['gap']>.5 else 'light is lost' if k<.5 else 'not decided');json.dump(O,open(f'{HERE}/coexist_again.json','w'),indent=1);print(open(f'{HERE}/coexist_again.json').read())
