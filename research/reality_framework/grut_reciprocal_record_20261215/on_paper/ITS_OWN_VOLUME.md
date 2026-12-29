@@ -79,7 +79,7 @@ Such phases are not possible in an even universe, because there it goes over int
 
 > **Our law determines neither the volume of a closed spacetime nor what it costs to change it.**
 
-- **The cost is nought,** as far as I can measure it: at most 0.0003 in units in which 1 would be natural. *That is Einstein's law without a cosmological constant.*
+- **The cost is nought,** as far as I can measure it: within 0.003 (*corrected,* I had given the best fit, 0.0003) in units in which 1 would be natural. *That is Einstein's law without a cosmological constant.*
 - **The volume is free.** Nothing holds it. If each wall counts as often as it has ways, larger universes weigh more and more, and the sum over sizes does not settle.
 - *Nought by its form, and not by a principle.* Nothing in the four sentences forbids a price. The reviewer is right that this would be a further assumption.
 
@@ -94,7 +94,7 @@ Such phases are not possible in an even universe, because there it goes over int
 | The law itself | 0 | The expansion would slow down |
 | The world is closed, so its volume is finite, and volume and price cannot both be sharp | about 10⁻²⁴² | 120 powers of ten too small |
 | The jitter of the pieces, one unit of it for each place | as seen, if places are 0.09 mm apart | **Not possible.** Then [the pull would differ](ELSEWHERE.md#8-the-score) by some ten percent at two steps, 0.2 mm. [It was measured down to 0.05 mm](https://arxiv.org/abs/2002.11761) and is right |
-| The number of places scatters by chance, as √N | about 10⁻¹²¹ | **The right order.** [Known for long](https://arxiv.org/abs/astro-ph/0209274) and not ours. Data [do not decide yet](https://arxiv.org/abs/2307.13743) |
+| The volume that belongs to a fixed number of places is uncertain by √N (*corrected:* I had written that the number scatters. [And it does not carry over to our law](VOLUME_AND_COUNT.md#3-volume-and-its-price-are-partners)) | about 10⁻¹²¹ | **The right order.** [Known for long](https://arxiv.org/abs/astro-ph/0209274) and not ours. Data [do not decide yet](https://arxiv.org/abs/2307.13743) |
 | One number put in by hand | as seen | Fits, and explains nothing |
 
 The second and third road are closed by these estimates, as far as an estimate can close them. *The third one joins two of our own results:* how the pull differs close to the mass, and that no price is in the law.
@@ -102,6 +102,8 @@ The second and third road are closed by these estimates, as far as an estimate c
 **The fourth is the only one that has the right size without a number to choose.** There volume is counted in places, and a count by chance is never sharper than its square root. *I have thrown the places by chance in all our worlds, and never asked whether the law does so.*
 
 ## 11. The next question
+
+*Withdrawn on the same day. This would not have decided it, and [here is what does](VOLUME_AND_COUNT.md).*
 
 **Does the law leave the number of places free, and if so, how much does it scatter?** If it is fixed, or does not scatter as √N, the fourth road is closed too. Then the only thing left is one number put in by hand, as in Einstein's theory. It can be asked of a closed universe of a few cells, which can now be calculated: *one cell can be divided into five by putting a place into it. What weight does the rule give to the two?*
 

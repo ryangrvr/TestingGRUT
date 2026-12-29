@@ -43,3 +43,47 @@ I had left that open. **At a fixed number of places it cannot, if walls are larg
 - *"The volume is held":* one of them falls to a hundredth.
 
 *Expected:* free.
+
+## 6. The score
+
+**The volume is free.** [Raw score](one_into_five.json) *(In section 5 I had written that the volumes begin at 0.4. The smallest one tested is 1.2.)*
+
+| New walls, n | Volume | Factor of the joining | Strength of a cell |
+|---:|---:|---:|---:|
+| 14 (no body) | | 0.10 | **0.0001** |
+| 18 | 1.20 | 0.62 | 0.27 |
+| 22 | 2.10 | 0.40 | 0.04 (the swing goes through nought) |
+| 26 | 2.83 | 0.33 | 0.23 |
+| 34 | 4.11 | 0.53 | 0.39 |
+| 46 | 5.87 | 0.56 | 0.35 |
+
+*What this is not:* a probability. These are strengths of single histories. They can cancel when they are summed, and I have not summed them. Only cells with ten equal new walls have been looked at.
+
+## 7. The answer
+
+> **The volume of spacetime is not held by our law, and so it can fluctuate. A gravitational effect that could be measured does not follow from it.**
+
+*Estimates on paper.*
+
+| Fluctuation of volume | How large | What it would do |
+|---|---|---|
+| Of the whole world, in our law | without limit, since the price is sharp | No uncertain price, so **no dark energy** |
+| Of the whole world, if a price is put in by hand | 1.8 · V^(3/4), in the smallest units | Makes the price uncertain by about 10⁻¹⁸². What is seen is 10⁻¹²², so **60 powers of ten too small** |
+| Of a region, from ripples | none in first order. In second order about (smallest length / size of the region)², compared with its volume | At one metre about 10⁻⁷⁰ |
+
+*The second and third line hold for every law that is Einstein's from afar.* Nothing of ours is in them.
+
+**With this all roads to dark energy that I could find in the present law are closed.** It gives none by itself. Being closed gives too little. The jitter would have been seen in the laboratory. The count of places does not hold the volume, and so the causal-set argument does not carry over. *What is left is one number put in by hand, as in Einstein's theory, or a new sentence.* **GRUT has no mechanism for the expansion that is observed.**
+
+## 8. What this says about the whole road
+
+I want to say this plainly, since we are to look for complete predictions.
+
+- From six steps between places on, our law is [Einstein's law](ELSEWHERE.md#8-the-score), to 0.05 percent and by its form better and better with distance.
+- How far apart places are the law does not say. Laboratory measurements ask for clearly less than 0.05 mm. If it is near the smallest length, then **no measurement of gravity that I know of could tell our law from Einstein's.**
+
+*That is a success and a dead end at once.* The cells were meant to give Einstein's law, and they do so, with things put in. **But just because of that they cannot give a new prediction about gravity.** More work on cells makes the foundation better, and does not change this.
+
+So if GRUT has something of its own to say, it is not in the first three sentences, but in the **fourth: geometry and matter are two sides of one law.** In our law matter is a turn that does not close. *It has never been asked whether every such turn is allowed, or only some.* If any is allowed, then the law says how matter pulls, as it does now, and nothing about which matter there is. If only some are, then there is a list, and a list can be compared with the world. **That is a question with a decisive answer, and I take it up next.**
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
