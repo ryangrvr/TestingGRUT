@@ -67,17 +67,21 @@ if __name__=='__main__' and ARG9[1:]==['check']:
     E,P=o.cost(full=True);p=P.reshape(-1,4,4);r=p[o.i]-o.U@p[o.j];H=(E+E.conj().T)/2;K=np.einsum('c,cji,cjk->ik',o.a,r.conj(),r)/2/o.vol.sum();print('cost at rest, two ways: %.8f and %.8f'%(np.trace(H).real/4,np.trace(K).real/4),'worst entry %.0e'%abs(H-K).max(),'hands: G5 D G5 = D+ to %.0e'%abs((sp.kron(sp.eye(len(o.vol)),G5)@o.law()@sp.kron(sp.eye(len(o.vol)),G5)-o.law().conj().T)).max())
 JOBS=[('apart',(2,2,2,2),s,h) for s in(1411,1412) for h in(.1,.2)]+[('apart',(2,2,2,2),0,0.)]+[('smooth',N,0,e) for e in(.4,.2) for N in(48,24,12)]+[('rows',(2,2,2,2),s,.1) for s in range(1401,1409)]+[('rows',(2,2,2,3),s,.1) for s in(1421,1422)]+[('chance',n,s,1e-4) for n,s in((10,1431),(10,1432),(12,1433),(12,1434))]
 SOFTQ=np.array([.6,0,0,0])
+def trembling(o,x,h):# if a cell folds, a third less, until none does. The strength that was used is told
+    while 1:
+        try:o.shape(o.s0+h*x);return h
+        except np.linalg.LinAlgError:h*=2/3
 def job(j):
     kind,n,seed,h=j;t=time.time();R=dict(kind=kind,net=n,seed=seed,strength=h);g=np.random.default_rng(seed)
     if kind=='smooth':c,Z,m=mass(curved(grid((1,1,n,1),(1/n,1/n,1.,1/n)),h));R.update(mass=float(m))
     else:
         o=net(n,np.full(4,n**.25),seed) if kind=='chance' else grid(n,np.array(n,float));o.shape(o.s0)
-        if h:B,c,_=own_ripples(o);x=B@g.normal(size=B.shape[1]);o.shape(o.s0+h*x)
+        if h:B,c,_=own_ripples(o);x=B@g.normal(size=B.shape[1]);h=trembling(o,x,h);R['strength']=h
         if kind=='apart':G,gap,D=apart(o);R.update(mass_part=float(abs(G5@G@G5+G).max()),stays_from_nought=gap,old_rule=float(np.trace(o.cost()).real/4) if h else 0.,light=int((np.linalg.svd(D,compute_uv=False)<1e-9).sum()) if not h else None)
         else:
             R.update(mass=float(np.trace(o.cost()).real/4))
             if kind=='rows':G=np.linalg.inv(o.cost(SOFTQ));R.update(goes=[G.real.tolist(),G.imag.tolist()])
-            if n==(2,2,2,2):o.shape(o.s0+2*h*x);R.update(finer=float(np.trace(o.cost()).real/4)*2)# cells half as large, and the same law: twice the trembling, and masses are told per half a step
+            if n==(2,2,2,2) and trembling(o,x,2*h)==2*h:R.update(finer=float(np.trace(o.cost()).real/4)*2)# cells half as large, and the same law: twice the trembling, and masses are told per half a step
     return dict(R,seconds=time.time()-t)
 if __name__=='__main__' and ARG9[1:]==['run']:
     from multiprocessing import Pool

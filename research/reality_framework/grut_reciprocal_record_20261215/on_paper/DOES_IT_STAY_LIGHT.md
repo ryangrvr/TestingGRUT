@@ -49,3 +49,5 @@ Particle physics had the same trouble with quarks on grids. An end has a left ha
 | **Do hands kept apart stay light?** | 4 trembling nets, h = 0.1 and 0.2 | the part of its motion that is a mass is at most 10⁻⁸, the lowered rule stays 0.2 from nought, 4 light states when calm | 10⁻³ or more |
 
 *Expected:* yes, **no,** yes.
+
+*Added after the push and before any result was seen:* the first start of the program stopped, because in one net a flat cell had folded. Nothing had been written. Now the trembling is made smaller by a third until no cell folds, and the strength that was used is told. The rules are unchanged.
