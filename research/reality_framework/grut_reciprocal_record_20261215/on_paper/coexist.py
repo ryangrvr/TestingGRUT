@@ -39,6 +39,8 @@ class World:# a calm net by chance in a closed box. The hop of an end through ea
         A=H-rho*np.diag(o.g5);w,u=eigh(A.astype(np.complex64) if single else A,driver='evr',subset_by_value=(0,np.inf),check_finite=False,overwrite_a=True);p=np.nonzero(o.g5>0)[0]
         if u.shape[1]!=len(p):return None
         s=np.linalg.svd(u[p].astype(complex),compute_uv=False);return rho*2*np.sort(s)[:12],2*np.log(s).sum(),float(w.min())
+    def weight(o,H,rho,single=True):# only the logarithm of the weight, by a shorter way
+        A=H-rho*np.diag(o.g5);w,u=eigh(A.astype(np.complex64) if single else A,driver='evr',subset_by_value=(0,np.inf),check_finite=False,overwrite_a=True);p=np.nonzero(o.g5>0)[0];return None if u.shape[1]!=len(p) else 2*float(np.linalg.slogdet(u[p])[1])
     def sparse(o,th,rho):# the same turned rule, kept as a list of what is not nought
         e=np.exp(1j*th)[:,None,None];n=4*o.n;r=np.arange(4);R=lambda c:(4*c[:,None,None]+r[None,:,None]+0*r[None,None]).ravel();C=lambda c:(4*c[:,None,None]+r[None,None]+0*r[None,:,None]).ravel();v=np.concatenate([(o.h1*e).ravel(),(o.h2*e.conj()).ravel(),o.base-rho]);i=np.concatenate([R(o.i),R(o.j),np.arange(n)]);j=np.concatenate([C(o.j),C(o.i),np.arange(n)]);k=abs(v)>1e-14;return sp.csr_matrix((v[k]*o.g5[i[k]],(i[k],j[k])),(n,n))
 def cheb(b,d,tol):# one over the root on [d^2, b^2], as a sum of Chebyshev's polynomials
@@ -68,13 +70,13 @@ def job(a):
     if what=='matter':# the lightest states
         q=lightest(o,o.sparse(th,rho),rho) if kind=='rows' and np.prod(box)>16 else (lambda e:None if e is None else e[0][:4])(o.ends(o.rule(th),rho,True));r['costs']=None if q is None else [float(x) for x in q]
     else:# a weak wave along the long side, felt by matter only
-        V=np.prod(box);k=2*np.pi/box[3];h=(12/k**2/V)**.5;B=h*2**.5*o.D[:,0]*np.cos(k*o.x[:,3])*np.sinc(k*o.D[:,3]/2/np.pi);l=[(lambda e:None if e is None else e[1])(o.ends(o.rule(x),rho,True)) for x in(th,th+B,th-B)];r.update(wave=float(k),unit=float(.5*h*h*k*k*V),logs=l)
+        V=np.prod(box);k=2*np.pi/box[3];h=(12/k**2/V)**.5;B=h*2**.5*o.D[:,0]*np.cos(k*o.x[:,3])*np.sinc(k*o.D[:,3]/2/np.pi);l=[o.weight(o.rule(x),rho) for x in(th,th+B,th-B)];r.update(wave=float(k),unit=float(.5*h*h*k*k*V),logs=l)
     r['seconds']=round(time.time()-t);return r
-JOBS=[('light','rows',(2,2,2,8),TWO,4.,s) for s in range(8)]+[('light','rows',(2,2,2,6),TWO,4.,s) for s in range(12)]+[('matter','rows',(4,)*4,al,4.,s) for al in(TWO,THREE,0.) for s in range(12)]+[('light','rows',(2,2,2,4),TWO,4.,s) for s in range(24)]+[('light','chance',(1.7,1.7,1.7,3.4),TWO,6.,s) for s in range(16)]+[('matter','chance',(32**.25,)*4,TWO,6.,s) for s in range(8)]+[('matter','rows',(3,)*4,al,4.,s) for al in(TWO,THREE,0.) for s in range(16)]+[('matter','rows',(L,)*4,TWO,1.,s) for L in(2,3) for s in range(6)]+[('light','rows',(2,)*4,TWO,4.,s) for s in range(24)]+[('light','chance',(1.7,)*4,TWO,6.,s) for s in range(24)]+[('matter','rows',(2,)*4,al,4.,s) for al in(TWO,THREE,0.) for s in range(16)]+[('matter','chance',(8**.25,)*4,TWO,6.,s) for s in range(16)]
+JOBS=[('light','rows',(2,2,2,6),TWO,4.,s) for s in range(12)]+[('matter','rows',(4,)*4,al,4.,s) for al in(TWO,THREE,0.) for s in range(12)]+[('light','rows',(2,2,2,4),TWO,4.,s) for s in range(24)]+[('light','chance',(1.7,1.7,1.7,3.4),TWO,6.,s) for s in range(16)]+[('matter','chance',(32**.25,)*4,TWO,6.,s) for s in range(8)]+[('matter','rows',(3,)*4,al,4.,s) for al in(TWO,THREE,0.) for s in range(16)]+[('matter','rows',(L,)*4,TWO,1.,s) for L in(2,3) for s in range(6)]+[('light','rows',(2,)*4,TWO,4.,s) for s in range(24)]+[('light','chance',(1.7,)*4,TWO,6.,s) for s in range(24)]+[('matter','rows',(2,)*4,al,4.,s) for al in(TWO,THREE,0.) for s in range(16)]+[('matter','chance',(8**.25,)*4,TWO,6.,s) for s in range(16)]
 if __name__=='__main__' and ARG15[1:]==['check']:
     g=np.random.default_rng(1)
     for kind,box,rho in(('rows',(2,2,2,2),4.),('chance',(8**.25,)*4,6.)):
-        o=world(kind,box);th=o.field(TWO,g);chi=g.normal(size=o.n);e=[o.ends(o.rule(x),rho) for x in(th,th+chi[o.i]-chi[o.j])];f=o.ends(o.rule(th),rho,True);print(kind,'cells',o.n,'| only names changed: weight moves %.0e'%abs(e[0][1]-e[1][1]),'| short numbers instead of long: %.0e'%abs(f[1]-e[0][1]),'| a constant part turns about no wall: %.0e'%abs(o.F@o.D).max(),'| every round closes: %.0e'%abs(o.F@(chi[o.i]-chi[o.j])).max(),'| other way for large nets:',np.round(lightest(o,o.sparse(th,rho),rho),3) if kind=='rows' else '','exact',np.round(e[0][0][:4],3))
+        o=world(kind,box);th=o.field(TWO,g);chi=g.normal(size=o.n);e=[o.ends(o.rule(x),rho) for x in(th,th+chi[o.i]-chi[o.j])];f=o.ends(o.rule(th),rho,True);print(kind,'cells',o.n,'| only names changed: weight moves %.0e'%abs(e[0][1]-e[1][1]),'| short numbers instead of long: %.0e'%abs(f[1]-e[0][1]),'| a constant part turns about no wall: %.0e'%abs(o.F@o.D).max(),'| every round closes: %.0e'%abs(o.F@(chi[o.i]-chi[o.j])).max(),'| shorter way to the weight: %.0e'%abs(o.weight(o.rule(th),rho)-e[0][1]),'| other way for large nets:',np.round(lightest(o,o.sparse(th,rho),rho),3) if kind=='rows' else '','exact',np.round(e[0][0][:4],3))
 if __name__=='__main__' and ARG15[1:]==['run']:
     from multiprocessing import Pool
     for a in JOBS:world(a[1],a[2])
@@ -90,7 +92,7 @@ if __name__=='__main__' and ARG15[1:]==['score']:
     for nm,kind,al,rho,VS in(('two answers, rows','rows',TWO,4.,(16,81,256)),('two answers, chance','chance',TWO,6.,(8,32)),('three answers, rows','rows',THREE,4.,(16,81,256)),('no field, rows','rows',0.,4.,(16,81,256)),('two answers, rows, too shallow','rows',TWO,1.,(16,81))):
         c=[c1(kind,V,al,rho) for V in VS];m=[x.mean() for x in c];p=np.log(m[0]/m[-1])/np.log(VS[-1]/VS[0]);e=np.hypot(c[0].std()/len(c[0])**.5/m[0],c[-1].std()/len(c[-1])**.5/m[-1])/np.log(VS[-1]/VS[0]);M[nm]=dict(places=VS,lightest=[float(x) for x in m],power=float(p),error=float(e),verdict='light' if .12<=p<=.5 else 'made heavy by the force' if p>.75 else 'never light' if p<.08 else 'not decided')
     e2=4*np.pi*TWO
-    for kind,rho,BS in(('rows',4.,[(2,2,2,T) for T in(2,4,6,8)]),('chance',6.,[(1.7,)*4,(1.7,1.7,1.7,3.4)])):
+    for kind,rho,BS in(('rows',4.,[(2,2,2,T) for T in(2,4,6)]),('chance',6.,[(1.7,)*4,(1.7,1.7,1.7,3.4)])):
         O=[]
         for B in BS:
             q=[x for x in R if x['what']=='light' and x['kind']==kind and tuple(x['box'])==B and None not in x['logs']];L=np.array([x['logs'] for x in q]);u=q[0]['unit'];w=np.exp(L[:,0]-L[:,0].max());f=lambda i:-np.log((w[i]@np.exp(L[i,1:]-L[i,:1])).mean()/w[i].sum())/u;n=len(w);a=np.arange(n);J=[f(np.delete(a,i)) for i in a];s=((n-1)*np.var(J))**.5;O.append(dict(box=B,draws=n,wave=q[0]['wave'],answer=float(f(a)),error=float(s),gap=float(1-e2*f(a)),gap_error=float(e2*s),weights_that_count=float(w.sum()**2/(w@w)/n)))

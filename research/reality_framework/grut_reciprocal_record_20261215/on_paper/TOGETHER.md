@@ -56,7 +56,7 @@ Nets in rows with 16, 81 and 256 places, 16, 16 and 12 draws. Nets by chance wit
 
 ### Does light stay light?
 
-**What is looked at:** a weak wave that only matter feels, in the full moving field, with every history of matter in the sum at its own weight. From the answer comes the gap of [the last page](HOW_MANY_ANSWERS.md#does-the-far-force-survive-when-matter-runs-free): one without matter, nought if the force is shielded. Worlds that get longer in one direction, 2, 4, 6 and 8 places, and two lengths by chance.
+**What is looked at:** a weak wave that only matter feels, in the full moving field, with every history of matter in the sum at its own weight. From the answer comes the gap of [the last page](HOW_MANY_ANSWERS.md#does-the-far-force-survive-when-matter-runs-free): one without matter, nought if the force is shielded. Worlds that get longer in one direction, 2, 4 and 6 places, and two lengths by chance.
 
 | From the shortest to the longest wave | Verdict |
 |---|---|
@@ -68,5 +68,7 @@ If fewer than a fifth of the draws count, nothing is said.
 **What must hold exactly:** a change of names only must change no weight. It changes them by less than 10⁻¹³.
 
 *What I have seen already.* In pilots matter seemed to stay light at these depths, on few draws. For the shortest wave the gap was 1.05. **So I expect yes for both, and I am less sure of the first.**
+
+*Changed before any result was there:* the longest world was to have 8 places. A single weight takes 160 seconds there, so I left it out. The square of the wave still falls ninefold, and a force that is shielded would lose most of its gap.
 
 *What this does not show.* One kind of matter, with one unit of charge. A calm net that does not move. And the stand-in, not the counted field itself.
