@@ -102,3 +102,14 @@ If fewer than a fifth of the draws count, nothing is said.
 - **Light, nets in rows.** 2 and 4 places long, 128 and 72 draws. *Same limits for the gap.* In place of the share of draws that count I ask for a number: at least 12 of them, and an error of the gap below 0.12.
 
 *What I have seen already:* the old draws, read in the new way, give 0.38 for matter. **So I expect light for both.**
+
+## 7. The second scores
+
+[Raw score](coexist_again.json) · [all runs](coexist_again_runs.json)
+
+| | Found | Verdict |
+|---|---|---|
+| **Matter, nets by chance** | Power 0.35 ± 0.02 | **Light** |
+| **Light, nets in rows** | Gap 1.055 ± 0.001, then 1.034 ± 0.028 | **Nothing is said, again.** The error is well within my limit, but only 8 draws carry the weight and I had asked for 12 |
+
+**A third time, for the last line only** *(written and pushed before the new draws)*. I add 80 draws for the longer wave and take *all draws ever made for it* together, 24, 72 and 80. The limits stay as they are: 12 draws that count, an error below 0.12, and the gap must keep more than 0.8. *From what I have seen I expect that light stays light.* If it fails again, it stays undecided.

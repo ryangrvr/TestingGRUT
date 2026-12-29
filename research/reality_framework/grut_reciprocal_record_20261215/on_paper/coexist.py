@@ -3,7 +3,9 @@ python coexist.py check    what has to hold exactly
 python coexist.py run      the frozen tests; writes coexist_runs.json
 python coexist.py score    once; writes coexist.json
 python coexist.py again    the two that were not decided, with new draws; writes coexist_again_runs.json
-python coexist.py last     once; writes coexist_again.json"""
+python coexist.py last     once; writes coexist_again.json
+python coexist.py third    more draws for the longer wave on nets in rows; writes coexist_third_runs.json
+python coexist.py pooled   once, all draws ever made for it; writes coexist_third.json"""
 import sys,os,json,time,itertools as it
 ARG15=list(sys.argv);sys.argv=['x','n'];HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE)
 import balance as b,stay_light as sl
@@ -117,3 +119,14 @@ if __name__=='__main__' and ARG15[1:]==['last']:
     for T in(2,4):
         r=[x for x in R if x['what']=='light' and x['box'][3]==T and None not in x['logs']];L=np.array([x['logs'] for x in r]);u=r[0]['unit'];w=np.exp(L[:,0]-L[:,0].max());a=np.arange(len(w));f=lambda i:-np.log((w[i]@np.exp(L[i,1:]-L[i,:1])).mean()/w[i].sum())/u;J=[f(np.delete(a,i)) for i in a];s=((len(a)-1)*np.var(J))**.5;B.append(dict(length=T,draws=len(a),answer=float(f(a)),error=float(s),gap=float(1-e2*f(a)),gap_error=float(e2*s),draws_that_count=float(w.sum()**2/(w@w))))
     k=B[1]['gap']/B[0]['gap'];O['light']=dict(by_length=B,kept=k,verdict='nothing is said' if min(x['draws_that_count'] for x in B)<12 or max(x['gap_error'] for x in B)>.12 else 'light stays light' if k>.8 and B[1]['gap']>.5 else 'light is lost' if k<.5 else 'not decided');json.dump(O,open(f'{HERE}/coexist_again.json','w'),indent=1);print(open(f'{HERE}/coexist_again.json').read())
+if __name__=='__main__' and ARG15[1:]==['third']:
+    from multiprocessing import Pool
+    world('rows',(2,2,2,4));R=[]
+    with Pool(4) as p:
+        for x in p.imap_unordered(job,[('light','rows',(2,2,2,4),TWO,4.,2000+s) for s in range(80)],chunksize=1):R.append(x);json.dump(R,open(f'{HERE}/coexist_third_runs.json','w'),indent=1)
+    print('all done')
+if __name__=='__main__' and ARG15[1:]==['pooled']:
+    R=sum((json.load(open(f'{HERE}/{f}.json')) for f in('coexist_runs','coexist_again_runs','coexist_third_runs')),[]);B=[];e2=4*np.pi*TWO
+    for T in(2,4):
+        r=[x for x in R if x['what']=='light' and x['kind']=='rows' and x['box'][3]==T and None not in x['logs']];L=np.array([x['logs'] for x in r]);u=r[0]['unit'];w=np.exp(L[:,0]-L[:,0].max());a=np.arange(len(w));f=lambda i:-np.log((w[i]@np.exp(L[i,1:]-L[i,:1])).mean()/w[i].sum())/u;J=[f(np.delete(a,i)) for i in a];s=((len(a)-1)*np.var(J))**.5;B.append(dict(length=T,draws=len(a),answer=float(f(a)),error=float(s),gap=float(1-e2*f(a)),gap_error=float(e2*s),draws_that_count=float(w.sum()**2/(w@w))))
+    k=B[1]['gap']/B[0]['gap'];O=dict(by_length=B,kept=k,verdict='nothing is said' if min(x['draws_that_count'] for x in B)<12 or max(x['gap_error'] for x in B)>.12 else 'light stays light' if k>.8 and B[1]['gap']>.5 else 'light is lost' if k<.5 else 'not decided');json.dump(O,open(f'{HERE}/coexist_third.json','w'),indent=1);print(open(f'{HERE}/coexist_third.json').read())
