@@ -47,17 +47,19 @@ Four sentences were held fixed. The world is a closed system of relations. Every
 
 ### The fifth sentence
 
-The four sentences are too weak to decide what matter and forces are. So the owner has proposed a fifth:
+The four sentences are too weak to decide what matter and forces are. So the owner has added a fifth, and revised it the same day:
 
-> *A relation carries a comparison that can be passed on. Matter is where a change in those relations ends, and its physical cost comes from the changes themselves.*
+> *A relation carries a signed quantity that can be passed on. Where that quantity fails to balance, charge appears. The same law that governs its transfer must determine how matter arises and persists.*
 
-[Two readings were tested][Passed-Page] on the day it was written.
+**Why signed, and why a quantity.** [An earlier wording][Passed-Page] spoke of a comparison only. Space's own turns can pass on one thing that is not shape: whether a wall holds an odd or an even number of halves. In the smallest closed world all histories were summed, and no force was seen that came from this sign. A sign would also let two equal charges cancel. So the quantity has to be counted, and giving has to differ from receiving. The project's reviewer has shown that it cannot be [the ways in which a wall can point][Answers-Page]. It is something besides shape, and it is put in.
 
-**As a sign.** Space's own turns can pass on one thing that is not shape: whether a wall holds an odd or an even number of halves. Odd walls form sheets, and a history of matter is the edge of a sheet. That is true in the law as it stands. In the smallest closed world all 1,024 histories were summed for each case. Two rounds of matter do notice each other. But an end on which no sheet ends does the same, so it is shared shape and not a new force.
+**What it gives.** Between two neighbours one gives and the other receives, and every piece gives as much as it receives. This is an older law of this project, now read in spacetime. It has no number in it. It gives charges, their opposites, and a force that reaches far. It also gives the strength, 0.465 at the size of a cell.
 
-**As something that can be counted.** Between two neighbours one gives and the other receives, and every piece gives as much as it receives. This is an older law of this project, now read in spacetime. It has no number in it. It gives charges, their opposites, and a force that reaches far. *It also gives the strength, 0.465 at the size of a cell. In our world it is about 1/105. That is wrong by a factor of 49.* The finer a relation can compare, the weaker the force: about 1.8 divided by the square of the number of answers, less one.
+**The strength was confirmed in a second way.** The reviewer foretold from it how rare worlds must be in which one unit of flux runs all the way round. The rule for the answer was fixed first. Found over foretold is 1.015 ± 0.013, with nothing adjusted. *So the number belongs to the law. But it is not our world's.* The electric force has about 1/105 at that size, and that is 49 times less.
 
-**What the sentence still needs.** The comparison has to be one that can be counted, or two equal ends could cancel, and two electrons could vanish together. And something has to make matter rare. If matter has no price at all, nothing is left that could be passed on. Both are open, and so is what decides how many answers a relation can give.
+**Does the law make matter rare?** The rule for the quantity alone does not. If matter costs nothing, 32 percent of the pieces hold matter, and the far force is lost within less than one step. The force lives only if fewer than about one piece in fifteen holds matter. *So a world with light has little matter in it, and that need not be put into the sentence.* The project's own law for loose ends gives short rounds of matter a small weight by itself, about as small as is needed. Whether both laws together keep light has not been shown.
+
+**How much can a relation hold?** The five sentences leave that open, and it cannot be derived from them. With two answers the force is too strong, and with answers without end there is no force. One assumption about horizons would give 10.8 answers and a strength of about 1/66, within a factor of two of the electric one. That is not counted as a success. The number wanted was known, 10.8 is not whole, quarks would need about 42, and nothing is left for the other forces.
 
 The verdict stays B/C, with zero confirmed novel predictions.
 
@@ -3328,7 +3330,8 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [End-Weigh]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_AN_END_WEIGHS.md
 [Light-End]: https://github.com/ryangrvr/TestingGRUT/blob/0f66103d9f678e097d2ca726326f0a1686fedf54/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DOES_IT_STAY_LIGHT.md
 [Chain-Page]: https://github.com/ryangrvr/TestingGRUT/blob/51db1b4978b5a9f1cf8ceb987dc3cc6cd4ff0e3b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_CHAIN.md
-[Passed-Page]: https://github.com/ryangrvr/TestingGRUT/blob/51db1b4978b5a9f1cf8ceb987dc3cc6cd4ff0e3b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_IS_PASSED_ON.md
+[Passed-Page]: https://github.com/ryangrvr/TestingGRUT/blob/614de41e70857a17ead33e4b0e3318060e9ac455/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_IS_PASSED_ON.md
+[Answers-Page]: https://github.com/ryangrvr/TestingGRUT/blob/614de41e70857a17ead33e4b0e3318060e9ac455/research/reality_framework/grut_reciprocal_record_20261215/on_paper/HOW_MANY_ANSWERS.md
 [Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
