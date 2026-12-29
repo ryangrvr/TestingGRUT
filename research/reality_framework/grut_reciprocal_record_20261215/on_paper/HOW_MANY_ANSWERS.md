@@ -1,0 +1,73 @@
+# How many answers
+
+29 December 2026. *The owner has revised the [fifth sentence](WHAT_IS_PASSED_ON.md):*
+
+> **A relation carries a signed quantity that can be passed on. Where that quantity fails to balance, charge appears. The same law that governs its transfer must determine how matter arises and persists.**
+
+My wording had said "lines end rarely". That is gone, and rightly: *it would have put in what has to be explained.* What is left are two questions. Does the law itself make matter rare? And what decides how much a relation can tell apart? The reviewer has worked on both, [here](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8192463348) and [here](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8192494090). Sections 1 and 2 are on paper. **Section 3 was frozen and pushed before the tests were run.**
+
+## 1. The answers are not the ways a wall can point
+
+I had asked whether the 2*j* + 1 ways in which a wall of size *j* can point are the answers. **The reviewer says no, and is right.** In a world without an outside no direction is special. Then a wall points each way with *exactly* the same chance. If one counts all balanced histories alike, the middle answers come up more often. I have counted again with a program of my own:
+
+| Answers | Balanced ways on 20 walls | How often each comes up at one wall |
+|---:|---:|---|
+| 2 | 120 | 60, 60 |
+| 3 | 4,231 | 1,224, **1,783**, 1,224 |
+| 4 | 63,064 | 12,314, 19,218, 19,218, 12,314 |
+| 5 | 541,495 | 78,567, 122,208, 139,945, 122,208, 78,567 |
+
+*With two answers one cannot see it.* From three on the two are different things. **So the signed quantity is something besides shape,** as I had suspected and not shown.
+
+A second point goes to the reviewer too. I had written that matter with no price leaves nothing that is passed on. **That holds if matter may branch.** If it may not, and each cell lets at most one line through, then 20,464 ways are left, walls that meet still know of each other, and 32 percent of the pieces hold matter. I find the same numbers.
+
+## 2. What could decide the number? *(on paper)*
+
+**The five sentences do not.** For each number of answers there is a law that keeps them all. So the number cannot be derived from them, and nobody needs to look for that any more.
+
+**Only two choices need no number.**
+- **Two answers.** Something is given or received, and that is all. It is the least that a difference can be. The force is then [0.465](WHAT_IS_PASSED_ON.md#7-the-scores), and that is 49 times too strong.
+- **Answers without end.** Then a wall is never full, long ripples can be as large as they like, and *there is no force at all.*
+
+Our world lies between them. **So it needs a sixth statement, one about how much a relation can hold.**
+
+**There is one in our record.** The surface of a horizon [holds a definite amount](SIZE_AND_TURN.md#3-the-test-is-our-own-first-sentence), in step with its size. That is not our first sentence, [as I had wrongly said](WHAT_IS_PASSED_ON.md#1-a-mistake-of-mine). *It is an assumption, and it is about just this: how much a contact can hold.* Taken contact by contact, size alone fills 0.0924 of what is there. If every contact has *N* more answers, all alike, then
+
+> *N* = 1 / 0.0924 = **10.8.**
+
+No measured value goes in. By the [rule I found](WHAT_IS_PASSED_ON.md#8-what-decides-the-strength) that is a strength of about 1/64 at the size of a cell. The electric force has about 1/105 there. *I will work it out properly below.* Against it speaks from the start:
+
+- 10.8 is no whole number. So it cannot hold exactly if all contacts have equally many answers.
+- I knew which number was wanted. *It is the same assumption as in [the chain](THE_CHAIN.md#4-fourth-link-how-strong-is-a-force),* where I had compared the strong force only. For one angle the table there had said much the same.
+- It leaves no room for the other forces.
+
+## 3. Two tests *(frozen)*
+
+### Is the strength the same where flux runs through the world?
+
+The number 0.465 came from how long ripples tremble, in worlds with no flux all the way round. **The reviewer has seen that my sampler never leaves those worlds,** and has turned that into a prediction. If the number is what I say it is, then worlds with one unit of flux once round are rarer by a definite factor, about 0.054. With the strength of the electric force it would be 0.94. *Nothing can be adjusted.*
+
+**The way across.** A sheet is drawn through the world, wall by wall. [Program](sweep.cpp) At first there is no flux, at the end there is one unit. How many histories there are at each step is measured against the step before. I tried another way first, a field that pulls on the walls, and it got stuck.
+
+**What is compared:** the logarithm that is found, over the one foretold for this very net. The foretold one uses the strength as published, and what a field without steps would pay on this net for the same flux. Nets by chance, four with 100 and four with 200 places, all new. Nets in rows with 3 and 4 places a side, two planes each.
+
+| | Yes | No |
+|---|---|---|
+| **The same strength?** | within a tenth, known to a twentieth | off by a fifth or more, and by three errors |
+
+### Does the far force survive when matter runs free?
+
+Now matter is let in, *with no price at all.* A piece may be out of balance by one step, and lines of matter do not branch. Everything allowed counts the same.
+
+**What is looked at.** A field with a far force has two kinds of long ripples, those that close and those that end on charges, and they tremble differently. If matter shields the force, the two become alike at long waves. So I take the **gap** between them: nought when they are alike, one when there is no matter at all.
+
+**The test.** [Program](balance.cpp) Nets by chance with 200 and with 2,000 places, three of each, all new. Once with no price, and once with matter made rare by hand, each step counting 0.3.
+
+| From the smaller to the larger size | Verdict |
+|---|---|
+| The gap keeps more than 0.8 | The force reaches afar |
+| It keeps less than 0.5 | **The force is lost** |
+
+*What I have seen already.* In pilots on other nets the flux came out near the prediction, within errors of a tenth and more. Without a price the gap fell from 0.41 at 60 places to 0.15 at 1,000, just as it does for a force that is shielded. With steps that count 0.3 it stayed at 0.98. **So I expect yes for the first, and for the second that the force is lost without a price and kept with one.** Both samplers agree with all cases in the smallest closed world.
+
+*What is not in it:* the signs that real matter of this kind carries.
