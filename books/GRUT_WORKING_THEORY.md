@@ -26,6 +26,27 @@ A covariant continuum candidate now puts organization, a retained strain record 
 
 ## The current working theory
 
+### Where the theory stands, link by link
+
+*29 December 2026. This is the synthesis. The sections after it tell how it was reached.*
+
+Four sentences are held fixed. The world is a closed system of relations. Every physical difference is a relation to something else. Changes in relations make geometry. Geometry and matter are two sides of one law. One candidate law was taken through the [whole chain][Chain-Page], from its cells to something that can be measured.
+
+| Link | Verdict | How it was found |
+|---|---|---|
+| **1. Light matter** | Holds. A half without a partner runs with light, on every net tried. Two things have to be put in: that a piece may keep a half, and that its two hands stay apart | Test fixed in advance |
+| **2. A force from geometry** | Impossible with these states. Everything that can be done to a piece is already its shape, and nothing is hidden | Proof |
+| **3. Gravity with matter active** | Breaks on any fixed net, after a few steps. It would need a sum over nets, which the law does not have | Test fixed in advance |
+| **4. The strength of a force** | Free. One equation from the first sentence could fix it. It gives a strong force 4 to 25 times too strong, and a proton too heavy by fourteen powers of ten or more | Worked out |
+| **5. A mass** | None. One relation between electron, muon and tau is allowed. It is not ours. Without a number put in it misses the muon by 21 percent | Worked out |
+| **6. Something new to measure** | One. If sizes come in whole steps on a horizon, a black hole of 30 suns without spin swallows only certain notes, the first at 134.6 Hz. But those same sizes break the first sentence of the theory | Worked out |
+
+**There is no working candidate.** What prevents it can be said exactly. The four sentences leave six things open: the law in real time, how nets are added up, which loose ends are allowed, how their hands behave, which further force there is and how strong, and what volume costs. For each there are two ways to go on that keep all four sentences and all tests, and give opposite answers.
+
+**What was learned.** By the first sentence a cut through an empty world must weigh nothing. Sizes alone never fulfil that. In whole steps a wall of a cut weighs 0.092 instead of 1, and as boosts it weighs without limit. *So by our own principle geometry by itself is not complete.* What else stands on a relation, besides its size, is what a fifth sentence would have to say.
+
+The verdict stays B/C, with zero confirmed novel predictions.
+
 ### The one model
 
 *28 December 2026, evening. This is the present form of the theory. [The full account with all calculations][Model-Page].*
@@ -61,7 +82,7 @@ A covariant continuum candidate now puts organization, a retained strain record 
 
 **Does it stay light?** [Not with the present rule.][Light-End] The project's reviewer showed that a single curved loop is enough to give an end a cost, and gave a curved world in which the smooth equations allow no mass, to compare with. There the mass was the doing of the cells and went away as they were made finer. But the ripples of the law itself are as fine as the cells, and against them an end becomes far too heavy, and heavier with finer cells. There is one way out, known from the physics of quarks: a rule that never turns the left hand of an end into the right one. With it the end weighed nothing, to fifteen digits, on all nets tried. *That rule is not ours and would be one more thing put in.* It says why matter can be light. It does not say what it weighs, since something then has to join the two hands, and gravity does not.
 
-**The missing equation.** For small sizes in our world the weights are not known. The smallest case has been worked out. All that separates it from the finished theory is one factor, which says how deep a new place lies in the sphere through five others. It cannot belong to any single piece. This is the open question of the whole field.
+**The missing equation.** *(Written before [the chain][Chain-Page] was gone through. More is missing than this.)* For small sizes in our world the weights are not known. The smallest case has been worked out. All that separates it from the finished theory is one factor, which says how deep a new place lies in the sphere through five others. It cannot belong to any single piece. This is the open question of the whole field.
 
 **Is it ours?** The road is, the place is not. This is the theory of spin networks and spin foams, reached from other sentences. *Corrected on 28 December, at night:* three families had been claimed as a consequence of the sentence that nothing may depend on where we stop. That holds for the strength of gravity and fails for other numbers, so the claim is withdrawn. The theory says how matter enters, as a turn that does not close. It does not say which matter there is.
 
@@ -3286,12 +3307,13 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Shapes-Page]: https://github.com/ryangrvr/TestingGRUT/blob/20072ca93937d9ef8ea24cb6628f1c5baf003609/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DO_SHAPES_AGREE.md
 [Turn-Page]: https://github.com/ryangrvr/TestingGRUT/blob/9154b5fcdb03c3ed68c2c8452c31a259467a389f/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DOES_IT_TURN.md
 [Body-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a58a7debd132a6632a773a62f5a5cf64aa014140/research/reality_framework/grut_reciprocal_record_20261215/on_paper/NO_BODY_GIVEN.md
-[Else-Page]: https://github.com/ryangrvr/TestingGRUT/blob/202be1841ee439ff3199ae736b6bb2854535e44c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ELSEWHERE.md
+[Else-Page]: https://github.com/ryangrvr/TestingGRUT/blob/0f66103d9f678e097d2ca726326f0a1686fedf54/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ELSEWHERE.md
 [Volume-Page]: https://github.com/ryangrvr/TestingGRUT/blob/0614c4d7ca6dfcd7d9b8e05bf36d3b42c94a8501/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ITS_OWN_VOLUME.md
 [Count-Page]: https://github.com/ryangrvr/TestingGRUT/blob/ae5cd01a4f54dfef699a960bbbaac6643356f14c/research/reality_framework/grut_reciprocal_record_20261215/on_paper/VOLUME_AND_COUNT.md
 [Itself-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/BY_ITSELF.md
 [End-Weigh]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_AN_END_WEIGHS.md
-[Light-End]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DOES_IT_STAY_LIGHT.md
+[Light-End]: https://github.com/ryangrvr/TestingGRUT/blob/0f66103d9f678e097d2ca726326f0a1686fedf54/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DOES_IT_STAY_LIGHT.md
+[Chain-Page]: https://github.com/ryangrvr/TestingGRUT/blob/0f66103d9f678e097d2ca726326f0a1686fedf54/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_CHAIN.md
 [Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
