@@ -98,7 +98,7 @@ We have had it before, [two days ago](WHAT_AN_END_WEIGHS.md), and it has just th
 
 *So lightness, which no lump can have, an end has by itself.* **And there is one danger that can close this road:** a world is never quite calm. Its ripples turn the direction that an end carries, and then it weighs something. A [rough estimate](MUSIC.md#7-the-hum-of-space-itself) gave eight times the smallest unit, which would be far too much. *It was only an estimate.*
 
-> **The next question: does a loose end stay light in a world whose own ripples never rest?**
+> **The next question: does a loose end stay light in a world whose own ripples never rest?** (*Answered the same day:* [not with the present rule. Yes, if its two hands are kept apart.](DOES_IT_STAY_LIGHT.md))
 
 If yes, the law has room for matter as we know it. If not, ends are out as well, and with them all that I know to try in the present law. *Then it is the law that has to be reconsidered.*
 

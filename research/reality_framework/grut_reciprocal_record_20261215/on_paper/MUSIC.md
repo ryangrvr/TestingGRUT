@@ -92,7 +92,7 @@ The question of [the page before](WHAT_AN_END_WEIGHS.md#10-what-this-says) was h
 - **Nearly all of it comes from the highest notes.** Seven eighths from the top octave alone.
 - **How much?** About 8 Planck masses, if cells are a Planck length across, and less with the cube of their size. For an electron cells would have to be some 6 × 10⁷ Planck lengths across, about 10⁻²⁷ metres.
 
-So with cells of Planck size this road is closed, as I expected: ends would be far too heavy. With larger cells the hum alone would give a mass like that of an electron. *But then every end would weigh that,* and neutrinos are more than a million times lighter. It cannot be the whole story. The number 8 is good to a factor of a few at best. It depends on where the highest note is cut off.
+So with cells of Planck size this road is closed, as I expected: ends would be far too heavy. With larger cells the hum alone would give a mass like that of an electron. *But then every end would weigh that,* and neutrinos are more than a million times lighter. It cannot be the whole story. The number 8 is good to a factor of a few at best. (*Calculated on 29 December:* [about 49, and more with flat cells.](DOES_IT_STAY_LIGHT.md#9-the-answer)) It depends on where the highest note is cut off.
 
 ## 8. What comes next
 

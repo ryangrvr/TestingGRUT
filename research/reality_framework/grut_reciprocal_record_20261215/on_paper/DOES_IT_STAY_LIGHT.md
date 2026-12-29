@@ -71,3 +71,58 @@ Particle physics had the same trouble with quarks on grids. An end has a left ha
 **This section was pushed before its test was run.** New nets, nothing added to the rule, and what is told is the mass itself. Four nets in rows and four by chance, which I have not tried before. *Yes:* a mass of at most 10⁻⁸, the lowered rule stays 0.2 from nought, 4 light states when calm. *No:* 10⁻³ or more, or more than 4 light states. *So that the test can see a mass,* a millionth is put in once, and has to be found.
 
 *Expected:* yes in rows. By chance I do not know.
+
+## 8. The last score
+
+**Do hands kept apart stay light? Yes,** on nets in rows and on nets by chance. [Raw score](stay_light_again.json)
+
+| | In rows | By chance |
+|---|---:|---:|
+| Mass of an end, hands apart | below 10⁻¹⁵ | below 3 · 10⁻¹⁵ |
+| The same with a millionth put in | 1.0 · 10⁻⁶ | 1.0 · 10⁻⁶ |
+| Mass by the old rule, same net | 0.017 to 0.098 | 3 · 10⁻⁷ to 2 · 10⁻⁶ |
+| Light states when calm | 4 | 4 |
+
+*That is rounding and nothing else.* It has to come out so: the rule never turns one hand into the other, whatever the shape of the cells is. What could have failed is the lowered rule, which must not come near nought, and the number of light states. Neither did. *On nets by chance the trembling was very weak,* 0.0001, since flat cells fold otherwise.
+
+## 9. The answer
+
+The reviewer had named three outcomes.
+
+| Outcome | What was found |
+|---|---|
+| The mass goes away with finer cells: an artefact | **Yes, for smooth curvature** |
+| The mass stays near the largest scale: the present rule fails | **Yes, for the ripples of the law itself** |
+| A small, steady mass comes out by itself | **No** |
+
+> **With our present rule a loose end does not stay light.** It weighs about 49 · (smallest length / size of a cell)³, in Planck masses, on nets without flat cells, and more on others.
+
+An electron would then need cells a hundred million smallest lengths across, a top quark one and a half million, a neutrino ten thousand million. *There can be only one size. So this rule cannot be right for more than one kind of matter, whatever the size of cells is.*
+
+> **With the two hands kept apart it stays exactly light, whatever space does.** Nothing has to be tuned.
+
+And that fits with what others find by a quite different way: [gravity by itself does not join the two hands](https://arxiv.org/abs/1104.5366), even if it is strong.
+
+## 10. What that costs, and what is still missing
+
+- **The rule is not ours.** It is known from the physics of quarks. That the hands stay apart is one sentence more, put in by hand. *I know of no reason for it in our four sentences.*
+- **An end then reaches further than to its neighbours.** On regular grids this [fades quickly](https://arxiv.org/abs/hep-lat/9808010). I have not measured it on ours.
+- **It explains why matter is light, and not what it weighs.** *Exactly nothing* is not the mass of an electron.
+
+**Therefore: something has to join left and right, and it must do so very weakly.** In our law there is only gravity, and gravity does not. So with the hands apart our law has gravity in it, and matter without any mass, and that is all.
+
+**In nature forces do it.** Most of the proton's mass is not the mass of its parts. It comes from a force that grows with distance, slowly at first and then without a stop. *That is also the only way I know in which a very small number comes from an ordinary one.* If the force has a strength of about one fiftieth at the smallest scale, it becomes strong some nineteen powers of ten further out, and there is the proton.
+
+We do have a second turn in our record, beside the turn of space: [between two neighbours, one gives and the other receives](GIVE.md). It gives light and charge. *It is the wrong kind for this:* a force like that of light gets weaker with distance and not stronger.
+
+> **The next question: does the law ask for a turn of the kind that grows strong, and how strong is it at the size of a cell?**
+
+If it does, then one number, which the law would have to give, fixes the mass of the proton. *That would be a prediction that can be wrong.* If it does not, forces have to be put in by hand as well.
+
+## 11. Where matter stands
+
+- *Why does it exist?* Not answered. A half without a partner is allowed. Nothing says that there must be any.
+- *Why is it light?* Answered with one more sentence: its two hands are kept apart.
+- *Why do different kinds weigh different amounts?* Not answered.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves, and one more would come in. B/C stands, with zero confirmed novel predictions.
