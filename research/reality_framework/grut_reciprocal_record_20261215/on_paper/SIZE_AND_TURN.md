@@ -32,6 +32,8 @@ I worked the list out again in my own way. **All of it holds:**
 
 So a surface holds just what it must **if, and only if, the cut weighs nothing:** if all that can stand on it, each with its weight, adds up to one. *And that is what "there is no outside" asks for.* Where we cut an empty world is our doing. It must not cost anything, and must not gain anything.
 
+*Corrected on 29 December:* [a cut that is made and undone leaves no trace, whatever its ends weigh](WHAT_IS_PASSED_ON.md#1-a-mistake-of-mine). So this holds for the surface of a horizon, if its contacts stand by themselves, and is not our first sentence.
+
 With the number set to 1 one contact of a cut weighs 0.09 and not 1. **So the law, taken at its word for the smallest contacts, breaks the first sentence of the theory.**
 
 Turned round, the sentence fixes the number. For contacts that stand by themselves it is

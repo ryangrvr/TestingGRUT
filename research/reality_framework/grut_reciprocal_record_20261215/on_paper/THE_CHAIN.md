@@ -110,6 +110,8 @@ By the second link a force has to be put in. **Can the law at least say how stro
 
 **The four sentences cannot.** Take our cells and add any further turn, with any strength. Each wall is still the zero of its two sides, every piece is zero for the new turn too, and there is still no outside. All our tests of gravity stay as they are, to the last digit, since the strength does not occur in them. *With a small strength such a force is weak and reaches far, with a large one it binds everything within a cell.* **Opposite answers, and the four sentences allow both.** The same goes for how much a step of an end counts and for the sign of its rounds.
 
+*Corrected on 29 December:* **the next paragraph claims too much.** [A cut can be made and undone without any trace, and its two ends still weigh 0.092.](WHAT_IS_PASSED_ON.md#1-a-mistake-of-mine) *So the equation is not our first sentence.* It is a further assumption, that a horizon holds as much as its surface says, contact by contact. The table shows what that assumption would give.
+
 **There is just one equation in our record that could fix it.** [It is the first sentence](SIZE_AND_TURN.md#3-the-test-is-our-own-first-sentence): where we cut an empty world is our doing, so *a cut must weigh nothing.* Our law breaks it. By its sizes alone a wall of a cut weighs 0.092 and not 1. **What is missing is a factor of 10.83.** If a further turn stands on each wall, its labels bring such a factor, and how large it is depends on the strength. *So the strength follows, with nothing measured put in.* [Worked out](strength.py):
 
 | The further turn | Strength at the size of a cell |
@@ -200,9 +202,10 @@ We have a second version of the theory, [tones and not cells](TONES_NOT_CELLS.md
 
 - **Not more cells.** Whatever they give for long waves is Einstein, and for short ones a fixed net is excluded.
 - **The four sentences are too weak to be a theory.** They allow opposite answers in six places. *What is missing is not a calculation. It is a fifth sentence,* one that says what may stand on a wall besides its size.
+- *Corrected on 29 December:* **the next point is wrong.** [Our first sentence does not ask for this,](WHAT_IS_PASSED_ON.md#1-a-mistake-of-mine) and so it does not follow that geometry is not complete. The same goes for the first item in the list below.
 - **The first sentence is stronger than I had used it.** That a cut weighs nothing is an equation. *Sizes alone never fulfil it:* in steps they weigh 0.092, as boosts without limit. **So by our own principle geometry by itself is not complete.** That is the most useful thing I have found on the whole way. It does not say what is missing. The simplest thing to add, one further turn, gives a wrong strength.
 
-**What stands on a relation besides its size?** That is what a fifth sentence would have to say. I cannot calculate it, because each answer that I can think of is allowed by the four we have. *It is a choice about what the theory is, and it is the owner's.* I can say what it has to do, and test any proposal in a day:
+**What stands on a relation besides its size?** (*The owner has [answered](WHAT_IS_PASSED_ON.md):* a comparison that can be passed on.) That is what a fifth sentence would have to say. I cannot calculate it, because each answer that I can think of is allowed by the four we have. *It is a choice about what the theory is, and it is the owner's.* I can say what it has to do, and test any proposal in a day:
 
 1. It has to bring just the factor that is missing on a cut, without a number put in.
 2. It has to make forces that are weak at the size of a cell, about one fiftieth.
