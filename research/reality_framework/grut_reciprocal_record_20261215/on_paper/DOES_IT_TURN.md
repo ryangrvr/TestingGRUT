@@ -87,11 +87,12 @@ Between 3 and 8 halves there is no order to be seen. From 9 on there is. For equ
 
 ## 7. What has been reached
 
-**For one cell there is now a rule that does both.** It gives shapes that agree better and better with size, and it turns as gravity asks. It has no number that could be chosen. *With the gluing rule alone we had the turn without the shapes. With the state of least disagreement alone we had the shapes without the turn.*
+**For one cell there is now a rule that does both.** It gives shapes that agree better and better with size, and it turns as gravity asks. It has no number that could be chosen (but see the first point below). *With the gluing rule alone we had the turn without the shapes. With the state of least disagreement alone we had the shapes without the turn.*
 
 *What is ours in it, and what is not.* That size times turn is inside the gluing rule was [known](https://arxiv.org/abs/0912.4907), for sharp pieces that are set by hand. That one should ask for shapes that agree as well as possible is [known too](https://arxiv.org/abs/2004.07013). *That the state of least disagreement can take the place of the pieces set by hand I have not found anywhere.* I have looked only briefly, and it does not surprise in hindsight: a state that comes close to the right body should see what the right body sees. **It is a repair of our rule and not a new law of nature.**
 
 *What it does not show:*
+- **For unequal walls something is still set by hand.** (*Added after the first push of this section.*) There the edges of a piece depend on its two shape numbers in a crooked way, and I have used the straight part of it near the body that fits. So that body is in the measure of disagreement. For equal walls it is not needed, since there all sides are treated alike. *Five of the twelve bodies have equal walls, and they are off by at most 5 percent.* A measure that never asks for the body has still to be written.
 - **It is one cell.** Whether many of them, joined, still follow Einstein's law has not been calculated with this rule.
 - The turns count once, g = 1. Then two ways to cut [still differ by 20 percent](DO_SHAPES_AGREE.md#5-what-the-spread-does-to-gravity) at the smallest scale. *This rule does not cure that.*
 - The swing is a cosine and not a turning pointer. The body and its mirror image are both in it, with equal parts. That is usual for rules of this kind, and it is not understood here either.
