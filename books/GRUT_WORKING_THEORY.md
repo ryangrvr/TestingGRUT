@@ -34,7 +34,7 @@ A covariant continuum candidate now puts organization, a retained strain record 
 
 **The law.** A piece can be zero in several ways. The strength of a step is the overlap of the ways before and after. A history is a product of such overlaps, summed over every size that is not seen from outside. *Nothing depends on how we cut.*
 
-**What is put in:** halves, the difference between giving and receiving, zero in each piece, that no cut matters, and one unit of size. For our world also that both sides of a wall see the same shape.
+**What is put in:** halves, the difference between giving and receiving, zero in each piece, that no cut matters, and one unit of size. *Corrected on 29 December:* that no cut matters [cannot hold exactly in our world][Else-Page]. A closed world would then have only fifteen numbers, and there would be no ripples. It can hold from afar. For our world also that both sides of a wall see the same shape.
 
 **What follows, exactly, in a world with two directions of space:**
 
@@ -50,6 +50,10 @@ A covariant continuum candidate now puts organization, a retained strain record 
 **Does it turn?** [For one cell there is now a better rule.][Turn-Page] *Every wall is zero, every piece is zero, and of all that is left, the five pieces take the state in which they disagree least.* It has no number to choose. Its shapes agree better and better with size. And it swings as gravity asks, like the cosine of size times turn, with the turns of a four-dimensional body. Twelve bodies were foretold before they were calculated, and all twelve came out, on average within 4 percent of the height of the swing. That the turn is hidden in the gluing rule was known. What is added is that no sharp pieces have to be set by hand. *This holds for one cell, nearly even, with large walls. Whether many cells together still follow Einstein's law under this rule has not been calculated.*
 
 **No body given.** [Ten sizes go in, and a body in four dimensions comes out.][Body-Page] In the first version the right body was still hidden in the measure for unequal walls. The project's reviewer wrote a measure without it. In a test fixed in advance, 16 cells had ten sizes by chance, and the rule was told nothing else. It found their edges to within 1 percent in the middle, and it swung with the right turns. *Whether two cells pass the shape of a shared piece on to each other is not decided.* In nine of ten far pairs they did so as clearly as had been asked. The gluing rule alone does not pass it on at all. There are limits. The sizes are given. Walls must be large. And two bodies with the same ten sizes, found by the reviewer, are not told apart unless walls are thousands of units large.
+
+**Gravity elsewhere.** [A mass is put somewhere, and its pull is measured elsewhere, with the space between divided in two different ways.][Else-Page] From six steps on, both divisions gave the pull of gravity to within 0.05 percent, in eight worlds and a test fixed in advance. (A first run said nothing, because of a fault in one division.) Close to the mass the division can be noticed. *This was a check that had to be passed, and other laws pass it too.* The calm world, the mass and good cells were put in. The law has not been asked whether it makes such a world by itself.
+
+**What no outside requires.** If the world has no outside, what everything shares cannot act. That holds for the energy of empty space. The equation for it is [known](https://arxiv.org/abs/1309.6562), and GRUT would give it a reason. *But in its simplest form it says that the expansion is slowed, and it is seen to speed up.* So the first sentence of GRUT meets a measured fact here, and fails in its simplest form. What drives the expansion in a world without an outside is the next question.
 
 **The missing equation.** For small sizes in our world the weights are not known. The smallest case has been worked out. All that separates it from the finished theory is one factor, which says how deep a new place lies in the sphere through five others. It cannot belong to any single piece. This is the open question of the whole field.
 
@@ -3270,12 +3274,13 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Moving-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/MOVING_NEIGHBOURS.md
 [Alike-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/NO_TWO_ALIKE.md
 [Joint-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/BOTH_IN_ONE.md
-[Model-Page]: https://github.com/ryangrvr/TestingGRUT/blob/20072ca93937d9ef8ea24cb6628f1c5baf003609/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_ONE_MODEL.md
+[Model-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a58a7debd132a6632a773a62f5a5cf64aa014140/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_ONE_MODEL.md
 [Speed-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/IS_THERE_A_SPEED.md
 [Cut-Page]: https://github.com/ryangrvr/TestingGRUT/blob/20072ca93937d9ef8ea24cb6628f1c5baf003609/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHICH_CUT.md
 [Shapes-Page]: https://github.com/ryangrvr/TestingGRUT/blob/20072ca93937d9ef8ea24cb6628f1c5baf003609/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DO_SHAPES_AGREE.md
 [Turn-Page]: https://github.com/ryangrvr/TestingGRUT/blob/9154b5fcdb03c3ed68c2c8452c31a259467a389f/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DOES_IT_TURN.md
-[Body-Page]: https://github.com/ryangrvr/TestingGRUT/blob/9154b5fcdb03c3ed68c2c8452c31a259467a389f/research/reality_framework/grut_reciprocal_record_20261215/on_paper/NO_BODY_GIVEN.md
+[Body-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a58a7debd132a6632a773a62f5a5cf64aa014140/research/reality_framework/grut_reciprocal_record_20261215/on_paper/NO_BODY_GIVEN.md
+[Else-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a58a7debd132a6632a773a62f5a5cf64aa014140/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ELSEWHERE.md
 [Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
