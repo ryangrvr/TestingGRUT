@@ -139,6 +139,6 @@ A cut by **empty spheres** is one in which no place lies inside the sphere of a 
 
 ## 11. What comes next
 
-*The one thing that was put in tonight should be the next to go.* **What does it mean for halves that two pieces see the same shape at a wall?** A wall between two pieces has three edges, and a shape is two numbers more than a size. In a piece made of halves these two numbers cannot both be known at once, since [the order of two contacts matters](ONE_TWO_THREE.md#4-before-and-after). So the two sides cannot agree exactly, but only as well as that allows. *That may say how large the smallest curvature is.* It can be calculated for small pieces.
+*The one thing that was put in tonight should be the next to go.* **What does it mean for halves that two pieces see the same shape at a wall?** A wall between two pieces has three edges, and a shape is two numbers more than a size. In a piece made of halves these two numbers cannot both be known at once, since [the order of two contacts matters](ONE_TWO_THREE.md#4-before-and-after). So the two sides cannot agree exactly, but only as well as that allows. (*Corrected on 29 December: [two entangled sides can agree exactly.](DO_SHAPES_AGREE.md#1-a-correction-of-mine) It is the agreement with several neighbours at once that has a limit. And this limit gives no smallest curvature.*) *That may say how large the smallest curvature is.* It can be calculated for small pieces.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
