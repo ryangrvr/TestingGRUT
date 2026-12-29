@@ -131,6 +131,8 @@ If fewer than a fifth of the draws count, nothing is said.
 
 > **Light and our own light matter can live in the same world, under one rule for both, at the strength that this rule gives.**
 
+**Something I had not said when I froze the first test:** there the field moves freely, but matter does not act back on it. In the test of light it does. So I took the draws of the second asking once more, each with the full weight of matter, on nets by chance. [Program](matter_acts_back.py), [numbers](matter_acts_back.json). The power is then **0.33 ± 0.02** in place of 0.35. *It stays light.* This was done after the scores, 8 draws carry the weight in the larger world, and on nets in rows I have not done it.
+
 *What is known for light charged matter fits.* Its cost should fall a little faster than with no force, by a power of about 0.31 in place of 0.25, to lowest order. That was looked at afterwards.
 
 *What one kind of matter does to the strength:* at these waves next to nothing, 6 percent either way. Over long ways it weakens the force slowly, as is known. The reviewer's target for this is 0.0117 for each doubling of the wave. In a calm world [I find](known_target.py) 0.013 ± 0.005 at the depth 1 between waves 8 and 16 places long. *At the depth that is needed my sums are not sharp enough to say.*
