@@ -1,7 +1,9 @@
 """Does a loose end stay light where space is not calm? The turns between cells come from the lengths of the edges, and from nothing else. For DOES_IT_STAY_LIGHT.md.
 python stay_light.py check    what has to hold exactly
 python stay_light.py run      the frozen test; writes stay_light_runs.json
-python stay_light.py score    once; writes stay_light.json"""
+python stay_light.py score    once; writes stay_light.json
+python stay_light.py again    the last part once more; writes stay_light_again_runs.json
+python stay_light.py last     once; writes stay_light_again.json"""
 import sys,os,json,math,time,itertools as it
 ARG9=list(sys.argv);sys.argv=['x','n'];HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE)
 import numpy as np,steps as st
@@ -93,3 +95,15 @@ if __name__=='__main__' and ARG9[1:]==['score']:
     w=[a['mass']/a['strength']**2 for a in k('rows')];c=[a['mass']/a['strength']**2 for a in k('chance')];G=np.mean([np.array(a['goes'][0])+1j*np.array(a['goes'][1]) for a in k('rows') if a['net']==[2,2,2,2]],0);E=np.linalg.inv(G);avg=float(np.trace(E).real/4/.01);fin=[a['finer']/a['mass'] for a in k('rows') if 'finer' in a];P=k('apart');mp=max(a['mass_part'] for a in P if a['strength']);gap=min(a['stays_from_nought'] for a in P);cl=[a['light'] for a in P if not a['strength']][0]
     V=dict(mass_from_smooth_curvature_is_an_artefact='yes' if all(.8<=p<=1.2 for p in pw) else 'no' if max(pw)<=.2 else 'not decided',old_rule_stays_light_against_the_laws_own_ripples='no' if min(w+c+[avg])>=.5 else 'yes' if max(w+c+[avg])<=.01 else 'not decided',hands_apart_stay_light='yes' if mp<=1e-8 and gap>=.2 and cl==4 else 'no' if mp>=1e-3 else 'not decided')
     json.dump(dict(verdicts=V,falls_with_the_power=pw,weight_on_rows=[min(w),float(np.median(w)),max(w)],weight_on_nets_by_chance=[min(c),float(np.median(c)),max(c)],weight_of_the_mean_end=avg,cells_half_as_large_make_it_heavier_by=[min(fin),max(fin)],hands_apart=dict(mass_part=mp,stays_from_nought=gap,light_states=cl,old_rule_there=[a['old_rule'] for a in P if a['strength']])),open(f'{HERE}/stay_light.json','w'),indent=1);print(open(f'{HERE}/stay_light.json').read())
+def kept(j):# hands apart once more: nothing is added to the rule, and what is told is the mass itself
+    kind,n,seed,h=j;t=time.time();o=net(n,np.full(4,n**.25),seed) if kind=='chance' else grid(n,np.array(n,float));o.shape(o.s0);w=np.repeat(o.vol,4)**-.5
+    def rule():K=o.law().toarray()*w[:,None]*w[None];u,s,v=np.linalg.svd(K-np.eye(len(K)));return np.eye(len(K))+u@v,float(s.min())
+    D,g0=rule();calm=int((np.linalg.svd(D,compute_uv=False)<1e-9).sum());B,c,_=own_ripples(o);x=B@np.random.default_rng(seed).normal(size=B.shape[1]);h=trembling(o,x,h);w=np.repeat(o.vol,4)**-.5;D,g1=rule();U=np.kron(np.sqrt(o.vol)[:,None],np.eye(4))/np.sqrt(o.vol.sum());f=lambda e:(lambda E:float(abs(G5@E@G5+E).max()/2))(np.linalg.inv(U.T@np.linalg.solve(D+e*np.eye(len(D)),U)-np.eye(4)/2));return dict(kind=kind,net=n,seed=seed,strength=h,light_when_calm=calm,stays_from_nought=min(g0,g1),mass=f(0.),mass_if_a_millionth_is_put_in=f(1e-6),old_rule=float(np.trace(o.cost()).real/4),seconds=time.time()-t)
+if __name__=='__main__' and ARG9[1:]==['again']:
+    from multiprocessing import Pool
+    with Pool(4) as p:A=p.map(kept,[('rows',(2,2,2,2),s,h) for s,h in((1451,.1),(1452,.2),(1453,.1),(1454,.2))]+[('chance',10,s,1e-4) for s in(1461,1462,1463,1464)],chunksize=1)
+    json.dump(A,open(f'{HERE}/stay_light_again_runs.json','w'),indent=1);print('done',round(max(a['seconds'] for a in A)))
+if __name__=='__main__' and ARG9[1:]==['last']:
+    A=json.load(open(f'{HERE}/stay_light_again_runs.json'));V={}
+    for k in('rows','chance'):P=[a for a in A if a['kind']==k];seen=all(.3e-6<=a['mass_if_a_millionth_is_put_in']<=3e-6 for a in P);m=max(a['mass'] for a in P);g=min(a['stays_from_nought'] for a in P);c=[a['light_when_calm'] for a in P];V[k]='nothing is said' if not seen else 'yes' if m<=1e-8 and g>=.2 and set(c)=={4} else 'no' if m>=1e-3 or min(c)>4 else 'not decided'
+    json.dump(dict(hands_apart_stay_light=V,cases=A),open(f'{HERE}/stay_light_again.json','w'),indent=1);print(V);[print({k:(float('%.2e'%v) if isinstance(v,float) else v) for k,v in a.items()}) for a in A]

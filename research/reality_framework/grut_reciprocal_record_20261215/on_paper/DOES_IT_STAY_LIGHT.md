@@ -51,3 +51,23 @@ Particle physics had the same trouble with quarks on grids. An end has a left ha
 *Expected:* yes, **no,** yes.
 
 *Added after the push and before any result was seen:* the first start of the program stopped, because in one net a flat cell had folded. Nothing had been written. Now the trembling is made smaller by a third until no cell folds, and the strength that was used is told. The rules are unchanged.
+
+## 6. The scores
+
+[Raw score](stay_light.json)
+
+| Question | Answer |
+|---|---|
+| Is the mass from smooth curvature an artefact? | **yes** |
+| Does the old rule stay light against the law's own ripples? | **no** |
+| Do hands kept apart stay light? | **not decided** |
+
+- **Smooth curvature:** the mass falls with the size of the cells, to the power 1.008 and 0.997.
+- **Own ripples:** 1.4 to 2.6 times h² on nets in rows, 65 to 164 on nets by chance. *With cells half as large an end is 9.6 to 11.7 times as heavy.* For the end averaged over eight worlds the score says 10.9. Of that 8.95 is there in a calm net as well, since I looked with a wave. The ripples add 2.0.
+- **Hands apart:** a mass part of 0.0000016 was left, and I had allowed 0.00000001. *It is my own doing.* So as not to divide by nought I had added 10⁻¹³ to the rule. **That is a mass,** a very small one, and just that was found: if I add 10⁻⁹, the end weighs 10⁻⁹, and if I add nothing, 10⁻¹⁵. *The verdict stays. I ask again.*
+
+## 7. Hands apart, asked again *(frozen)*
+
+**This section was pushed before its test was run.** New nets, nothing added to the rule, and what is told is the mass itself. Four nets in rows and four by chance, which I have not tried before. *Yes:* a mass of at most 10⁻⁸, the lowered rule stays 0.2 from nought, 4 light states when calm. *No:* 10⁻³ or more, or more than 4 light states. *So that the test can see a mass,* a millionth is put in once, and has to be found.
+
+*Expected:* yes in rows. By chance I do not know.
