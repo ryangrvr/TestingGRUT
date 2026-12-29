@@ -57,3 +57,13 @@ Let two divisions of the same space answer a wave. If both are right for long wa
 *A law that has to fail:* the same, but size times turn counts more in some cells than in others, by chance. If it is not off by at least 20 percent, nothing is said.
 
 *Expected* from one pilot: yes and yes. *At 2 steps I expect a clear difference between the divisions.*
+
+## 6. The first score: nothing is said
+
+[Raw score](elsewhere.json) The program has a check of its own, and that has stopped it. In one of the 16 divisions a place had been lifted out by its height. The cells filled the space without it, but the equations still had it in them. There the pull was off by 16 percent. *Without the empty place in the equations it is right again,* in the one direction that I have checked. In the other 15 divisions the pull was off by at most 0.03 percent from 6 steps on.
+
+**That is not a verdict.** So it is asked again.
+
+## 7. Asked again *(frozen)*
+
+**This section was pushed before its test was run.** Eight other worlds. For each the first other division is taken in which every place takes part. *The rule of section 5 stays word for word.*
