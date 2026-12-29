@@ -21,7 +21,7 @@ Four sentences, and nothing is added to them:
 
 - **My program lost a family of states.** For cells in which some walls have an odd number of halves it [gave zero](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8173211883). *Corrected.* The 16 cells of the [last page](NO_BODY_GIVEN.md) had even walls only and are not affected.
 - **The seven places are a special case.** There the first restoring force on the inner edge [cancels exactly](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8173245400). I had solved for that edge as if it were an ordinary one.
-- **Each of its eight cells has more than one body** [for the same ten sizes](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8173280870). *Confirmed.* I find at least two to four bodies in each.
+- **Each of its eight cells has more than one body** [for the same ten sizes](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8173280870). *Confirmed.* A search by chance finds two to four bodies for each, the right one among them.
 
 **The last one can be made stronger.** The reviewer had fixed the outer edges, and then the outside decides, and not the neighbours. So I have given nothing but sizes, and no edge at all. [Program](whole_from_parts.py) Of all the ways to choose one of the bodies found in each cell, *only one fits together:* one of 12 for two cells, one of 256 for four, one of 2048 for four with the outer two. *The parts are undecided, and together they are decided.*
 
@@ -67,3 +67,59 @@ Let two divisions of the same space answer a wave. If both are right for long wa
 ## 7. Asked again *(frozen)*
 
 **This section was pushed before its test was run.** Eight other worlds. For each the first other division is taken in which every place takes part. *The rule of section 5 stays word for word.*
+
+## 8. The score
+
+**It is gravity elsewhere: yes. It does not depend on the division elsewhere: yes.** [Raw score](elsewhere_again.json)
+
+| Distance, in steps between places | Off gravity, at most | Two divisions differ, at most |
+|---:|---:|---:|
+| 2 | 32% | 35% |
+| 3 | 13% | 14% |
+| 4 | 3.2% | 3.5% |
+| **6** | **0.04%** | **0.05%** |
+| **8 to 16** | **0.02%** | **0.02%** |
+
+*1 percent was allowed from 6 on.* The two divisions had between 17 and 52 percent of their cells in common. The law that had to fail was off by 88 percent or more.
+
+**So a mass is felt elsewhere as gravity says, and nobody there can tell how the space between was divided.** Close to the mass it can be told.
+
+## 9. What this does not mean
+
+*It is a check that had to be passed. It is not a sign that GRUT is right.* By section 4 every law passes it that has Einstein's law for long waves with the right strength. The version with sizes only should pass as well; I have not run it here. These things were put in and not found:
+
+1. **The calm world.** Large, flat, with places by chance. *The law has not been asked whether it makes such a world by itself.* That is the largest gap.
+2. **Good cells.** That size times turn is counted, and that shapes agree within their spread, was seen for [single cells with large walls](NO_BODY_GIVEN.md). Here it is used for all cells, with the spread of single pieces in place of the full entangled state.
+3. **Matter.** The mass was put in from outside the law.
+4. Time like space, and weak pulls.
+
+*Therefore "from the microscopic law alone" is not fulfilled.* From the law and a calm world, it is.
+
+## 10. What a world without an outside requires
+
+This is the question that GRUT began with. I have gone through what we have on it.
+
+| What "no outside" requires | Is it ours? | Where it stands |
+|---|---|---|
+| All turns together are zero, no charge is left over | No. Einstein's theory says it too, for a closed world | |
+| Space is closed, so its curvature number is below zero | No | [Can hurt us](REALITY.md#2-is-space-closed) |
+| The whole has one state | No. [A debate since 2025](FIELDS.md#4-a-closed-world-has-one-state-and-that-is-expected) | See below |
+| **What everything shares cannot act** | The reason is ours, the equation is not | **It gives a sign, and the sign is wrong** |
+
+**The copies inside.** I had asked whether many copies of a record inside can do the work of the one copy that others put outside. *A short answer:* not in their calculation. If the whole world is one number, then every comparison of two states is a product of two such numbers, however the inside is arranged. More copies inside change nothing in that. And [a newer paper](https://arxiv.org/abs/2602.05939) says that no rule has to be changed for those inside. *So I see no opening for us there.*
+
+**The energy that everything shares.** Our [ledger](../no_outside_mirror/LEDGER.md) says: *nothing inside should respond to a change that everything shares.* The energy of empty space is shared by every place at every time. So it should not act. The equation for this is [known since 2013](https://arxiv.org/abs/1309.6562): from the energy at each place one takes away the average over the whole history of the world. *It works only if the world is finite in space and in time.* There that was an assumption. From our first sentence it would follow.
+
+**And it says something that can be wrong.** Nothing is left free in the simplest version. What acts like dark energy is then minus a quarter of the mean density of matter over the whole history.
+
+> *Matter has a trace of −ρ. Taking away a quarter of its mean leaves +¼ of the mean density in all directions, and an energy ρ_Λ of space enters as −ρ_Λ. So ρ_Λ = −¼ of the mean of ρ.*
+
+**That is below zero, and it pulls together. The universe is seen to be driven apart.** So the simplest world without an outside does not have the expansion that is observed. The authors knew that something else has to drive it now, and they expect a collapse in the end.
+
+*This is the first place where GRUT's first sentence, and not its cells, meets a measured fact. It fails there in its simplest form.*
+
+## 11. The next question
+
+One, and not several: **what drives the expansion in a world without an outside?** Shared energy cannot. What is left over must be something that is *not* shared, and changes with time. Then dark energy cannot be constant, and that is measured now. *Either the four sentences give its size and its change, or this road is closed as well.* It can be begun on paper, with one closed world and no cells.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.

@@ -28,7 +28,7 @@ With that every page falls into its place.
 1. Halves. *The smallest thing that can be turned and undone.*
 2. Giving and receiving are different.
 3. In every piece all together is zero.
-4. **Nothing depends on how we cut.**
+4. **Nothing depends on how we cut.** (*29 December:* [taken exactly this is wrong for our world.](ELSEWHERE.md#3-exactly-independent-of-the-division-and-with-ripples-that-cannot-be) What can hold is that the cut is not noticed from afar.)
 5. One unit of size.
 6. *Added on the same night:* **both sides of a wall see the same shape,** for our world. [The seven places](WHICH_CUT.md#1-seven-places) showed that size alone is not enough. *29 December:* [the gluing rule does not give it by itself.](DO_SHAPES_AGREE.md) [It does for one cell, if the pieces also disagree as little as they can.](DOES_IT_TURN.md)
 
