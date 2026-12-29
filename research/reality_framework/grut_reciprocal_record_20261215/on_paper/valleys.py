@@ -47,7 +47,7 @@ class Small:# the same comparison in the few states that are kept
     def lowest(q,k=1):
         N=int(np.prod(q.n));w,v=eigsh(LinearOperator((N,N),matvec=lambda y:q.act(y).ravel(),dtype=complex),k=k,which='SA',tol=1e-7,v0=np.random.default_rng(3).normal(size=N)+0j);i=np.argsort(w);return w[i],v[:,i]
 def rings(s):# the six-numbers of the gluing rule, once for all
-    e=lambda p:s.I[(p%10)//2] if p%2==0 else np.array([s.link((p%10)//2,(p%10)//2+1)]);xs=np.arange(getattr(s,'par',s.J%2),3*max(s.J,s.K)+1,2);T=[]
+    e=lambda p:s.I[(p%10)//2] if p%2==0 else np.array([s.link((p%10)//2,(p%10)//2+1)]);par={int(e(p)[0]+e(p+5)[0])%2 for p in range(6)};assert len(par)==1;xs=np.arange(par.pop(),3*max(s.J,s.K)+1,2);T=[]# corrected on 29 December after the reviewer: the parity comes from the ring, not from the smallest wall
     for p in range(5):
         q=p+1;r=s.link(q//2,q//2+(2 if q%2==0 else -2));A,B,C,D=e(p),e(p+5),e(p+6),e(p+1);T.append(np.array([[[[[six(int(a),int(b),int(x),int(c),int(d),r) for d in D] for c in C] for b in B] for a in A] for x in xs]).reshape(len(xs),len(A)*len(B),len(C)*len(D)))
     return xs,T
