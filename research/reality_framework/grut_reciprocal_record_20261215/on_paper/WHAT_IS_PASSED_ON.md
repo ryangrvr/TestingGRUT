@@ -152,6 +152,8 @@ From four answers on this is 1.7 to 1.8 divided by (answers² − 1).
 | each step counts nine tenths | 0.002 |
 | **no price** | **0 exactly** |
 
+*Corrected the same day:* [this holds if matter may branch.](HOW_MANY_ANSWERS.md#1-the-answers-are-not-the-ways-a-wall-can-point) If it may not, neighbours still know of each other, but [the far force is lost all the same](HOW_MANY_ANSWERS.md#4-the-scores).
+
 **With matter for free there is nothing left that is passed on.** So matter needs a price, or signs that cancel, and the sentence does not say which.
 
 **A wording that would do both,** for the owner to judge:
@@ -169,6 +171,8 @@ From four answers on this is 1.7 to 1.8 divided by (answers² − 1).
 | A fixed net | Excluded | Still excluded. I used one here |
 
 *What is not ours:* that charge is where lines end is [Gauss's law](ONE_PICTURE.md#how-the-rest-follows). That light and charge can come out of such a rule was [proposed in 2004](https://arxiv.org/abs/cond-mat/0407140). Surfaces whose edges are the histories of matter have been [studied for long](https://arxiv.org/abs/1212.2875).
+
+*The owner has since [revised the sentence](HOW_MANY_ANSWERS.md), and the strength has been confirmed in a second way.*
 
 **The next question is one question:** *what decides how many answers a relation can give?* Our law has one place where such a number stands already. A wall of size *j* can point in 2*j* + 1 ways. If those were the answers, the size of the smallest walls would set the strength of the electric force. There is a catch, since these ways are [already used up for shape](THE_CHAIN.md#2-second-link-is-there-room-for-a-force). That can be looked at on paper first.
 

@@ -71,3 +71,94 @@ Now matter is let in, *with no price at all.* A piece may be out of balance by o
 *What I have seen already.* In pilots on other nets the flux came out near the prediction, within errors of a tenth and more. Without a price the gap fell from 0.41 at 60 places to 0.15 at 1,000, just as it does for a force that is shielded. With steps that count 0.3 it stayed at 0.98. **So I expect yes for the first, and for the second that the force is lost without a price and kept with one.** Both samplers agree with all cases in the smallest closed world.
 
 *What is not in it:* the signs that real matter of this kind carries.
+
+*Everything below was written after the scores.*
+
+## 4. The scores
+
+[Raw score](balance.json) · [all runs](balance_runs.json)
+
+### The same strength: yes
+
+| | Found over foretold | Worlds with one unit of flux are rarer by |
+|---|---:|---:|
+| Nets by chance, 9 sheets on 8 nets | **1.015 ± 0.013** | 0.042 to 0.058 |
+| Nets in rows, 4 sheets | **1.016 ± 0.012** | 0.032 to 0.035 |
+| *If the strength were 1/105* | *0.02* | *0.94* |
+
+**The reviewer's prediction holds, with nothing adjusted.** Two ways that have nothing in common give the same number: how long ripples tremble, and how rare a world with flux is. *So 0.465 is a property of this law and not of my way of measuring.* From afar the counted quantity behaves as light does.
+
+That makes the failure firm as well. **With two answers the force is 49 times stronger than the electric one, and there is no way round it.**
+
+### Matter without a price: the force is lost
+
+| | Pieces that hold matter | Gap at 200 places | Gap at 2,000 places | Verdict |
+|---|---:|---:|---:|---|
+| No price | 32% | 0.28 | 0.095 | **Lost** |
+| Each step counts 0.3 | 3% | 0.984 | 0.984 | **Reaches afar** |
+
+Without a price the gap falls as it does for a force that is shielded within 0.4 of the distance between places. *Neighbours still know of each other, as the reviewer had shown. But nothing gets any further.*
+
+> **The rule for passing the quantity on, taken alone, makes far too much matter. Then there is no light.** So the last part of the fifth sentence is a real demand, and this rule by itself does not meet it.
+
+## 5. How rare must matter be? *(no test, looked at afterwards)*
+
+[Program](how_rare.py), [numbers](how_rare.txt). One net with 250 places, started empty and started full. Both starts end in the same place.
+
+| Each step counts | Pieces that hold matter | Gap |
+|---:|---:|---:|
+| 0.34 | 6% | 0.92 |
+| 0.36 | 9% | 0.69 |
+| 0.38 | 12% | 0.56 |
+| 0.45 | 19% | 0.38 |
+
+**The change comes at about one piece in fifteen.** *So rarity need not be put into the sentence. In a world of this kind that has a far force, matter is rare. Where it is common, there is no far force.* That is a link between two facts, and not yet a reason for either.
+
+**What does our own law of matter say?** [Loose ends with their hands kept apart](THE_CHAIN.md#the-second-score) carry their own weight. Nothing is chosen, but for one detail of how the hands are kept apart. I have worked out how much a round of matter about one wall counts, against no matter there. [On four small nets](own_price_net.py), [in the smallest world](own_price.py):
+
+| Steps in the round | Our own ends, on nets | Each step counting 0.3 |
+|---:|---:|---:|
+| 3 | −0.011 ± 0.002 | 0.027 |
+| 4 | −0.008 ± 0.002 | 0.008 |
+| 5 | −0.006 ± 0.002 | 0.002 |
+
+**So our ends are rare by themselves, about as rare as in the test where the force lived.** *That is the first sign that one law might do what the sentence asks.* It is not more than that:
+
+- The numbers are negative. Matter of this kind has signs, and then a weight is no longer a frequency. [With both laws in the smallest world](both_laws.py) the histories with matter add up to less than nothing.
+- Longer rounds I could not measure. They matter most for a far force, and per step they seem to count for more.
+- In ordinary space, light is known to survive with such matter, as long as the strength stays below about [1.05](https://arxiv.org/abs/hep-th/9811184). That limit depends on the method. Ours is 0.465. *On our nets nobody has shown it.*
+
+## 6. How much can a relation hold?
+
+| Answers | Where the number comes from | Strength at a cell | After the known matter |
+|---|---|---:|---:|
+| 2 | The least that a difference can be | 0.465 | 1/34 |
+| **11** | **A contact holds as much as a horizon says** (10.8) | **1/66** | **1/98** |
+| 10.8, but large answers fade out instead of ending | The same | 1/54 | 1/86 |
+| *Our world, electrons* | *Measured* | *1/105* | *1/137* |
+
+**With the assumption about horizons the strength comes out within a factor of two, and no measured strength was put in.** *That is much nearer than anything we had. I do not count it as a success,* for these reasons:
+
+1. **I knew the number that was wanted.** The assumption is older than this page, but I went looking for it.
+2. **It is an assumption.** The reviewer has shown that it does not follow from our sentences.
+3. **It does not come out even.** 10.8 is no whole number.
+4. **Quarks break it.** They carry a third of the electron's charge. If that is the unit, our world needs about 42 answers, and a contact has room for 11.
+5. **It is already full.** The strong and the weak force would need room too, and there is none.
+
+*Points 4 and 5 do not go away with better numbers.* So as it stands **it is wrong as an account of our world.** It is still the only idea in our record that ties what a relation can hold to its size without choosing a number.
+
+## 7. Where the fifth sentence stands
+
+| Part of it | |
+|---|---|
+| *A relation carries a signed quantity that can be passed on* | Works. It gives a far force, and its strength is now confirmed in two ways |
+| *Where it fails to balance, charge appears* | Works |
+| *The same law must determine how matter arises* | **The rule for the quantity alone fails.** Together with our law for ends it might work |
+| *... and persists* | Not looked at |
+| How much a relation can hold | **Not in the sentence, and it cannot be derived from the five** |
+
+**What I take back.** I had said that matter must be made rare by the sentence. That was the wrong place for it. I had also said that nothing is passed on when matter has no price. That is so only if it may branch.
+
+**The next step is one calculation.** Let our own ends feel the counted quantity on a calm net, and ask for the answer to a long, weak wave. It gives two things at once: whether light stays light with our own matter in the world, and how much this matter weakens the force. *No number is chosen, and it can fail.* It can also be done without the signs getting in the way, since only the answer to a weak wave is needed.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. **B/C stands, with zero confirmed novel predictions.**
