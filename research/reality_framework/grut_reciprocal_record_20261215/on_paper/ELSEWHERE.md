@@ -92,7 +92,7 @@ Let two divisions of the same space answer a wave. If both are right for long wa
 
 1. **The calm world.** Large, flat, with places by chance. *The law has not been asked whether it makes such a world by itself.* That is the largest gap.
 2. **Good cells.** That size times turn is counted, and that shapes agree within their spread, was seen for [single cells with large walls](NO_BODY_GIVEN.md). Here it is used for all cells, with the spread of single pieces in place of the full entangled state.
-3. **Matter.** The mass was put in from outside the law.
+3. **Matter.** The mass was put in from outside the law. (*Added on 29 December:* [with active matter gravity ends after a few steps on a fixed net.](THE_CHAIN.md#3-third-link-does-gravity-still-reach-far-when-matter-is-active))
 4. Time like space, and weak pulls.
 
 *Therefore "from the microscopic law alone" is not fulfilled.* From the law and a calm world, it is.

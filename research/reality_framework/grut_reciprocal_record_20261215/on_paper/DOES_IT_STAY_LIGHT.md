@@ -74,7 +74,7 @@ Particle physics had the same trouble with quarks on grids. An end has a left ha
 
 ## 8. The last score
 
-**Do hands kept apart stay light? Yes,** on nets in rows and on nets by chance. [Raw score](stay_light_again.json)
+**Do hands kept apart stay light? Yes,** on nets in rows and on nets by chance. (*Added the same day:* the reviewer has shown that this test was too weak, since it looks for a mass term only. [A stronger one](THE_CHAIN.md#the-second-score) says yes as well.) [Raw score](stay_light_again.json)
 
 | | In rows | By chance |
 |---|---:|---:|
@@ -115,7 +115,7 @@ And that fits with what others find by a quite different way: [gravity by itself
 
 We do have a second turn in our record, beside the turn of space: [between two neighbours, one gives and the other receives](GIVE.md). It gives light and charge. *It is the wrong kind for this:* a force like that of light gets weaker with distance and not stronger.
 
-> **The next question: does the law ask for a turn of the kind that grows strong, and how strong is it at the size of a cell?**
+> **The next question: does the law ask for a turn of the kind that grows strong, and how strong is it at the size of a cell?** (*Answered the same day:* [no, and it does not say.](THE_CHAIN.md))
 
 If it does, then one number, which the law would have to give, fixes the mass of the proton. *That would be a prediction that can be wrong.* If it does not, forces have to be put in by hand as well.
 

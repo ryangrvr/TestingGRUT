@@ -52,6 +52,12 @@ In all 8 nets the pitch was that of light within 2.7 percent, the strength 0.90 
 
 **This part was pushed before its test was run.** 8 new nets. All limits stay. Only the cost at waves by chance is now told against the same net when it is calm, and has to be at least 0.8 of it. *Expected:* yes.
 
+### The second score
+
+**Does an end really run light? Yes.** [Raw score](really_light_again.json) In all 8 nets the pitch is that of light within 4.3 percent, the strength 0.85 to 1.00, the cost at short waves never lower than in a calm net by more than two hundred-thousandths, the fifth state above 1.59. The impostor fails.
+
+> **First link: an end with its hands kept apart runs light, on every net tried.** *It rests on two things put in:* that a piece may keep a half, and that the hands stay apart. The trembling was a tenth to a fifth of the size of a cell on nets in rows, and very weak on nets by chance.
+
 ## 2. Second link: is there room for a force?
 
 > **No. In our states there is nothing that geometry does not see.**
@@ -81,3 +87,126 @@ Until now the far reach of gravity was tested with a mass that [was put in from 
 - *"So do gravity's own rounds":* by 1 or more in at least 8 of 10 nets. *"No":* below 0.1 in all.
 
 *Expected* from pilots: yes, near −0.1, and yes.
+
+### The score
+
+[Raw score](matter_active.json) **Active matter resists the strain of a fixed net: yes. So do gravity's own rounds: yes.**
+
+| Per place and square of the strain | Mean over 10 nets by chance |
+|---|---:|
+| One kind of end, hands apart | **−0.077 ± 0.004** |
+| One kind of end by the old rule | −12.5 ± 0.2 |
+| Gravity's own rounds, size in the middle | 122, up to 375 |
+
+*What it means.* Gravity's ripple gets a cost that does not go away for long waves. With one kind of end it can run for 1.8 · a²/ℓ, where a is the size of a cell and ℓ the smallest length, and then it is over. The sign here is the bad one: such a ripple grows. With gravity's own rounds the way is 40 times shorter still. **For the solar system to be held together the cells would have to be larger than 10⁻¹¹ metres. But particles have been seen to be points down to 10⁻¹⁹ metres.**
+
+> **Third link: on a fixed net it breaks. As soon as anything on the net is active, gravity no longer reaches far.** [Light had already been lost](TONES_NOT_CELLS.md#7-the-scores) on such nets. *So the cells of one fixed net are not what the world is made of. That is excluded twice, in two different ways.*
+
+**What would mend it.** If all nets are added up that fit a given space, and each is as likely in a strained flat space as in one that is not, then strain costs nothing, by symmetry. Places thrown evenly and cut by empty spheres are like that. *So the law needs a sum over nets, and we have none.* I have not calculated gravity with such a sum. This is an argument. And it has a price: each place then adds a fixed amount, for one kind of end about 86 by my way of counting, and that is a [price of volume](ITS_OWN_VOLUME.md) of natural size. *It would have to be cancelled to 120 digits.*
+
+## 4. Fourth link: how strong is a force?
+
+By the second link a force has to be put in. **Can the law at least say how strong it is?**
+
+**The four sentences cannot.** Take our cells and add any further turn, with any strength. Each wall is still the zero of its two sides, every piece is zero for the new turn too, and there is still no outside. All our tests of gravity stay as they are, to the last digit, since the strength does not occur in them. *With a small strength such a force is weak and reaches far, with a large one it binds everything within a cell.* **Opposite answers, and the four sentences allow both.** The same goes for how much a step of an end counts and for the sign of its rounds.
+
+**There is just one equation in our record that could fix it.** [It is the first sentence](SIZE_AND_TURN.md#3-the-test-is-our-own-first-sentence): where we cut an empty world is our doing, so *a cut must weigh nothing.* Our law breaks it. By its sizes alone a wall of a cut weighs 0.092 and not 1. **What is missing is a factor of 10.83.** If a further turn stands on each wall, its labels bring such a factor, and how large it is depends on the strength. *So the strength follows, with nothing measured put in.* [Worked out](strength.py):
+
+| The further turn | Strength at the size of a cell |
+|---|---:|
+| One angle, whole charges | 0.004 · w |
+| SU(2) | 0.031 · w |
+| **SU(3), as for the strong force** | **0.088 · w** |
+| SU(5) | 0.11 · w |
+| SO(10) | 0.08 · w |
+| The three known ones together, all equally strong | 0.47 · w |
+
+*w says how a wall compares with the ring of cells around it.* On our nets it is 5 to 6 in the middle, and mostly between 2 and 15.
+
+**It can be compared, and it fails.** The strong force has a strength of about 0.02 at the highest pitch. Here it would be 0.09 to 0.5. Then it would bind quarks at a hundred-thousandth to a tenth of the pitch of a cell, and a proton would be heavier than it is by **fourteen powers of ten or more.** Turned round: with the strengths that are seen, the known forces weigh 10⁵ to 10⁸ on a cut where 10.83 is missing.
+
+> **Fourth link: no. The strength is free, and the one equation that could fix it gives a wrong number.**
+
+*A way out that is not one:* the law could have another number for the tilt. With the known forces it would have to be 4 to 6. That trades one number for another. In real time walls that lie in space [are boosts](REAL_TIME.md#1-in-real-time-there-are-two-kinds-of-contact). Then the trouble is the opposite one. Each large wall holds just what it must, but there are so many sizes that the sum has no end: with sizes up to K a wall of a cut weighs K²/4. *So with steps a cut weighs too little, and with boosts without limit.* To get one, one has to say how finely sizes are counted, and that is a number again.
+
+## 5. Fifth link: a mass
+
+**No mass follows from the law.** It has [one unit and no small number](BY_ITSELF.md#3-what-a-definite-mass-would-need). Hands kept apart give exactly nothing, and for a proton one needs the strength from above.
+
+**There is one relation between masses in our record,** [own = shared](DOORS.md#4-door-c-mass). It can be pushed further than I had done. Let there be as many kinds of an end as space has directions, one that points along each. An end that points along x points along y to a certain part, and so on. That is a table of three by three with *no number in it.* [Exact](three_directions.py):
+
+| | From three directions, no number put in | Electron, muon, tau |
+|---|---:|---:|
+| How many kinds | 3 | 3 |
+| Own part | 1/2 exactly | 0.500002 |
+| Lightest over heaviest | 0 | 0.0003 |
+| **Middle over heaviest** | 7 − 4√3 = **0.0718** | **0.0595** |
+| Turn in the table | π/12 = 0.262 | 0.222 |
+
+*The first three rows are right, the fourth is off by 21 percent.* So as it stands it is **wrong.** If the turn is put in as a number, two masses give the third: the tau would weigh 1776.969 MeV. Measured is 1776.93 ± 0.09.
+
+- **It is not ours.** The relation is [Koide's, from 1981](https://arxiv.org/abs/hep-ph/0505220). Brannen [tied it to the three directions in 2010](https://arxiv.org/abs/1006.3114).
+- **Our law does not ask for it.** That a mass is this table used twice is put in. The relation was known before, so it confirms nothing.
+- It does say something that is not yet measured: the three neutrinos together weigh [59 or 104 thousandths of an eV](DOORS.md#4-door-c-mass), and nothing else. The newest sky survey [allows up to 64](https://arxiv.org/abs/2503.14744), with assumptions. *Others have said this too.* And 59 is hardly more than the least that is possible.
+
+> **Fifth link: no mass follows. One relation is allowed, comes near, and is not ours.**
+
+## 6. Sixth link: what would the universe do differently?
+
+| | What our law says | Established physics | Where it stands |
+|---|---|---|---|
+| **A fixed net** | Light of 10 TeV is lost within minutes. Gravity ends | Neither | **Excluded** |
+| **Whole steps on a horizon** | Black holes swallow only certain notes. The first is at **134.6 Hz for 30 suns** without spin, and at 4.0 thousandths of a Hz for a million suns, with no number to choose | They swallow every note | Not yet measured. The detector LISA, planned for the 2030s, [could tell](https://arxiv.org/abs/2602.11039) |
+| **Pull at a few steps** | Off by some percent at four steps | Newton | Only shows that cells are well below 0.05 mm |
+| **Neutrinos** | 59 or 104, if the relation above holds | Any sum from 58.7 on | Being measured |
+
+**The second row is the only clean difference, and our own first sentence speaks against it.** The notes come from sizes in whole steps, with the tilt number at one. *Those are the very sizes for which a cut weighs 0.09 instead of nothing.* In real time the walls of a horizon should be boosts. They have no steps, and the black hole swallows as Einstein says. [Others have worked out](https://arxiv.org/abs/2007.13761) what such steps would do. Only the number is ours.
+
+> **Sixth link: one clean difference, on the side of the law that contradicts itself.**
+
+## 7. The verdict
+
+**There is no working candidate.** The chain does not break at one place that could be mended. It breaks at the second link for good, and at the third for every fixed net.
+
+| Link | Verdict | Kind of answer |
+|---|---|---|
+| 1. Light matter | **Holds,** with two things put in | Tested |
+| 2. A force from geometry | **Impossible** with these states | Proven |
+| 3. Gravity with matter active | **Breaks** on a fixed net. Needs a sum over nets that we do not have | Tested |
+| 4. Strength | **Free.** The one equation gives a wrong number | Worked out |
+| 5. Mass | **None** | Worked out |
+| 6. Something new to measure | **One, and the law contradicts itself there** | Worked out |
+
+**What exactly prevents it.** Six things that the four sentences leave open. For each there are two ways to go on that keep all four sentences and all our tests, and give opposite answers.
+
+| Missing | One way | The other way |
+|---|---|---|
+| **The law in real time** | Sizes in space in whole steps: black holes have notes | Boosts: they have none |
+| **How nets are added up** | One fixed net: excluded | All nets alike: gravity can reach far, and empty space weighs too much |
+| **What ends are allowed** | Every piece zero: no matter | Only the whole zero: matter, with a weight and a sign to choose |
+| **How hands behave** | They mix: too heavy | They stay apart: no mass at all |
+| **Which further turn, and how strong** | None: gravity only | Any, with any strength |
+| **What volume costs** | Nothing: the expansion slows down | One number, put in |
+
+**The nearest thing to a candidate** is what one gets by choosing the better way in each row. *It is Einstein's gravity with the known forces and the known matter, put on cells that nobody could ever notice.* It does not contradict anything measured that I know of. Of its parts, gravity at a distance is what our cells give, and all else is put in. **It predicts nothing that established physics does not.**
+
+## 8. The other version
+
+We have a second version of the theory, [tones and not cells](TONES_NOT_CELLS.md). There forces do come with matter, and gravity and forces come out of one sum. *So it escapes the second link.* It gives one number, and that is [wrong by a factor of 16 to 410](DOORS.md#5-door-d-the-wrong-number-was-partly-my-mistake). It is in its main lines [the theory of Connes and Chamseddine](https://arxiv.org/abs/hep-th/9606001). I have not taken it through this chain again.
+
+## 9. What I would do
+
+*I was asked to come back with one working candidate, or with what prevents one. It is the second.* Then the question is what is worth doing with it.
+
+- **Not more cells.** Whatever they give for long waves is Einstein, and for short ones a fixed net is excluded.
+- **The four sentences are too weak to be a theory.** They allow opposite answers in six places. *What is missing is not a calculation. It is a fifth sentence,* one that says what may stand on a wall besides its size.
+- **The first sentence is stronger than I had used it.** That a cut weighs nothing is an equation. *Sizes alone never fulfil it:* in steps they weigh 0.092, as boosts without limit. **So by our own principle geometry by itself is not complete.** That is the most useful thing I have found on the whole way. It does not say what is missing. The simplest thing to add, one further turn, gives a wrong strength.
+
+**What stands on a relation besides its size?** That is what a fifth sentence would have to say. I cannot calculate it, because each answer that I can think of is allowed by the four we have. *It is a choice about what the theory is, and it is the owner's.* I can say what it has to do, and test any proposal in a day:
+
+1. It has to bring just the factor that is missing on a cut, without a number put in.
+2. It has to make forces that are weak at the size of a cell, about one fiftieth.
+3. It has to say how hands are joined, and three kinds would be welcome.
+4. It has to leave gravity alone from afar, and that needs a sum over nets.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. **B/C stands, with zero confirmed novel predictions.**

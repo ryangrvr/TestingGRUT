@@ -32,3 +32,6 @@ if __name__=='__main__':
     for nm,al in(('SU(3)',None),):
         T=Z['SU(3)'];c=brentq(lambda c:(T[:,0]*np.exp(-c*T[:,1])).sum()-need,.02,20)
         for w in(1,2,5):a=2*c*w/4/math.pi;print('   SU(3) with six kinds of quarks, w =',w,'alpha %.3f: becomes strong at %.1e of the cell\'s own pitch. Seen: about 1e-19 to 1e-18'%(a,math.exp(-2*math.pi/7/a)))
+    print('\nwhat the three known forces would weigh on a cut, with the strengths they have at the highest pitch, and which number for the tilt would make up for it (1 is the law at its word, only 1, 3, 5 ... are allowed):')
+    for w in(1,2,3,5):
+        c3,c2,c1=[a*4*math.pi/2/w for a in(1/50,1/49,1/56)];T3=kinds('A',2,min(60/c3,400));T2=np.array([(n+1.,n*(n+2)/4) for n in range(2000)]);big=(T3[:,0]*np.exp(-c3*T3[:,1])).sum()*(T2[:,0]*np.exp(-c2*T2[:,1])).sum()*U(c1);print('   w =',w,'they weigh %.1e where %.1f is missing | tilt number %.2f'%(big,need,brentq(lambda g:(1/(1-math.exp(-math.pi*g))**2-1)*big-1,.1,30)))
