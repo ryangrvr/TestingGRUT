@@ -76,4 +76,6 @@ For the sheet I had written down 0.70, and it came out as 0.697.
 
 **Light on our spaces.** Take the steps, turning round a closed line of giving, as amplitudes, with no cost put in. Ask whether the ripples move at one speed, the same in every direction, though the cells lie in no order. A grid has special directions, and short waves of light on it know them. A random space has none. If it works, that is something a grid cannot give. It can say no. *[The test](LIGHT.md).*
 
+*Added on 29 December:* [the same law in spacetime](WHAT_IS_PASSED_ON.md#6-what-if-the-comparison-can-be-counted-frozen) needs no number, and it gives the strength of the force. It comes out 49 times too large.
+
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. The law would be a new line, if it is used. B/C stands, with zero confirmed novel predictions.

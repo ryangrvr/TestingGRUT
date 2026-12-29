@@ -75,3 +75,101 @@ Then it was tried in space only, and light [needed a number that nothing set](ON
 *What I have seen already.* Pilots on one net of 200 and one of 1,200 places and on two in rows: the ripple did not die away, and the strength was about 0.5. **So I expect yes and no.** The sampler agrees with all 120 cases in the smallest closed world.
 
 *What is put in:* that the comparison can be counted, by one and no more. That the net is fixed, which [cannot be the last word](THE_CHAIN.md#3-third-link-does-gravity-still-reach-far-when-matter-is-active). The law itself [is not ours](https://arxiv.org/abs/2310.17607). On a regular grid others have studied it, and in space it is known as the ice rule.
+
+*Everything below was written after the scores.*
+
+## 7. The scores
+
+### The smallest closed world
+
+[Raw score](passed_on.json) · [all sums](passed_on_runs.json)
+
+| Question | Answer |
+|---|---|
+| Is it more than counting? | **Yes** |
+| Is it more than shared geometry? | **No** |
+| Does it fade with larger walls? | **No** |
+
+| How much more both rounds count together than apart | End with a half: sheets end on it | End with a whole: no sheet ends | Counting alone |
+|---|---:|---:|---:|
+| **Our law,** walls of a half and one | 1.9 | 3.7 | 0.0004 |
+| **Our law,** walls of one and one and a half | 9,100 | 9,900 | 0.00003 |
+| Gluing alone, a half and one | 0.016 | 0.024 | 0.0004 |
+| Gluing alone, one and one and a half | 0.014 | 0.029 | 0.00003 |
+
+**So the two rounds notice each other, and it is not the sheets that do it.** An end on which no sheet ends does the same, and more of it. *What is seen is shape that both share.*
+
+**The number 9,100 is not a strong force.** I looked afterwards. Under our law with both rounds in it, 10 of the 1,024 histories make up nine tenths of the sum for the smallest walls. For the next pair a single history makes up 99 percent. The states that our law picks in neighbouring cells hardly ever fit each other when walls are this small. A few very even histories do fit, and they win. *That is a weakness of the law for small walls, and not a sign of attraction.*
+
+**Gluing alone is flat, and there the answer is exact.** If all sizes are allowed, every closed way turns nothing. Then the two rounds do not notice each other at all, and one long round counts half of two short ones, or a third for an end with a whole. With just two sizes I find 0.494 and 0.337. The 1 to 3 percent in the table is what comes from leaving out the other sizes.
+
+*What I changed on the way.* The first program would have taken more than an hour for the larger walls. I replaced two steps by faster ones that must give the same. The first sums came out again to 15 digits.
+
+> **The sign is real, and matter is where it ends. But I see no force that comes from it,** neither here nor, by section 3, from afar.
+
+### A comparison that can be counted
+
+[Raw score](counted.json) · [all runs](counted_runs.json)
+
+| Question | Answer |
+|---|---|
+| **Does it reach afar?** | **Yes.** From 200 to 2,400 places it keeps 0.98, in rows 1.00 |
+| **Is it as strong as in our world?** | **No.** 0.465 ± 0.002, in rows 0.444. In our world it is about 1/105 at the size of a cell |
+
+**This is the first time that a sentence of ours gives a far force and its strength with no number put in.** *And the strength is wrong.* It is 49 times too large at the size of a cell. If the known kinds of matter weaken it on the way to large distances, 1/34 is left. Measured is 1/137.
+
+*It is not new that it comes out large.* In a crystal with the same rule [others found more than ten times our world's value](https://arxiv.org/abs/2009.04499), and they say why: there are few states.
+
+## 8. What decides the strength
+
+**After the score, and no test.** Let a wall give or receive not one only, but up to some largest number. Then it can give more than two different answers. [Program](counted_far.py)
+
+| Answers a relation can give | Strength at the size of a cell |
+|---:|---:|
+| 2 | 0.46 |
+| 3 | 0.201 |
+| 4 | 0.115 |
+| 6 | 0.050 |
+| 8 | 0.029 |
+| 12 | 0.0128 |
+
+From four answers on this is 1.7 to 1.8 divided by (answers² − 1).
+
+> **The less a relation can tell apart, the stronger the force it carries.**
+
+*That is a plain rule, and it turns a free strength into a whole number.* For our world it would have to be about 14. **I do not count that as a success:** steps are so close there that some whole number always fits within 7 percent, I looked after the fact, and the size of a cell is a guess.
+
+## 9. What the fifth sentence needs
+
+**1. A comparison that can be counted.** Odd and even is not enough. There is a second reason, and it does not hang on any test: *with a sign only, two equal ends cancel.* Two electrons could then vanish together. That has never been seen. If giving and receiving are told apart, only an end and its opposite can cancel. Space's own turns [cannot supply this](THE_CHAIN.md#2-second-link-is-there-room-for-a-force). **So the comparison is something besides shape,** and that is put in.
+
+**2. Something that makes matter rare.** *"Its cost comes from the changes themselves" cannot be meant to the letter.* If every history of matter counts with no price at all, then every way of the walls is allowed. The walls no longer have to go on around a piece, and each stands for itself. In the reviewer's own count with six cells I went through all 1,048,576 cases:
+
+| Price for each step of matter | Two walls that meet agree more than by chance |
+|---|---:|
+| no matter at all | 0.048 |
+| each step counts a half | 0.015 |
+| each step counts nine tenths | 0.002 |
+| **no price** | **0 exactly** |
+
+**With matter for free there is nothing left that is passed on.** So matter needs a price, or signs that cancel, and the sentence does not say which.
+
+**A wording that would do both,** for the owner to judge:
+
+> *A relation carries a comparison that can be counted and passed on. Matter is where such a line ends. What it costs comes from the lines, and lines end rarely.*
+
+## 10. Where this leaves the chain
+
+| Link | Before | With the fifth sentence, counted |
+|---|---|---|
+| Which further force | Free | **One, like the electric force.** Charges, their opposites, and a sum of nothing for a closed world |
+| How strong | Any number | A whole number of answers. With the least, two, it is **wrong by 49** |
+| What a step of matter costs | Free | Still free |
+| Other forces, masses, hands | Missing | Still missing |
+| A fixed net | Excluded | Still excluded. I used one here |
+
+*What is not ours:* that charge is where lines end is [Gauss's law](ONE_PICTURE.md#how-the-rest-follows). That light and charge can come out of such a rule was [proposed in 2004](https://arxiv.org/abs/cond-mat/0407140). Surfaces whose edges are the histories of matter have been [studied for long](https://arxiv.org/abs/1212.2875).
+
+**The next question is one question:** *what decides how many answers a relation can give?* Our law has one place where such a number stands already. A wall of size *j* can point in 2*j* + 1 ways. If those were the answers, the size of the smallest walls would set the strength of the electric force. There is a catch, since these ways are [already used up for shape](THE_CHAIN.md#2-second-link-is-there-room-for-a-force). That can be looked at on paper first.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. If the owner takes the counted form, one enters: a comparison that can be counted. **B/C stands, with zero confirmed novel predictions.**
