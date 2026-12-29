@@ -130,3 +130,43 @@ They take two such glued worlds and join them at every wall. For given sizes the
 I did not want to ask until the answer suits me, and so I have looked for the cause. In very flat pieces large numbers have to cancel, and 16 digits are not enough for that. With 18 digits, and an answer that is improved until it stands still, the worlds of the first test that broke the rule keep it: the miss falls by four at each step, 0.0093, 0.0023, 0.00058. *So the ruler was at fault.*
 
 The test is asked a last time with the finer ruler, with 12 new worlds. *The rule of section 7 stays word for word.* If it is not kept now, the answer is that it is not kept.
+
+## 12. The last score
+
+**Einstein's law: not decided.** [Raw score](soft_fine.json) In two of the 12 worlds the longest wave is off by more than the 5 percent that I had allowed, by up to 7.7 and 5.6. *I had said that this is the last time I ask, and so it stays.*
+
+What can be seen in the numbers, *read after the score and not counted as an answer:*
+
+| 36 cases at each g, finer ruler | Middle miss, longest wave | Largest | Power with which it falls |
+|---|---:|---:|---:|
+| g = 0.1 | 0.4% | 15% | 1.999 to 2.000 |
+| **g = 1** | **0.3%** | **7.7%** | **1.999 to 2.000** |
+| g = 10 | 0.2% | 8.7% | 1.999 to 2.000 |
+
+- In every case the miss falls with the square of the pitch. If that goes on, it is gone for long waves.
+- The law with sizes only is off by up to 16 percent at the same waves. That law had passed [its own test](REAL_TIME.md), at longer ones.
+- *I had made the waves twice as short as in the first test and had left the 5 percent as they were.* That made the rule four times as strict. It was my choice, and I made it before.
+
+## 13. What this means
+
+**The reviewer's question has two answers.**
+
+1. **Can shapes come to agree when walls grow? Yes.** The best state does it in step with size, just as foretold, and entanglement makes it better, by 13.4 percent in the end. *But entanglement is not what does it.* Without it the disagreement goes away as well, in the same step.
+2. **Does our rule do it? No.** The gluing rule asks for opposite arrows, and that is not enough. The rules of the gravity kind fall into flat pieces.
+
+**So the gluing rule, as it stands, has a basic fault.** The advantage that the reviewer found for walls of one half is real, and it does not lead to ordinary space. For two halves on each wall it is already gone: 0.573 for the rule against 0.485 without entanglement.
+
+*What is not affected.* If one tells the outside of a cell to be a sharp and even body, rules of the gravity kind [do give Einstein's law](https://arxiv.org/abs/0902.1170). They allow the right shape. They only do not choose it.
+
+*What I have assumed in sections 5, 7, 9 and 11:* that every cell is a good body in itself, and that only neighbours differ, by their spread. **The gluing rule does not provide such cells.** So these sections say what a better rule could reach, and not what ours reaches.
+
+*What has not been looked at:* walls of different sizes, sums over sizes, and more than one cell with the rule itself. And no smallest curvature follows from any of this.
+
+## 14. What has to be found
+
+**A rule for one cell that chooses shapes which agree, and still turns.** Two things are now known about it:
+
+- *It cannot be only a matter of size.* The turns grow as fast as the spread shrinks. So either there is a small number g, and then something has to give it, or cuts matter at the level of curvature squared.
+- There is a natural candidate, and it is said in our own words: **the state in which the five pieces disagree least.** It exists for all sizes and has nothing to choose. *What it lacks is the turn.* For given sizes it is a state that stands still. Whether it takes up *size times turn* when the sizes change is the question to ask next, and it can be calculated: a turn is what a state gains when a size is changed by one.
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. B/C stands, with zero confirmed novel predictions.
