@@ -113,3 +113,59 @@ If fewer than a fifth of the draws count, nothing is said.
 | **Light, nets in rows** | Gap 1.055 ± 0.001, then 1.034 ± 0.028 | **Nothing is said, again.** The error is well within my limit, but only 8 draws carry the weight and I had asked for 12 |
 
 **A third time, for the last line only** *(written and pushed before the new draws)*. I add 80 draws for the longer wave and take *all draws ever made for it* together, 24, 72 and 80. The limits stay as they are: 12 draws that count, an error below 0.12, and the gap must keep more than 0.8. *From what I have seen I expect that light stays light.* If it fails again, it stays undecided.
+
+## 8. The third score, and the result
+
+[Raw score](coexist_third.json) · [the new draws](coexist_third_runs.json)
+
+| Light, nets in rows, all 176 draws | Gap | Verdict |
+|---|---|---|
+| Shortest wave, then twice as long | 1.055 ± 0.001, then 1.036 ± 0.024 | **Light stays light.** 23 draws count, 12 were asked |
+
+**All four are now decided, and all four the same way.**
+
+| | Nets in rows | Nets by chance |
+|---|---|---|
+| **Our matter stays light** | Yes, 0.35 ± 0.03 | Yes, 0.35 ± 0.02, at the second asking |
+| **Light stays light** | Yes, at the third asking | Yes |
+
+> **Light and our own light matter can live in the same world, under one rule for both, at the strength that this rule gives.**
+
+*What is known for light charged matter fits.* Its cost should fall a little faster than with no force, by a power of about 0.31 in place of 0.25, to lowest order. That was looked at afterwards.
+
+*What one kind of matter does to the strength:* at these waves next to nothing, 6 percent either way. Over long ways it weakens the force slowly, as is known. The reviewer's target for this is 0.0117 for each doubling of the wave. In a calm world [I find](known_target.py) 0.013 ± 0.005 at the depth 1 between waves 8 and 16 places long. *At the depth that is needed my sums are not sharp enough to say.*
+
+## 9. Why light lives: not because matter is rare
+
+I have done again what [the last page](HOW_MANY_ANSWERS.md#5-how-rare-must-matter-be-no-test-looked-at-afterwards) did at the wrong depth. [Numbers](own_price_net_6.json)
+
+| Steps in a round of matter | Depth 1, matter not light in the field | **Depth 6, matter light** | Each step 0.3, force alive | Each step 0.38, force lost |
+|---:|---:|---:|---:|---:|
+| 3 | −0.011 | **−0.050 ± 0.006** | 0.027 | 0.055 |
+| 4 | −0.008 | **−0.046 ± 0.008** | 0.008 | 0.021 |
+| 5 | −0.006 | **−0.022 ± 0.005** | 0.002 | 0.008 |
+
+**So our light matter is not rare enough by itself, and what I wrote on the last page is wrong.** By its size alone it is as common as matter that kills the force. *And yet the force lives.* The difference must be the sign: these rounds count as less than nothing, and they work against each other.
+
+> **The last page said that a world with light has little matter in it. That holds for matter without signs. For our own kind it is the signs that save light, and matter may be common.**
+
+*This is a reading of two results, and not a test of its own.* I have not shown that the same matter with its signs taken off would lose the force.
+
+## 10. What has been reached, and what has not
+
+**Reached.** One world, one rule for a field that carries a signed quantity, and matter as its loose ends. No strength, no price of matter and no mass is put in. *Out come a force that reaches far, charges of two signs, a definite strength, light that stays light and matter that stays light.* Each was tested with the others switched on.
+
+**Not reached:**
+
+| | |
+|---|---|
+| **The strength is wrong** | By a factor of 49 at the size of a cell. Nothing here changes that |
+| **The stand-in** | A smooth field did the work of the counted one. It foretells the counted one well, except right at the size of a cell |
+| **The depth** | One more number. It has to be large enough, between 2 and 4 for nets in rows. Above that I have not looked how much hangs on it |
+| **Small worlds** | At most 256 places, and waves up to 4 places long for the sharp numbers |
+| **The net does not move** | [A fixed net is excluded](THE_CHAIN.md#3-third-link-does-gravity-still-reach-far-when-matter-is-active) as an account of our world. *Gravity was switched off in all of this* |
+| **It is not new** | Light and light charged matter live together in ordinary quantum electrodynamics. New is only that our rule does it, with no number for the strength |
+
+**The next question is gravity.** Everything here was done on nets that stand still, and there we know that gravity does not survive active matter. So the same test has to be done with a net that moves. *I do not have a rule for that yet.* That is work on paper first.
+
+One line enters the [ledger](../no_outside_mirror/LEDGER.md), the depth. **B/C stands, with zero confirmed novel predictions.**

@@ -3,7 +3,7 @@ import sys,os,json,time
 sys.argv=['x','n'];HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE)
 import balance as b,stay_light as sl;np=b.np
 from scipy.linalg import eigh
-N,NETS,N,NETS,DRAWS,DEPTH=8,(6101,6102,6103,6104),int(os.environ.get('DRAWS',60)),float(os.environ.get('DEPTH',1))
+N,NETS,DRAWS,DEPTH=8,(6101,6102,6103,6104),int(os.environ.get('DRAWS',60)),float(os.environ.get('DEPTH',1))
 def weight(A,n):# log det of (1 + the direction of A)/2. Turned by the hands A is its own mirror, and then the half of its states above nought is enough
     g=np.tile(np.diag(sl.G5).real,n);H=g[:,None]*A;e,u=eigh((H+H.conj().T)/2,driver='evr',subset_by_value=(0,np.inf),check_finite=False);p=np.nonzero(g>0)[0]
     if u.shape[1]!=len(p):return -np.inf# another number of light states: the weight is nought

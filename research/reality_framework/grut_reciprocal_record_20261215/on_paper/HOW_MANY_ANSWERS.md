@@ -112,6 +112,8 @@ Without a price the gap falls as it does for a force that is shielded within 0.4
 | 0.38 | 12% | 0.56 |
 | 0.45 | 19% | 0.38 |
 
+*This holds for matter without signs, as in the test.* [For our own kind see here.](TOGETHER.md#9-why-light-lives-not-because-matter-is-rare)
+
 **The change comes at about one piece in fifteen.** *So rarity need not be put into the sentence. In a world of this kind that has a far force, matter is rare. Where it is common, there is no far force.* That is a link between two facts, and not yet a reason for either.
 
 **What does our own law of matter say?** [Loose ends with their hands kept apart](THE_CHAIN.md#the-second-score) carry their own weight. Nothing is chosen, but for one detail of how the hands are kept apart. I have worked out how much a round of matter about one wall counts, against no matter there. [On four small nets](own_price_net.py), [in the smallest world](own_price.py):
@@ -121,6 +123,8 @@ Without a price the gap falls as it does for a force that is shielded within 0.4
 | 3 | −0.011 ± 0.002 | 0.027 |
 | 4 | −0.008 ± 0.002 | 0.008 |
 | 5 | −0.006 ± 0.002 | 0.002 |
+
+*Corrected the same evening:* **the next sentence is wrong.** [At the depth used here our ends are not light in a moving field.](TOGETHER.md#9-why-light-lives-not-because-matter-is-rare) Where they are light, their rounds count about five times as much. The force lives all the same, and it is the signs that save it.
 
 **So our ends are rare by themselves, about as rare as in the test where the force lived.** *That is the first sign that one law might do what the sentence asks.* It is not more than that:
 
@@ -158,6 +162,8 @@ Without a price the gap falls as it does for a force that is shielded within 0.4
 | How much a relation can hold | **Not in the sentence, and it cannot be derived from the five** |
 
 **What I take back.** I had said that matter must be made rare by the sentence. That was the wrong place for it. I had also said that nothing is passed on when matter has no price. That is so only if it may branch.
+
+*Done the same evening:* [light and matter together](TOGETHER.md).
 
 **The next step is one calculation.** Let our own ends feel the counted quantity on a calm net, and ask for the answer to a long, weak wave. It gives two things at once: whether light stays light with our own matter in the world, and how much this matter weakens the force. *No number is chosen, and it can fail.* It can also be done without the signs getting in the way, since only the answer to a weak wave is needed.
 
