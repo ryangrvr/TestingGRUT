@@ -30,20 +30,34 @@ A covariant continuum candidate now puts organization, a retained strain record 
 
 *29 December 2026. This is the synthesis. The sections after it tell how it was reached.*
 
-Four sentences are held fixed. The world is a closed system of relations. Every physical difference is a relation to something else. Changes in relations make geometry. Geometry and matter are two sides of one law. One candidate law was taken through the [whole chain][Chain-Page], from its cells to something that can be measured.
+Four sentences were held fixed. The world is a closed system of relations. Every physical difference is a relation to something else. Changes in relations make geometry. Geometry and matter are two sides of one law. One candidate law was taken through the [whole chain][Chain-Page], from its cells to something that can be measured.
 
 | Link | Verdict | How it was found |
 |---|---|---|
 | **1. Light matter** | Holds. A half without a partner runs with light, on every net tried. Two things have to be put in: that a piece may keep a half, and that its two hands stay apart | Test fixed in advance |
 | **2. A force from geometry** | Impossible with these states. Everything that can be done to a piece is already its shape, and nothing is hidden | Proof |
 | **3. Gravity with matter active** | Breaks on any fixed net, after a few steps. It would need a sum over nets, which the law does not have | Test fixed in advance |
-| **4. The strength of a force** | Free. One equation from the first sentence could fix it. It gives a strong force 4 to 25 times too strong, and a proton too heavy by fourteen powers of ten or more | Worked out |
+| **4. The strength of a force** | Free. One further assumption, about horizons, could fix it. It gives a strong force 4 to 25 times too strong, and a proton too heavy by fourteen powers of ten or more | Worked out |
 | **5. A mass** | None. One relation between electron, muon and tau is allowed. It is not ours. Without a number put in it misses the muon by 21 percent | Worked out |
-| **6. Something new to measure** | One. If sizes come in whole steps on a horizon, a black hole of 30 suns without spin swallows only certain notes, the first at 134.6 Hz. But those same sizes break the first sentence of the theory | Worked out |
+| **6. Something new to measure** | One. If sizes come in whole steps on a horizon, a black hole of 30 suns without spin swallows only certain notes, the first at 134.6 Hz. But a horizon made of those same sizes holds less than it should | Worked out |
 
 **There is no working candidate.** What prevents it can be said exactly. The four sentences leave six things open: the law in real time, how nets are added up, which loose ends are allowed, how their hands behave, which further force there is and how strong, and what volume costs. For each there are two ways to go on that keep all four sentences and all tests, and give opposite answers.
 
-**What was learned.** By the first sentence a cut through an empty world must weigh nothing. Sizes alone never fulfil that. In whole steps a wall of a cut weighs 0.092 instead of 1, and as boosts it weighs without limit. *So by our own principle geometry by itself is not complete.* What else stands on a relation, besides its size, is what a fifth sentence would have to say.
+**A claim withdrawn.** An earlier version of this section said that the first sentence proves geometry to be incomplete, because sizes alone give a cut a weight of 0.092 and not 1. That was wrong. The project's reviewer showed that a cut can be made and undone without any trace, whatever its ends weigh. The equation belongs to a further assumption about horizons.
+
+### The fifth sentence
+
+The four sentences are too weak to decide what matter and forces are. So the owner has proposed a fifth:
+
+> *A relation carries a comparison that can be passed on. Matter is where a change in those relations ends, and its physical cost comes from the changes themselves.*
+
+[Two readings were tested][Passed-Page] on the day it was written.
+
+**As a sign.** Space's own turns can pass on one thing that is not shape: whether a wall holds an odd or an even number of halves. Odd walls form sheets, and a history of matter is the edge of a sheet. That is true in the law as it stands. In the smallest closed world all 1,024 histories were summed for each case. Two rounds of matter do notice each other. But an end on which no sheet ends does the same, so it is shared shape and not a new force.
+
+**As something that can be counted.** Between two neighbours one gives and the other receives, and every piece gives as much as it receives. This is an older law of this project, now read in spacetime. It has no number in it. It gives charges, their opposites, and a force that reaches far. *It also gives the strength, 0.465 at the size of a cell. In our world it is about 1/105. That is wrong by a factor of 49.* The finer a relation can compare, the weaker the force: about 1.8 divided by the square of the number of answers, less one.
+
+**What the sentence still needs.** The comparison has to be one that can be counted, or two equal ends could cancel, and two electrons could vanish together. And something has to make matter rare. If matter has no price at all, nothing is left that could be passed on. Both are open, and so is what decides how many answers a relation can give.
 
 The verdict stays B/C, with zero confirmed novel predictions.
 
@@ -3313,7 +3327,8 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Itself-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/BY_ITSELF.md
 [End-Weigh]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_AN_END_WEIGHS.md
 [Light-End]: https://github.com/ryangrvr/TestingGRUT/blob/0f66103d9f678e097d2ca726326f0a1686fedf54/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DOES_IT_STAY_LIGHT.md
-[Chain-Page]: https://github.com/ryangrvr/TestingGRUT/blob/0f66103d9f678e097d2ca726326f0a1686fedf54/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_CHAIN.md
+[Chain-Page]: https://github.com/ryangrvr/TestingGRUT/blob/51db1b4978b5a9f1cf8ceb987dc3cc6cd4ff0e3b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_CHAIN.md
+[Passed-Page]: https://github.com/ryangrvr/TestingGRUT/blob/51db1b4978b5a9f1cf8ceb987dc3cc6cd4ff0e3b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_IS_PASSED_ON.md
 [Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
