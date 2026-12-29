@@ -45,3 +45,28 @@ The reviewer's [two universes](https://github.com/ryangrvr/TestingGRUT/issues/36
 - *"No price":* the factor stays between 0.4 and 0.8 and does not go with size by more than the power 0.2, and its phase is within 0.1 of nought or a half turn. (Not counted for the phase are even worlds whose j leaves 2 when divided by 3. There the pilots gave a phase of 0.5, at every size alike.) *"There is a price":* power 1 or more, or a phase of 0.5 or more.
 
 *Expected:* no price in either.
+
+## 5. The score
+
+[Raw score](closed_world.json)
+
+**No price of volume in a cell: yes.** The swing of 14 cells fits within 0.5 percent of its height. The best price is **−0.0003.** With a price of 0.02 it would be off by 17 percent.
+
+**No price in the joining: no.** *By my own rule there would be one,* since two of the nine universes had a phase far from nought, 1.23 and 0.53.
+
+## 6. A mistake of mine
+
+Such phases are not possible in an even universe, because there it goes over into its mirror image if one renames its places. So I looked for a mistake, and found one. When the six cells are joined, each shared piece has to be translated from the way one cell looks at it into the way of the other. *For the three pieces that the last three cells share I had left that out.* With it all even universes have the phase nought, to four digits, and also those which I had wanted to leave out of the count.
+
+**So the score of the joining says nothing about the law. It has measured my mistake.** The two factors in section 2 have to be corrected as well. They are 0.58 and **0.54,** and the phases are nought and a half turn exactly.
+
+*And the test was too easy.* In universes that are so regular the phase is nought by symmetry alone, whatever the law says.
+
+## 7. Asked again, without symmetry *(frozen)*
+
+**This section was pushed before its test was run.** Twelve closed universes. Fifteen edges are taken by chance, and from them the twenty sizes, 20 to 46 halves. No two cells are alike. Each has a known volume. *If the joining had a price of volume, the phase would run with it.*
+
+- *"No price":* the phases are within 0.3 of nought or a half turn (mean square), the price that fits best is at most 0.005, a price of 0.02 fits at least twice as badly, and the factor does not go with size by more than the power 0.3.
+- *"There is a price":* the best one is 0.02 or more, and it fits within 0.3.
+
+*Expected* from four pilots: no price.
