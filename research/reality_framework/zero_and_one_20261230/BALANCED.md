@@ -2,6 +2,8 @@
 
 30 December 2026. [My last form did not stop.](FLUX.md#4-does-it-stop) The reviewer has [found a way,](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8218350333) and it is the owner's first line: **begin with as many plus as minus.** Here is the form as a whole, and what the sky says to it. [Program](pairs.py)
 
+> *Later the same day:* **[parts of sections 3 to 5 are withdrawn.](HISTORY.md)** One group in which each can meet all stays excluded. But the arrangement does leave a mark in the sky, and kinds with very different speeds are not excluded. And 0.968 does not measure an imbalance.
+
 ## 1. The form
 
 > **The world begins with m plus and m minus. Their sum is zero, now and always. Every plus can meet every minus. When two meet they cancel, and one portion of energy is set free.**
