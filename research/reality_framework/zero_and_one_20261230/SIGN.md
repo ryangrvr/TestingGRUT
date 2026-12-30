@@ -48,7 +48,7 @@ The reviewer had three possibilities on the table. In two of them a neutrino may
 
 > **That nothing else is there.** Everything that happens is put together from the parts in the table.
 
-*That is our first sentence, "a closed system of relations", taken at its word.* It is a cleaner assumption than the one before. **But it is an assumption.** If there is one more thing in the world that has a direction in that line, everything is open again.
+*That is our first sentence, "a closed system of relations", taken at its word.* It is a cleaner assumption than the one before. **But it is an assumption.** If there is one more thing in the world that has a direction in that line, everything is open again. *Later the same day:* [together with a beginning that was even everywhere it is refuted,](MATTER.md) since there is matter.
 
 *Added the same day, after the reviewer:* **and that empty space itself keeps the sign.** Right-turning neutrinos could join in pairs and hide it. [From what is in our structure they do not,](ZERO.md#4-the-neutrino-once-more) by more than fifty powers of ten. For gravity it is not known.
 

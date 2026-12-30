@@ -19,6 +19,8 @@ Take two opposite contributions and look at the second divided by the first. The
 
 > **So zero and infinity do belong together in our structure, and so do 1 and −1. What joins them is the sign.** *But the step from 0 to 1 is not in it. That one is chosen and not found.*
 
+> **Corrected the same day: [this is a likeness, and not the same thing.](MATTER.md#6-a-correction)** The two turns act on different things.
+
 ## 2. Two worlds that are both zero
 
 Two closed worlds with as many plus as minus. Every reading of all signs has the same chance in both. *And yet they are different:* a test of the relation between two places far apart always succeeds in the one, and half of the time in the other. **I get all the numbers of the reviewer.**
@@ -48,6 +50,8 @@ Two closed worlds with as many plus as minus. Every reading of all signs has the
 
 **But two things are missing.** Something has to have made the difference between the two halves in the beginning. *In that work it is a heavy particle, and we have none, and have said that nothing else is there.* And nobody can count these neutrinos today. **So it is a possibility and not a prediction.**
 
+*Later the same day:* **[this road is closed.](MATTER.md)** With our parts there would be 11,000 times too few such neutrinos.
+
 ## 4. The neutrino once more
 
 The reviewer has a new objection. *Even if all the parts keep the sign, empty space itself might not:* right-turning neutrinos could join in pairs and fill it. Then the sign would be hidden, and a neutrino could be its own opposite after all.
@@ -68,6 +72,6 @@ The reviewer has a new objection. *Even if all the parts keep the sign, empty sp
 
 - **The owner's question** was whether everything could be a lasting relation inside something that stays zero. *Nothing that I know of speaks against it.* For charges it has to be so. In Einstein's theory it is so for the energy of a closed world too
 - **It does not yet explain anything,** since it fits every world that is balanced
-- **One thing has become better:** the excess of matter no longer speaks against us
+- ~~One thing has become better: the excess of matter no longer speaks against us~~ *[It does, in part.](MATTER.md#3-what-is-refuted)*
 
 **B/C stands, with zero confirmed novel predictions.**
