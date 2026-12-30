@@ -8,7 +8,7 @@ def net(N,seed):n=sl.net(N,np.full(4,N**.25),seed);return P.Parts(n.X,n.box,n)
 def light_modes(o,M):# how the field trembles: all patterns on the contacts that turn about some wall
     d=np.zeros((o.n[2],o.n[1]));r=np.arange(o.T)
     for a,f in enumerate(P.SUB[2]):
-        for k in range(3):h=tuple(x for x in f if x!=f[k]);j=P.SUB[1].index(h);d[o.idx[2][:,a],o.idx[1][:,j]]=(-1)**k*o.sg[2][:,a]*o.sg[1][:,j]
+        for k in range(3):h=tuple(x for x in f if x!=f[k]);j=P.SUB[1].index(h);u1=o.one[2][:,a];np.add.at(d,(o.idx[2][u1,a],o.idx[1][u1,j]),((-1)**k*o.sg[2][:,a]*o.sg[1][:,j])[u1])
     H=np.zeros((o.n[2],)*2);I=o.idx[2];np.add.at(H,(I[:,:,None],I[:,None]),M[2]);w,u=la.eigh(d.T@H@d);k=w>1e-9*w.max();return u[:,k]/w[k]**.5
 def blocks(o,M,th):# the same rule as in parts.py, one kind of part at a time
     r=np.arange(o.T);W=np.ones((o.T,5,5),complex)
@@ -21,7 +21,7 @@ def blocks(o,M,th):# the same rule as in parts.py, one kind of part at a time
     for p in range(4):
         d=np.zeros((o.n[p+1],o.n[p]),complex)
         for a,f in enumerate(P.SUB[p+1]):
-            for k in range(p+2):h=tuple(x for x in f if x!=f[k]);j=P.SUB[p].index(h);d[o.idx[p+1][:,a],o.idx[p][:,j]]=(-1)**k*o.sg[p+1][:,a]*o.sg[p][:,j]*W[r,o.base[p+1][:,a],o.base[p][:,j]]
+            for k in range(p+2):h=tuple(x for x in f if x!=f[k]);j=P.SUB[p].index(h);u1=o.one[p+1][:,a];np.add.at(d,(o.idx[p+1][u1,a],o.idx[p][u1,j]),((-1)**k*o.sg[p+1][:,a]*o.sg[p][:,j]*W[r,o.base[p+1][:,a],o.base[p][:,j]])[u1])
         X[p]=la.solve_triangular(L[p],(L[p+1].conj().T@d).conj().T,lower=True).conj().T
     Z=lambda i,j:np.zeros((o.n[i],o.n[j]));return np.block([[X[0],X[1].conj().T,Z(1,4)],[Z(3,0),X[2],X[3].conj().T]])
 def lowest(R,k=8):h=R.conj().T@R;w=la.eigh(h,eigvals_only=True,subset_by_index=(0,k-1));return np.sqrt(np.maximum(w,0))

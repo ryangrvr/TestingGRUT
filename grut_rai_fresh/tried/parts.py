@@ -21,7 +21,7 @@ class Parts:
                         if best is None or k<best[0]:best=(k,[t[1] for t in r])
                     I[c,a]=o.S[p].setdefault(best[0],len(o.S[p]));w=best[1];G[c,a]=round(np.linalg.det(np.eye(len(w))[[f.index(x) for x in w]]));B[c,a]=w[0]
             o.idx.append(I);o.sg.append(G);o.base.append(B)
-        o.n=[len(s) for s in o.S];o.off=np.concatenate([[0],np.cumsum(o.n)])
+        o.n=[len(s) for s in o.S];o.one=[np.isin(np.arange(I.size),np.unique(I.ravel(),return_index=True)[1]).reshape(I.shape) for I in o.idx];o.off=np.concatenate([[0],np.cumsum(o.n)])
         e={};o.edge=np.zeros((T,5,5),int);o.es=np.zeros((T,5,5))# contacts, seen from a cell: number and sense
         for a,(i,j) in enumerate(SUB[1]):o.edge[:,i,j]=o.edge[:,j,i]=o.idx[1][:,a];s=np.where(o.base[1][:,a]==i,1,-1);o.es[:,i,j]=s;o.es[:,j,i]=-s
         Q=o.X[o.V]+o.Z*o.box;o.Q=Q;o.vec=np.zeros((o.n[1],4))
@@ -54,8 +54,11 @@ class Parts:
             if p<4:
                 for a,f in enumerate(SUB[p+1]):
                     row=o.off[p+1]+o.idx[p+1][:,a]
-                    for k in range(p+2):h=tuple(x for x in f if x!=f[k]);j=SUB[p].index(h);col=o.off[p]+o.idx[p][:,j];d[row,col]=(-1)**k*o.sg[p+1][:,a]*o.sg[p][:,j]*W[r,o.base[p+1][:,a],o.base[p][:,j]]
-        o.d=d;par=np.concatenate([np.full(x,p%2) for p,x in enumerate(o.n)]);C=la.cholesky(MM,lower=True);A=MM@d;D=A+A.conj().T;X=la.solve_triangular(C,D,lower=True);X=la.solve_triangular(C,X.conj().T,lower=True).conj().T;o.hand=float(abs(X[np.ix_(par==0,par==0)]).max());return X[np.ix_(par==1,par==0)]
+                    u1=o.one[p+1][:,a]# each part once. A place may touch its own copy, and then two borders fall together and are added
+                    for k in range(p+2):h=tuple(x for x in f if x!=f[k]);j=SUB[p].index(h);col=o.off[p]+o.idx[p][:,j];np.add.at(d,(row[u1],col[u1]),((-1)**k*o.sg[p+1][:,a]*o.sg[p][:,j]*W[r,o.base[p+1][:,a],o.base[p][:,j]])[u1])
+        o.d=d
+        if th is None and q is None:assert abs(d@d).max()<1e-12,'the border of a border is not nothing'
+        par=np.concatenate([np.full(x,p%2) for p,x in enumerate(o.n)]);C=la.cholesky(MM,lower=True);A=MM@d;D=A+A.conj().T;X=la.solve_triangular(C,D,lower=True);X=la.solve_triangular(C,X.conj().T,lower=True).conj().T;o.hand=float(abs(X[np.ix_(par==0,par==0)]).max());return X[np.ix_(par==1,par==0)]
 def chance(N,seed):g=np.random.default_rng(seed);box=np.full(4,N**.25);return Parts(g.random((N,4))*box,box)
 if __name__=='__main__' and A_[1:]==['check']:
     for nm,o in(('chance 12',chance(12,1)),('rows 16',Parts(sl.grid((2,2,2,2),(2.,)*4).X,(2.,)*4,sl.grid((2,2,2,2),(2.,)*4)))):

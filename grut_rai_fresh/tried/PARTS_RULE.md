@@ -9,3 +9,5 @@
 **Two strengths.** 0.4645, that of two answers. And 0.1, for comparison. In nature it is about 1/105 at the size of a cell.
 
 *What I have seen:* five single draws, on 8 and 16 places. At 0.4645 the lightest states were far cheaper than in the calm world, and at 0.1 a little cheaper. **I expect light at 0.1. At 0.4645 I expect that the force makes it heavy, or no decision.** The result is reported whatever it is.
+
+**The first run is void, before any of its costs were looked at.** The program had a mistake on nets by chance. Where a place touches its own copy, two borders fall together and have to be added, and one overwrote the other. A check found it: the border of a border was not nothing. The check is now part of [parts.py](parts.py). The single draws named above were made with the mistake. Made again, they look the same in kind. *The rule, the limits, the draws and the expectation stay as they are.*
