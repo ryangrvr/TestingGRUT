@@ -121,4 +121,33 @@ How good was the test? In practice it called 10 of the 40 endless skies "out", a
 
 > **[The beginning, worked out on the same day.](BEGINNING.md)** The lines alone leave it open. If the −1 is read as a mirror world, only a beginning with light is left, and the ceiling stands.
 
+## 8. Made firmer, on the same day
+
+*The owner asked for this. Sections 1 to 6 are unchanged.* [Program](known.py)
+
+**The added sentence follows from an old one.** I had written "the whole is one fact" and called it mine. *There is a better way to say it.* Three steps:
+
+1. **There is no outside.** That is where GRUT starts.
+2. A fact is only what something inside can hold. [That is our oldest rule.](../grut_reciprocal_record_20261215/live_closure/FOUNDATION.md)
+3. **No law about neighbours can tell whether there is an outside** (section 1). So it has to be *seen.* And as long as any corner is unseen, it cannot be known: another world could be hanging on just there, and everything that is seen would be the same.
+
+> **So "there is no outside" is a fact only if, at some place, word can come in from every corner. That is the strict sentence.**
+
+**Step 3 is not new.** Malament and Manchak have [proven it](https://philsci-archive.pitt.edu/4162) in a much stronger form: in every reasonable world, *nobody* can know the shape of all of space and time from what they see. Something could still be torn open later, or elsewhere. **So one more thing has to be taken for granted: that space does not tear.** In Einstein's theory that is usually assumed. *Without it, "there is no outside" can never be a fact in any world, and then step 2 would speak against our own first step.*
+
+*With it, one also sees which of the three ways of reading is right.* How a world is joined together then does not change with time. So the earliest word from each corner is enough. The full reading asks for too much, and the weak one for too little. **What can still be refused is step 2.** Most physicists would refuse it: something can be so without anybody being able to find out.
+
+**"No place is special" is not needed.** The size of the whole can be bounded for all kinds of flat worlds at once, with two theorems, on [covering space with balls](https://cambridge.org/core/journals/mathematika/article/covering-space-with-equal-spheres/0FE659A64D6063B8096215434482A25C) and on packing them:
+
+> **All of space holds between 1.21 and 1.75 times what we can see.** *Before, with one more assumption, it was 1.2 to 1.7.*
+
+**And there is something that speaks against it, which I had not seen.** I had used "nothing outside prefers one place to another". The same must hold for *directions,* and that is even what [our own page](../grut_reciprocal_record_20261215/on_paper/WHY_ZERO_SPLITS.md) says. But a flat closed world has special directions: those in which one gets home soonest. *A closed world without special places and without special directions is a sphere, or half of one.* To fit under the ceiling a sphere would need a bend of 0.52, and half a sphere 0.13. **Measured is less than 0.0031.**
+
+- *If nothing in the world may prefer a place or a direction,* the strict sentence is **out.**
+- *If only the law may not,* and the world itself may, as a magnet picks a direction, then it stays. Then it also does not say which kind of world it is.
+
+I take the second. **It is the weaker choice, and I take it because the other one is dead.** That must be said.
+
+**When could it be known?** Even in the most compact of these worlds, the last corner is heard from no sooner than about 18 billion years from now. *Nobody can know it today, us included.*
+
 **B/C stands, with zero confirmed novel predictions.**

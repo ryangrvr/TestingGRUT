@@ -1,6 +1,8 @@
 # Zero and one: GRUT as it now stands
 
-30 December 2026. *A new form, on a branch of its own. The [older form](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), with a world made of cells, is closed.* This page says what the theory is, what follows, what was added, and how it can fail. Each step is marked. **It is being built, and it is not finished.**
+30 December 2026. *A new form, on a branch of its own. The [older form](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), with a world made of cells, is closed.* This page says what the theory is, what follows, what was added, and how it can fail. Each step is marked.
+
+> **Where it stands: one sentence about the size of the world is firmer than before. As a way to a theory of everything it looks like a dead end.** The reasons are in sections 4, 6 and 8.
 
 ## 1. The start
 
@@ -66,11 +68,11 @@ At the end it is the other way round, time without end and a weight that goes to
 
 [The full argument, and the test.](SIZE.md) The two lines alone do not give a size, and that is provable. One sentence has to be added:
 
-> **The whole is one fact. So it is not larger than what can ever come together at one place.**
+> **"There is no outside" is a fact only if it can be found out inside. So there must be a place where word from every corner can arrive.**
 
-If the world began with light, this gives a ceiling: **no place is farther than 62.8 billion light years from the best one.** Known physics says nothing of the kind.
+*It follows from two old ones:* that there is no outside, and that a fact is what can be held inside. [The three steps are here.](SIZE.md#8-made-firmer-on-the-same-day) If the world began with light, this gives a ceiling: **no place is farther than 62.8 billion light years from the best one.** Known physics says nothing of the kind.
 
-With "no place is special" only one kind of world is left. **The nearest copy of us would be 89 to 97 billion light years away, and all of space would hold 1.2 to 1.7 times what we can see.**
+**All of space would hold between 1.21 and 1.75 times what we can see.** That holds for every kind of flat closed world. *But such a world has special directions. If one forbids those too, only a sphere is left, and that is excluded by what is measured.*
 
 *Tested once against the oldest light:* **nothing is said.** The real sky looks like an average endless one, and leans against the ceiling by about two to one. The test can only sometimes decide.
 
@@ -86,7 +88,7 @@ With "no place is special" only one kind of world is left. **The nearest copy of
 | Charge and light | Line 1 at every place | Exactly that |
 | The history of the expansion | Line 1 at every moment | Einstein's law of gravity, what the world contains, and K |
 | A beginning with light, without a burst | Line 1 | That the −1 is a mirror world |
-| **A largest size** | Both lines | The mirror, "the whole is one fact", and steady growth |
+| **A largest size** | "No outside", and "a fact is held inside" | The mirror, and steady growth |
 
 **The first seven are known physics, reached by another road.** The eighth is an idea of others. *Only the last says something that I have not found elsewhere.*
 
@@ -96,7 +98,7 @@ With "no place is special" only one kind of world is left. **The nearest copy of
 - Why there are three families
 - K, and the other pure numbers
 - When a "maybe" becomes a fact
-- **How the pattern in the oldest light got its strength and its color.** An early burst explains it, and lifts the ceiling. *The mirror explains [why the pattern swings in step](BEGINNING.md#4-does-it-help-with-the-oldest-light), and perhaps why the sky is equally warm. It does not explain the rest, and that is the most serious gap*
+- **How the pattern in the oldest light got its strength and its color.** *[Every source that the theory has fails](PATTERN.md):* the two that give a strength are 74 and 101 powers of ten too weak, and "all sizes are alike" is excluded by more than 9 sigma. An early burst gives the right kind of pattern, and lifts the ceiling
 
 ## 7. How it can fail
 
@@ -104,10 +106,26 @@ With "no place is special" only one kind of world is left. **The nearest copy of
 - **Long ripples in space from an early burst are found.** Then the mirror and the ceiling are both out. *They are being looked for now*
 - A better look at the sky excludes a world as small as the ceiling asks for. *The first look did not decide*
 
-## 8. What comes next
+## 8. Is it a dead end?
 
-**The pattern in the oldest light.** It has two measured numbers: how strong it is, and how much stronger the large waves are. *Can a finite world that is mirrored at its beginning give one of them, without a new kind of field?* In a finite world the waves can be counted, and that is what the older theories with an endless one do not have. **If it gives neither, a burst stays the better explanation, and this form is in trouble.** It is a question for paper.
+**As a theory of everything: I think so.** Three reasons:
 
-*The three added sentences, in one place:* the −1 is a mirror world. The whole is one fact. No place is special. **They are choices, and none of them is proven.**
+1. **The two lines fit too much.** Einstein's equation came out, and it would have come out with any contents. They do not say what the world is made of, how strong its forces are, or what K is.
+2. **They cannot make the pattern in the oldest light.** That is a measured fact about the beginning, and the beginning is what the lines are about.
+3. **What the theory needs, a start without a burst, is just what the pattern speaks against.**
+
+**As one sentence about the world: not yet.** *"That there is no outside must be something that can be found out inside"* is ours as far as I know. It says something that known physics does not, and it can be wrong. With a start without a burst it says that space ends not far beyond what we see. **I would bet against it.**
+
+| What would decide | |
+|---|---|
+| Long ripples in space are found | There was a burst. The number for the size is gone |
+| The growth is shown not to be steady | The ceiling moves, or is gone |
+| The sky shows a closed world just beyond what we see | It would be the first thing that GRUT got right by itself |
+
+*None of this needs more work from us. The first two are being measured by others.*
+
+## 9. What would bring it to life
+
+**A source for the pattern that is not put in by hand.** It has to work alike at all sizes, *almost,* and the "almost" is 0.03. In physics such small and slow changes come from forces whose strength runs with size. *A theory without an outside would have to say why it has such a force.* I do not see how the two lines could, and I do not want to add a third one only to fit a number.
 
 **B/C stands, with zero confirmed novel predictions.**

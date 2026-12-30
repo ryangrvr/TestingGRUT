@@ -42,13 +42,13 @@ An early burst is believed because of three things that are seen. *What does the
 | Equally warm on all sides, and flat | [They have an argument](https://arxiv.org/abs/2201.07279) from counting: there are by far the most worlds of that kind. *It is disputed how to count, and I have not checked it* |
 | How strong the pattern is, and that large waves are a little stronger than small ones | **Not explained.** They need [36 fields of a new kind](../grut_reciprocal_record_20261215/on_paper/THE_EXTRA_FIELD.md) for it, and we have found that our old law had none |
 
-*So the mirror does not do all that a burst does. The last line is a real gap.*
+*So the mirror does not do all that a burst does. The last line is a real gap.* **[Worked out on the same day:](PATTERN.md) the theory cannot fill it from what is in it, and the 36 fields do not fit the newest measurements.**
 
 ## 5. What must not be forgotten
 
 - **Can word come from the mirror side?** If it could, there would be twice as much of it, and the ceiling would be twice as high. In the picture time runs away from the beginning on both sides. Then nothing arrives from there. *That belongs to the reading, and is not proven.*
 - **It holds close to the beginning.** Later there is matter too, and the two sides cancel only if matter is mirrored as well.
-- **It is a third added sentence.** The first is that the whole is one fact, the second that no place is special.
+- **It is an added sentence,** and [the others have been made fewer](SIZE.md#8-made-firmer-on-the-same-day) since.
 
 ## 6. How it can fail
 
