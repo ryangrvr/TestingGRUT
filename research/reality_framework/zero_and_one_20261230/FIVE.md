@@ -62,7 +62,7 @@ One number was fitted to the color. **Then the change of the color with size is 
 - **Nothing says why it is 40 to 50.** If two bubble walls simply have to form at once, it is a matter of the barrier. *And then the barrier has to be so low that the usual formula for it does not hold any more*
 - **That our waves were made at the very start is assumed.** If the burst began earlier, there is a second number
 - **x = 1 − x × x is assumed for the network.** It was chosen because it gives the golden ratio
-- It needs about ten billion such rings. *That is a heavy price, and I do not know what they would be*
+- It needs about a hundred billion such rings. (*Corrected the same day, I had written ten.*) *That is a heavy price, and I do not know what they would be*
 - The walls are still taken to pass through each other. And why empty space weighs nothing is as open as before
 - *The two golden tones play no part in the color.* The ring does, and not its music
 
