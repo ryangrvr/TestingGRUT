@@ -1,0 +1,81 @@
+{
+  "checks": "pass",
+  "errors": {
+    "standing_residual": 2.4241281827317493e-15,
+    "standing_current": 0.0,
+    "standing_output": 0.0,
+    "coefficient": 2.2648549702353193e-14,
+    "norm_error": 1.617594946878853e-13,
+    "P_error": 6.27831120425526e-14,
+    "side_error": 2.656208586415687e-14,
+    "cond_error": 3.160249839595508e-13,
+    "joint": 1.7291723608536813e-14,
+    "matched": 0.0
+  },
+  "lower": 0.0,
+  "tol_shift": 0.0,
+  "max_relative_small_time_error": 0.0002122235886321544,
+  "delivery": {
+    "16 single": {
+      "score": {
+        "low": 0.4556370391688468,
+        "median": 0.5067264810702616,
+        "high": 0.5165812545808397
+      },
+      "n": 30,
+      "at_least_70": 0,
+      "all_success": {
+        "low": 0.48926618867442756,
+        "median": 0.5008918495399262,
+        "high": 0.5028475282032994
+      },
+      "prediction": "pass"
+    },
+    "16 joint": {
+      "score": {
+        "low": 0.7263848374607997,
+        "median": 0.7444518206487523,
+        "high": 0.7494569693044673
+      },
+      "n": 30,
+      "at_least_70": 30,
+      "all_success": {
+        "low": 0.5298636613453236,
+        "median": 0.5361912381552574,
+        "high": 0.5625378038750907
+      },
+      "prediction": "pass"
+    },
+    "inf single": {
+      "score": {
+        "low": 0.5,
+        "median": 0.5,
+        "high": 0.5
+      },
+      "n": 30,
+      "at_least_70": 0,
+      "all_success": {
+        "low": 0.5,
+        "median": 0.5,
+        "high": 0.5
+      },
+      "prediction": "pass"
+    },
+    "inf joint": {
+      "score": {
+        "low": 0.7227115039634479,
+        "median": 0.7416756021111894,
+        "high": 0.7494101999164662
+      },
+      "n": 30,
+      "at_least_70": 30,
+      "all_success": {
+        "low": 0.5295206682334807,
+        "median": 0.5350210988090387,
+        "high": 0.5625512526138834
+      },
+      "prediction": "pass"
+    }
+  },
+  "skipped_conditional": 0
+}
