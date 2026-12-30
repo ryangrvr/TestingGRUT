@@ -153,6 +153,8 @@ I have done again what [the last page](HOW_MANY_ANSWERS.md#5-how-rare-must-matte
 | 4 | −0.008 | **−0.046 ± 0.008** | 0.008 | 0.021 |
 | 5 | −0.006 | **−0.022 ± 0.005** | 0.002 | 0.008 |
 
+*Corrected on 30 December:* **this comparison was made with copies in it, and what follows does not stand.** [At the depth 3.5](own_price_net_3.5.json), with one kind, the rounds of 3, 4 and 5 steps count −0.021, −0.018 and −0.012. That is between the two columns on the right. *So I cannot say whether it is the size or the sign that saves light.*
+
 **So our light matter is not rare enough by itself, and what I wrote on the last page is wrong.** By its size alone it is as common as matter that kills the force. *And yet the force lives.* The difference must be the sign: these rounds count as less than nothing, and they work against each other.
 
 > **The last page said that a world with light has little matter in it. That holds for matter without signs. For our own kind it is the signs that save light, and matter may be common.**

@@ -124,7 +124,7 @@ Without a price the gap falls as it does for a force that is shielded within 0.4
 | 4 | −0.008 ± 0.002 | 0.008 |
 | 5 | −0.006 ± 0.002 | 0.002 |
 
-*Corrected the same evening:* **the next sentence is wrong.** [At the depth used here our ends are not light in a moving field.](TOGETHER.md#9-why-light-lives-not-because-matter-is-rare) Where they are light, their rounds count about five times as much. The force lives all the same, and it is the signs that save it.
+*Corrected the same evening:* **the next sentence is wrong.** [At the depth used here our ends are not light in a moving field.](TOGETHER.md#9-why-light-lives-not-because-matter-is-rare) Where they are light, their rounds count about five times as much. The force lives all the same. (*30 December:* [that number had copies in it too](TOGETHER.md#9-why-light-lives-not-because-matter-is-rare). What saves the force is open.)
 
 **So our ends are rare by themselves, about as rare as in the test where the force lived.** *That is the first sign that one law might do what the sentence asks.* It is not more than that:
 
