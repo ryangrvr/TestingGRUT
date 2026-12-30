@@ -62,7 +62,7 @@ The reviewer asked for a pair of moves whose order leaves a mark on **every** in
 
 - **I knew the answer.** So did the reviewer. *One has to ask how many other demands I would have tried if this one had failed*
 - **It is not the first road to this pair.** [Furey](https://arxiv.org/abs/1603.04078) has come to just these two forces from the same numbers with eight parts, in another way. The connection of these numbers with the strong force is fifty years old. *I have not found our three demands elsewhere, but I have only looked briefly*
-- **"Sizes multiply" carries the whole weight.** Without it there are endlessly many groups with a sign. I have no reason for it but that comparing and joining should fit together
+- **"Sizes multiply" carries the whole weight.** Without it there are endlessly many groups with a sign. I have no reason for it but that comparing and joining should fit together. *Later the same day:* [it follows from something simpler.](UNFOLD.md#2-it-sees-itself)
 - **The weak force is there too,** and it does not come out. One can say that it has no lasting charge, and that is so. *But that was not asked beforehand*
 - **It says nothing about how strong the forces are,** nothing about masses, and not why quarks have charges in thirds
 - **It does not say that these forces have to exist.** Only that others of this kind cannot

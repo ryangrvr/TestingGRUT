@@ -2,7 +2,9 @@
 
 30 December 2026. *A new form, on a branch of its own. The [older form](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), with a world made of cells, is closed.* This page says what the theory is, what follows, what was added, and how it can fail. Each step is marked.
 
-> **Where it stands: one sentence about the size of the world is firmer than before. As a way to a theory of everything it looks like a dead end.** The reasons are in sections 4, 6 and 8.
+> **The theory in one page: [How nothing unfolds.](UNFOLD.md)** It sees itself, it acts on itself, it recognizes itself. From this come the forces and the charges of nature, without a number being put in.
+>
+> **Where it stands on the evening of 30 December 2026:** *known things from one idea, and one statement that nobody has decided yet:* a neutrino is not its own opposite. **Not in it:** time, space and gravity, masses, strengths, the three families, and why there is matter. *Sections 1 to 9 below are older, and are about the beginning of the world.*
 
 ### Where each road has led *(30 December 2026)*
 
@@ -25,6 +27,7 @@
 | **[Does the sign hold by itself?](SIGN.md)** | **Yes, if nothing else is there. All parts keep it without being asked** | **Holds.** Gravity could still spoil it |
 | [Zero, opposite signs and infinity](ZERO.md) | Two steps of the cycle are our sign. *If the whole is zero, the balance of matter could be hidden in the neutrinos that feel no force* | A picture. *The possibility is closed* |
 | **[Why is there matter?](MATTER.md)** | Our parts treat matter and opposite matter exactly alike | **A loss:** "nothing else" and "an even beginning" cannot both be true |
+| **[How nothing unfolds](UNFOLD.md)** | **Why eight: it can see itself three times, and the fourth time it falls back into nothing** | **Holds.** The words are ours, the mathematics is old |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 
