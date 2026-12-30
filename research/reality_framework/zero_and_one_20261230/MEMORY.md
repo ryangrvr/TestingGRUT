@@ -35,7 +35,7 @@ Start with two that are both full. There is no relation and no light.
 
 1. One portion comes out. Nobody can say from which of the two.
 2. **This not-knowing is the relation. The first light has made it.**
-3. It stays, and it changes the second light. That comes faster, on the average **1 + s × s** times.
+3. It stays, and it changes the second light. That starts out faster, on the average **1 + s × s** times. *(Corrected by the reviewer: this is the rate at the first moment. The mean waiting time is the same as without a relation, since a few very slow cases make up for the many fast ones.)*
 
 *That is the owner's sequence, step by step:* two things, something happens, the relation keeps it, and the next thing builds on it. With very many close together it runs away. *200 of them shine 39 times as brightly at their peak as they could one by one.* The share y that has been given off then follows
 
@@ -69,6 +69,8 @@ All of it is known. Dicke described it in 1954. With two ions it was [measured i
 **Lost, second:** such pairs are matter. They thin out when space grows, and cannot drive a burst. *What drives a burst must look the same to everyone, wherever and however fast they move.* **But something that is the same everywhere has no two parts that could be told apart, and so no relation between them.** The more perfectly it drives, the less it can remember.
 
 > **What drives the burst cannot hold the memory. They have to be two different things.** *That is a real obstacle for the idea that one process does it all.*
+
+**Withdrawn the same day.** [The reviewer has found a counterexample:](FLUX.md) a relation needs two parts, and they can be two kinds in the same place. *One stuff can drive and remember.*
 
 ## 7. A correction of mine
 
