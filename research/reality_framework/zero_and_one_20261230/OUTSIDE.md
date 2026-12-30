@@ -6,7 +6,7 @@
 
 **As a place.** There is an endless disorder, and our world is a patch of order that came up in it by chance. *Boltzmann had this thought in the nineteenth century, and it fails.* Small patches of order are far more likely than large ones. So we should find just as much order as we need, and disorder everywhere else. **But wherever one looks for the first time, there is order.** [The trouble is well known.](https://arxiv.org/abs/hep-th/0208013)
 
-**As what cannot be known from here.** Entropy counts what is missing. When space grows ever faster, there is an edge from behind which no word ever comes, and [that edge has an entropy](https://arxiv.org/abs/hep-th/0212327): it is a quarter of its area, in the smallest units.
+**As what cannot be known from here.** Entropy counts what is missing. When space grows ever faster, there is an edge from behind which no word ever comes, and [that edge has an entropy](https://arxiv.org/abs/hep-th/0212327): it is a quarter of its area, in the smallest units. (*Corrected the same day:* I calculate with the edge that moves with the expansion. It is the same one only while the growth is steady.)
 
 > **The outside is not another place. It is everything that no word can reach us from, and its size is an entropy.**
 
