@@ -49,7 +49,7 @@ If the single change is let in as a carrier, other carriers must come with it, s
 **It does not have to be.** But suppose it is:
 
 - **It cannot come alone.** The weak force would turn it into others. *There would have to be three, with charges of 1/3, 2/3 and 4/3*
-- **It would let protons decay.** One and the same change leads from an electron-like thing to a quark, and from a quark to an opposite quark. Together that takes a proton apart. [Nobody has seen that,](https://arxiv.org/abs/2010.16098) in more than 10³⁴ years. *If it acted about as strongly as the W, it would have to be some 10¹⁵ times as heavy as a proton*
+- **It would let protons decay.** *(Corrected: not in every case. If it belongs to the three just named, the second step drops out for a single family. There is another possibility without partners, and there it holds.)* One and the same change leads from an electron-like thing to a quark, and from a quark to an opposite quark. Together that takes a proton apart. [Nobody has seen that,](https://arxiv.org/abs/2010.16098) in more than 10³⁴ years. *If it acted about as strongly as the W, it would have to be some 10¹⁵ times as heavy as a proton*
 
 ## 5. What GRUT now says *(written down on 30 December 2026)*
 
@@ -57,13 +57,16 @@ If the single change is let in as a carrier, other carriers must come with it, s
 
 **That can be wrong.** If a proton is ever seen to decay into a positron and a pion, the demand that plus stays plus is broken, *and with it the charges and the twelve carriers.*
 
+> **Corrected the same day, by [the reviewer](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8229715488): this goes too far.** That no *carrier* does it follows. That no proton decays does not: four particles could meet directly, without a new force. And if a decay were seen, one could not tell from it alone what had caused it. *The statement holds for carriers only, and a decay would not refute it by itself.*
+
 *It is not a prediction of ours alone.* The usual theory of particles says the same. **But the theories that unite all the forces in one say the opposite,** and large detectors are being built to find out. *GRUT now stands on one side.*
 
 ## 6. What must be said against it
 
 - **Again we knew the answer:** twelve, and three with mass. *I had not looked for it here, but I recognized it at once*
 - The mathematics is known. *The same twelve are part of several known constructions*
-- **Only half of matter fits.** The weak force acts only on things that turn to the left. The same electrons and quarks turning to the right do not feel it. *Nothing here says why, and nothing says where they are*
+- *Corrected:* the sign of the states alone would allow 18 carriers, and not 12. It needs the sign of the changes as well
+- **Only half of matter fits.** *[The other half came later the same day.](HALVES.md)* The weak force acts only on things that turn to the left. The same electrons and quarks turning to the right do not feel it. *Nothing here says why, and nothing says where they are*
 - **The strengths do not come out.** If one asks that all twelve are equally strong on these states, the mixing of the weak force and light would be 0.75. *Measured is 0.23.* So that must not be asked, and the strengths are open
 - That each change *is* a carrier, if it is allowed to be one, is assumed
 - No masses, and no reason for three families

@@ -20,9 +20,10 @@
 | [A ring, and relations at second hand](FIVE.md) | Fits the sky, with two numbers put in | **A fit.** No prediction |
 | **[Which forces can carry a sign?](FORCES.md)** | **Three demands leave just two kinds: the electric and the strong one.** Known facts, no number put in | **Holds,** with one strong assumption |
 | **[Why do charges come in thirds?](CHARGES.md)** | **One rule, after = change × before, gives the electric charges of all ordinary matter.** Known facts, no number put in | **Holds,** with three demands |
-| **[Is the extra change real?](EXTRA.md)** | **No: it turns plus into minus. The allowed one brings exactly twelve carriers, with the weak force, and nine of them without mass.** Known facts, no number put in | **Holds.** Says that no proton decays by such a force |
+| **[Is the extra change real?](EXTRA.md)** | **No: it turns plus into minus. The allowed one brings exactly twelve carriers, with the weak force, and nine of them without mass.** Known facts, no number put in | **Holds** |
+| **[One half that moves and one that stays](HALVES.md)** | **All charges of a family on both hands, the charges of the Higgs, neutral atoms.** Known facts, no number put in | **Holds. And it says something not yet known: a neutrino is not its own opposite** |
 
-*What is still missing, on every road:* something that nobody knew before.
+*What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 
 ## 1. The start
 
