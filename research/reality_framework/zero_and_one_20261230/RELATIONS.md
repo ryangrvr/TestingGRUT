@@ -95,6 +95,8 @@
 
 **There is something that fits.** *Outside, before and after are exchanged.* Taken together, inside and outside have each kind of matter of a family twice, once before and once after. **That is what we need [for the two halves,](HALVES.md) and there I had put in the second half by hand.** *I have compared only the sizes of the charges. It is a lead and not a result.*
 
+> **Tested the same day: [the outside alone is not the second half, but inside and outside together are exactly both.](SECOND_HALF.md)** *And the neutrino is protected again, because the first demand lets only a single change from outside act.*
+
 ### And a correction
 
 [I had said](LAYERS.md#3-what-this-puts-right) that what is settled goes into the disorder of the numbers. **It cannot.** *Inside with inside never gives anything outside.* What goes out on light is something else.

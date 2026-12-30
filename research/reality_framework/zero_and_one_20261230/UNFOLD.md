@@ -47,7 +47,7 @@ What is one gives itself back: 1 × 1 = 1. **To see itself it has to stand besid
 
 > **"Nothing is infinite without order," says the owner. The table says the same: it goes on without end, and from the fourth look on there is no order left in it.** *What has order is only the small piece at the beginning.*
 
-> **Corrected the same day.** *"All order is gone" is too much. For things taken at random it is so.* **But [pieces of order remain everywhere, none larger than eight.](LAYERS.md)** So it does not stop looking at itself. Only the order stops.
+> **Corrected the same day.** *"All order is gone" is too much. For things taken at random it is so.* **But [pieces of order remain everywhere, none larger than eight.](LAYERS.md)** So it does not stop looking at itself. Only the order stops. **And [the fourth look gives the second half of matter.](SECOND_HALF.md)**
 
 ## 3. It acts on itself
 

@@ -18,7 +18,7 @@
 
 *To be honest about the counting:* **it is one idea, and it is five demands.** Whoever says "one assumption" has put them all into one word.
 
-*Later the same day:* **[if there is disorder around the order,](LAYERS.md#6-what-it-costs) the fifth demand can no longer stand as it is.** It would have to say: nothing else that fits in. *And* **[the fourth is the same as "what has gone out does not come back in".](RELATIONS.md#5-order-and-the-outside)**
+*Later the same day:* **[if there is disorder around the order,](LAYERS.md#6-what-it-costs) the fifth demand can no longer stand as it is.** It would have to say: nothing else that fits in. *And* **[the fourth is the same as "what has gone out does not come back in".](RELATIONS.md#5-order-and-the-outside)** *Later:* **[the first step outside is our own other half,](SECOND_HALF.md)** and four things that had been put in are no longer needed.
 
 ## 2. Does each of them pay?
 

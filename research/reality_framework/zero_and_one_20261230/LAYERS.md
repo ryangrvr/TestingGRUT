@@ -80,6 +80,7 @@ And as long as the turn is exact, all would be equally heavy. *In nature they di
 - **On it rests [what we say about the neutrino.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)** The statement stays as it is written. *But whoever takes this picture has to show that the disorder does not disturb the sign, and I have not shown it*
 - What I can say: with 16 parts, what is outside is kept apart by a mirror. **One thing from outside can never turn into things from inside alone. It takes two**
 - *Later the same day:* **[if nothing comes back in, exactly the electric charge is left. But then the neutrino is no longer protected.](RELATIONS.md#5-order-and-the-outside)**
+- *And:* **[the first step outside is our own other half.](SECOND_HALF.md)**
 - **The numbers are no place.** That the disorder of the numbers *is* the disorder of heat, is a reading. *Both have the same form: a small ordered piece in something much larger. That is a likeness, and no proof*
 
 ## 7. Where it stands

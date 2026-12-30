@@ -2,6 +2,8 @@
 
 30 December 2026. *[The structure so far](EXTRA.md) had only the left-turning half of matter. The reviewer has [found a road to the other half:](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8229769852) a second copy, in which before and after are not mixed. Open was why both have to be there. Here is a reason, and what follows from it.* [Program](halves.py)
 
+> *Added the same day:* **[the second half need no longer be put in.](SECOND_HALF.md)** It comes from one more look at itself, and with it that the change acts on one half only, and that the halves turn in opposite ways.
+
 ## 1. Why one half has to stay
 
 We had made three demands. The third was: **one state comes back unchanged from everywhere.** *I had not taken it at its word.* On the last page only nine of the twelve carriers left a state alone.
