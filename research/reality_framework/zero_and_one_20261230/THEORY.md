@@ -4,7 +4,22 @@
 
 > **Where it stands: one sentence about the size of the world is firmer than before. As a way to a theory of everything it looks like a dead end.** The reasons are in sections 4, 6 and 8.
 
-> *Added the same day:* **[The outside is entropy.](OUTSIDE.md)** The owner's thought gives the kind of pattern that this form could not make. It takes away the mirror and the number for the size. So it is another form, and not a repair. [It has a first law.](LAW.md) [The law has a gap, and light may not take part in its own making.](THIRD.md) [And there may be a better ground than the two lines: minus and times.](OPERATORS.md) [What a relation remembers can change what happens next.](MEMORY.md) [One stuff can drive, remember and shine, but it does not stop.](FLUX.md) **[A world that begins balanced does stop at zero. But it makes all sizes exactly alike, and nature does not.](BALANCED.md)** [Its history leaves a mark in the sky, and pushes the wrong way, unless there are two speeds.](HISTORY.md) **[A ring of five gives them, with one number, and makes a prediction.](FIVE.md)**
+### Where each road has led *(30 December 2026)*
+
+| Road | What came of it | |
+|---|---|---|
+| [How large is the whole?](SIZE.md) | One sentence of ours that can be wrong. It needs a start without a burst | Open, and unlikely |
+| [The pattern in the oldest light, without a burst](PATTERN.md) | Every source we have fails | **Closed** |
+| [The outside is entropy](OUTSIDE.md), [order from order](LAW.md) | A burst that ends by itself. But no way into the hot world | **Closed** in this form |
+| [Two meet, and the third is what they make](THIRD.md) | A relation can hold a record without a third | **Holds.** Known physics |
+| [Minus and times](OPERATORS.md) | The best ground we have. It leaves known physics standing | **Holds.** No prediction |
+| [Memory changes what happens next](MEMORY.md) | Only if there is a loop | **Holds.** Known physics |
+| [One stuff that drives, remembers and shines](FLUX.md) | It does not stop | Mended by the next one |
+| [A balanced start](BALANCED.md) | It stops at zero, always. If each can meet all, the color is exactly 1 | **Excluded** in this form |
+| [History leaves a mark](HISTORY.md) | With one speed the color cannot be red enough. *Proven by the reviewer* | **Holds** |
+| [A ring, and relations at second hand](FIVE.md) | Fits the sky, with two numbers put in | **A fit.** No prediction |
+
+*What is still missing, on every road:* a number for the sky that comes out without being put in.
 
 ## 1. The start
 

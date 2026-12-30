@@ -2,6 +2,8 @@
 
 30 December 2026. *The owner asked whether a world can stay balanced and never finish, and brought in π and φ. The reviewer has found [a ring of five](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8219974267), and [a proof and a new question:](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8220081461) could there be one speed only, with relations that take different times?* Here I put the two together. [Checks](five.py) · [proof](proof_check.py) · [rings](rings.py)
 
+> **Later the same day: [the prediction of section 4 has lost its ground, and five is not special.](#7-begun-too-late)** It rests on a start that cannot have been. The section itself is unchanged.
+
 ## 1. What holds
 
 - **x = 1 − x × x** gives the golden ratio. Asked of a network in which each balanced pattern obeys it, **only one is left: five places in a ring.** I have tried all networks with up to six places, and the reviewer has proven it for all
@@ -71,5 +73,34 @@ One number was fitted to the color. **Then the change of the color with size is 
 **It drives, remembers, stops at zero, and is not excluded by the sky. And it says one thing that is not yet measured.** *No form of ours had come this far.* It is still a form with a fitted number, and not a theory.
 
 > **The next question: can the ring itself say how much slower the second hand is?** *If 40 to 50 comes out without being put in, the color is a prediction.* If it has to be put in, it is a fit, and only the change of the color can speak for it.
+
+## 7. Begun too late
+
+*The reviewer has looked at the two weakest points, [the slowness](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8220813291) and [the start.](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8220827784) Sections 1 to 6 are unchanged.* [Program](onset.py) · [other rings](rings_early.py)
+
+**The golden ratio does not give the slowness.** One can ask how often two places of the ring agree, and one has to choose nothing for it. For second neighbours it takes 1.618 times as long as for direct ones, *and not 40 times.* That is a clean answer, and it is no.
+
+**And I had let the burst begin too late.** I had the waves of one certain size made at the very first moment. *But we see waves that are larger, and they were made at least 3.2 steps earlier.* So the burst was running already. **This was a mistake, and I had only called it an assumption.**
+
+I have done it again with an earlier start, and followed the waves through space:
+
+| Begun before our waves by | Slowness needed | Change of the color for each step |
+|---:|---:|---:|
+| 6 steps | 35 to 40 | −0.005 |
+| 8 | 30 to 34 | −0.002 |
+| 10 | 28 to 32 | −0.0014 to −0.0019 |
+| 15 | 25 to 29 | −0.0011 to −0.0014 |
+| 25 | 24 to 28 | about 0 |
+| 40 or more | *The color is not reached any more* | |
+
+*If a second-hand relation cannot go through an occupied place, almost nothing changes.* If it goes through one as fast as a direct one, the slowness is about half as large.
+
+> **The ring still fits the sky. But now it has two numbers to turn, the slowness and the start. And the change of the color can be anything from −0.005 to zero. The prediction of section 4 is therefore no prediction for the real sky.**
+
+**Five is not special either.** With an earlier start, six and seven places also reach the color. *They have to be tuned more finely, and there the color changes faster. Five is the easiest, and not the only one.*
+
+*One thing remains, and it is weak:* the burst cannot have been running for more than some 25 to 40 steps before our waves were made. I know of no way to measure that.
+
+**So this is what is left:** a form that drives, remembers and stops at zero, and that can be fitted to the sky with two numbers. *I had said that if the slowness has to be put in, only the change of the color can speak for it. It cannot speak any more.* **It is a fit.**
 
 **B/C stands, with zero confirmed novel predictions.**
