@@ -89,8 +89,10 @@ If fewer than a fifth of the draws count, nothing is said.
 
 | Does light stay light? | Gap, shortest to longest wave | Verdict |
 |---|---|---|
-| **Nets by chance** | 0.942 ± 0.003, then 0.937 ± 0.018 | **Light stays light** |
+| **Nets by chance** | 0.942 ± 0.003, then 0.937 ± 0.018 | **Light stays light** *(as scored. Corrected below)* |
 | **Nets in rows** | 1.054, 1.07 ± 0.10, 0.95 ± 0.17 | **Nothing is said.** Only 15 percent of the draws counted, and I had asked for 20 |
+
+**Corrected on 30 December.** The reviewer has found a mistake in this score. On nets by chance three of the 16 longer draws have a weight of nought for one of the two waves. My program threw those draws away. They must be kept as noughts. I have checked at full precision that they are real. *The second gap is then 0.71 ± 0.17, and the verdict is* **not decided.** On nets in rows there are no such draws, and nothing changes there.
 
 *Why two were not decided.* The constant part of the field is drawn anew for each world, and it alone moves the lightest cost up and down by a half. By bad luck it was large in the small worlds by chance and small in the large ones. **It is known for each draw, and can be divided out.** For light, some constant parts make matter very light, and then a single draw weighs little or much. That only needs more draws.
 
@@ -122,12 +124,16 @@ If fewer than a fifth of the draws count, nothing is said.
 |---|---|---|
 | Shortest wave, then twice as long | 1.055 ± 0.001, then 1.036 ± 0.024 | **Light stays light.** 23 draws count, 12 were asked |
 
+*Corrected on 30 December:* **three of the four are decided.** [Light on nets by chance is open again.](#5-the-first-scores)
+
 **All four are now decided, and all four the same way.**
 
 | | Nets in rows | Nets by chance |
 |---|---|---|
 | **Our matter stays light** | Yes, 0.35 ± 0.03 | Yes, 0.35 ± 0.02, at the second asking |
 | **Light stays light** | Yes, at the third asking | Yes |
+
+*Also since then:* [a charged thing that stays without mass is excluded by experiment.](AGAINST_NATURE.md#2-what-is-out-already)
 
 > **Light and our own light matter can live in the same world, under one rule for both, at the strength that this rule gives.**
 
