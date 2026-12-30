@@ -70,4 +70,6 @@ I have let the computer look for all ways of carrying things around that fulfil 
 
 **The best place to look is the change too many.** *If GRUT can say that every change is also a carrier, then there is a particle that nobody has seen, with color and a third of a charge. If it can say why not, it has explained something.*
 
+*Later the same day:* **[it can say why not.](EXTRA.md) The extra change turns plus into minus. The other one does not, and it brings the weak force with it.**
+
 **B/C stands, with zero confirmed novel predictions.**
