@@ -5,7 +5,7 @@ PIN='c3760b06';ROOT=sys.argv[1];B='https://github.com/ryangrvr/TestingGRUT/tree/
 R='research/reality_framework';L='grut_reciprocal_record_20261215'
 # USE: goes into the fresh copy. LIMIT: a limit the theory has to respect. RESERVE: not in the present law, may help with a missing piece. ARCHIVE: stays here.
 G=[('The present law: relations, geometry, charge, matter',L,[
-('on_paper','USE','69 pages and their programs. The present theory. Its best parts are in [RESULTS](RESULTS.md), page by page below'),
+('on_paper','USE','71 pages and their programs. The present theory. Its best parts are in [RESULTS](RESULTS.md), page by page below'),
 ('live_closure','USE','A first record needs three states. Exact. A stable unit that can be read and left intact is built'),
 ('no_outside_mirror','USE','The ledger of everything put in by hand, and the short proof that a complete picture can record nothing new'),
 ('first_write_order','RESERVE','The one-way order of cells follows from "written once", if cells are given'),

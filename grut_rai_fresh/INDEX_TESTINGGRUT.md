@@ -23,7 +23,7 @@
 
 | Where | Use | What was found |
 |---|---|---|
-| [on_paper](https://github.com/ryangrvr/TestingGRUT/tree/c3760b06352424f513c335cbcfc9c9c46bd761d7/research/reality_framework/grut_reciprocal_record_20261215/on_paper) | USE | 69 pages and their programs. The present theory. Its best parts are in [RESULTS](RESULTS.md), page by page below |
+| [on_paper](https://github.com/ryangrvr/TestingGRUT/tree/c3760b06352424f513c335cbcfc9c9c46bd761d7/research/reality_framework/grut_reciprocal_record_20261215/on_paper) | USE | 71 pages and their programs. The present theory. Its best parts are in [RESULTS](RESULTS.md), page by page below |
 | [live_closure](https://github.com/ryangrvr/TestingGRUT/tree/c3760b06352424f513c335cbcfc9c9c46bd761d7/research/reality_framework/grut_reciprocal_record_20261215/live_closure) | USE | A first record needs three states. Exact. A stable unit that can be read and left intact is built |
 | [no_outside_mirror](https://github.com/ryangrvr/TestingGRUT/tree/c3760b06352424f513c335cbcfc9c9c46bd761d7/research/reality_framework/grut_reciprocal_record_20261215/no_outside_mirror) | USE | The ledger of everything put in by hand, and the short proof that a complete picture can record nothing new |
 | [first_write_order](https://github.com/ryangrvr/TestingGRUT/tree/c3760b06352424f513c335cbcfc9c9c46bd761d7/research/reality_framework/grut_reciprocal_record_20261215/first_write_order) | RESERVE | The one-way order of cells follows from "written once", if cells are given |
