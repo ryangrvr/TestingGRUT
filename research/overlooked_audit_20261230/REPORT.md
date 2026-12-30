@@ -79,6 +79,10 @@ By the rule in AGAINST_NATURE section 4 this version is out, as its author expec
 - These fields carry flux round the whole world. Their weight does not grow with volume, so they give no mass per unit of volume in a large world. A mass needs a local field. In a smooth world without monopoles there is none of this kind.
 - A cheaper local field was looked for by cooling rough draws ([cool.py](cool.py)). At depth 3 no draw had an index at all. At depths 6 and 9 the cheapest found had c of 9.2 and 3.8. The search was short and proves nothing.
 
+**Added the same day.** While this audit ran, the frozen test was scored on the newest branch, at commit `86e4ae3a`. By its rule nothing is said about c. The branch is ruled out there for a better reason: with electron, muon and tau alike, no mass of this kind arises for any of them. That stands whatever c is.
+
+One reading on that page changes with section 1. It finds c = 0 at depth 9 and concludes that the depth, a free number, sets the mass. The kernel of the calm world reaches zero between depth 9 and 10, as that page shows. A zero of the kernel is where the number of light states changes. So c = 0 there marks the entry of further copies and is no freedom of the law with one particle. Inside the window no cheap field was found.
+
 ## 3. Why three families was withdrawn
 
 [WHICH_CUT](https://github.com/ryangrvr/TestingGRUT/blob/776f8ab3df24eaa7b6112d9dc5b5c3f1d584a4f7/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHICH_CUT.md) section 9 says that the sum for the square of the bend of space is +292 and "can never be zero, whatever matter there is". One day earlier, WHAT_OTHERS_FOUND had noted a field that counts with the other sign: the four-derivative scalar of dimension zero.
@@ -108,7 +112,7 @@ THE_CHAIN section 3 says that a sum over nets would let gravity reach far with a
 ## 5. What to do next
 
 1. **Correct the record, and finish the light half.** It needs about 40 more long draws by chance at depth 3.5, and more than 100 in rows at depth 3. Depth has a window. The three draws are no sign of a mass. "Never zero, whatever matter" is not so.
-2. **Change the depths of the frozen `c` test before it is run,** or record on paper that c is π and the version is out.
+2. **Read the scored `c` test with the window in mind.** The verdict stays. "The depth sets the mass" does not.
 3. **Then one question about GRUT's own law:** does it contain a field with four derivatives, or force one? If it does, three families, right-handed neutrinos and a composite Higgs would follow from the law and the 12 forces. If it does not, that door is closed for a true reason. This can fail, and needs no new input.
 
 ## How to repeat this
