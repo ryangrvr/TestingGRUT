@@ -87,6 +87,8 @@
 
 **Now there is a clear way to gravity, for the first time in this form.** [Our second demand](ONE.md#1-the-assumption) says: what can be done and keeps the sign, acts. *The turns and changes of speed keep the sign.* **If they act like the others do, one gets a sixfold force that belongs to space itself.** *It has been known since the fifties and sixties that just this leads to Einstein's gravity,* if one more thing is there: a measure of what a step is. **We do not have that one yet.** *It is what I would look for next.*
 
+*Later the same day:* **[found. The step is how two states differ, and the law is Einstein's. But with one family it repels.](GRAVITY.md)**
+
 ## 8. Where it stands
 
 > **One thing that looks at itself five times: plus and minus, before and after, color, matter with its forces, and space with time.** *Nowhere is a number put in.*

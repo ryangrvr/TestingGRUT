@@ -91,7 +91,7 @@ Take three facts and all that is between them: 27 numbers. **Which of them are t
 
 | | |
 |---|---|
-| Three families | **Not found.** *They have to be put in, like the masses* |
+| Three families | **Not found.** *They have to be put in, like the masses.* Later the same day: **[with fewer than three, gravity would repel](GRAVITY.md#5-the-sign)** |
 | Why "after = change × before" | **Because there are three facts** |
 | Why three facts | **More cannot exclude each other** |
 | Why three directions of space | **They are what color and electricity leave alone.** *Open is the weak force* |

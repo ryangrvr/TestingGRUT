@@ -4,7 +4,7 @@
 
 > **The theory in one page: [How nothing unfolds.](UNFOLD.md)** It sees itself, it acts on itself, it recognizes itself. From this come the forces and the charges of nature, without a number being put in. **[Look by look: from plus and minus to space.](SPIN.md#4-look-by-look)** **[As one assumption, with each part tested.](ONE.md)**
 >
-> **Where it stands on the evening of 30 December 2026:** *known things from one idea, and one statement that nobody has decided yet:* a neutrino is not its own opposite. **Also in it now: [time that goes only one way, and three directions of space.](TIME.md)** **Not in it:** gravity, masses, strengths, the three families, and why there is matter. *Sections 1 to 9 below are older, and are about the beginning of the world.*
+> **Where it stands on the evening of 30 December 2026:** *known things from one idea, and one statement that nobody has decided yet:* a neutrino is not its own opposite. **Also in it now: [time that goes only one way, and three directions of space.](TIME.md)** **Its [gravity](GRAVITY.md) has the right form, and the right sign only with three families.** **Not in it:** masses, strengths, the three families, and why there is matter. *Sections 1 to 9 below are older, and are about the beginning of the world.*
 
 ### Where each road has led *(30 December 2026)*
 
@@ -37,6 +37,7 @@
 | **[Is the outside the second half of matter?](SECOND_HALF.md)** | **Not alone. But inside and outside together are exactly both halves: all charges, twelve carriers, the Higgs, left and right. Four things need no longer be put in** | **Holds.** Known mathematics, a new way there. *Further looks give two and four families, not three* |
 | **[Three families](THREE.md)** | Two more roads, and both fail. Each kind of matter occurs with us just once. **But our rule comes out of three facts, and what color and electricity leave alone has the form of time and space** | **Not found.** *The second lead is replaced by the next line* |
 | **[Space and the weak force](SPIN.md)** | **Space is what all changes leave alone when it looks at itself a fifth time: three turns, three changes of speed, and spin one half for all matter. One look earlier there is no space, one later no distance** | **Holds.** Known physics, three choices named. *Opens a way to gravity* |
+| **[GRUT's gravity](GRAVITY.md)** | **A step is how two states differ, and the only law that needs nothing from outside is Einstein's. But its strength comes from the parts: it attracts only with at least three families, and then with at most twelve carriers** | **Right form, wrong sign with our one family.** *The first thing that asks for three families* |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 
