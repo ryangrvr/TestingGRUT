@@ -48,7 +48,7 @@ If one could be left out and nothing changed, it would be decoration. *So I have
 
 > **So there should be no region of opposite matter anywhere in the world.** *Written down on 30 December 2026.* As far as one can see [there is none.](https://arxiv.org/abs/astro-ph/9707087) **A single nucleus of anti-carbon from space would speak strongly against it.**
 
-*It is not a strong statement,* for hardly anybody expects such regions. And the step from "it is itself" to "there is matter" is a thought and not a calculation.
+*It is not a strong statement,* for hardly anybody expects such regions. And the step from "it is itself" to "there is matter" is a thought and not a calculation. *The reviewer has [an example](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8233400405) of a first distinction that prefers nothing. So it does not have to be as I say.*
 
 ## 4. What does not fall into place
 

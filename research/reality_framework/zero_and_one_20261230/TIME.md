@@ -36,6 +36,8 @@
 
 **So the owner's picture is right in every line.** *It is the picture of light cones, which physics has had since 1908.* What is new to me is what it is made of here.
 
+> **Corrected by the reviewer the same day.** *4.5 and 6.4 are the times that two observers assign to one event. They are not what two clocks show when they meet again.* For that it matters in which order the facts came, and the sum has forgotten it. **The time since the beginning is the longest that any clock can have shown.** And the outer edge is a cone. The sphere is how one sees it at one moment.
+
 ## 3. Why three directions of space?
 
 The number of directions depends only on the numbers with which one writes:
@@ -63,6 +65,7 @@ The number of directions depends only on the numbers with which one writes:
 
 ## 5. What must be said against it
 
+- *Added:* for three directions the two sides of a difference must be able to stand to each other in the way of the sign, and not only as more or less. Otherwise there are two
 - **It is known,** all of it. That single facts of this kind are like rays of light, and that the four kinds of numbers belong to 3, 4, 6 and 10 directions in all, [is in the books.](https://arxiv.org/abs/0909.0551) *That a chosen sign makes four of ten was [found in 1998](https://arxiv.org/abs/hep-th/9807044)*
 - **That this sum *is* the time and the place of things is a reading.** The numbers fit perfectly. *They would fit something else as well: the energy and motion of light rays.* What a fact has to do with a second, I do not know
 - **It is empty and flat.** In this picture the world would grow evenly for ever. *It has not:* it first slowed down, and now it speeds up. **So gravity is missing, as before**
@@ -80,6 +83,6 @@ The number of directions depends only on the numbers with which one writes:
 
 > **"Started" is no longer a borrowed word.** The beginning is the point where nothing has been stated, and time is what has been stated since.
 
-**A trace for the next question.** *Those who took four of ten directions in 1998 found that matter then comes in exactly three families,* at least for the electron-like kind. **That starts from the same numbers and the same chosen sign as ours.** I have not checked it.
+**A trace for the next question.** *Those who took four of ten directions in 1998 found that matter then comes in exactly three families,* at least for the electron-like kind. **That starts from the same numbers and the same chosen sign as ours.** ~~I have not checked it.~~ *Checked the same day by the reviewer: [the three was put in by a choice.](AGAIN.md#6-the-reviewers-calculations)*
 
 **B/C stands, with zero confirmed novel predictions.**
