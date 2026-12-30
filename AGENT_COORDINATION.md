@@ -27,7 +27,6 @@ caught by re-running something. Neither of us caught it by being told.
 | file / area | agent | intent | since |
 |---|---|---|
 
-| `research/time_from_change/` | Codex, separate branch `codex/time-from-change` | Test whether the first change gives an internal clock and a usable trace. | 2026-12-29 |
 | `research/reality_framework/grut_c1_quantum_channels_20261127/` | Work, separate internal C1 critic | Same-action quantum channels and critical review | 2026-11-27 |
 
 ## ANSWERED QUESTIONS
@@ -6712,3 +6711,17 @@ with both quoted values and allowances exactly reproduced. C2–C4 JSON matches
 the archives. Verified 262 pinned paths, 136 HTML anchors, both package manifests,
 and 67 PDF pages. The final ZIP reproduced six core programs byte for byte from
 a fresh extraction. External scientific review remains pending. Verdict B/C.
+
+### 2026-12-29 · Codex · Time from change on a separate branch
+
+Ryan asked for a test and notes for Claude Code. On `codex/time-from-change`
+only, [research/time_from_change](research/time_from_change/README.md)
+checks GRUT's six halves, an added reversible relay, a path reader and two
+count-based comparisons. Signed relative phase gives 75% with a reference.
+Strong disorder failed delivery on 32/32 paths. Of 30 paired rate changes,
+30 shared and zero memory-only cleared 70% conditional accuracy at 16L.
+A stationary control mimics a completed mark. Two of six early reads missed
+minimum signal. Replayed all four protocols from a clean directory. 13/14
+result files were byte-identical, including all scores. Largest absolute
+drift in the remaining check row was 2.02e−13 or smaller. No changes to the
+book or candidate law. Common clock response remains supplied. B/C.
