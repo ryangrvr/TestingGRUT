@@ -18,8 +18,9 @@
 | [A balanced start](BALANCED.md) | It stops at zero, always. If each can meet all, the color is exactly 1 | **Excluded** in this form |
 | [History leaves a mark](HISTORY.md) | With one speed the color cannot be red enough. *Proven by the reviewer* | **Holds** |
 | [A ring, and relations at second hand](FIVE.md) | Fits the sky, with two numbers put in | **A fit.** No prediction |
+| **[Which forces can carry a sign?](FORCES.md)** | **Three demands leave just two kinds: the electric and the strong one.** Known facts, no number put in | **Holds,** with one strong assumption |
 
-*What is still missing, on every road:* a number for the sky that comes out without being put in.
+*What is still missing, on every road:* something that nobody knew before.
 
 ## 1. The start
 

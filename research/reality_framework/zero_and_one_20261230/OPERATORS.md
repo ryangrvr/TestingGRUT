@@ -48,7 +48,7 @@ Numbers come later, says the owner. *Then one can ask which numbers there can be
 | 4 | Turns in space, with halves | **Spin, and the weak force** |
 | 8 | Joining depends on how one groups them | *Some try to find the strong force here. It has not been carried through* |
 
-**That is a short list, and nature uses the first three.** Until now we had to put in what kind of quantity a relation passes on. *Here there would be a reason for it.* Others have walked this road for a long time. Nobody has got the strength of a force or the weight of a particle from it.
+**That is a short list, and nature uses the first three.** Until now we had to put in what kind of quantity a relation passes on. *Here there would be a reason for it.* **[Later the same day this became an argument.](FORCES.md)** Others have walked this road for a long time. Nobody has got the strength of a force or the weight of a particle from it.
 
 ## 5. What it does not do
 
