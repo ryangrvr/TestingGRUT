@@ -59,6 +59,8 @@ The reviewer has seen the catch: if every step also has its mirror image, then t
 
 *What is assumed here:* all walls have the same tension, and the energy goes with the square. With other rules it can come out differently.
 
+*Later the same day:* **[there is a way to stop at zero,](BALANCED.md) if the world begins balanced.** My eight examples above have an odd sum and can never get there. But that form has another fault.
+
 ## 5. What it means
 
 **Gained:** the idea of one process is open again. Drive, memory and light can sit in one stuff. And unequal futures can come out of a law that prefers nothing, if there are three in a ring.
