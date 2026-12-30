@@ -32,7 +32,7 @@ def time(z):
 
 
 def exact(n):
-    z = brentq(lambda z: time(z)-n, .01, 1.e26, xtol=1.e-15)
+    z = exp(brentq(lambda w: time(exp(w))-n, log(.01), log(1.e26), xtol=1.e-15))
     return 1/(1+z), (z/(z+2))**2
 
 
