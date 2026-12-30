@@ -30,8 +30,9 @@
 | **[How nothing unfolds](UNFOLD.md)** | **Why eight: it can see itself three times, and the fourth time it falls back into nothing** | **Holds.** The words are ours, the mathematics is old |
 | **[Time goes outward](TIME.md)** | **Time is the sum of all differences that have been stated. It only grows, and space has three directions** | **Holds.** Known facts, one more demand |
 | **[Why it never stops](AGAIN.md)** | **Whatever refers to itself and knows an opposite can never have said everything about itself. So there is always a next one** | **Holds,** as a proof about statements. *What I had drawn from it for the sky is withdrawn* |
-| **[What makes a distinction permanent?](STAYS.md)** | **It is final when word of it has gone out on light. That needs light and three directions of space, and we have both. So the arrow of time is no longer put in** | **Holds.** Known proofs, brought together with our demands |
+| **[What makes a distinction permanent?](STAYS.md)** | **It is final when word of it has gone out on light. That needs light and three directions of space, and we have both. ~~So the arrow of time is no longer put in~~** | **Holds in part.** *Corrected by the next but one* |
 | **[Order inside disorder](LAYERS.md)** | **Seeing itself never stops, only the order does. In the endless numbers there are always pieces of order, none larger than eight, all alike** | **Holds** as mathematics. *It puts "there is nothing else" in question. Three pieces lie around the 1, but only two are separate* |
+| **[Five questions in one pass](ONE_PASS.md)** | **No light can ever go once around our world, so what has left stays gone. Gravity feels how much something differs from nothing, and not what it is. The first distinction needs no push, only room for two** | **Breaks at two places:** which of the possibilities it is, and why a record has weight |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 

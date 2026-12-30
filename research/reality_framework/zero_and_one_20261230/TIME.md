@@ -61,7 +61,7 @@ The number of directions depends only on the numbers with which one writes:
 
 > **The arrow of time is that what has been said has been said.**
 
-*Here lies the new assumption.* I had [fixed five demands,](ONE.md) and said that a sixth would be a new one. **This is the sixth: what is stated stays.** One can see it in the owner's second line, and in "it knows itself again". But I count it, since it does new work. *Later the same day:* **[it follows from the others.](STAYS.md#4-one-demand-less)**
+*Here lies the new assumption.* I had [fixed five demands,](ONE.md) and said that a sixth would be a new one. **This is the sixth: what is stated stays.** One can see it in the owner's second line, and in "it knows itself again". But I count it, since it does new work. *Later the same day:* ~~it follows from the others.~~ **[A blank beginning is enough for it, but that has to be put in.](ONE_PASS.md#2-does-expansion-give-time-its-direction)**
 
 ## 5. What must be said against it
 

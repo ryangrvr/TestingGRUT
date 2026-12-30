@@ -62,7 +62,7 @@ If one could be left out and nothing changed, it would be decoration. *So I have
 | Three families | Nothing |
 | How much matter there is | Nothing |
 
-*Later the same day:* **[time and the three directions of space did fall into place,](TIME.md) with a sixth demand: what is stated stays.** *And then [the sixth turned out to follow from the others.](STAYS.md#4-one-demand-less)* Gravity did not.
+*Later the same day:* **[time and the three directions of space did fall into place,](TIME.md) with a sixth demand: what is stated stays.** *And then I believed that the sixth follows from the others. [It does not quite:](ONE_PASS.md#2-does-expansion-give-time-its-direction) that the beginning is blank has to be put in.* Gravity did not.
 
 **So not everything falls into place.** *About half of what one would have to explain is not touched at all.*
 

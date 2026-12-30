@@ -2,6 +2,8 @@
 
 30 December 2026. *The owner: "What makes a distinction become a permanent part of reality?" The reviewer has [shown](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8233627239) that [some of my last claims](AGAIN.md) go too far, and has [given a condition](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8233650613) that every answer has to meet.* [Program](stays.py)
 
+> **Corrected the same day: [three claims of this page go too far.](ONE_PASS.md)** *1.* "Nothing comes in" is not true, and in a closed world light can come back. In ours it cannot, but only because the growth speeds up. *2.* So the direction of time is still put in, as a blank beginning. *3.* That something can no longer be undone does not say which of the possibilities it is.
+
 ## 1. The condition
 
 In a closed world with a limited number of possibilities nothing can be final. *Whatever is written there will some time be undone.* **So for something to stay, there must be room without end into which it goes.** And it must not come back.
@@ -40,7 +42,9 @@ I had [counted a sixth demand:](TIME.md#4-why-does-time-not-run-back) what is st
 | Three directions | One sign for all |
 | Nothing comes back from outside | There is nothing else |
 
-> **So the arrow of time is no longer put in.** *It comes from the sign, from what stays the same, and from there being no outside.* **It is five demands again.**
+> ~~**So the arrow of time is no longer put in.** *It comes from the sign, from what stays the same, and from there being no outside.* **It is five demands again.**~~
+>
+> **Withdrawn the same day.** *There is still one thing to put in: [the beginning is blank.](ONE_PASS.md#2-does-expansion-give-time-its-direction)*
 
 *Put in is quantum theory, as in all of this, and that light travels in the space that we have found.*
 
@@ -55,6 +59,8 @@ I had [counted a sixth demand:](TIME.md#4-why-does-time-not-run-back) what is st
 *That had been [open since the beginning.](THEORY.md#6-what-it-does-not-say)* **Now there is an answer, and it says something:**
 
 > **When light has gone out that carries the difference. Not when something is large, and not when somebody looks.** *(Written down on 30 December 2026.)*
+>
+> *Corrected the same day:* **this is when it can no longer be undone. [Which of the possibilities it then is,](ONE_PASS.md#3-what-makes-one-definite-event) it does not say.** What is written about large things stays.
 
 **So a thing from which no light goes out stays undecided, no matter how large it is.** *Some think that nature decides by itself once a thing is large enough,* and it is being looked for. **If that is found, this is wrong.** The usual quantum theory says the same as we do. *A large quantum computer has nothing to fear from nature, only from light that gets out.*
 
