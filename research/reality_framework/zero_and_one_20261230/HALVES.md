@@ -60,6 +60,8 @@ I asked for all links from matter to opposite matter that the twelve carriers wo
 
 *How sure is the step to 1?* The sign had been demanded of everything that carries things around. **That it holds for masses as well is one step more.** I take it because our fifth sentence speaks of a signed quantity that is passed on, and not of one that may vanish. *Whoever does not take it has no prediction.*
 
+> *Later the same day:* **[that step is no longer needed.](SIGN.md)** The reviewer found a loophole in the argument, and a way to close it. *There are also some corrections to this page there. Statement 2 means the other half of the ordinary neutrino, and not one more particle.*
+
 ## 5. What must be said against it
 
 - **The charges were known,** and the way was found by people who knew them. *Statement 1 is not known. But it is not ours alone: many have thought it possible, and many think the opposite.* It is one of two answers, and we have taken a side
