@@ -99,7 +99,7 @@ I fix it now: *a state that takes no part counts one.* Then something surprising
 
 - **The rule "one net for all, built anew" is out for our world,** if the small round world tells the truth about the freezing.
 - **The rule "each kind its own drawings" passes on paper,** and it makes the net a tool and not a thing.
-- *Gravity's own ripples were not in it.* On a fixed net their push was [a thousand times](matter_active.json) that of matter. They may freeze space even without any matter. **That is the next thing to find out,** and it can end this form of GRUT.
+- *Gravity's own ripples were not in it.* On a fixed net their push was [a thousand times](matter_active.json) that of matter. They may freeze space even without any matter. **That is the next thing to find out,** and it can end this form of GRUT. *(See [section 10](#10-the-score-and-why-i-do-not-trust-it-as-an-ending).)*
 
 ## 9. Do gravity's own ripples freeze space? *(frozen)*
 
@@ -114,5 +114,32 @@ I fix it now: *a state that takes no part counts one.* Then something surprising
 | Otherwise | Not decided |
 
 *If one of the two controls fails, nothing is said. What is put in:* the calm flat world, the law of size times turn once, and that ripples which would lower the cost without end are counted by the size of their cost and not by its sign. *I do not know what will come out.*
+
+## 10. The score, and why I do not trust it as an ending
+
+[Raw score](own_ripples_freeze.json) · [runs](own_ripples_freeze_runs.json)
+
+| 12 places in a flat box | Still where they were | |
+|---|---:|---|
+| No weight | −0.05 and −0.04 | Liquid, as it must |
+| 24 kinds of matter | 1.00 | Frozen, as before |
+| **Gravity's own ripples, no matter** | **0.98 and 1.00** | **Frozen** |
+| Own ripples and one kind of matter | 0.97 | Frozen |
+
+**By the rule: gravity's own ripples freeze space.** Both controls came out right.
+
+*Then I looked how it happens.* [Program](how_ripples_freeze.py) The push falls and falls, from −20 to −52, and the places run into nets on which some ripples cost almost nothing. My way of counting takes ripples to be weak. Then a ripple that costs nothing counts without end, and it draws all places to it. **In truth such a ripple would grow until it is no longer weak, and then it costs something.** So I have let every ripple cost at least a certain amount:
+
+| Least cost of a ripple | Still where they were |
+|---|---:|
+| None, as scored | 0.99 and 0.99 |
+| 0.1 | 0.98 |
+| **1** | **0.00. Liquid** |
+
+*One run each for the last two.* **So the answer hangs on what a very soft ripple counts, and my law does not say.** That is the weight of the lengths themselves, and it is the same open place as in section 2. *The score stands. But it is a score for weak ripples, and it does not end this form of GRUT.*
+
+> **What has been found: whether space flows or freezes is decided by how its softest ripples are counted. That is now the one question on which gravity in a changing world hangs.**
+
+For matter it is not so. The weight of 24 kinds is never without end. *That part of the bad news stays.*
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. Two enter: that places are thrown evenly by volume, and that cells are built by empty spheres in the shape of space. **B/C stands, with zero confirmed novel predictions.**
