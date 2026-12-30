@@ -43,11 +43,11 @@ T=[('G1','areas are the only weights that let an empty world rest',exact('steps.
 ('L4','the count of cells does not hold the volume',score('one_into_five.py','score','one_into_five.json')),
 ('C1','a counted quantity reaches afar, and how strongly',score('counted.py','score','counted.json')),
 ('C2','the same strength where flux runs round',score('balance.py','score','balance.json')),
-('C4','odd walls need an end inside',exact('whole_steps.py',[],r'odd in all and still possible: (\d+)',lambda m:int(m[0])==0)),
+('C3','odd walls need an end inside',exact('whole_steps.py',[],r'odd in all and still possible: (\d+)',lambda m:int(m[0])==0)),
 ('L1','geometry holds no hidden force',exact('room_for_a_force.py',[],r'besides the number itself, at most (\d+)',lambda m:int(m[0])==0)),
 ('M1','an end weighs nothing where places balance',score('loose_end.py','score','loose_end.json')),
 ('M2','an end with its hands apart runs light',score('really_light.py','last','really_light_again.json')),
-('M3','light and matter together, one species',score('clean_depth.py','score','clean_depth.json')),
+('M3','light and matter together, one species',score('clean_depth.py','last','clean_depth_last.json')),
 ('L2','gravity breaks on a fixed net with matter active',score('matter_active.py','score','matter_active.json')),
 ('L3','a fixed net loses light',score('fixed_cut.py','score','fixed_cut.json')),
 ('L5','whole steps: a boost by 2 pi comes back',exact('whole_steps.py',[],r'a boost by 2 pi : gamma (\S+),',lambda m:abs(num(m[0])-267.745)<.1))]

@@ -17,7 +17,7 @@
 | Gravity comes out as Einstein's, from about six steps between places on | Tested many times. A calm world is put in |
 | Charge and a force that reaches far | Tested, on nets that stand still |
 | Matter that stays light | Tested again with one kind of particle, on nets that stand still |
-| Light that stays light with matter present | **Open.** Too few draws at a clean setting |
+| Light that stays light with matter present | Tested the same day at a clean setting, with more draws: it does, on nets that stand still |
 
 ## What is out
 
@@ -35,7 +35,7 @@
 
 ## What could be measured
 
-One thing, and it hangs on a choice. *If* sizes on a horizon come in whole steps, a black hole without spin swallows no ripple of gravity below 4,039 Hz divided by its mass in suns. *If* they do not, GRUT says what Einstein says. The five sentences do not decide it. GRUT's own notes lean to the second, and with whole steps a horizon holds less than is commonly believed.
+*Changed the same day.* **Nothing that is GRUT's own, at present.** This page had named notes of black holes, if sizes come in whole steps. The builder has followed that to its end, and [whole steps are out](https://github.com/ryangrvr/TestingGRUT/blob/c3760b06/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHOLE_STEPS.md).
 
 ## When is it ready for GRUT-RAI?
 
@@ -47,10 +47,11 @@ One thing, and it hangs on a choice. *If* sizes on a horizon come in whole steps
 | 2. Gravity holds with matter active | No |
 | 3. Charged matter has mass, in more than one kind | No |
 | 4. It breaks no measurement | No, see "What is out" |
-| 5. One prediction that differs from known physics, written down before it is measured | Not yet. One candidate, above |
+| 5. One prediction that differs from known physics, written down before it is measured | No |
 
 ## What I would do, and nothing else
 
 1. **Stop adding pages on matter, families and masses.** They cannot be settled on nets that stand still.
 2. **Work on the first missing piece only:** a rule for how nets are added up when matter is active. Ask it one question, whether gravity still reaches far. If no rule passes, GRUT in this form is finished, and that is worth knowing.
-3. **Write the black hole number down as a conditional prediction,** with its "if".
+
+*The up-to-date account is in [grut_rai_fresh](../../grut_rai_fresh/README.md).*
