@@ -60,6 +60,8 @@ Three facts have three relations between them. **And what holds all three togeth
 
 ### Time and space are what color and electricity leave alone
 
+> **Corrected the same day: [space is what *all* changes leave alone, one look further.](SPIN.md)** *Then the weak force fits as well. The four numbers here have the same form, but they are not space.*
+
 Take three facts and all that is between them: 27 numbers. **Which of them are touched neither by color nor by electricity?** *Exactly five.* And together they have this form:
 
 > **(one number) × (t² − x² − y² − z²)**

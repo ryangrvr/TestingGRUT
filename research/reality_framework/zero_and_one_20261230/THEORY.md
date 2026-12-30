@@ -2,7 +2,7 @@
 
 30 December 2026. *A new form, on a branch of its own. The [older form](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), with a world made of cells, is closed.* This page says what the theory is, what follows, what was added, and how it can fail. Each step is marked.
 
-> **The theory in one page: [How nothing unfolds.](UNFOLD.md)** It sees itself, it acts on itself, it recognizes itself. From this come the forces and the charges of nature, without a number being put in. **[As one assumption, with each part tested.](ONE.md)**
+> **The theory in one page: [How nothing unfolds.](UNFOLD.md)** It sees itself, it acts on itself, it recognizes itself. From this come the forces and the charges of nature, without a number being put in. **[Look by look: from plus and minus to space.](SPIN.md#4-look-by-look)** **[As one assumption, with each part tested.](ONE.md)**
 >
 > **Where it stands on the evening of 30 December 2026:** *known things from one idea, and one statement that nobody has decided yet:* a neutrino is not its own opposite. **Also in it now: [time that goes only one way, and three directions of space.](TIME.md)** **Not in it:** gravity, masses, strengths, the three families, and why there is matter. *Sections 1 to 9 below are older, and are about the beginning of the world.*
 
@@ -35,7 +35,8 @@
 | **[Five questions in one pass](ONE_PASS.md)** | **No light can ever go once around our world, so what has left stays gone. Gravity feels how much something differs from nothing, and not what it is. The first distinction needs no push, only room for two** | **Breaks at two places:** which of the possibilities it is, and why a record has weight |
 | **[Relations, motion and distance](RELATIONS.md)** | **What is known sets the law of motion, and it is a law of pairs. "Something always stays the same" and "what has gone out does not come back in" are one demand, and it leaves exactly the electric charge** | **Holds in part.** *The motion makes no space: it has no highest speed* |
 | **[Is the outside the second half of matter?](SECOND_HALF.md)** | **Not alone. But inside and outside together are exactly both halves: all charges, twelve carriers, the Higgs, left and right. Four things need no longer be put in** | **Holds.** Known mathematics, a new way there. *Further looks give two and four families, not three* |
-| **[Three families](THREE.md)** | Two more roads, and both fail. Each kind of matter occurs with us just once. **But our rule comes out of three facts, and what color and electricity leave alone has the form of time and space** | **Not found.** *The other two are leads. The weak force does not fit to the second* |
+| **[Three families](THREE.md)** | Two more roads, and both fail. Each kind of matter occurs with us just once. **But our rule comes out of three facts, and what color and electricity leave alone has the form of time and space** | **Not found.** *The second lead is replaced by the next line* |
+| **[Space and the weak force](SPIN.md)** | **Space is what all changes leave alone when it looks at itself a fifth time: three turns, three changes of speed, and spin one half for all matter. One look earlier there is no space, one later no distance** | **Holds.** Known physics, three choices named. *Opens a way to gravity* |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 

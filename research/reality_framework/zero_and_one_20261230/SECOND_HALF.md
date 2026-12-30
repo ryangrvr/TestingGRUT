@@ -89,7 +89,7 @@
 | 64 | 11 | 17, the weak force is too large | Four families' worth | Endlessly many |
 
 - **Sixteen is the only one of the four at which there is exactly one *i*.** *That would be a reason to stop there:* quantum theory with its left and right is possible only there. **I found it only while looking,** and I had not demanded it before
-- **More looks give more families, and I had not expected that.** *But one, two, four, and not three.* **So this is not where the three families come from**
+- **More looks give more families, and I had not expected that.** *But one, two, four, and not three.* **So this is not where the three families come from.** *Corrected the same day:* **[with 32 parts it is not two families, but one family with spin.](SPIN.md)**
 
 ## 7. What must be said against it
 
