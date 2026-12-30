@@ -2,7 +2,7 @@
 
 30 December 2026. *A new form, on a branch of its own. The [older form](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), with a world made of cells, is closed.* This page says what the theory is, what follows, what was added, and how it can fail. Each step is marked.
 
-> **The theory in one page: [How nothing unfolds.](UNFOLD.md)** It sees itself, it acts on itself, it recognizes itself. From this come the forces and the charges of nature, without a number being put in.
+> **The theory in one page: [How nothing unfolds.](UNFOLD.md)** It sees itself, it acts on itself, it recognizes itself. From this come the forces and the charges of nature, without a number being put in. **[As one assumption, with each part tested.](ONE.md)**
 >
 > **Where it stands on the evening of 30 December 2026:** *known things from one idea, and one statement that nobody has decided yet:* a neutrino is not its own opposite. **Not in it:** time, space and gravity, masses, strengths, the three families, and why there is matter. *Sections 1 to 9 below are older, and are about the beginning of the world.*
 

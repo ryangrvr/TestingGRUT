@@ -79,6 +79,8 @@ There is nothing else that it could act on. So the same numbers are both: what i
 
 **So there are fewer things to put in than before,** and they are now all of one kind: *it sees itself, it acts on itself, it recognizes itself.*
 
+*Later the same day:* **[all of it as one assumption, and what is lost if one leaves out a part.](ONE.md)**
+
 ## 6. What must be said against it
 
 - **We knew where it had to lead.** *Each word here was chosen when the result was already there.* "It sees itself" is a name for a step in a calculation. The calculation is right. Whether the name is, nothing tells us

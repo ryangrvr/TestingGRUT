@@ -54,6 +54,8 @@ The reviewer's twists show how. Take a field that our structure has, and two wav
 
 *There is one more limit.* If such fields were unevenly spread on large scales, [too much heavy hydrogen](https://arxiv.org/abs/2012.14435) would have been made. So the twists had to be short.
 
+*Later the same day:* [if the beginning was one act of telling itself from its opposite,](ONE.md#3-it-does-something-more-than-before) points 2 and 3 need no longer be put in. The first remains.
+
 ## 5. What it means
 
 - **The whole can be zero.** That is not touched
