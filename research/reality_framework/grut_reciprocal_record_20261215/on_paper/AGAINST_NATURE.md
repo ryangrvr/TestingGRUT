@@ -67,3 +67,13 @@ On the right stand gravity and the mass of the electron, on the left the electri
 *What I expect.* From how rare the three draws were I guess that *c* is about 3. Then 1/α would come out near 28, and this version would be out.
 
 *What this does not test.* The counted field itself at small strength, where the largest answer is a sharp edge and not a smooth one. The reviewer's exact statement shows that the two differ at the size of a cell, and that is where such fields live.
+
+*Everything below was written after the first score.*
+
+## 5. The first run is worth nothing
+
+[Raw score](least_cost.json) · [all runs](least_cost_runs.json). My program says "this version is out". **That does not count.** The search got stuck. The cheapest field that it found costs 61. I know a field that costs 3.4, one unit of flux through each of two planes. *So what it found is not the cheapest,* and nothing follows. On nets in rows at the depth 4 it found no such field at all in rough worlds.
+
+**Asked again, by cooling** *(pushed before the run)*. Fields are drawn by their own chances, but only among those in which left and right do not match, and the strength is lowered step by step. The rule of section 4 stays as it is, for nets with 12, 14 and 16 places. A value counts only if the two best of five coolings agree within a quarter, and if it is not above the field that I know. If fewer than four of the eight count, nothing is said.
+
+*What I have seen already.* On one net the cost at the depth 9 fell to about nought, and at the depth 6 it did not. And in a *calm* world by chance the state nearest to nought comes down steadily as the depth grows, and gets there between 9 and 10. **So I expect that the law does not fix the number.** The check by the mass itself is dropped. It was too slow, and I have not looked at what it had.
