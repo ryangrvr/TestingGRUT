@@ -20,7 +20,7 @@ With my own programs I get the same:
 
 **Yes. This is exact, and it is known.** Take two of the smallest things. There are four fully different ways to join them, and in all four *each of the two, looked at alone, is exactly the same.* Nothing about either one has changed. **The difference is only in the relation, and it holds two bits.**
 
-> **A relation can hold a record without a third. It holds just as much as its two parts leave open.**
+> **A relation can hold a record without a third. It holds at most as much as its two parts leave open.** (*Corrected: I had written "just as much". That is so at the two ends, and not in between.*)
 
 - If the two are completely settled by themselves, their relation holds nothing. Then a third is needed.
 - If they are completely open, it holds the most that is possible. *That is the split zero from [an older page](../grut_reciprocal_record_20261215/on_paper/WHY_ZERO_SPLITS.md): the whole is settled, and the halves know nothing.*
@@ -40,9 +40,11 @@ The reviewer's hardest point: a world with *no light at all* can expand in exact
 | | The light takes part in making more | The light is only what comes out |
 |---|---|---|
 | Start without any light | **There is never any.** The burst never ends | It comes by itself. After one step there is 98 of 100 of what the law asks for |
-| Color of the pattern, in the four ways I tried | **0.92 to 0.93.** Measured is 0.968 to 0.973 | *Cannot be said yet* |
+| Color of the pattern, in the four ways I tried | ~~0.92 to 0.93~~ *Withdrawn, see below* | *Cannot be said yet* |
 
-> **What is made must not be needed for the making. That is what the owner said: two meet, and the third is what they create.**
+*Withdrawn the same day:* [the color in the left column depends on where the calculation starts, just as in the right one.](MEMORY.md#7-a-correction-of-mine) **So light that takes part is not excluded.** What stays is the first line, and it only says: if the pace is set by the light, there has to be some to begin with.
+
+> **What is made should not be needed for the making.** *That is what the owner said: two meet, and the third is what they create. It is a reason, and no longer a measured fact.*
 
 **The last field is my second finding, and it is not a good one.** The result depends on where the calculation is started, and by very much. *So it means nothing yet.* The reason is plain: nobody has said how the part that is not yet converted passes on its disturbances.
 

@@ -56,6 +56,6 @@ If the burst ends slowly, fewer steps are left. Then the color is 0.956 to 0.964
 
 ## 6. Later the same day
 
-*Sections 1 to 5 are unchanged.* The reviewer has confirmed the numbers, and found that the law cannot lead into the hot world after the burst. [What came of it.](THIRD.md) **The numbers of section 2 hold only for a burst without light.**
+*Sections 1 to 5 are unchanged.* The reviewer has confirmed the numbers, and found that the law cannot lead into the hot world after the burst. [What came of it.](THIRD.md) **The numbers of section 2 hold only for a burst without light.** And [the one mechanism we have](MEMORY.md) does not give the law of two.
 
 **B/C stands, with zero confirmed novel predictions.**
