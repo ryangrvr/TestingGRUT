@@ -18,6 +18,8 @@
 
 *To be honest about the counting:* **it is one idea, and it is five demands.** Whoever says "one assumption" has put them all into one word.
 
+*Later the same day:* **[if there is disorder around the order,](LAYERS.md#6-what-it-costs) the fifth demand can no longer stand as it is.** It would have to say: nothing else that fits in.
+
 ## 2. Does each of them pay?
 
 If one could be left out and nothing changed, it would be decoration. *So I have left out one at a time:*
