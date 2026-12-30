@@ -3,7 +3,7 @@
 set -e; cd "$(dirname "$0")"; export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1; : "${GRUT_ON_PAPER:?}"
 C8="(8**.25,)*4"; C16="(16**.25,)*4"; R="(2,)*4"
 case "${1:-small}" in
-small) python3 sums.py > sums.txt; python3 classes.py > classes.txt
+small) python3 sums.py > sums.txt; python3 forced.py > forced.txt; python3 classes.py > classes.txt
   (python3 flux_index.py rows "$R" & python3 flux_index.py chance "$C8" 1 & python3 flux_index.py chance "$C8" 2 & wait) > flux_index.txt
   (python3 three.py 6 -1 & python3 three.py 7 1 & python3 three.py 15 1 & python3 three.py 0 1 & wait) > three.txt
   (python3 refine.py 3 0 & python3 refine.py 3.5 0 & python3 refine.py 4 0 & wait) > refine.txt;;

@@ -6,7 +6,7 @@
 
 1. The test in which light and matter live together was run with extra copies of the particle in it. At clean settings matter still stays light. Whether light does is not decided, for want of draws, though the values lean that way. The sign that the law can make a mass came from the extra copies and is gone.
 2. The number `c` in the first relation that nature could refute can be known on paper. It is π. The relation then gives 1/α of about 27 where 137 is measured, so that version is out. The test as frozen would also have used contaminated settings.
-3. "Three families" was withdrawn for a reason that is not true. The known matter, plus one kind of field the program had already noted, makes three of the four sums vanish at once, and it is the only solution.
+3. "Three families" was withdrawn for a reason that is not true. The known matter, plus one kind of field the program had already noted, makes three of the four sums vanish at once, and it is the only solution. GRUT's own law neither contains nor forces that field, so the door is closed all the same, for a true reason.
 
 Nothing here is a confirmed new prediction. B/C stands.
 
@@ -109,11 +109,36 @@ So "it can never be zero" should be struck. The withdrawal can stand for now, fo
 
 THE_CHAIN section 3 says that a sum over nets would let gravity reach far with active matter, at the price of a vacuum energy that has to cancel to 120 digits, since each place adds a fixed amount. VOLUME_AND_COUNT section 2 found that in this law the number of places does not hold the volume. A fixed amount per place is then a price on the number and not on the volume. At a fixed number of places it is a constant and drops out. That holds for massless matter only. It removes the 120 digits as a reason against a sum over nets. It does not give the expansion that is seen.
 
-## 5. What to do next
+## 5. Does GRUT's law contain or force that field? No
+
+[Program](forced.py), [output](forced.txt).
+
+**It does not contain it.** Everything that runs with light in the calm world can be counted exactly. The program's own count, with a field planted as a control:
+
+| | Things that run with light |
+|---|---:|
+| **The law as it is,** eight worlds, both versions | **2.0000** |
+| An ordinary scalar planted | 3.000 |
+| One four-derivative scalar planted | 4.000 |
+| 36 of them planted | 74.0 |
+
+The two are the shapes of gravity's ripple. A field that geometry does not see is excluded as well. The program's proof that nothing is hidden in the states was run again: none in 77 cases.
+
+**The one scalar the law has is of the other kind.** It is the common stretch of all lengths. Its answer to a push, over Einstein's, goes to 1 for long waves (0.856, 0.964, 0.991, 0.998 in one world as the wave gets eight times longer). That is two derivatives. With four it would grow without end.
+
+**It forces one at most.** When light matter is active, its sum gives the common stretch a law with four derivatives. This is [known](https://arxiv.org/abs/hep-th/9205015). There is one common stretch, so that is one field and not 36. With one such field both curvature sums cannot vanish for any numbers of ends, forces and ordinary scalars: the two conditions give *ends = 8 − 20 · forces* and then a negative number of scalars.
+
+*A match that means nothing.* Per force the solution has 4 ends and 3 fields. A piece of space has 4 walls and 3 ways to pair them. But the three pairings add up to a fixed number, so only two are free, and both are shape.
+
+**So this door is closed for GRUT's present law,** now for a true reason. The 36 fields could only be put in by hand, and then the theory would be Boyle and Turok's. *Limits:* calm worlds, weak ripples, and the kinds of matter in [sums.py](sums.py).
+
+## 6. What to do next
 
 1. **Correct the record, and finish the light half.** It needs about 40 more long draws by chance at depth 3.5, and more than 100 in rows at depth 3. Depth has a window. The three draws are no sign of a mass. "Never zero, whatever matter" is not so.
 2. **Read the scored `c` test with the window in mind.** The verdict stays. "The depth sets the mass" does not.
-3. **Then one question about GRUT's own law:** does it contain a field with four derivatives, or force one? If it does, three families, right-handed neutrinos and a composite Higgs would follow from the law and the 12 forces. If it does not, that door is closed for a true reason. This can fail, and needs no new input.
+3. **Leave three families alone.** Section 5 has answered the question that was open here.
+
+The map of the whole is in [WHERE_WE_ARE](WHERE_WE_ARE.md).
 
 ## How to repeat this
 
