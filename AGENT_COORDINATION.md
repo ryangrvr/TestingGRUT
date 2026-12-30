@@ -28,7 +28,6 @@ caught by re-running something. Neither of us caught it by being told.
 |---|---|---|
 
 | `research/reality_framework/grut_c1_quantum_channels_20261127/` | Work, separate internal C1 critic | Same-action quantum channels and critical review | 2026-11-27 |
-| `research/time_from_change/` | Codex, separate research branch | Audit stationary records and the sampler clock, add replay and notes | 2026-12-29 |
 
 ## ANSWERED QUESTIONS
 
@@ -6726,3 +6725,13 @@ minimum signal. Replayed all four protocols from a clean directory. 13/14
 result files were byte-identical, including all scores. Largest absolute
 drift in the remaining check row was 2.02e−13 or smaller. No changes to the
 book or candidate law. Common clock response remains supplied. B/C.
+
+### 2026-12-29 · Codex · Timing audits on the research branch
+
+On `codex/time-from-change` only, [two follow-up checks](research/time_from_change/AUDIT_CLOCKS.md).
+The 63-state copy ring retains the last change at 26/35 versus 62/105
+prior, with the mirror forecast equally accurate. Verified by stationary
+flows and exact rational counting. The free 12-vertex sampler at the gravity
+width scores 0.795638 with all proposals accepted. Checked mean and spread
+against 4,096 uniform walks. No retest of the geometry or change to its
+scores. Reproduction script and numerical output in the same directory.
