@@ -177,3 +177,20 @@ I have done again what [the last page](HOW_MANY_ANSWERS.md#5-how-rare-must-matte
 **The next question is gravity.** Everything here was done on nets that stand still, and there we know that gravity does not survive active matter. So the same test has to be done with a net that moves. *I do not have a rule for that yet.* That is work on paper first.
 
 One line enters the [ledger](../no_outside_mirror/LEDGER.md), the depth. **B/C stands, with zero confirmed novel predictions.**
+
+## 11. The tests above had copies in them *(30 December)*
+
+A second session has [gone through this work](https://github.com/ryangrvr/TestingGRUT/blob/86edda8a5fb2f006109bd1960ec39dadd6bc4615/research/overlooked_audit_20261230/REPORT.md) and found something that I had missed. **The depth has a window.** If it is too small there is no light matter. *If it is too large, there are copies of it.* I had counted the kinds at the depth 1 only, and then tested at 4 and 6.
+
+I have counted again with a program of my own, in the endless calm world of cells in rows. Up to the depth 3.25 one wave alone costs nothing, the one at rest. At 3.5 and at 4 there are two more, on either side, at 0.30 and 0.29 of the way along the diagonal. **So at the depth 4 there were three kinds of light matter and not one.** *In my own check there had been a hint: the same field gave one too many on one net and one too few on the other. I had printed it and not asked why.*
+
+**What this changes.** The verdicts of sections 5, 7 and 8 are for worlds with copies. They do not say what I said they do. The other session has done the tests again inside the window, with new draws, at the depth 3 in rows and 3.5 by chance:
+
+| | Found by the other session | Verdict |
+|---|---|---|
+| Matter, nets in rows | Power 0.264 ± 0.012 | **Light** |
+| Matter, nets by chance | Power 0.227 ± 0.016 | **Light** |
+| Light, nets in rows | Gap 1.071, then 1.088 ± 0.081. 3.8 draws count | Nothing is said |
+| Light, nets by chance | Gap 1.043, then 1.002 ± 0.036. 10.5 draws count | Nothing is said |
+
+**The rule for the last two lines** *(pushed before the new draws)*. I add 150 long draws in rows at the depth 3 and 60 by chance at 3.5, and take them together with all of the other session's. The limits stay: at least 12 draws that count, an error of the gap below 0.12, and the gap must keep more than 0.8. Weights of nought are kept as noughts. *From what is there I expect that light stays light on both.*
