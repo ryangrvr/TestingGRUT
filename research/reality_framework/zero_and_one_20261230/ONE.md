@@ -32,7 +32,7 @@ If one could be left out and nothing changed, it would be decoration. *So I have
 | That both halves are the same thing | 12 | 12 | Nothing has mass |
 | That there is nothing else | 12 | 9 | The neutrino is undecided |
 
-> **All of them are needed. With all of them one gets nature's forces, and with one less one does not.**
+> **None of them is idle. Without any of the first four one does not get nature's forces with their masses. Without the fifth the forces stay, but nothing is said about the neutrino.**
 
 ## 3. It does something more than before
 
