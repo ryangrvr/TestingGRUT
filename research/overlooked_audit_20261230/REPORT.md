@@ -4,7 +4,7 @@
 
 **Short answer.** No finished theory is hidden in the record. Three things were overlooked, and each changes what to do next.
 
-1. The test in which light and matter live together was run with extra copies of the particle in it. At a clean setting the result still holds, and one verdict that had become "not decided" is decided.
+1. The test in which light and matter live together was run with extra copies of the particle in it. At clean settings matter still stays light. Whether light does is not decided, for want of draws, though the values lean that way. The sign that the law can make a mass came from the extra copies and is gone.
 2. The number `c` in the first relation that nature could refute can be known on paper. It is π. The relation then gives 1/α of about 27 where 137 is measured, so that version is out. The test as frozen would also have used contaminated settings.
 3. "Three families" was withdrawn for a reason that is not true. The known matter, plus one kind of field the program had already noted, makes three of the four sums vanish at once, and it is the only solution.
 
@@ -45,12 +45,12 @@ So depth is not a free number that only has to be "large enough". It has a windo
 |---|---|---|
 | **Matter, nets in rows,** 16 to 256 places, depth 3 | power 0.264 ± 0.012, or 0.320 ± 0.038 undivided. Light matter without a force has 0.25 | **Light** |
 | **Light, nets in rows,** depth 3 | gap 1.071 ± 0.002, then 1.088 ± 0.081 | **Nothing is said.** Only 3.8 of 48 draws carry the weight, and 12 are asked |
-| **Matter, nets by chance,** 8 to 32 places, depth 3.5 | PENDING_MATTER | PENDING |
-| **Light, nets by chance,** depth 3.5 | PENDING_LIGHT | PENDING |
+| **Matter, nets by chance,** 8 to 32 places, depth 3.5 | power 0.227 ± 0.016, or 0.303 ± 0.048 undivided | **Light** |
+| **Light, nets by chance,** depth 3.5 | gap 1.043 ± 0.005, then 1.002 ± 0.036. It keeps 0.960 | **Nothing is said.** 10.5 draws carry the weight, and 12 are asked |
 
 *For the record, nets by chance at depth 3, which is too shallow:* matter 0.153 ± 0.028, below the 0.25 of light matter. Light kept 0.965 of its gap, with 13.6 draws that count.
 
-FINAL_READING (the run at depth 3.5 is still going)
+**So the matter half stands on both kinds of net, now with one species. The light half is not decided at a clean depth.** Both values lean the way of a force that reaches far, and neither has enough draws. No draw in either run had a weight of nought. In these runs matter does not act back on the field in the test of matter, as in the original.
 
 ## 2. The number c
 
@@ -107,7 +107,7 @@ THE_CHAIN section 3 says that a sum over nets would let gravity reach far with a
 
 ## 5. What to do next
 
-1. **Correct the record.** Depth has a window. The three draws are no sign of a mass. "Never zero, whatever matter" is not so.
+1. **Correct the record, and finish the light half.** It needs about 40 more long draws by chance at depth 3.5, and more than 100 in rows at depth 3. Depth has a window. The three draws are no sign of a mass. "Never zero, whatever matter" is not so.
 2. **Change the depths of the frozen `c` test before it is run,** or record on paper that c is π and the version is out.
 3. **Then one question about GRUT's own law:** does it contain a field with four derivatives, or force one? If it does, three families, right-handed neutrinos and a composite Higgs would follow from the law and the 12 forces. If it does not, that door is closed for a true reason. This can fail, and needs no new input.
 
