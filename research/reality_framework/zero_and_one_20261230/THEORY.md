@@ -33,6 +33,7 @@
 | **[What makes a distinction permanent?](STAYS.md)** | **It is final when word of it has gone out on light. That needs light and three directions of space, and we have both. ~~So the arrow of time is no longer put in~~** | **Holds in part.** *Corrected by the next but one* |
 | **[Order inside disorder](LAYERS.md)** | **Seeing itself never stops, only the order does. In the endless numbers there are always pieces of order, none larger than eight, all alike** | **Holds** as mathematics. *It puts "there is nothing else" in question. Three pieces lie around the 1, but only two are separate* |
 | **[Five questions in one pass](ONE_PASS.md)** | **No light can ever go once around our world, so what has left stays gone. Gravity feels how much something differs from nothing, and not what it is. The first distinction needs no push, only room for two** | **Breaks at two places:** which of the possibilities it is, and why a record has weight |
+| **[Relations, motion and distance](RELATIONS.md)** | **What is known sets the law of motion, and it is a law of pairs. "Something always stays the same" and "what has gone out does not come back in" are one demand, and it leaves exactly the electric charge** | **Holds in part.** *The motion makes no space: it has no highest speed. And with an outside the neutrino is no longer protected* |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 

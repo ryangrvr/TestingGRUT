@@ -36,13 +36,15 @@
 | **Together** | **62.8** |
 | [Once around, at least](SIZE.md) | **89.2** |
 
-> **No light, from the first moment to the end of time, can go once around the world. Even if it is closed.** *This holds if the speeding-up goes on as it is now.*
+> **No light, from the first moment to the end of time, can go once around the world. Even if it is closed.** *This holds if the speeding-up goes on as it is now.* **Added the same day:** *and for ways through our place. Elsewhere there could be shorter ones.*
 
 *Something could still be in the way and throw it back.* Of light that goes out into empty space now, the thin gas will ever catch 7 parts in 10,000.
 
 **From this follows a sentence that can be wrong:**
 
-> **If space is closed and facts are final for good, its growth has to go on speeding up forever.**
+> ~~**If space is closed and facts are final for good, its growth has to go on speeding up forever.**~~
+>
+> **Withdrawn the same day.** *[What counts is whether light can go endlessly far,](RELATIONS.md#4-gravity-and-the-beginning) and that is not the same.*
 
 *That is just the opposite of [what I had written earlier today and withdrawn](AGAIN.md#4-what-it-means-for-the-real-world-written-down-on-30-december-2026).* I do not write it down as a prediction. **It has two ifs,** and coming back is not yet being undone.
 
@@ -97,6 +99,8 @@ I had written that a maybe becomes a fact when light carries it away. **That was
 | Four steps | nothing | 12.5 |
 
 > **As soon as there are three, the things are forgotten. What remains is the sign, and it halves with each step.**
+>
+> **Corrected the same day:** the table holds only along one kind of path. *There are two kinds of relation, and one of them knows only half as much.* [The full law](RELATIONS.md#2-my-law-was-wrong-here-is-the-right-one)
 
 *There is a simple reason:* in the split the charges always add up to zero, so each part knows the balance of the others. **It answers the question which possibilities it is that light can record: opposite signs.** *It holds inside the model, and with the ordinary rules of quantum theory.*
 
@@ -118,6 +122,8 @@ I had written that a maybe becomes a fact when light carries it away. **That was
 | 0 degrees | 0 | 1.96 | **1.764** |
 | 30 | 0.64 | 1.96 | **1.764** |
 | 90 | 0.99 | 1.96 | **1.764** |
+
+*(Added: [this holds for waves, and not in general.](RELATIONS.md#4-gravity-and-the-beginning) In this table the turning was put in by a formula. Calculated anew, it stays the same.)*
 
 **The difference from nothing is just the energy,** as seen from the edge of what can be reached. *For waves that is [proven.](https://arxiv.org/abs/1903.00109)* For a single photon it is not exactly the same.
 
@@ -171,7 +177,7 @@ I had written that a maybe becomes a fact when light carries it away. **That was
 
 1. **Two beams of the same energy bend differently, depending on what they record.** *Then gravity feels more than the difference from nothing.* Everyone expects that it does not
 2. **Large things lose their waves though nothing leaves them.** [That stays as it was written](STAYS.md#6-when-does-a-maybe-become-a-fact)
-3. **Space is closed and its growth stops speeding up.** Then nothing in it is final for good
+3. ~~**Space is closed and its growth stops speeding up.** Then nothing in it is final for good~~ *Withdrawn*
 
 *The first two say the same as known physics.* **There is no new prediction here.**
 

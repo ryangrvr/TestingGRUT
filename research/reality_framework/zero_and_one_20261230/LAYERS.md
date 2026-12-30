@@ -43,6 +43,8 @@ I have looked at all pieces that are made of whole parts:
 
 *So one need not explain any more why it looks at itself just three times.* It does it without end, and we live where it fits.
 
+> **Corrected the same day: [this is not so.](RELATIONS.md#and-a-correction)** *Inside with inside never gives anything outside.*
+
 **And the disorder has a use.** The reviewer had shown that [something can be final only if there is room without end](STAYS.md#1-the-condition) into which it goes. **That is the second layer.** *Without the disorder around it nothing in the order could ever be settled.*
 
 ## 4. Which was first, the order or the disorder?
@@ -77,6 +79,7 @@ And as long as the turn is exact, all would be equally heavy. *In nature they di
 - **"There is nothing else" is no longer true as it stood.** [It was one of our five demands.](ONE.md) *Now there is something else: the disorder.* What could be meant is: nothing else that fits in
 - **On it rests [what we say about the neutrino.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)** The statement stays as it is written. *But whoever takes this picture has to show that the disorder does not disturb the sign, and I have not shown it*
 - What I can say: with 16 parts, what is outside is kept apart by a mirror. **One thing from outside can never turn into things from inside alone. It takes two**
+- *Later the same day:* **[if nothing comes back in, exactly the electric charge is left. But then the neutrino is no longer protected.](RELATIONS.md#5-order-and-the-outside)**
 - **The numbers are no place.** That the disorder of the numbers *is* the disorder of heat, is a reading. *Both have the same form: a small ordered piece in something much larger. That is a likeness, and no proof*
 
 ## 7. Where it stands
