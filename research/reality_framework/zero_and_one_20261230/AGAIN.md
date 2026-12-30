@@ -2,6 +2,8 @@
 
 30 December 2026. *The question of the owner and the reviewer: "If the universe continually references what it has become, does that reference necessarily create another distinction?" Without an answer nothing would say what sets the world going, and what keeps it going.* [Program](again.py)
 
+> **Corrected the same day: [three claims of this page go too far.](STAYS.md#5-what-i-withdraw)** That something always stays unsaid is proven. That this makes the world begin, and that the speeding-up of space has to fade, is not.
+
 ## 1. The answer
 
 > **Yes, necessarily. Whatever refers to itself and knows an opposite can never have said everything about itself.**
@@ -47,7 +49,9 @@ From the proof follows that something is always unsaid. *Not yet that it is said
 
 **If space went on growing at a steady rate forever, the edge would stop growing.** Then there would be room for about 5 × 10¹²² facts, and no more. *An immense number, but an end.* After that nothing new could be stated and kept.
 
-> **If it never stops, there must always be new room. So the speeding-up of space cannot go on forever at the same rate. It has to fade.**
+> ~~**If it never stops, there must always be new room. So the speeding-up of space cannot go on forever at the same rate. It has to fade.**~~
+>
+> **[Withdrawn the same day.](STAYS.md#5-what-i-withdraw)** *Facts do not have to be held within reach. They are final because they are out of reach.*
 
 *That is being measured now.* The usual picture says that it is steady. **[Newer surveys have a hint of about 3 sigma](https://arxiv.org/abs/2503.14738) that it is weakening.** *I knew of this hint when I wrote this,* and had [thought of the same](OUTSIDE.md#4-is-it-infinite) when the owner spoke of an infinite outside.
 

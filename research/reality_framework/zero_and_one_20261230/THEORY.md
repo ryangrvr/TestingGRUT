@@ -29,7 +29,8 @@
 | **[Why is there matter?](MATTER.md)** | Our parts treat matter and opposite matter exactly alike | **A loss:** "nothing else" and "an even beginning" cannot both be true |
 | **[How nothing unfolds](UNFOLD.md)** | **Why eight: it can see itself three times, and the fourth time it falls back into nothing** | **Holds.** The words are ours, the mathematics is old |
 | **[Time goes outward](TIME.md)** | **Time is the sum of all differences that have been stated. It only grows, and space has three directions** | **Holds.** Known facts, one more demand |
-| **[Why it never stops](AGAIN.md)** | **Whatever refers to itself and knows an opposite can never have said everything about itself. So there is always a next one** | **Holds,** as a proof about statements. Says that the speeding-up of space has to fade |
+| **[Why it never stops](AGAIN.md)** | **Whatever refers to itself and knows an opposite can never have said everything about itself. So there is always a next one** | **Holds,** as a proof about statements. *What I had drawn from it for the sky is withdrawn* |
+| **[What makes a distinction permanent?](STAYS.md)** | **It is final when word of it has gone out on light. That needs light and three directions of space, and we have both. So the arrow of time is no longer put in** | **Holds.** Known proofs, brought together with our demands |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 
