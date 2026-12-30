@@ -44,7 +44,7 @@
 
 > **If space is closed and facts are final for good, its growth has to go on speeding up forever.**
 
-*That is just the opposite of [what I had written this morning and withdrawn](AGAIN.md#4-what-it-means-for-the-real-world-written-down-on-30-december-2026).* I do not write it down as a prediction. **It has two ifs,** and coming back is not yet being undone.
+*That is just the opposite of [what I had written earlier today and withdrawn](AGAIN.md#4-what-it-means-for-the-real-world-written-down-on-30-december-2026).* I do not write it down as a prediction. **It has two ifs,** and coming back is not yet being undone.
 
 ## 2. Does expansion give time its direction?
 
