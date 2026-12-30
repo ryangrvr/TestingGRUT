@@ -41,3 +41,78 @@ I fix it now: *a state that takes no part counts one.* Then something surprising
 **D. The same with our own ends,** all their weight and not only the price. 20 places, with 1, 4 and 24 kinds. *Nature has 24, if each quark counts once for each colour.* And 24 kinds with an extra price per cell that takes theirs away.
 
 *What I have seen already.* The price of 0.124. For A that single nets scatter much. For C, with 30 places, that space is a liquid for prices between −0.3 and 0.3 and frozen at ±1. **So I expect: A gives way, B a quarter, and for D that one kind leaves space liquid and 24 kinds freeze it.** *That last would be bad news, and it is the reason for the test.*
+
+*Everything below was written after the scores.*
+
+## 5. The scores
+
+[Raw score](moving.json) · [all runs](moving_runs.json). *On the way the run stopped once, since in rare cases the cells of a small box cannot be built. Such nets are left out: 11 of 480. What had been finished was kept unread.*
+
+| | Found | Verdict |
+|---|---|---|
+| **A. Does the moving net give way?** | Old net −0.067 ± 0.003. Built anew −0.277 ± 0.016 | **Nothing is said.** The error is above my limit |
+| **B. The price per cell in a round world** | Excess falls to 0.274 and 0.263 when the radius doubles | **Like Einstein** |
+| **C. Space with a price per cell** | Liquid from −0.2 to 0.5. Between at −0.4. Frozen from −0.6 down and from 0.7 up | |
+| **D. One kind of our ends** | Old neighbours kept beyond chance: −0.10 and 0.06 | **Liquid** |
+| **D. Four kinds** | 0.23 and 0.07 | Between |
+| **D. 24 kinds, as in nature** | 0.91 and 0.96 | **Frozen** |
+| **D. 24 kinds, their price per cell taken away** | 0.76 and 0.79 | **Frozen** |
+
+**On A.** *The value itself is odd. It is four times that of the old net, where the argument of section 3 says nought.* I have looked for the reason. All of it comes from the number of cells: a box of 12 places has 8.7 cells fewer when it is stretched. That is the box and not the space, since its short side is then hardly longer than one step. With 24 places the change is 0.08 ± 0.04 cells for each place, and with 48 it is −0.03 ± 0.05. *What is left for matter beside the count of cells is 0.014 ± 0.016, against −0.067 for the old net.* **So it looks as it should, but my test was too small to say it.** The argument stands on its own, and it is exact for a large world.
+
+**On B.** Of the reviewer's three outcomes it is the one with a quarter. A price for each cell does not make space resist. It acts like a change of the strength of gravity. *So which of the two ways of writing one takes is not only a matter of taste: it changes how strong gravity is.*
+
+## 6. What it means
+
+> **With one kind of matter, gravity and matter can live together in a world whose net is built anew. With as many kinds as nature has, space freezes, and gravity is lost.**
+
+*The first half is what we have looked for since the chain broke.* It holds on paper, for a liquid space, and with one kind space is a liquid.
+
+*The second half is the answer of nature.* Each kind of matter pushes the places a little towards the nets that it likes. One kind is too weak to hold them. 24 kinds push alike and hold them fast.
+
+**Is there a way out?** I have looked at three, [after the scores](what_freezes.py).
+
+| | |
+|---|---|
+| A price per cell that takes away matter's | **No.** Tested in D. What is left over is enough to freeze |
+| The carriers of force, if they push the other way | **No.** They push slightly the same way. With 12 of them the scatter for a whole net is 28 in place of 25 |
+| Another depth | Not tried. The depth that the force needs, about 3, is larger than the 1 used here, and larger depths scatter more |
+
+*To keep in mind.* D has 20 places on a small round world, where space bends strongly. "Frozen" means that places kept their neighbours for as long as I watched. I have not shown that such a world is a crystal, only that it does not flow.
+
+## 7. A choice about what the net is
+
+**Behind this stands a question that I had passed over.** In the trial all kinds of matter stand on *the same* net. Only so can they push together. But our first sentence says that how we cut the world is our doing. **If the net is only a drawing, then nothing obliges two kinds of matter to use the same one.** Each may be averaged over all drawings by itself. Then no net ever feels more than one kind, and one kind leaves space liquid.
+
+| | The net is a thing | The net is only a drawing |
+|---|---|---|
+| Do all kinds share it? | Yes | No |
+| With 24 kinds | **Frozen. Gravity lost** | Liquid, as with one kind |
+| What is space made of? | Cells | **Not of cells.** A smooth shape stands behind the drawings |
+| Does our law choose that shape? | It would | **No. It is given** |
+
+*The second column saves gravity, and it costs the idea that the world is made of cells.* It is close to [the other version](TONES_NOT_CELLS.md) of the theory. And it is ordinary physics of fields in a bent space, with drawings used for calculating.
+
+**In both columns the shape of space came from outside.** *I have not tested a world that chooses it.* That is the full question of the reviewer, and it is open: a sum over shapes *and* nets, with the law of gravity in it.
+
+## 8. Where this leaves us
+
+- **The rule "one net for all, built anew" is out for our world,** if the small round world tells the truth about the freezing.
+- **The rule "each kind its own drawings" passes on paper,** and it makes the net a tool and not a thing.
+- *Gravity's own ripples were not in it.* On a fixed net their push was [a thousand times](matter_active.json) that of matter. They may freeze space even without any matter. **That is the next thing to find out,** and it can end this form of GRUT.
+
+## 9. Do gravity's own ripples freeze space? *(frozen)*
+
+**Written and pushed before the test was run.** Gravity's ripples run round in closed ways too, and they push the net as matter does. *A first look:* on 48 nets of 12 places their weight has almost no price per cell, −0.05, but it scatters by 7.6 for a whole net. One kind of matter scatters by 1. **So they push about as hard as eight kinds of matter, and four kinds had brought space to the edge.**
+
+**The test.** [Program](own_ripples_freeze.py) 12 places in a flat closed box, the net built anew at every step. The places wander by their chances, weighted with gravity's own closed rounds and *no matter at all,* in two runs. Beside them: no weight, which must flow. 24 kinds of matter, which must freeze as before. And own ripples together with one kind of matter. *What is looked at:* how far each place has gone at the end from where it was at half time, with the common drift taken off. One means that it is still there, nought that it can be anywhere.
+
+| | |
+|---|---|
+| Below 0.2 in both runs | **Liquid.** The form lives |
+| Above 0.5 in both | **Frozen.** With one net for all, gravity destroys itself |
+| Otherwise | Not decided |
+
+*If one of the two controls fails, nothing is said. What is put in:* the calm flat world, the law of size times turn once, and that ripples which would lower the cost without end are counted by the size of their cost and not by its sign. *I do not know what will come out.*
+
+No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. Two enter: that places are thrown evenly by volume, and that cells are built by empty spheres in the shape of space. **B/C stands, with zero confirmed novel predictions.**
