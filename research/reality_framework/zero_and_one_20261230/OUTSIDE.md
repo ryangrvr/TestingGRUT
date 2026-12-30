@@ -54,6 +54,8 @@ That can be wrong, and it is being measured. [There is a hint of about 3 sigma](
 
 **A law for how the outside grows.** *With it one would have the strength, the color and the ripples at once,* three numbers from one rule. Two are measured and the third is being looked for. **That would be a real prediction.** Without it this is a translation, and the two measured numbers are put in.
 
+**[A first law, from the owner's next answer.](LAW.md)**
+
 *The rule must not be made to fit.* The two known numbers must come out of it, or one of them and the ripples. And it has to be written down before the ripples are found.
 
 **B/C stands, with zero confirmed novel predictions.**
