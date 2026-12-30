@@ -68,7 +68,7 @@ I asked for all links from matter to opposite matter that the twelve carriers wo
 - **That the two halves turn in opposite ways** comes from quantum theory, not from our rule. And why it is the left one that moves is open
 - That a change which may be a carrier is one, is still assumed
 - **Why neutrinos are so light is not explained.** The usual reason for it needs just what is forbidden here
-- **Why there is more matter than opposite matter becomes harder** to explain
+- **Why there is more matter than opposite matter becomes harder** to explain. *(That was too quick. [There is a known way that needs just our kind of neutrino.](ZERO.md#3-the-whole-is-zero-what-follows-for-our-world))*
 - One strength for all three forces does not work. *It would give 0.21 for the mixing here on earth. Measured is 0.23*
 - Three families, masses, strengths: nothing
 

@@ -23,6 +23,7 @@
 | **[Is the extra change real?](EXTRA.md)** | **No: it turns plus into minus. The allowed one brings exactly twelve carriers, with the weak force, and nine of them without mass.** Known facts, no number put in | **Holds** |
 | **[One half that moves and one that stays](HALVES.md)** | **All charges of a family on both hands, the charges of the Higgs, neutral atoms.** Known facts, no number put in | **Holds. And it says something not yet known: a neutrino is not its own opposite** |
 | **[Does the sign hold by itself?](SIGN.md)** | **Yes, if nothing else is there. All parts keep it without being asked** | **Holds.** Gravity could still spoil it |
+| [Zero, opposite signs and infinity](ZERO.md) | Two steps of the cycle are our sign. *If the whole is zero, the balance of matter could be hidden in the neutrinos that feel no force* | A picture, and a possibility |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 

@@ -50,6 +50,8 @@ The reviewer had three possibilities on the table. In two of them a neutrino may
 
 *That is our first sentence, "a closed system of relations", taken at its word.* It is a cleaner assumption than the one before. **But it is an assumption.** If there is one more thing in the world that has a direction in that line, everything is open again.
 
+*Added the same day, after the reviewer:* **and that empty space itself keeps the sign.** Right-turning neutrinos could join in pairs and hide it. [From what is in our structure they do not,](ZERO.md#4-the-neutrino-once-more) by more than fifty powers of ten. For gravity it is not known.
+
 **And there is a serious objection.** Many who work on gravity think that [nothing is kept forever unless a carrier belongs to it.](https://arxiv.org/abs/1011.5120) Black holes could swallow it. *If they are right, there are two ways out:*
 
 - **The thirteenth carrier does exist.** Then it has to be far weaker than gravity, or one would have noticed it. *And our third demand would have to be read differently*
