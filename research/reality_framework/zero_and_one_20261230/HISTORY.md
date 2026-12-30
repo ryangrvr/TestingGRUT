@@ -64,4 +64,6 @@ I have tried 60,000 mixtures. **None is redder than single pairs.** Some are far
 
 *If the picture itself gave the reason, and the two numbers with it, this would be a theory of the beginning.* I do not see it yet.
 
+*Later the same day:* the reviewer has [proven the floor of section 3](FIVE.md#1-what-holds), and shown that the burst of section 4 breaks in the middle. **[And there is a better road: a ring of five.](FIVE.md)**
+
 **B/C stands, with zero confirmed novel predictions.**

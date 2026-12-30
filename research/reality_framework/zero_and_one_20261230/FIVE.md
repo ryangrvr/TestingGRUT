@@ -1,0 +1,75 @@
+# Five in a ring, and relations at second hand
+
+30 December 2026. *The owner asked whether a world can stay balanced and never finish, and brought in π and φ. The reviewer has found [a ring of five](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8219974267), and [a proof and a new question:](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8220081461) could there be one speed only, with relations that take different times?* Here I put the two together. [Checks](five.py) · [proof](proof_check.py) · [rings](rings.py)
+
+## 1. What holds
+
+- **x = 1 − x × x** gives the golden ratio. Asked of a network in which each balanced pattern obeys it, **only one is left: five places in a ring.** I have tried all networks with up to six places, and the reviewer has proven it for all
+- **Its two tones are in the golden ratio.** They never line up again exactly, though the sum stays zero and all averages of two stay the same. Only the relation of three goes on changing
+- *Why the golden ratio?* Any ratio that is not a fraction never comes back. **The golden one stays farthest from coming back.** That is a theorem of 1891
+- **The floor that I had only searched for is proven.** With one speed the color cannot be redder than 1 − 1/(2 × steps left). I have checked the identity in 20,000 mixtures
+- **My two far-apart speeds have a break in the middle.** Space slows down for half a step to one step and then speeds up again. The reviewer is right
+
+## 2. One speed, and relations at second hand
+
+In a ring each place has two neighbours. The other two are reached only by way of a neighbour. *So a plus and a minus that are not neighbours can cancel only at second hand.* **That takes longer. It is the same step, and it has to happen twice at once.**
+
+This answers the reviewer's question why a second-hand link should not be like a direct one. *And it gives two speeds without two kinds of things.* The ring itself decides how many pairs are left for the slow way. **What is not decided is how much slower it is. That is the one number.**
+
+## 3. What comes out
+
+Start with the ring as full as it can be and balanced: two plus, two minus, one empty. Every order is equally likely. The waves that we see were made at the start, 55 steps before the end.
+
+| Second-hand slower by | Color |
+|---:|---:|
+| 1 (no difference) | 0.995 |
+| 20 | 0.984 |
+| **41** | **0.973** |
+| **51** | **0.968** |
+| 80 | 0.955 |
+
+> **The measured color is 0.968 to 0.973. The ring of five reaches it, without a break in the burst, if second-hand relations are 40 to 50 times slower.** *Not 30,000 times, as in the form before.*
+
+**And other rings do not.** I have tried 3 to 7 places, with two different rules for third-hand relations:
+
+| Places | |
+|---:|---|
+| 3, 4 | Never redder than 0.991. Nothing is ever left for the slow way |
+| **5** | **Fits** |
+| 6 | Never redder than 0.994 |
+| 7 | Passes through the right color, but does not stay near it |
+
+**Five had been chosen for the golden ratio, before anybody had asked for the color.** *That is the first time that two of our threads meet in one number.*
+
+## 4. The prediction *(written down on 30 December 2026, and not to be changed)*
+
+One number was fitted to the color. **Then the change of the color with size is no longer free:**
+
+| Color | Change for each step | A usual burst |
+|---:|---:|---:|
+| 0.973 | **−0.0021** | −0.0004 |
+| 0.968 | **−0.0030** | −0.0005 |
+
+*This hardly depends on how long the burst lasted.* With 50 or 60 steps instead of 55 the slowness comes out differently, 36 to 57. The change stays the same to within 0.0001.
+
+> **The color must change between five and a half and six times as fast as in a usual burst, and toward weaker small waves.**
+
+*Measured so far:* +0.006 ± 0.005, or −0.005 ± 0.007, depending on the data. Both allow it, the first only just. **If it is found to be zero or above, to within 0.001, this form is out.**
+
+## 5. What must be said against it
+
+- **I looked for a match and found one.** One number was turned to fit one number. *That proves nothing.* Only section 4 can
+- **Nothing says why it is 40 to 50.** If two bubble walls simply have to form at once, it is a matter of the barrier. *And then the barrier has to be so low that the usual formula for it does not hold any more*
+- **That our waves were made at the very start is assumed.** If the burst began earlier, there is a second number
+- **x = 1 − x × x is assumed for the network.** It was chosen because it gives the golden ratio
+- It needs about ten billion such rings. *That is a heavy price, and I do not know what they would be*
+- The walls are still taken to pass through each other. And why empty space weighs nothing is as open as before
+- *The two golden tones play no part in the color.* The ring does, and not its music
+
+## 6. Where it stands
+
+**It drives, remembers, stops at zero, and is not excluded by the sky. And it says one thing that is not yet measured.** *No form of ours had come this far.* It is still a form with a fitted number, and not a theory.
+
+> **The next question: can the ring itself say how much slower the second hand is?** *If 40 to 50 comes out without being put in, the color is a prediction.* If it has to be put in, it is a fit, and only the change of the color can speak for it.
+
+**B/C stands, with zero confirmed novel predictions.**
