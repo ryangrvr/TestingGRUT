@@ -81,6 +81,8 @@ There is nothing else that it could act on. So the same numbers are both: what i
 
 **So there are fewer things to put in than before,** and they are now all of one kind: *it sees itself, it acts on itself, it recognizes itself.*
 
+*Later the same day:* **["after = change × before" need no longer be chosen:](THREE.md#our-rule-no-longer-has-to-be-put-in) it is how three facts hang together, and more than three are not possible.**
+
 *Later the same day:* **[all of it as one assumption, and what is lost if one leaves out a part.](ONE.md)**
 
 ## 6. What must be said against it

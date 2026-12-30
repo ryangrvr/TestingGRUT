@@ -96,7 +96,7 @@
 - **The mathematics is known.** That all matter of a family fits together in one piece of sixteen has been known [since the seventies](https://arxiv.org/abs/0904.1556) as the group Spin(10). *And that a sign and one unchanged state pick out the forces of nature in it [has been shown as well.](https://arxiv.org/abs/2209.05088)* **What may be ours is the way there:** from "it sees itself" and "never nothing", with nine changes
 - In that theory all 45 carriers are real, and the proton decays. *With us only those that keep the sign act.* That is [the second demand](ONE.md#1-the-assumption) and not a result
 - Nothing measured is said that was not known
-- No masses, no strengths, no three families, no gravity
+- No masses, no strengths, no three families, no gravity. *[Two more roads to the three families have failed.](THREE.md)*
 
 ## 8. Where it stands
 

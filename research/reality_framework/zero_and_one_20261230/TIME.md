@@ -38,6 +38,8 @@
 
 > **Corrected by the reviewer the same day.** *4.5 and 6.4 are the times that two observers assign to one event. They are not what two clocks show when they meet again.* For that it matters in which order the facts came, and the sum has forgotten it. **The time since the beginning is the longest that any clock can have shown.** And the outer edge is a cone. The sphere is how one sees it at one moment.
 
+> *Later the same day:* **[another way to it.](THREE.md#time-and-space-are-what-color-and-electricity-leave-alone)** Of three facts, just time and three directions are touched neither by color nor by electricity. *There the two sides of a difference come out and need not be put in. The weak force does not fit yet.*
+
 ## 3. Why three directions of space?
 
 The number of directions depends only on the numbers with which one writes:
