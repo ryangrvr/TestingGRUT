@@ -58,8 +58,8 @@ There is a floor as well. In a small world light goes around, and one would see 
 | Sixth turn | 0.868 | **No** |
 | Three half turns | 0.642 | Yes |
 | The four with a mirror | 0.638 to 0.647 | Yes |
-| Bent like a sphere | CURVED | |
-| Bent like a saddle | [The smallest one there is](https://arxiv.org/abs/0705.4325) would have at least nine times too much space | **No** |
+| Bent like a sphere | One fits, with 336 copies (0.684). It would need a bend of 0.0043 | **No,** at most 0.0031 is measured (95 in 100) |
+| Bent like a saddle | [The smallest one there is](https://arxiv.org/abs/0705.4325) would have at least four times too much space | **No** |
 
 *The numbers are the best that a search has found. For the plain kind the value is a known theorem.*
 
@@ -87,3 +87,38 @@ There is a floor as well. In a small world light goes around, and one would see 
 **What I know beforehand, and it is not good.** I had written that the sky can decide. *Practice says: hardly.* On an endless sky, some position of some small world always fits well by luck, about as well as the true one fits on a closed sky. My first version, with all nine kinds, [could not tell them apart](practise_all_kinds.txt): it ranked a pair rightly 61 times in 100. So I gave it up before looking at the real sky, and took the plain kind with a finer search. This one is better, and still weak. *"Nothing is said" is the likely outcome.*
 
 *Known before the test:* the ceiling and the floor, and that the first is only a little above half of the second. I chose the strict sentence after I had seen roughly that it leaves a gap. The real sky I have not looked at.
+
+## 6. The score
+
+[Raw score](plain.json) · [practice](plain_practise_1.json)
+
+| | Logarithm of the chance | Closed practice skies as low | Endless ones as high |
+|---|---:|---:|---:|
+| Middle of the endless practice skies | −0.7 | | |
+| Middle of the closed ones | +0.8 | | |
+| **The real sky, SMICA** | **−0.8** | 5 of 40 | 21 of 40 |
+| **The real sky, Commander** | **−0.7** | 6 of 40 | 21 of 40 |
+
+**By the rule: nothing is said.** The real sky looks like an average endless one. It leans against the ceiling, by about two to one. *That is a hint and no more.*
+
+How good was the test? In practice it called 10 of the 40 endless skies "out", and 16 of the 40 closed ones "closed". It ranks a pair rightly 86 times in 100. (*These counts, and two entries in the table of section 4, came into this page only after the score, because an edit had failed. The rule was pushed before, and [so were the practice skies](plain_practise_2.json).*)
+
+*Could one do better?* Finer tones and the direction of the light's vibration would add something. But there is only one sky, and in it luck stays large. [Others say as well](https://arxiv.org/abs/2210.11426) that such a search is very hard. I do not expect a clear answer from it soon.
+
+## 7. What stands, and what is the danger
+
+**Stands:** the ceiling follows from the strict sentence, a beginning with light, and steady growth. *It makes a statement about the world that can be wrong,* and the sky does not contradict it so far.
+
+**The danger is the beginning.** The ceiling needs that nothing came before the hot start. Much speaks against that:
+
+- The oldest light is equally warm on all sides, though these places could never have heard of each other
+- Its pattern hangs together over distances that [no word could have crossed by then](https://arxiv.org/abs/astro-ph/9705182)
+- An early burst explains both, and it lifts the ceiling
+
+*That all are parts of one is a sentence, and not yet an explanation.* It would have to give the pattern that is measured.
+
+**And the growth has to be steady.** [Newer surveys](https://arxiv.org/abs/2503.14738) see a hint of about 3 sigma that it is not.
+
+> **[The beginning, worked out on the same day.](BEGINNING.md)** The lines alone leave it open. If the −1 is read as a mirror world, only a beginning with light is left, and the ceiling stands.
+
+**B/C stands, with zero confirmed novel predictions.**

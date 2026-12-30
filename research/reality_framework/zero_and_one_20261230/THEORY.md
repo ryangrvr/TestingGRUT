@@ -58,7 +58,9 @@ How far can word get? One adds up time, and each bit counts more the smaller the
 
 At the end it is the other way round, time without end and a weight that goes to zero. With steady growth that is finite too.
 
-> **Whether the world has a largest possible size hangs on what zero times infinity was at the beginning.** The theory does not say it. *It is the open place at its root.*
+> **Whether the world has a largest possible size hangs on what zero times infinity was at the beginning.**
+
+**Which one was it?** The lines alone do not say. But [there is a plain way to read the first one:](BEGINNING.md) *the 1 is our world, and the −1 is its mirror image on the other side of the beginning.* [Boyle, Finn and Turok](https://arxiv.org/abs/1803.08928) had this idea in 2018. If the two cancel at every moment, then of all contents that we know **only light can have been first, and there was no burst.** A burst never comes out of zero at all. *Then the answer is finite.*
 
 ## 4. How large is the whole?
 
@@ -68,7 +70,9 @@ At the end it is the other way round, time without end and a weight that goes to
 
 If the world began with light, this gives a ceiling: **no place is farther than 62.8 billion light years from the best one.** Known physics says nothing of the kind.
 
-SCORE
+With "no place is special" only one kind of world is left. **The nearest copy of us would be 89 to 97 billion light years away, and all of space would hold 1.2 to 1.7 times what we can see.**
+
+*Tested once against the oldest light:* **nothing is said.** The real sky looks like an average endless one, and leans against the ceiling by about two to one. The test can only sometimes decide.
 
 ## 5. What follows, and what each step needs
 
@@ -81,9 +85,10 @@ SCORE
 | Time and the speed of light | The same four things, taken together | That this is what all agree on |
 | Charge and light | Line 1 at every place | Exactly that |
 | The history of the expansion | Line 1 at every moment | Einstein's law of gravity, what the world contains, and K |
-| A largest size | Both lines | The added sentence, and a beginning with light |
+| A beginning with light, without a burst | Line 1 | That the −1 is a mirror world |
+| **A largest size** | Both lines | The mirror, "the whole is one fact", and steady growth |
 
-**The first seven are known physics, reached by another road.** *Only the last says something that known physics does not.*
+**The first seven are known physics, reached by another road.** The eighth is an idea of others. *Only the last says something that I have not found elsewhere.*
 
 ## 6. What it does not say
 
@@ -91,12 +96,18 @@ SCORE
 - Why there are three families
 - K, and the other pure numbers
 - When a "maybe" becomes a fact
-- **Why the oldest light is equally warm on all sides.** With a beginning in light, those places had never heard of each other. An early burst explains it, and lifts the ceiling. *Our theory has no answer, and that is a serious gap*
+- **How the pattern in the oldest light got its strength and its color.** An early burst explains it, and lifts the ceiling. *The mirror explains [why the pattern swings in step](BEGINNING.md#4-does-it-help-with-the-oldest-light), and perhaps why the sky is equally warm. It does not explain the rest, and that is the most serious gap*
 
 ## 7. How it can fail
 
-- The growth changes with time. Then section 2 needs another rule, and the ceiling moves.
-- An early burst is proven, for instance by its ripples in space. Then there is no ceiling.
-- The sky shows no sign of a world as small as the ceiling asks for. *That is tested in section 4.*
+- The growth changes with time. Then section 2 needs another rule, and the ceiling moves. *There is [a hint of about 3 sigma](https://arxiv.org/abs/2503.14738) that it does*
+- **Long ripples in space from an early burst are found.** Then the mirror and the ceiling are both out. *They are being looked for now*
+- A better look at the sky excludes a world as small as the ceiling asks for. *The first look did not decide*
+
+## 8. What comes next
+
+**The pattern in the oldest light.** It has two measured numbers: how strong it is, and how much stronger the large waves are. *Can a finite world that is mirrored at its beginning give one of them, without a new kind of field?* In a finite world the waves can be counted, and that is what the older theories with an endless one do not have. **If it gives neither, a burst stays the better explanation, and this form is in trouble.** It is a question for paper.
+
+*The three added sentences, in one place:* the −1 is a mirror world. The whole is one fact. No place is special. **They are choices, and none of them is proven.**
 
 **B/C stands, with zero confirmed novel predictions.**
