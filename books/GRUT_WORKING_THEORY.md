@@ -57,7 +57,7 @@ The four sentences are too weak to decide what matter and forces are. So the own
 
 **The strength was confirmed in a second way.** The reviewer foretold from it how rare worlds must be in which one unit of flux runs all the way round. The rule for the answer was fixed first. Found over foretold is 1.015 ± 0.013, with nothing adjusted. *So the number belongs to the law. But it is not our world's.* The electric force has about 1/105 at that size, and that is 49 times less.
 
-**Can light and matter live together?** [Yes, on nets that stand still.][Together-Page] Until now each had been looked at with the other switched off. Now the field moves. For light, all histories of matter are summed in it with their own weights and signs. The field is a smooth stand-in for the counted one. With nothing adjusted it had foretold every step of 13 recorded walks, except right at the size of a cell. The rules for the answers were fixed first. Light stays light, and so do loose ends with their hands kept apart, on nets in rows and on nets by chance. Two of the four answers were not decided at first and needed new draws. In the two tests of matter it did not act back on the field. On nets by chance that was added afterwards, and matter stayed light. *So one world now has a force that reaches far, charges of two signs, light, and light matter, with no strength, price or mass put in.* It is not new that light and light charged matter can live together. New is only that this rule does it.
+**Can light and matter live together?** [Yes, on nets that stand still.][Together-Page] Until now each had been looked at with the other switched off. Now the field moves. For light, all histories of matter are summed in it with their own weights and signs. The field is a smooth stand-in for the counted one. With nothing adjusted it had foretold every step of 13 recorded walks, except right at the size of a cell. The rules for the answers were fixed first. On nets in rows light stays light, and so do loose ends with their hands kept apart. On nets by chance the loose ends stay light. For light itself that is open again, since the reviewer found a mistake in the scoring. Two of the four answers were not decided at first and needed new draws. In the two tests of matter it did not act back on the field. On nets by chance that was added afterwards, and matter stayed light. *So on nets in rows one world has a force that reaches far, charges of two signs, light, and light matter, with no strength, price or mass put in.* It is not new that light and light charged matter can live together. New is only that this rule does it.
 
 **What saves light is the sign of matter.** If matter without signs costs nothing, 32 percent of the pieces hold matter, and the far force is lost within less than one step. It lives only if fewer than about one piece in fifteen holds matter. An earlier version of this section took from this that matter has to be rare. For the project's own kind of matter that is wrong. It is as common as matter that kills the force, but its rounds count negatively and work against each other.
 
@@ -66,6 +66,24 @@ The four sentences are too weak to decide what matter and forces are. So the own
 **How much can a relation hold?** The five sentences leave that open, and it cannot be derived from them. With two answers the force is too strong, and with answers without end there is no force. One assumption about horizons would give 10.8 answers and a strength of about 1/66, within a factor of two of the electric one. That is not counted as a success. The number wanted was known, 10.8 is not whole, quarks would need about 42, and nothing is left for the other forces.
 
 The verdict stays B/C, with zero confirmed novel predictions.
+
+### Against nature
+
+*30 December 2026. The question was: which consequence of GRUT can nature prove wrong?*
+
+**A relation between the electron's mass, gravity and electric charge was looked for, and [the present law has none][Nature-Page].** It does give a charged end a small mass. In a moving field the numbers of left and right light states need not match, and there one hand turns into the other. Together with the way matter weakens a force, that would tie the three together. *It fails twice.* The size of the mass hangs on a number that is put in, how far the hands are kept apart. And it works for one kind of charged matter only. Nature has three, the electron, the muon and the tau. With several kinds alike, none gets a mass, and a charged thing without mass is excluded by a factor of a million million. **So the branch of GRUT in which hands are kept exactly apart, and this force is the only one, is out.**
+
+| Version | What it says | What is measured | |
+|---|---|---|---|
+| Any fixed net | Light of 10 TeV is lost within minutes | It arrives | **Out** |
+| Charged matter without mass, or several kinds alike | The electric force is off the square by 0.0015 | Less than 0.0000000000000006 | **Out** |
+| Two answers, all known matter | Electric strength 1/34 | 1/137 | **Out** |
+| Eleven answers, from the horizon | 1/98 | 1/137 | **Out** |
+| About fourteen answers | 1/137 | 1/137 | *Put in* |
+| In real time sizes are boosts | Nothing new | – | *No difference* |
+| **In real time sizes come in whole steps** | **Black holes swallow only certain notes** | Not measured yet | **Alive** |
+
+**What is alive.** *A black hole that does not spin swallows no ripple of gravity below 4,039 Hz divided by its mass in suns.* For 30 suns that is 134.6 Hz. There is no free choice in the number. But that sizes come in whole steps in real time is itself a choice, which the sentences do not make. Others have studied such steps, with other numbers.
 
 ### The one model
 
@@ -3333,10 +3351,11 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Itself-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/BY_ITSELF.md
 [End-Weigh]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_AN_END_WEIGHS.md
 [Light-End]: https://github.com/ryangrvr/TestingGRUT/blob/0f66103d9f678e097d2ca726326f0a1686fedf54/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DOES_IT_STAY_LIGHT.md
-[Chain-Page]: https://github.com/ryangrvr/TestingGRUT/blob/51db1b4978b5a9f1cf8ceb987dc3cc6cd4ff0e3b/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_CHAIN.md
+[Chain-Page]: https://github.com/ryangrvr/TestingGRUT/blob/5ba5ac3bd4509f26c3caedb51c0b539e4aa974b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_CHAIN.md
 [Passed-Page]: https://github.com/ryangrvr/TestingGRUT/blob/614de41e70857a17ead33e4b0e3318060e9ac455/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_IS_PASSED_ON.md
 [Answers-Page]: https://github.com/ryangrvr/TestingGRUT/blob/64536829f22147084b69cca6a1b079a211295439/research/reality_framework/grut_reciprocal_record_20261215/on_paper/HOW_MANY_ANSWERS.md
-[Together-Page]: https://github.com/ryangrvr/TestingGRUT/blob/3a45e954181e52010e664d7e30e2626e80b4e654/research/reality_framework/grut_reciprocal_record_20261215/on_paper/TOGETHER.md
+[Together-Page]: https://github.com/ryangrvr/TestingGRUT/blob/5ba5ac3bd4509f26c3caedb51c0b539e4aa974b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/TOGETHER.md
+[Nature-Page]: https://github.com/ryangrvr/TestingGRUT/blob/5ba5ac3bd4509f26c3caedb51c0b539e4aa974b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/AGAINST_NATURE.md
 [Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
