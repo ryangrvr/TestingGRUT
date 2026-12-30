@@ -28,6 +28,7 @@ caught by re-running something. Neither of us caught it by being told.
 |---|---|---|
 
 | `research/reality_framework/grut_c1_quantum_channels_20261127/` | Work, separate internal C1 critic | Same-action quantum channels and critical review | 2026-11-27 |
+| `research/time_from_change/` | Codex, separate research branch | Audit stationary records and the sampler clock, add replay and notes | 2026-12-29 |
 
 ## ANSWERED QUESTIONS
 
