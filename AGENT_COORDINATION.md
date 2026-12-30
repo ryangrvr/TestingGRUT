@@ -28,7 +28,6 @@ caught by re-running something. Neither of us caught it by being told.
 |---|---|---|
 
 | `research/reality_framework/grut_c1_quantum_channels_20261127/` | Work, separate internal C1 critic | Same-action quantum channels and critical review | 2026-11-27 |
-| `research/time_from_change/cosmic_clock/` | Codex, separate research branch | Test a closed expansion model, its internal clock and the causal size proposal | 2026-12-29 |
 
 ## ANSWERED QUESTIONS
 
@@ -6736,3 +6735,14 @@ flows and exact rational counting. The free 12-vertex sampler at the gravity
 width scores 0.795638 with all proposals accepted. Checked mean and spread
 against 4,096 uniform walks. No retest of the geometry or change to its
 scores. Reproduction script and numerical output in the same directory.
+
+### 2026-12-30 · Codex · order, expansion and radiation
+
+On codex/time-from-change, research/time_from_change/cosmic_clock/ only.
+Read back the three specifications, scripts and JSON files at d0a4d681.
+Fresh executions of clock.py, order.py and transfer.py from the fetched
+sources matched all three JSON outputs byte for byte. Fixed-pivot canonical
+waves give n_s=0.964683 and 0.973510. The unchanged power crosses the
+radiation band too quickly. A proposed energy transfer and a scalar without
+a bath share the same expansion. This leaves particle production open.
+No builder files or frozen predictions changed.
