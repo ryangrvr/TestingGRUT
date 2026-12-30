@@ -27,6 +27,7 @@ caught by re-running something. Neither of us caught it by being told.
 | file / area | agent | intent | since |
 |---|---|---|
 
+| `research/time_from_change/` | Codex, separate branch `codex/time-from-change` | Test whether the first change gives an internal clock and a usable trace. | 2026-12-29 |
 | `research/reality_framework/grut_c1_quantum_channels_20261127/` | Work, separate internal C1 critic | Same-action quantum channels and critical review | 2026-11-27 |
 
 ## ANSWERED QUESTIONS
@@ -104,8 +105,7 @@ across w = 1-2 but deviated -35% at w = 0.1. **I was wrong.** Independent Fourie
 W(tau) = -(1/16 pi^2) csch^2((tau - i eps)/2), eps-extrapolated, T = 60:
 
 | w | filed | my numeric | thermal line | filed/thermal | mine/thermal |
-|---|---|---|---|
-| `research/time_from_change/` | Codex, separate branch `codex/time-from-change` | Test whether the first change gives an internal clock and a usable trace. | 2026-12-29 |---|---|
+|---|---|---|---|---|---|
 | 0.1 | 0.03393 | 0.034116 | 0.05232 | 0.649 | **0.652** |
 | 0.5 | 0.08306 | 0.083170 | 0.08677 | 0.957 | 0.959 |
 | 2.0 | 0.31671 | 0.318186 | 0.31831 | 0.995 | 1.000 |
