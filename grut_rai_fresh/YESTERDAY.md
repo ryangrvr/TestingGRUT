@@ -15,11 +15,13 @@ It is a good test, for three reasons. It needs nobody outside. It can fail. And 
 | Day 6 | 5.42 | 5.45 | 0.03 |
 | **A settled world** | 5.475 | 5.475 | **0** |
 
-> **In a settled world whose steps can all be undone, today says exactly as much about tomorrow as about yesterday. There are no memories, only guesses in both directions.** *Memory needs a world that has not settled.*
+> **In a settled world whose steps can all be undone, today says exactly as much about tomorrow as about yesterday.** *A memory that knows which way is back needs a world that has not settled.*
+
+**Corrected the same day.** I had written that there are no memories in such a world. *That was too much.* [The reviewer has shown](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8209141099) that one look at the settled ring, without names and times, lets one guess in 26 of 35 cases whether the last change was a writing or a clearing. Without looking it is 62 of 105. I get the same. *So traces are there. They tell as much about the next change as about the last.* What is missing is the direction and not the trace.
 
 This holds for every law of this kind and not only for copying. It is known physics. Three things follow for GRUT.
 
-1. **Being kept is not being remembered.** The last copy of a thing cannot be erased. That is still true in the settled world. But there it no longer says *when* anything happened, or that anything did.
+1. **Being kept is not being remembered.** The last copy of a thing cannot be erased. That is still true in the settled world. But there it no longer says which came first.
 2. **The arrow and the memory are one missing piece and not two.** Both come from a beginning that is not settled, and from room to grow into. Neither is in the law. *They have to come from the state, or from a world that keeps growing.*
 3. **The expansion belongs here too.** Sound in the early universe left a mark in how galaxies lie, [measured with 46,748 of them](https://arxiv.org/abs/astro-ph/0501171). It could be kept because the universe grew and thinned until the sound could no longer run. *A world that does not grow would have washed it out.*
 
@@ -50,6 +52,10 @@ For gravity, space has to be a **liquid:** its places must wander freely, or it 
 | **The test is broken** | A control is right as often as yesterday |
 
 **What it can give that nature can check:** how fast a record fades with the size of the region that holds it. In a liquid that should be a definite power of the size. *For this law it can be worked out, and it is then a number and not a picture.*
+
+## A relation that is kept, and acts
+
+*Added the same day.* Two things can hold something between them that neither shows by itself, and it can change what happens next. For two sources of light in the same field that is known and exact: the sign of their relation decides whether light comes out at 1.02 or at 0.18. When they are carried apart by half a wave it stops. [Worked out here.](../research/overlooked_audit_20261230/AUDIT_ZERO_AND_ONE.md#4-can-a-stored-relation-change-the-next-conversion-yes-and-it-is-known)
 
 ## What the table of ideas in the same note is worth here
 

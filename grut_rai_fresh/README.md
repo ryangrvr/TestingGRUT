@@ -7,8 +7,9 @@
 **Where it stands, in four lines.**
 - Einstein's gravity comes out at a distance, in a calm world that is put in.
 - Charge, a force that reaches far and light matter come out, on networks that stand still.
-- The three do not yet work together. On a network that stands still, gravity fails as soon as matter is active.
-- GRUT has no confirmed prediction, and at present none that is its own.
+- The three do not yet work together. On a network that stands still, gravity fails as soon as matter is active. On one that is built anew it can live with one kind of matter, and in small worlds it freezes with 24.
+- **The builder has set the network form aside** and works on [a law of the beginning](https://github.com/ryangrvr/TestingGRUT/tree/claude/zero-and-one-20261230/research/reality_framework/zero_and_one_20261230). It gives one conditional prediction that can fail: color 0.964 and ripples 0.0025 in the oldest light. [Audit](../research/overlooked_audit_20261230/AUDIT_ZERO_AND_ONE.md). *Known theories give the same numbers.*
+- GRUT has no confirmed prediction.
 
 | Read | For |
 |---|---|

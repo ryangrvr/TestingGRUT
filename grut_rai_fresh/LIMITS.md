@@ -13,6 +13,7 @@
 | X7 | Three families as a consequence of "nothing depends on where we stop" | Four sums would have to vanish, and at most three can. The field needed for three of them is not in the law |
 | X8 | Worlds built by counting alone: ways, prices, kinds | Their distances fall behind those of ordinary space at every size tried |
 | X9 | An exact law of short reach at every place, on links alone | Either no world begins, or nothing can happen in it |
+| X11 | One net shared by all kinds of matter, built anew | With 24 kinds the places freeze, and gravity is lost. *Seen in small round worlds of 20 places, so an indication and no proof* |
 | X10 | Closure, or agreement of internal clocks, as the thing that selects the law of matter | Many laws of matter pass. Campaigns F1 to F5 |
 
 ## Missing
@@ -22,7 +23,7 @@
 3. **The strength of the force** without a number put in.
 4. **The expansion of the universe.** The law sets no price on volume. [L4](RESULTS.md)
 5. **A memory from inside, and with it a reason why before and after differ.** Every history allowed so far can be read backwards, and in a settled world of this kind today says as much about tomorrow as about yesterday. [One missing piece and not two](YESTERDAY.md)
-6. **A prediction that is GRUT's own.** None at present.
+6. **A prediction that is GRUT's own.** There is a conditional one for the oldest light, color 0.964 and ripples 0.0025. Others have the same numbers, and the color is 2.9 sigma off the newest combination
 
 ## When it is ready for GRUT-RAI
 

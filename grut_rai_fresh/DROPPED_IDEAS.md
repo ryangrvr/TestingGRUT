@@ -51,6 +51,13 @@ In October the energy of empty space was a constant of the world and not of the 
 **Disproven?** No. A law without a price on volume allows such a constant, if the total number of places or volume is held fixed. Whether the law of the cells has this form was not shown.
 **Purpose.** Missing piece 4. It turns a contradiction into one measured number. **It explains nothing about its size.**
 
+### 6. The network form itself
+
+*Set aside by the builder on 30 December.* One of the three reasons is that no rule on the cells makes every cut the same.
+
+**Disproven?** A net that stands still, yes. The rest, no. That every cut is the same was given up a day before, in favour of "nobody notices from afar", and that was tested and holds (G6). The freezing with 24 kinds was seen in very small worlds.
+**Purpose.** Missing piece 1. *Not now:* the new law of the beginning has something that can fail, and this has not.
+
 ## Tried, and the lesson is worth keeping
 
 | Idea | What happened | Lesson |

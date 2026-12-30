@@ -69,8 +69,8 @@ h2{font-size:clamp(26px,3.4vw,38px)}
 <h2>What would close the loop</h2>
 <ol>
 <li>Let the network of space change its links while matter is active on it, and add up all the ways it can do so.</li>
-<li>Ask one question: does gravity still reach far? On a network that stands still it fails after a few steps.</li>
-<li>If one rule passes, seeing, remembering and evolving are one law, and masses and expansion can be asked for next. If none does, this form of GRUT is finished.</li>
+<li>Ask one question: does gravity still reach far? First answer: yes with one kind of matter. With 24 kinds, as in nature, small worlds freeze and gravity is lost.</li>
+<li>That road is set aside for now. The work has moved to the beginning of the world, where a relation between two things can decide what comes out of them. That is seeing, remembering and evolving in one step, and it can be calculated.</li>
 </ol>
 <p class="small">State of the research on 30 December 2026. “Proven” means an exact argument inside the model. “Tested” means a computer test whose rule was fixed first. None of it is a measurement of nature, and GRUT has no confirmed prediction of its own. Sources: <a href="https://github.com/ryangrvr/TestingGRUT">TestingGRUT</a>.</p>
 </div></footer>
@@ -96,7 +96,7 @@ const G=[
 ['half','Charge and light','A force that reaches far comes out, with charges of two signs. It is 49 times too strong. Light and matter stay light together, on networks that stand still.'],
 ['half','Matter that is light','Tested on networks that stand still. How light it is has to be protected by hand.'],
 ['no','Electron, muon and tau weigh different amounts','Missing. The present version would leave all three without mass, and that is excluded.'],
-['no','Something only this theory foretells','None at present. The last candidate, notes of black holes, failed on 30 December.']]]];
+['no','Something only this theory foretells','None of its own. A new law of the beginning foretells a color of 0.964 and ripples of 0.0025 in the oldest light. It can fail, but known theories say the same.']]]];
 const N={ok:'work inside the model',half:'work in part',in:'taken from known physics',no:'missing'};
 const dot=(k,c='currentColor')=>`<svg class="dot" viewBox="0 0 24 24" role="img" aria-label="${N[k]}">${k=='ok'?`<circle cx="12" cy="12" r="10" fill="${c}"/>`:k=='half'?`<circle cx="12" cy="12" r="9" fill="none" stroke="${c}" stroke-width="2.4"/><path d="M12 3a9 9 0 0 0 0 18z" fill="${c}"/>`:k=='in'?`<rect x="3" y="3" width="18" height="18" fill="none" stroke="${c}" stroke-width="2.4"/><path d="M12 7v10M7 12h10" stroke="${c}" stroke-width="2.4"/>`:`<circle cx="12" cy="12" r="9" fill="none" stroke="var(--hot)" stroke-width="3" stroke-dasharray="5 4.4"/>`}</svg>`;
 const n={};G.forEach(g=>g[2].forEach(r=>n[r[0]]=(n[r[0]]||0)+1));
