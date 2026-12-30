@@ -194,3 +194,14 @@ I have counted again with a program of my own, in the endless calm world of cell
 | Light, nets by chance | Gap 1.043, then 1.002 ± 0.036. 10.5 draws count | Nothing is said |
 
 **The rule for the last two lines** *(pushed before the new draws)*. I add 150 long draws in rows at the depth 3 and 60 by chance at 3.5, and take them together with all of the other session's. The limits stay: at least 12 draws that count, an error of the gap below 0.12, and the gap must keep more than 0.8. Weights of nought are kept as noughts. *From what is there I expect that light stays light on both.*
+
+### The score at a clean depth
+
+[Raw score](clean_depth.json) · [new draws](clean_depth_runs.json)
+
+| | Gap, short and long | Draws that count | Verdict |
+|---|---|---|---|
+| **Nets by chance,** depth 3.5 | 1.043 ± 0.005, then 1.015 ± 0.016 | 25 and 33 | **Light stays light** |
+| Nets in rows, depth 3 | 1.071 ± 0.002, then 1.063 ± 0.030 | **8** and 17 | Nothing is said. The *short* wave has too few |
+
+*Written before the draws:* I add 100 short draws in rows, and read all of them together by the same limits.
