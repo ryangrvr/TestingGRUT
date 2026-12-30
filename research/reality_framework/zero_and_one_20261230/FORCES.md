@@ -31,7 +31,7 @@ By the first demand there are only [four kinds of numbers,](https://arxiv.org/ab
 
 *Why so few?* Where an odd number of parts can change, a thing is always its own opposite. That leaves three cases. In one of them there are too many possible signs, and none is better than another. *For the strong case one also has to look at all smaller groups inside. They either prefer a part, or they fall into two equal halves.* **So this is a proof and not a search.** The table has been calculated as well.
 
-**And a pretty thing comes out by itself.** The reviewer had to assume that exactly one thing besides the 1 comes back unchanged. *Here it follows.* And that one thing **is** the sign: to go from plus to minus is to multiply by it.
+**And a pretty thing comes out by itself.** The reviewer had to assume that exactly one thing besides the 1 comes back unchanged. *Here it follows.* And that one thing is what the sign is read by. (*Corrected by the reviewer: I had written that multiplying by it leads from plus to minus. It does not. It says which way round is plus, and minus is the other way round.*)
 
 > **What always comes back unchanged is what tells plus from minus.**
 
@@ -74,5 +74,7 @@ The reviewer asked for a pair of moves whose order leaves a mark on **every** in
 *It explains something that was known, and predicts nothing that was not.* That is less than a prediction and more than a fit. **It takes away one line that we had put in by hand:** [what kind of quantity a relation passes on.](../grut_reciprocal_record_20261215/on_paper/WHAT_IS_PASSED_ON.md)
 
 **The next question is a hard one, and it can fail:** in nature the two forces act on the same thing, the quark, and its electric charge is one or two *thirds.* *If the two cases are put together by the same three demands, do the thirds come out?* If they do, that would be a number of the real world. If any charge is allowed, they do not.
+
+*The same day:* **they do not come out of these three demands. [They do come out if one tells a change from a state.](CHARGES.md)**
 
 **B/C stands, with zero confirmed novel predictions.**
