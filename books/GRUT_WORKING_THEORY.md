@@ -39,7 +39,7 @@ Four sentences were held fixed. The world is a closed system of relations. Every
 | **3. Gravity with matter active** | Breaks on any fixed net, after a few steps. It would need a sum over nets, which the law does not have | Test fixed in advance |
 | **4. The strength of a force** | Free. One further assumption, about horizons, could fix it. It gives a strong force 4 to 25 times too strong, and a proton too heavy by fourteen powers of ten or more | Worked out |
 | **5. A mass** | None. One relation between electron, muon and tau is allowed. It is not ours. Without a number put in it misses the muon by 21 percent | Worked out |
-| **6. Something new to measure** | One, and [it has failed since][Steps-Page]: that black holes swallow only certain notes | Worked out |
+| **6. Something new to measure** | One, and [it has failed since][Whole-Steps-Page]: that black holes swallow only certain notes | Worked out |
 
 **There is no working candidate.** What prevents it can be said exactly. The four sentences leave six things open: the law in real time, how nets are added up, which loose ends are allowed, how their hands behave, which further force there is and how strong, and what volume costs. For each there are two ways to go on that keep all four sentences and all tests, and give opposite answers.
 
@@ -80,7 +80,7 @@ The verdict stays B/C, with zero confirmed novel predictions.
 
 **[Mass, gravity and charge.][Nature-Page]** One relation between them was found in the law, for a world with one kind of charged matter. It gives the wrong strength, and it holds for one kind only, while nature has the electron, the muon and the tau.
 
-**[Whole steps.][Steps-Page]** The owner had committed GRUT to them, as the last version with a number of its own. The project's reviewer first showed that the steps of a closed horizon come in pairs, so that the first note lies twice as high, where Bekenstein had it. Then the version was asked what else it says. If sizes come in equal steps, a certain change of speed is no change at all. It is the one at which clocks run 268 times slower. Particles are taken past it every day, and they are not like particles at rest. Without that return there are no notes.
+**[Whole steps.][Whole-Steps-Page]** The owner had committed GRUT to them, as the last version with a number of its own. The project's reviewer first showed that the steps of a closed horizon come in pairs, so that the first note lies twice as high, where Bekenstein had it. Then the version was asked what else it says. If sizes come in equal steps, a certain change of speed is no change at all. It is the one at which clocks run 268 times slower. Particles are taken past it every day, and they are not like particles at rest. Without that return there are no notes.
 
 **[An extra kind of field][Extra-Page]** would make three families of matter come out, given the twelve carriers of force. That is a result of Boyle and Turok. The law of this project does not contain such a field.
 
@@ -3369,7 +3369,7 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Answers-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/HOW_MANY_ANSWERS.md
 [Together-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/TOGETHER.md
 [Nature-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/AGAINST_NATURE.md
-[Steps-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHOLE_STEPS.md
+[Whole-Steps-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHOLE_STEPS.md
 [Extra-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_EXTRA_FIELD.md
 [Moving-World-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_MOVING_WORLD.md
 [Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
