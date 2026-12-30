@@ -4,6 +4,8 @@
 
 > **Where it stands: one sentence about the size of the world is firmer than before. As a way to a theory of everything it looks like a dead end.** The reasons are in sections 4, 6 and 8.
 
+> *Added the same day:* **[The outside is entropy.](OUTSIDE.md)** The owner's thought gives the kind of pattern that this form could not make. It takes away the mirror and the number for the size. So it is another form, and not a repair.
+
 ## 1. The start
 
 > **The universe is nothing: 0 = 1 − 1. It can be something: 1 = 1 × 1.**
