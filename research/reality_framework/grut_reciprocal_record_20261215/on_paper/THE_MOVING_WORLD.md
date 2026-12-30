@@ -139,6 +139,8 @@ I fix it now: *a state that takes no part counts one.* Then something surprising
 *One run each for the last two.* **So the answer hangs on what a very soft ripple counts, and my law does not say.** That is the weight of the lengths themselves, and it is the same open place as in section 2. *The score stands. But it is a score for weak ripples, and it does not end this form of GRUT.*
 
 > **What has been found: whether space flows or freezes is decided by how its softest ripples are counted. That is now the one question on which gravity in a changing world hangs.**
+>
+> *Added the same day:* [our own sentence does not decide it, and no rule on the cells can fulfil that sentence.](WHERE_THIS_FORM_ENDS.md)
 
 For matter it is not so. The weight of 24 kinds is never without end. *That part of the bad news stays.*
 
