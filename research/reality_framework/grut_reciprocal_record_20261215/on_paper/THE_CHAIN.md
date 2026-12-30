@@ -164,7 +164,7 @@ By the second link a force has to be put in. **Can the law at least say how stro
 
 **The second row is the only clean difference, and our own first sentence speaks against it.** The notes come from sizes in whole steps, with the tilt number at one. *Those are the very sizes for which a cut weighs 0.09 instead of nothing.* In real time the walls of a horizon should be boosts. They have no steps, and the black hole swallows as Einstein says. [Others have worked out](https://arxiv.org/abs/2007.13761) what such steps would do. Only the number is ours.
 
-> **Sixth link: one clean difference, on the side of the law that contradicts itself.** *(On 30 December [all versions were put against nature](AGAINST_NATURE.md#8-every-version-against-nature). This is the only one with a number that is still alive. That it contradicts our first sentence was [wrong](WHAT_IS_PASSED_ON.md#1-a-mistake-of-mine).)*
+> **Sixth link: one clean difference, on the side of the law that contradicts itself.** *(On 30 December [all versions were put against nature](AGAINST_NATURE.md#8-every-version-against-nature). This was the only one with a number that was still alive, and [it has failed](WHOLE_STEPS.md) the same day. That it contradicts our first sentence was [wrong](WHAT_IS_PASSED_ON.md#1-a-mistake-of-mine).)*
 
 ## 7. The verdict
 

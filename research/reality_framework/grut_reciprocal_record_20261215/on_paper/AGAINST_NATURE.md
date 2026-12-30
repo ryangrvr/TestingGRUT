@@ -121,11 +121,13 @@ I had written the relation down for exactly one kind of charged end. **Nature ha
 | Eleven answers, from the horizon | 1/98 | 1/137 | **Out** |
 | About fourteen answers | 1/137 | 1/137 | *Put in, and so no prediction* |
 | In real time sizes are boosts | Nothing new | – | *No difference to Einstein* |
-| **In real time sizes come in whole steps** | **Black holes swallow only certain notes** | Not measured yet | **Alive** |
+| In real time sizes come in whole steps | Black holes swallow only certain notes. *And: a particle 268 times heavier by its speed is like one at rest* | It is not | **Out,** [added the same day](WHOLE_STEPS.md) |
 
 **So the asked-for relation between mass, gravity and charge does not exist in the present law.** I have written down the only one that I could find in it, and it fails twice: it leaves a number free, and it holds for one kind only.
 
 ## 9. What is alive
+
+*Added the same day:* **this has failed.** [Taken at its word](WHOLE_STEPS.md) the version with whole steps also says something about fast particles, and that is wrong. And its first note would have been twice as high. *Nothing in the table of section 8 is alive now.*
 
 One line of the table has a number, has no free choice in the number, and has not been refuted. *It has nothing to do with matter.*
 
@@ -153,4 +155,4 @@ A second session [found](https://github.com/ryangrvr/TestingGRUT/blob/86edda8a5f
 
 **3. Even that mass is not a real one.** The field with *c* near π runs round the whole world. In a large world it is one among countless many, and gives no mass to a particle in it. A mass needs a field that sits in one place, and none was found inside the window. *Then a single charged kind stays without mass as well, and is excluded by section 2.*
 
-**What stands:** the argument with the muon, the table of versions, and the one line in it that is alive. *In the table the line "one kind" is out for a better reason than I gave.*
+**What stands:** the argument with the muon and the table of versions. (*The line in it that was alive [has failed](WHOLE_STEPS.md) since.*) *In the table the line "one kind" is out for a better reason than I gave.*

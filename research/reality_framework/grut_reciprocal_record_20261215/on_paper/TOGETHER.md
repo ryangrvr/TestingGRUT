@@ -205,3 +205,7 @@ I have counted again with a program of my own, in the endless calm world of cell
 | Nets in rows, depth 3 | 1.071 ± 0.002, then 1.063 ± 0.030 | **8** and 17 | Nothing is said. The *short* wave has too few |
 
 *Written before the draws:* I add 100 short draws in rows, and read all of them together by the same limits.
+
+[All draws together](clean_depth_last.json), with the [100 short ones](clean_depth_short_runs.json): nets in rows have a gap of 1.073 ± 0.002, then 1.063 ± 0.030, with 27 and 17 draws that count. **Light stays light.**
+
+> **With one kind of matter, and inside the window, all four hold: matter stays light and light stays light, on nets in rows and on nets by chance.** *Two of the four are the other session's work.* What sections 5 to 8 had claimed with copies in them is now true without. It needed a depth between about 2.75 and 3.75, a smooth field that stands in, and nets that stand still.

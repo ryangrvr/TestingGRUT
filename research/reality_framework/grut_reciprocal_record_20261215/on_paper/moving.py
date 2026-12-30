@@ -70,16 +70,19 @@ def job(a):
     if what=='ends':r=dict(kinds=a[1],extra=a[2],**walk(20,a[3],ends_cost(a[1],a[2]),g))
     return dict(what=what,seed=a[-1],seconds=round(time.time()-t,1),**r)
 JOBS=[('ends',k,e,120,100+s) for k,e in((1,0.),(24,0.),(24,-24*PRICE),(4,0.)) for s in(0,1)]+[('round',6400,s) for s in range(24)]+[('price',p,s) for p in(-24*PRICE,-2.65,-1.,-.6,-.4,-.2,0.,PRICE,.3,.5,.7,1.,24*PRICE) for s in(0,1)]+[('flat',s) for s in range(8000,8480)]+[('count',s) for s in range(20000,22400)]+[('round',n,s) for n,m in((1600,24),(400,100),(100,400)) for s in range(m)]
+def careful(a):# in rare cases the cells of a small box cannot be built without overlap. Such nets are left out and counted
+    try:return dict(job(a),name=repr(a))
+    except AssertionError:return dict(what='left out',of=a[0],seed=a[-1],name=repr(a))
 if __name__=='__main__' and ARG20[1:]==['run']:
     from multiprocessing import Pool
-    R=[]
+    f=f'{HERE}/moving_runs.json';R=json.load(open(f)) if os.path.exists(f) else [];key=lambda x:(x['what'],x['seed'],x.get('places'),x.get('price'),x.get('kinds'),x.get('extra'));done={key(x) for x in R if x['what']!='left out'};names={x.get('name') for x in R};ka=lambda a:(a[0],a[-1],a[1] if a[0]=='round' else None,a[1] if a[0]=='price' else None,a[1] if a[0]=='ends' else None,a[2] if a[0]=='ends' else None);JOBS=[a for a in JOBS if ka(a) not in done and repr(a) not in names];print('still to do',len(JOBS),flush=True)
     with Pool(4) as p:
-        for x in p.imap_unordered(job,JOBS,chunksize=1):
+        for x in p.imap_unordered(careful,JOBS,chunksize=1):
             R.append(x)
             if len(R)%50==0:json.dump(R,open(f'{HERE}/moving_runs.json','w'));print(len(R),'of',len(JOBS),flush=True)
     json.dump(R,open(f'{HERE}/moving_runs.json','w'));print('all done')
 if __name__=='__main__' and ARG20[1:]==['score']:
-    R=json.load(open(f'{HERE}/moving_runs.json'));G=lambda w:[x for x in R if x['what']==w];O={}
+    R=json.load(open(f'{HERE}/moving_runs.json'));G=lambda w:[x for x in R if x['what']==w];O={'left_out':{w:sum(x['what']=='left out' and x['of']==w for x in R) for w in('flat','count')}}
     f=G('flat');r=np.array([[x['rest'],x['rebuilt'],x['frozen'],*x['cells']] for x in f]);ok=np.isfinite(r[:,:3]).all(1);r=r[ok];n=np.array([x['cells'] for x in G('count')]);dn=n[:,1]-n[:,0];d=r[:,1]-r[:,0];c=r[:,4]-r[:,3];b=np.cov(d,c)[0,1]/c.var(ddof=1);h=d-b*c;N=12;F=2/N/STRAIN**2;m=F*(h.mean()+b*dn.mean());e=F*np.hypot(h.std()/len(h)**.5,b*dn.std()/len(dn)**.5);z=F*(r[:,2]-r[:,0]);z,ze=z.mean(),z.std()/len(z)**.5
     O['strain']=dict(nets=len(r),left_out=int((~ok).sum()),frozen=[float(z),float(ze)],rebuilt=[float(m),float(e)],price_per_cell_used=float(b),verdict='nothing is said' if e>.012 or abs(z)<5*ze else 'the moving net gives way' if abs(m)<=2.5*e and abs(m-z)>=3*e else 'the moving net resists' if abs(m)>=5*e and abs(m)>=.5*abs(z) else 'not decided')
     q={k:np.array([x['cells'] for x in G('round') if x['places']==k])/k for k in(100,400,1600,6400)};K=np.array(sorted(q));y=np.array([q[k].mean() for k in K]);s=np.array([q[k].std(ddof=1)/len(q[k])**.5 for k in K]);A=np.stack([np.ones(4),K**-.5,1/K],1)/s[:,None];C=np.linalg.inv(A.T@A);p=C@A.T@(y/s);ex=y-p[0];O['size']=dict(places=K.tolist(),cells_per_place=y.tolist(),errors=s.tolist(),in_an_endless_world=[float(p[0]),float(C[0,0]**.5)],when_the_radius_doubles=[float(ex[2]/ex[0]),float(ex[3]/ex[1])]);w=O['size']['when_the_radius_doubles'][1];O['size']['verdict']='like Einstein' if .2<=w<=.3 else 'like a resistance' if w>.8 else 'like four derivatives' if w<.1 else 'not decided'
