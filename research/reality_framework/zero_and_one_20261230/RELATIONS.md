@@ -55,7 +55,7 @@
 | **A number of directions** | *The relations fit three directions just as well as one or ten.* A balance that is kept thins out with distance in just this way in every space |
 | **To be exact** | *With a limited number of parts it cannot be.* In a true space a motion of this kind must be able to stretch every shift without end. With finitely many parts there is only the shift by nothing. **That is a proof** |
 
-**So the third step fails here, and the first thing that is missing is a highest speed.**
+**So the third step fails here, and the first thing that is missing is a highest speed.** *Added the same day:* [counted along the branches there is one,](COMMON.md#there-is-a-highest-speed-but-not-that-of-light) but it is not that of light.
 
 *It is not hopeless.* In an endless world, in the state in which nothing is there, [the motion that belongs to the relations is exactly that of space and time.](https://arxiv.org/abs/math-ph/9805026) **So relations can make a space. Ours do not do it yet.** *Three directions we have [from another side,](TIME.md#3-why-three-directions-of-space) and the two do not touch.*
 
@@ -86,7 +86,7 @@
 
 > **"Something always stays the same" and "what has gone out does not come back in" are, in these rules, one and the same.**
 
-*[The second we had already,](STAYS.md) as the reason why something becomes final.* **So two things that had nothing to do with each other are one: why there is electric charge, and why the past is past.** I do not count this as one demand less yet. *It holds for these rules, and that there is an outside at all is not shown.*
+*[The second we had already,](STAYS.md) as the reason why something becomes final.* ~~**So two things that had nothing to do with each other are one: why there is electric charge, and why the past is past.**~~ *([Too much:](COMMON.md#6-two-more-corrections) it holds for the rule, and not yet for the motion.)* I do not count this as one demand less yet. *It holds for these rules, and that there is an outside at all is not shown.*
 
 ### What it costs
 

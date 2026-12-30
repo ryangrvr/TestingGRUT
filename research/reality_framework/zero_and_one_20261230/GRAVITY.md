@@ -34,12 +34,16 @@
 
 **But it is the first time that something in GRUT asks for three families.** *With three of them the sign is right, and with fewer it is not.*
 
+> **Corrected the same day: [sections 5 and 6 do not hold.](COMMON.md)** *Counted by the same rule, the strong force would need nine families and not three. If only matter counts, all signs are right, but one family is enough. The step and the law stay.*
+
 ## 3. The step
 
 Take two states and ask: which numbers can one read from them that no change can alter? **Exactly eight.** They fall into two groups of four:
 
 - **Four stay the same if the two states are exchanged.** *They say what a state is.* We knew them: [the facts](SPIN.md#3-what-comes-out)
 - **Four get a minus.** *They say how two states differ.* **That is the step**
+
+*(Added: [for matter that excludes itself the two groups change places.](COMMON.md#6-two-more-corrections) There is still just one step.)*
 
 > **A step from here to there is how much the state there differs from the state here.** *There is no other way to make one from our parts.*
 
@@ -79,7 +83,7 @@ If nothing is given from outside, there is no measure from outside either. *Then
 | **3** | **48** | **4** | **−48** | **+4** | **Attracts** |
 | 4 | 64 | 4 | −48 | +20 | Attracts |
 
-> **With twelve carriers there must be at least three families, or gravity would push everything apart.**
+> ~~**With twelve carriers there must be at least three families, or gravity would push everything apart.**~~ *[Withdrawn](COMMON.md#3-what-i-withdraw)*
 
 **And the other way round:** *with three families there may be at most twelve carriers.* **A thirteenth would leave nothing of gravity.** *It fits in both directions, and without room to spare.*
 
@@ -87,7 +91,9 @@ If nothing is given from outside, there is no measure from outside either. *Then
 
 ## 6. What it says *(written down on 30 December 2026)*
 
-> **There is no further carrier of a force, of whatever kind, as long as no further matter is found with it.** *No second weak force, no dark light, no heavier brother of the Z.*
+> ~~**There is no further carrier of a force, of whatever kind, as long as no further matter is found with it.** *No second weak force, no dark light, no heavier brother of the Z.*~~
+>
+> **[Withdrawn the same day.](COMMON.md#3-what-i-withdraw)** *The reviewer has a counterexample: a dark light with a mass of its own.*
 
 *It is wider than [our third statement](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed) and rests on more:* that the strength of gravity comes only from the parts. **Many experiments look for such carriers.** So far none has been found. *If one is found and no matter with it, then this road to gravity is wrong.*
 
