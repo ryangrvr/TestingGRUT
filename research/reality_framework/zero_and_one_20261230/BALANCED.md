@@ -64,7 +64,7 @@ What is left then is a burst of low energy, 0.05 to 0.8 billion electronvolts, *
 
 ## 5. What it means
 
-**It is the third time that the same number comes out.** "Nothing outside sets a length" [gave exactly 1.](PATTERN.md) The balanced start gives exactly 1. *The more perfectly a world is balanced, the more alike are all its sizes.* And nature is not perfectly balanced. It is off by 3 in 100.
+**It is the second time that the same number comes out, on another road.** "Nothing outside sets a length" [gave exactly 1.](PATTERN.md) The balanced start gives exactly 1. *The more perfectly a world is balanced, the more alike are all its sizes.* And nature is not perfectly balanced. It is off by 3 in 100.
 
 > **What GRUT is missing is not the balance. It is the reason for the small imbalance.**
 
