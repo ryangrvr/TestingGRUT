@@ -60,6 +60,8 @@ If one could be left out and nothing changed, it would be decoration. *So I have
 | Three families | Nothing |
 | How much matter there is | Nothing |
 
+*Later the same day:* **[time and the three directions of space did fall into place,](TIME.md) with a sixth demand: what is stated stays.** Gravity did not.
+
 **So not everything falls into place.** *About half of what one would have to explain is not touched at all.*
 
 ## 5. How one could tell that it is wrong
