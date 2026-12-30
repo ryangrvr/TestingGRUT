@@ -39,7 +39,7 @@ Four sentences were held fixed. The world is a closed system of relations. Every
 | **3. Gravity with matter active** | Breaks on any fixed net, after a few steps. It would need a sum over nets, which the law does not have | Test fixed in advance |
 | **4. The strength of a force** | Free. One further assumption, about horizons, could fix it. It gives a strong force 4 to 25 times too strong, and a proton too heavy by fourteen powers of ten or more | Worked out |
 | **5. A mass** | None. One relation between electron, muon and tau is allowed. It is not ours. Without a number put in it misses the muon by 21 percent | Worked out |
-| **6. Something new to measure** | One. If sizes come in whole steps on a horizon, a black hole of 30 suns without spin swallows only certain notes, the first at 134.6 Hz. But a horizon made of those same sizes holds less than it should | Worked out |
+| **6. Something new to measure** | One, and [it has failed since][Steps-Page]: that black holes swallow only certain notes | Worked out |
 
 **There is no working candidate.** What prevents it can be said exactly. The four sentences leave six things open: the law in real time, how nets are added up, which loose ends are allowed, how their hands behave, which further force there is and how strong, and what volume costs. For each there are two ways to go on that keep all four sentences and all tests, and give opposite answers.
 
@@ -57,11 +57,7 @@ The four sentences are too weak to decide what matter and forces are. So the own
 
 **The strength was confirmed in a second way.** The reviewer foretold from it how rare worlds must be in which one unit of flux runs all the way round. The rule for the answer was fixed first. Found over foretold is 1.015 ± 0.013, with nothing adjusted. *So the number belongs to the law. But it is not our world's.* The electric force has about 1/105 at that size, and that is 49 times less.
 
-**Can light and matter live together?** [Yes, on nets that stand still.][Together-Page] Until now each had been looked at with the other switched off. Now the field moves. For light, all histories of matter are summed in it with their own weights and signs. The field is a smooth stand-in for the counted one. With nothing adjusted it had foretold every step of 13 recorded walks, except right at the size of a cell. The rules for the answers were fixed first. On nets in rows light stays light, and so do loose ends with their hands kept apart. On nets by chance the loose ends stay light. For light itself that is open again, since the reviewer found a mistake in the scoring. Two of the four answers were not decided at first and needed new draws. In the two tests of matter it did not act back on the field. On nets by chance that was added afterwards, and matter stayed light. *So on nets in rows one world has a force that reaches far, charges of two signs, light, and light matter, with no strength, price or mass put in.* It is not new that light and light charged matter can live together. New is only that this rule does it.
-
-**What saves light is the sign of matter.** If matter without signs costs nothing, 32 percent of the pieces hold matter, and the far force is lost within less than one step. It lives only if fewer than about one piece in fifteen holds matter. An earlier version of this section took from this that matter has to be rare. For the project's own kind of matter that is wrong. It is as common as matter that kills the force, but its rounds count negatively and work against each other.
-
-**What is still wrong or missing here.** The strength is 49 times too large. The hands are kept apart only if one more number, a depth, is large enough. The worlds are small. And the nets stand still, while [a fixed net is excluded][Chain-Page] as an account of our world. Gravity was switched off in all of this.
+**Can light and matter live together?** [Yes, on nets that stand still.][Together-Page] The field of the counted quantity moves, and all histories of matter are summed in it with their own weights and signs. Light stays light, and so do loose ends with their hands kept apart, on nets in rows and on nets by chance. *A second session found that the first of these tests had copies of the particle in them.* How far the hands are kept apart is a number with a window. Too little, and there is no light matter. Too much, and there are copies. The tests were done again inside the window, partly by that session, and all four hold. The field is a smooth stand-in for the counted one, the worlds are small, and gravity was switched off. Light and light charged matter live together in ordinary physics too. What saves light here is open. Two earlier answers, that matter has to be rare and that its signs do it, are withdrawn.
 
 **How much can a relation hold?** The five sentences leave that open, and it cannot be derived from them. With two answers the force is too strong, and with answers without end there is no force. One assumption about horizons would give 10.8 answers and a strength of about 1/66, within a factor of two of the electric one. That is not counted as a success. The number wanted was known, 10.8 is not whole, quarks would need about 42, and nothing is left for the other forces.
 
@@ -71,19 +67,36 @@ The verdict stays B/C, with zero confirmed novel predictions.
 
 *30 December 2026. The question was: which consequence of GRUT can nature prove wrong?*
 
-**A relation between the electron's mass, gravity and electric charge was looked for, and [the present law has none][Nature-Page].** It does give a charged end a small mass. In a moving field the numbers of left and right light states need not match, and there one hand turns into the other. Together with the way matter weakens a force, that would tie the three together. *It fails twice.* The size of the mass hangs on a number that is put in, how far the hands are kept apart. And it works for one kind of charged matter only. Nature has three, the electron, the muon and the tau. With several kinds alike, none gets a mass, and a charged thing without mass is excluded by a factor of a million million. **So the branch of GRUT in which hands are kept exactly apart, and this force is the only one, is out.**
-
 | Version | What it says | What is measured | |
 |---|---|---|---|
-| Any fixed net | Light of 10 TeV is lost within minutes | It arrives | **Out** |
+| Any fixed net | Light of 10 TeV is lost within minutes. Gravity ends | Neither | **Out** |
 | Charged matter without mass, or several kinds alike | The electric force is off the square by 0.0015 | Less than 0.0000000000000006 | **Out** |
+| One kind of charged matter | Electric strength 1/24 to 1/30, or no mass | 1/137, and three kinds with mass | **Out** |
 | Two answers, all known matter | Electric strength 1/34 | 1/137 | **Out** |
 | Eleven answers, from the horizon | 1/98 | 1/137 | **Out** |
 | About fourteen answers | 1/137 | 1/137 | *Put in* |
 | In real time sizes are boosts | Nothing new | – | *No difference* |
-| **In real time sizes come in whole steps** | **Black holes swallow only certain notes** | Not measured yet | **Alive** |
+| In real time sizes come in whole steps | Black holes swallow only certain notes. And a particle 268 times heavier by its speed is like one at rest | It is not | **Out** |
 
-**What is alive.** *A black hole that does not spin swallows no ripple of gravity below 4,039 Hz divided by its mass in suns.* For 30 suns that is 134.6 Hz. There is no free choice in the number. But that sizes come in whole steps in real time is itself a choice, which the sentences do not make. Others have studied such steps, with other numbers.
+**[Mass, gravity and charge.][Nature-Page]** One relation between them was found in the law, for a world with one kind of charged matter. It gives the wrong strength, and it holds for one kind only, while nature has the electron, the muon and the tau.
+
+**[Whole steps.][Steps-Page]** The owner had committed GRUT to them, as the last version with a number of its own. The project's reviewer first showed that the steps of a closed horizon come in pairs, so that the first note lies twice as high, where Bekenstein had it. Then the version was asked what else it says. If sizes come in equal steps, a certain change of speed is no change at all. It is the one at which clocks run 268 times slower. Particles are taken past it every day, and they are not like particles at rest. Without that return there are no notes.
+
+**[An extra kind of field][Extra-Page]** would make three families of matter come out, given the twelve carriers of force. That is a result of Boyle and Turok. The law of this project does not contain such a field.
+
+*So GRUT has at this moment no prediction of its own.*
+
+### The moving world
+
+**Can gravity and matter live together in a universe that changes itself?** Everything else waits for this. On a net that stands still they cannot, and the reviewer has shown that no mixture of such nets can help. [So a trial was made][Moving-World-Page] in which places are thrown evenly by volume and the net is built anew for each shape of space.
+
+- *On paper* such a net cannot resist a strain, so gravity keeps its reach. There is no price of volume either. This needs places that wander freely. **Space has to be a liquid.**
+- *With one kind of matter it is.* **With 24 kinds, as in nature, it freezes,** in a small round world and by a rule fixed in advance. A frozen net is a fixed net, and then gravity is lost. A price per cell does not help, and neither do the carriers of force.
+- *Gravity's own ripples freeze it too,* without any matter, if they are counted in the simplest way. But that comes from ripples that cost almost nothing, and the simplest way lets those count without end. If each has to cost a certain amount, space flows. **The law does not say what the softest ripples count, and on that it hangs whether gravity survives in a changing world.**
+
+*Behind this stands a choice.* If all kinds of matter stand on one and the same net, the net is a thing, and it freezes. If the net is only a drawing, each kind may have its own, and then nothing freezes. But then space is not made of cells, and its smooth shape is given from outside.
+
+The verdict stays B/C, with zero confirmed novel predictions.
 
 ### The one model
 
@@ -3351,11 +3364,14 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Itself-Page]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/BY_ITSELF.md
 [End-Weigh]: https://github.com/ryangrvr/TestingGRUT/blob/a836c051bcad3cd28605b3d5e4866a3298f52118/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_AN_END_WEIGHS.md
 [Light-End]: https://github.com/ryangrvr/TestingGRUT/blob/0f66103d9f678e097d2ca726326f0a1686fedf54/research/reality_framework/grut_reciprocal_record_20261215/on_paper/DOES_IT_STAY_LIGHT.md
-[Chain-Page]: https://github.com/ryangrvr/TestingGRUT/blob/5ba5ac3bd4509f26c3caedb51c0b539e4aa974b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_CHAIN.md
+[Chain-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_CHAIN.md
 [Passed-Page]: https://github.com/ryangrvr/TestingGRUT/blob/614de41e70857a17ead33e4b0e3318060e9ac455/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHAT_IS_PASSED_ON.md
-[Answers-Page]: https://github.com/ryangrvr/TestingGRUT/blob/64536829f22147084b69cca6a1b079a211295439/research/reality_framework/grut_reciprocal_record_20261215/on_paper/HOW_MANY_ANSWERS.md
-[Together-Page]: https://github.com/ryangrvr/TestingGRUT/blob/5ba5ac3bd4509f26c3caedb51c0b539e4aa974b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/TOGETHER.md
-[Nature-Page]: https://github.com/ryangrvr/TestingGRUT/blob/5ba5ac3bd4509f26c3caedb51c0b539e4aa974b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/AGAINST_NATURE.md
+[Answers-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/HOW_MANY_ANSWERS.md
+[Together-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/TOGETHER.md
+[Nature-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/AGAINST_NATURE.md
+[Steps-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHOLE_STEPS.md
+[Extra-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_EXTRA_FIELD.md
+[Moving-World-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_MOVING_WORLD.md
 [Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
