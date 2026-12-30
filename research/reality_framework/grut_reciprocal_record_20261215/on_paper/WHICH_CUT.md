@@ -116,6 +116,8 @@ A cut by **empty spheres** is one in which no place lies inside the sphere of a 
 | The energy of empty space | −68 | I had named it, and gone round it |
 | The square of the bend of space | **+292** | *I had not looked* |
 
+*Corrected on 30 December:* **the next two sentences are wrong.** [One kind of field counts with the other sign.](THE_EXTRA_FIELD.md) What stays is that no matter at all makes all the sums vanish together.
+
 *In the last line every kind of matter counts with the same sign.* So it can never be zero, whatever matter there is. **Taken at its word the sentence would forbid all matter.** Then one has to say why it should hold for the strength of gravity alone, and I cannot. *48 ends for 12 forces stays as a balance that is found, and is not explained.* With it all that rested on it is no longer foretold: no fourth family, no further force, no fourth light neutrino. The reviewer adds that putting parts together says nothing about how many kinds there are, since any number of copies goes together as well as one.
 
 **That leaves the theory without matter content.** It says how matter enters, as a turn that does not close, and not which.

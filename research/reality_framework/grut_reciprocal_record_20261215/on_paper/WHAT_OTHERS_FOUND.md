@@ -81,6 +81,8 @@ In October the sum over the known particles came out *exactly zero* in one case:
 
 *What it means here:* to leading order the known particles make gravity neither stronger nor weaker. **Then its strength has to come from the law of the steps alone.** That is the reading in which [October is no objection](SIZE_AND_TURN.md#7-the-rest-of-the-review).
 
+*Looked at again on 30 December:* [the extra field](THE_EXTRA_FIELD.md). Whether they are sick is disputed, and our law does not contain them.
+
 *Dropped:* the 36 further fields. They would push gravity the right way in the usual count, which I checked. But this year it was argued that they bring [chances below zero, and a force that is not seen](https://arxiv.org/abs/2603.05683).
 
 ## 5. Where the pitches come from

@@ -20,7 +20,7 @@ So a mass has to come from somewhere. The question is whether *our* law gives on
 
 ## 3. Our law does give one *(on paper)*
 
-I had said that hands kept apart give [no mass at all](THE_CHAIN.md#5-fifth-link-a-mass). **That is only so in a quiet world.** The field moves, and in some of its shapes the numbers of light states with a left and with a right hand are not the same. *Those are the very draws with weight nought that I had thrown away.* In such a field an end that comes in with one hand goes out with the other. **That is what a mass does.** It is known from the strong force, and [others have argued](https://arxiv.org/abs/1808.01796) for something like it with electricity and gravity together.
+I had said that hands kept apart give [no mass at all](THE_CHAIN.md#5-fifth-link-a-mass). **That is only so in a quiet world.** The field moves, and in some of its shapes the numbers of light states with a left and with a right hand are not the same. *Those are the very draws with weight nought that I had thrown away.* (*Not so, see [section 10](#10-corrected-after-an-audit).*) In such a field an end that comes in with one hand goes out with the other. **That is what a mass does.** It is known from the strong force, and [others have argued](https://arxiv.org/abs/1808.01796) for something like it with electricity and gravity together.
 
 It holds for exactly *one* kind of charged end. With more kinds alike, all of them have to change hands at once, and no mass comes of it.
 
@@ -90,6 +90,8 @@ On the right stand gravity and the mass of the electron, on the left the electri
 | 14 places | 1.34 | 0.98 | 0.49 | 0.10 | 0.00 | 0.00 |
 | 16 places | 1.27 | 0.85 | 0.51 | 0.17 | 0.07 | 0.01 |
 
+*Corrected after an audit, see [section 10](#10-corrected-after-an-audit):* **the next conclusion is wrong.** The cost falls because copies of the particle come in.
+
 > **So c can be set to nought, and to values above it, by choosing the depth. And the depth is a number that I put in. The law does not fix the mass of the electron.**
 
 With the number of answers for the strength and the depth for the mass there are two numbers for two measured things. **Nothing is predicted.**
@@ -136,3 +138,19 @@ It follows from one step: the smallest wall has the size of half a turn, which i
 **What I would do:** commit GRUT to whole steps, write the prediction down with its number, its spin and its range before anyone measures it, and let nature decide. *If it is wrong, GRUT in this form is wrong.* That is what was asked for.
 
 No line of the [ledger](../no_outside_mirror/LEDGER.md) leaves. **B/C stands, with zero confirmed novel predictions.**
+
+## 10. Corrected after an audit
+
+A second session [found](https://github.com/ryangrvr/TestingGRUT/blob/86edda8a5fb2f006109bd1960ec39dadd6bc4615/research/overlooked_audit_20261230/REPORT.md) that the depth has a window, about 2.75 to 3.75. Above it there are [copies of the particle](TOGETHER.md#11-the-tests-above-had-copies-in-them-30-december). **All depths in the rule of section 4 lie above it.** I have checked this, and it changes three things on this page.
+
+**1. The three draws are no sign of a mass.** They belong to the depth 6. Inside the window such mismatched fields hardly occur. In the model's own field I found none in 180 draws at the depth 3 and none in 180 at 3.5. In a rougher field, of strength 0.7, there were none and one.
+
+**2. The depth does not set the mass.** Section 6 said that *c* can be chosen by the depth. *What I had seen was copies coming in.* Inside the window there is no such freedom that I can see. For a smooth field it is known that *c* cannot be less than π, and one unit of flux through each of two planes comes close to it: 3.1 to 3.4 on my nets by chance, 3.06 to 3.18 on those of the other session. Then
+
+> **1/α is between 24 and 30. Measured is 137. By the rule of section 4 this version is out.**
+
+*So the relation did make a prediction after all, with no number left free, and it is wrong.* To be exact: *c* = π is known for smooth fields, and I have not shown that no rough one is cheaper.
+
+**3. Even that mass is not a real one.** The field with *c* near π runs round the whole world. In a large world it is one among countless many, and gives no mass to a particle in it. A mass needs a field that sits in one place, and none was found inside the window. *Then a single charged kind stays without mass as well, and is excluded by section 2.*
+
+**What stands:** the argument with the muon, the table of versions, and the one line in it that is alive. *In the table the line "one kind" is out for a better reason than I gave.*
