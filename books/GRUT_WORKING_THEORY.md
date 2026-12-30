@@ -96,6 +96,8 @@ The verdict stays B/C, with zero confirmed novel predictions.
 
 *Behind this stands a choice.* If all kinds of matter stand on one and the same net, the net is a thing, and it freezes. If the net is only a drawing, each kind may have its own, and then nothing freezes. But then space is not made of cells, and its smooth shape is given from outside.
 
+**[Where this form ends.][Ends-Page]** The sentence that nothing may depend on how we cut the world does not decide how a soft ripple is counted. It has been proven that no rule which stands on the cells can fulfil that sentence in a world like ours, not even for weak ripples. So the form of GRUT in which the world is made of cells contradicts the sentence that it was built on, and it is closed. Then the sentence "there is no outside" was asked by itself. It does not force a direction of time, nor an expansion that speeds up, nor three families of matter. For each there is a world that keeps the sentence and has the opposite. It fits that the world as a whole does not turn, which was known. **What is missing is a statement about the world that known physics denies.**
+
 The verdict stays B/C, with zero confirmed novel predictions.
 
 ### The one model
@@ -3371,7 +3373,8 @@ Make changes in the Markdown only, and rebuild the PDF with every change. Its ti
 [Nature-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/AGAINST_NATURE.md
 [Whole-Steps-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHOLE_STEPS.md
 [Extra-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_EXTRA_FIELD.md
-[Moving-World-Page]: https://github.com/ryangrvr/TestingGRUT/blob/b38aea14cfd6aa5f90e7d7b198697bc4f9c11747/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_MOVING_WORLD.md
+[Moving-World-Page]: https://github.com/ryangrvr/TestingGRUT/blob/cd21303757994fbbb58a7e087244414988f2296f/research/reality_framework/grut_reciprocal_record_20261215/on_paper/THE_MOVING_WORLD.md
+[Ends-Page]: https://github.com/ryangrvr/TestingGRUT/blob/cd21303757994fbbb58a7e087244414988f2296f/research/reality_framework/grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md
 [Film-Page]: https://github.com/ryangrvr/TestingGRUT/blob/6133d6831fde5af41153dae44027c3ceaaa442b6/research/reality_framework/grut_reciprocal_record_20261215/on_paper/ONE_FILM.md
 [Reality-Page]: https://github.com/ryangrvr/TestingGRUT/blob/fc0c52ee9a76ae0ab32461d2fd5d094acfe580cf/research/reality_framework/grut_reciprocal_record_20261215/on_paper/REALITY.md
 [Ticket-Spec]: https://github.com/ryangrvr/TestingGRUT/blob/f97ffc771725b36ba83cdcdcbc5837cb21c38f26/research/reality_framework/grut_reciprocal_record_20261215/pair_tree/TEST_SPEC.md
