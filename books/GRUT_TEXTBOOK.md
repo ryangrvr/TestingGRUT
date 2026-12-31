@@ -539,7 +539,17 @@ That relation is four numbers, and they are the step: which way, how far, and ho
 
 Our second line, $1 = 1 \times 1$, can be read as a law for relations: to go from here to there by way of everything between is the same as to go directly. If no place, no direction and no yardstick is preferred, there are just four solutions: nothing, everything, and the two halves of matter.
 
-Here we had to say that there are places. For empty space they come by themselves if one multiplies without end, as we saw at the end of Part I. **What is missing** is the same for a star: how many things that act on each other change the relations, so that space bends without our putting in Einstein's law.
+Here we had to say that there are places. For empty space they come by themselves if one multiplies without end, as we saw at the end of Part I.
+
+### Why space bends
+
+Draw an edge around a piece of space, and count how strongly the inside is related to the outside. The number goes with the edge: twice as large a ball has four times as many relations. Now put matter in. It brings relations of its own, and just as many as it weighs there.
+
+But nothing comes from outside. So the first line of this book has to hold here too: $0 = 1 - 1$. **What matter takes in relations, the room has to give.** And the room has only edge to give. So around the same number of places there is less edge than usual. A circle around the north pole is shorter than a circle of the same size on a flat table, because the earth is round. **That missing edge is the bend.**
+
+We demanded this balance at every place and for everyone who passes by, and nothing else. Outside a star only one kind of space is left, the one that Einstein found. Light is turned by 1.751" and Mercury's path by 42.98", and this time nobody had mentioned his law.
+
+**It also says why gravity attracts.** There cannot be less than no relation. So matter always takes, the edge always gets smaller, and light always turns towards the star.
 
 ### Einstein in GRUT
 
@@ -550,9 +560,10 @@ Here we had to say that there are places. For empty space they come by themselve
 | $E^2 = p^2 + m^2$ | **Follows** |
 | The form of the law of gravity | **Follows** from "nothing from outside" |
 | How a star bends light and the path of Mercury | **Follows** |
-| That gravity attracts, and how strongly | **Put in** |
+| That gravity attracts | **Follows** |
+| How strongly | **Put in** |
 
-> **Follows:** the step, the form of the law, what a star does, and that space is contained in the relations of matter. **Put in:** the strength of gravity, its sign, and $\Lambda$. **Chosen:** as with the forces, that the law is as simple as possible. **Open:** how the bending comes from the relations by itself.
+> **Follows:** the step, the form of the law, what a star does, that space is contained in the relations of matter, why space bends, and that gravity attracts. **Demanded:** that the balance between matter and room holds everywhere. **Put in:** the strength of gravity, and $\Lambda$.
 
 ## Maybe, and fact
 
@@ -1110,8 +1121,7 @@ These are the gaps, the largest first. None of them is hidden in the rest of the
 5. **The first pattern.** If each look adds small differences of the same size, there are differences of equal strength at all sizes. The measurements show something close to that, but not the same: 0.975 ± 0.003, where equal would be 1. So the simplest version is wrong, and the strength is put in.
 6. **A beginning that fits.** The one that follows from our two first lines is refuted by the number of neutrinos. There is also no law yet that makes the first pair of a thing and its opposite.
 7. **Which possibility happens.** This cannot follow from what we assume.
-8. **How space bends by itself.** Empty space comes from one fact times itself without end. The bending does not. For it we take Einstein's law as the simplest one.
-9. **The deepest level of quantum gravity.** At the finest size nobody can calculate what happens, and we cannot either.
+8. **The deepest level of quantum gravity.** At the finest size nobody can calculate what happens, and we cannot either.
 
 ### What does not fit, for others and for us
 
@@ -1156,6 +1166,7 @@ All the mathematics in this book is known, and so are all the laws. That a famil
 - **How one becomes sixteen.** The one is a relation, and its only form that prefers nothing is a thing with its opposite.
 - **Where the unused comes from.** Each look brings one unused question with it.
 - **Empty space as one fact times itself,** and perhaps the reason for three directions.
+- **The bending as $0 = 1 - 1$ between matter and room.** The way there is Ted Jacobson's.
 - **One rule for the whole history** that separates where a part comes from and when it comes into play.
 
 ### Who found what
@@ -1199,7 +1210,7 @@ One of the 36 numbers has to come out by itself, without fitting. Then GRUT is b
 13. The sixth look means places, and the tenth change gives them their size.
 14. At a place there is only what is made of its two facts.
 
-For the law of the forces we also take the simplest form, with no more than two changes from place to place, for the law of the Higgs relation, and for how all of them act together. And we take it that at each moment all of our closed space is there.
+For the law of the forces we also take the simplest form, with no more than two changes from place to place, for the law of the Higgs relation, and for how all of them act together. And we take it that at each moment all of our closed space is there. For gravity we demand that what matter takes in relations, the room gives, at every place. We read this as part of assumption 7, but one can count it as a fifteenth.
 
 ## The 36 numbers that are put in
 
@@ -1281,6 +1292,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | How one becomes sixteen, and two pairs | [A thing and its opposite][p21], [Two self-references meet][p22] | `pair.py`, `two_pairs.py` |
 | A star | [A star][p25] | `star.py`, `star_facts.py`, `star_states.py`, `star_tesla.py` |
 | One, times itself, without end | [1 = 1 × 1 × 1 × …][p28] | `endless.py` |
+| Why space bends | [Why space bends][p30] | `bending_table.py`, `bending_star.py` |
 | What one moment tells, and records | [What one look tells, and what takes a second][p29] | `records.py`, `records_snapshot.py` |
 | Space as the relation of matter | [Can matter make space?][p26] | `weave.py`, `weave_star.py` |
 | Everything inside one order | [One order, two stars][p27] | `order.py`, `order_looks.py`, `order_gravity.py`, `order_mix.py` |
@@ -1333,33 +1345,34 @@ Every number that we have calculated comes from a short program that anyone can 
 [s19]: https://arxiv.org/abs/hep-ph/9907562
 [s20]: https://arxiv.org/abs/0903.1615
 [s17]: https://arxiv.org/abs/2601.22238
-[p29]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/RECORDS.md
-[p28]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/ENDLESS.md
-[p26]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/WEAVE.md
-[p27]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/ORDER.md
-[p25]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/STAR.md
-[p24]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/WHIRLS.md
-[p23]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/REMEMBER.md
-[p22]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
-[p21]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/PAIR.md
-[p20]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/CAPACITY.md
-[p19]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
+[p30]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/BENDING.md
+[p29]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/RECORDS.md
+[p28]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/ENDLESS.md
+[p26]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/WEAVE.md
+[p27]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/ORDER.md
+[p25]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/STAR.md
+[p24]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/WHIRLS.md
+[p23]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/REMEMBER.md
+[p22]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
+[p21]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/PAIR.md
+[p20]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/CAPACITY.md
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
-[p18]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/REVIEW.md
-[p1]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/UNFOLD.md
-[p2]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/CHARGES.md
-[p3]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
-[p4]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/SPIN.md
-[p5]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/TIME.md
-[p6]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/PLACES.md
-[p7]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/MIRROR.md
-[p8]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/MOTION.md
-[p9]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/LIGHT.md
-[p10]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/GRAVITY.md
-[p11]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/JOINED.md
-[p12]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/BECOMING.md
-[p13]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/DARK.md
-[p14]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/MAP.md
-[p15]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/WORKING.md
-[p16]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/COMPLETE.md
-[p17]: https://github.com/ryangrvr/TestingGRUT/blob/8af309dd63844360efefd3da4de554ccca0801ad/research/reality_framework/zero_and_one_20261230/GRUT.md
+[p18]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/REVIEW.md
+[p1]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/UNFOLD.md
+[p2]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/CHARGES.md
+[p3]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
+[p4]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/SPIN.md
+[p5]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/TIME.md
+[p6]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/PLACES.md
+[p7]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/MIRROR.md
+[p8]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/MOTION.md
+[p9]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/LIGHT.md
+[p10]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/GRAVITY.md
+[p11]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/JOINED.md
+[p12]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/BECOMING.md
+[p13]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/DARK.md
+[p14]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/MAP.md
+[p15]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/WORKING.md
+[p16]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/COMPLETE.md
+[p17]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/GRUT.md
