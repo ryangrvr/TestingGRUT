@@ -115,7 +115,7 @@
 
 ## 9. What is known, and what must be said against it
 
-- *That a pair in one state looks completely undecided from each side is [known.](https://arxiv.org/abs/gr-qc/0603046)* **What may be ours is that it is the one of the doubling, taken as a relation**
+- *That a pair in one state looks completely undecided from each side is known, and is used every day in laboratories.* **What may be ours is that it is the one of the doubling, taken as a relation**
 - **That a relation is also something that is there,** *is the step that the whole idea of GRUT takes. It is not derived. The reviewer asks for the law that makes such a pair, and I have none*
 - **A look cannot make it out of something else.** *The reviewer has proven: if a look carries all nine changes along, the shares of the kinds never change. I have checked it.* So it has to be there from the start
 - *It is one family. Three have to be put in, as always*
