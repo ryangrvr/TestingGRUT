@@ -1,0 +1,12 @@
+A. how many ties say "different": {1: 0, 2: 3, 3: 8}
+B. demand: as much "different" as "same" (0 = 1 - 1). In the ties t_i of each family with itself: sum t^2 = (2/N) (sum t)^2
+   1 family: 0 = -t1**2 -> nothing at all
+   2 families: 0 = -2*t1*t2 -> one of the two has no weight
+   3 families: 0 = (t1**2 - 4*t1*t2 - 4*t1*t3 + t2**2 - 4*t2*t3 + t3**2)/3 -> all three can have weight
+   4 families: 0 = (t1**2 - 2*t1*t2 - 2*t1*t3 - 2*t1*t4 + t2**2 - 2*t2*t3 - 2*t2*t4 + t3**2 - 2*t3*t4 + t4**2)/2 -> also possible
+C. electron, muon, tau: from the first two and the demand the third weighs 1776.969. Measured 1776.93 +- 0.09: off by 0.4 sigma. Share of "same": 0.500002 +- 0.000004
+   by chance three weights come so close to one half in 1e-05 of cases
+D. does it hold elsewhere? share of "same":  up kind 0.393   down kind 0.456  (quark weights as usually given)
+   neutrinos, lightest without weight: 0.569; to get one half, one tie has to be negative: lightest 0.00036 eV, all three 0.0592 eV
+E. the weak point. The weights change with the distance at which one looks. At the Z (0.48657, 102.718, 1746.2) the share is 0.49906, no longer one half: off by 9.4e-04, while the measured spread is only 4e-06
+F. in the law of 1.0 the weight is one tie, not tie x tie. Then the share of "same" would be 0.373 and nothing special
