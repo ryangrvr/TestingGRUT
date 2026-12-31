@@ -41,11 +41,13 @@
 
 *Everything below was written after the calculation.* Programs: [yardstick_law](yardstick_law.py), [yardstick_burst](yardstick_burst.py), [chain](chain.py), [whole](whole.py)
 
+> **Later the same day: three things on this page are wrong,** *and [the next page](SHAKE.md#4-the-three-corrections) puts them right.* The size of the Higgs relation does not contradict our sentence. The dark thing is the twist itself, and weighs about 2 · 10⁻⁹ eV. And there are more than 3.04 kinds of neutrinos. *They are crossed out below.*
+
 ## 3. The verdict
 
 | | | |
 |---|---|---|
-| **1** | The law is small, and no ready-made constant is needed | **Holds for gravity. Fails for one thing:** *the size of the Higgs relation* |
+| **1** | The law is small, and no ready-made constant is needed | **Holds.** ~~Fails for one thing: the size of the Higgs relation~~ *[It is in the law](SHAKE.md#4-the-three-corrections)* |
 | **2** | Gravity makes itself | **Holds** |
 | **3** | The beginning | **Holds, with one free number.** *Without choosing it: 1.7 sigma in the sky alone, 3.4 with galaxies, and that would be refuted* |
 | **4** | Dark matter | **Holds.** *Only its weight is free* |
@@ -64,7 +66,7 @@
 | **Turning × turning** | *The same law that every force has* |
 | **Mirrored turning × mirrored turning** | *The same once more, seen in the mirror* |
 | **Turning × mirrored turning** | *The mixed piece* |
-| **What compares yardsticks, times itself** | *And its difference from the steps* |
+| **What compares yardsticks, times itself** | ~~And its difference from the steps~~ *[It is the lengthwise part of the twist](SHAKE.md#4-the-three-corrections)* |
 | Turning, plain and mirrored, × \|H\|² | *Where the Higgs relation meets them* |
 
 **Why so few?** *I have gone through all squares that one can make of the turning.* **All others have waves with negative energy, and then nothing would last.** *With the forces of the inner numbers that does not happen, because there one can only turn. In space and time one can also change speed, and that is where the minus comes from.*
@@ -95,7 +97,7 @@
 | Slant | 0.963 | **0.971** | 0.9682 ± 0.0032 alone, 0.9728 ± 0.0029 with galaxies |
 | | *1.7 and 3.4 sigma* | ***1.0 and 0.5 sigma*** | |
 | Long ripples | 0.0039 | **0.0049** | Below 0.034 |
-| Kinds of neutrinos | 3.04 | 3.04 | 2.99 ± 0.07 |
+| Kinds of neutrinos | ~~3.04~~ *[3.07 to 3.13](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)* | ~~3.04~~ *3.07 to 3.13* | 2.99 ± 0.07 |
 
 **To be honest: the slant fits because I have chosen the mixed piece.** *It must lie between about 80 and 140. So the slant is put in again, only in another place.* **What then follows is how strong the ripples are.**
 
@@ -116,8 +118,8 @@
 
 | | |
 |---|---|
-| For as much as is measured it has to weigh | **0.007 to 0.015 electron volts.** *70 million times less than an electron* |
-| When it was made | *About 28 steps after the waves that we see, in the middle of the burst* |
+| For as much as is measured it has to weigh | ~~**0.007 to 0.015 electron volts.** 70 million times less than an electron~~ **About 2 · 10⁻⁹ electron volts.** *[With the weight as I had written it](SHAKE.md#4-the-three-corrections) it would have changed with the turning* |
+| When it was made | ~~About 28 steps~~ *About 20 steps after the waves that we see, in the middle of the burst* |
 | Does it spoil the first pattern? | **No.** *It is 10¹³ times too even for that, at the sizes that we see* |
 | Is it slow? | **Yes** |
 | Does it last? | **Yes.** *It could vanish only in pairs* |
@@ -140,10 +142,10 @@
 | How waves of gravity act | **Follows** |
 | Growth of empty space | *It comes, but how large it is hangs on a pure number that is put in* |
 | Amount of dark matter | **Follows,** *from its weight and the burst* |
-| **Size of the Higgs relation** | **Does not come.** *The only thing in the law that pulls on it is the growth of empty space, and that would give at most 3 · 10⁻¹² where 246 are measured. So there it has to be put in, against our own sentence. That is an open wound* |
+| **Size of the Higgs relation** | **Does not come.** ~~The only thing in the law that pulls on it is the growth of empty space, and that would give at most 3 · 10⁻¹² where 246 are measured. So there it has to be put in, against our own sentence. That is an open wound~~ *[Wrong:](SHAKE.md#4-the-three-corrections) it is in the law as a pure number, which has to be put in like the others* |
 | Strengths of the forces, weights, mixing | *Pure numbers. None comes out* |
 
-**The count:** *36 numbers. The usual theory has 35, and 34 if one takes gravity as the unit there too.*
+**The count:** *36 numbers (later 35). The usual theory has 35, and 34 if one takes gravity as the unit there too.*
 
 ## 10. What it says *(written down on 31 December 2026)*
 

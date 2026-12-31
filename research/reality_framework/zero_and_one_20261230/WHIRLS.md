@@ -112,6 +112,8 @@
 
 **But there is a trace, and a better one than my last.** *Whirls do not touch the halves without force. If there had been a small excess hidden just there, the rest would have had to have the opposite, and the whirls would have turned part of that into matter.* **[Others have worked this out:](https://arxiv.org/abs/hep-ph/9907562) it works even if there is no matter at all at the start, and it needs just such neutrinos as we have.** *It also needs something heavy that falls apart unevenly, and that we do not have* *Both things that a [better beginning](REMEMBER.md#9-where-it-stands) has to do then concern the same part: the halves that feel no force.* **Why they should have been treated differently, I do not know.**
 
+*(Later: [the swing at the beginning cannot make this excess,](SHAKE.md#8-no-matter-is-left-over) by a factor of a thousand at the least)*
+
 ## 9. The Earth as a whole
 
 *He was right that the Earth answers as a whole. Its lowest tone was measured around 1960: 7.8 per second.* His patent says that the lowest would be about 6, and that a wave needs 0.085 seconds for its round, which would be 11.8. *Without losses it is 10.6.* **So he had the right kind of number half a century early.** *That a closed body has its own tones, and nothing in between, is what [our closed world](SIZE.md) has as well. For the weights of things it [says nothing.](TESLA.md#3-does-it-help-where-we-are-stuck)*

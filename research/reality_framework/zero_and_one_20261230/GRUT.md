@@ -1,6 +1,8 @@
-# GRUT, the theory
+# GRUT 1.0, the theory
 
-*31 December 2026, night. This is the theory as it stands, brought together after a long pass. Everything else in this folder is how we got there, with all mistakes.* **[The textbook](../../../books/GRUT_TEXTBOOK.md) tells it as one story from the beginning until today** ([PDF](../../../books/GRUT_TEXTBOOK.pdf)). **[One program](whole.py) checks every link by its numbers, and then itself,** in about a minute.
+> **Frozen on 31 December 2026.** *This is version 1.0: one law, one beginning, a list of what it cannot say, and three numbers by which it can fail. It is a working theory with the known laws, and not a theory of everything. What comes later gets a new number, and says what has changed.*
+
+*Everything else in this folder is how we got there, with all mistakes.* **[The textbook](../../../books/GRUT_TEXTBOOK.md) tells it as one story from the beginning until today** ([PDF](../../../books/GRUT_TEXTBOOK.pdf)). **[One program](whole.py) checks every link by its numbers, and then itself,** in about a minute.
 
 > **From a few assumptions GRUT gives one family of matter with its three forces, the directions of space and time, space itself, and why it bends. So far it has said nothing that has been measured and that differs from the usual theory with neutrinos that are not their own opposite.**
 
@@ -31,7 +33,7 @@
 | 2 | Something joined with something never gives nothing | |
 | 3 | It acts on itself | after = change × before. *[That is how three facts hang together](THREE.md#our-rule-no-longer-has-to-be-put-in)* |
 | 4 | It tells itself from its opposite, everywhere in the same way | One sign for all |
-| 5 | What keeps the sign acts, *[and when things meet, the sum of their signs](REMEMBER.md#3-the-sign-is-older-than-time)* | Changes become carriers of forces |
+| 5 | What keeps the sign acts. *[That the sum of the signs counts when things meet,](REMEMBER.md#3-the-sign-is-older-than-time) had to be assumed before. [It follows now](SHAKE.md#8-no-matter-is-left-over) from 7 and 16* | Changes become carriers of forces |
 | 6 | Something stays exactly the same, *[also when it is compared with itself,](CAPACITY.md#9-the-other-points-of-the-reviewer)* **under as many carriers as possible** | |
 | 7 | Nothing comes from outside | No other parts, no measure, nobody who says what "now" is. **And nobody who says how what is here belongs to what is there:** [not for the inner numbers,](LIGHT.md) [not for the facts,](STAR.md) [and not for the yardstick](YARDSTICK.md) |
 
@@ -52,9 +54,7 @@
 | 13 | [The sixth look means places:](PLACES.md#6-what-must-be-said-against-it) there are readings that can all be made together. *Now with [three](ENDLESS.md#6-why-three-directions) [reasons](RECORDS.md#5-steps-there-and-back) why the sixth and no other* |
 | 14 | [At a place is what is made of its two facts](MIRROR.md#3-what-the-other-two-numbers-are) |
 | 15 | *New:* [the order in which a fact is multiplied does not matter](ENDLESS.md#10-what-must-be-said-against-it) |
-| 16 | *New:* [what matter weighs, the room gives, at every place,](BENDING.md#8-what-must-be-said-against-it) *and room is measured [by its own edges](ROOM.md#4-what-room-is)* |
-
-*For the laws of the forces and of the Higgs relation we take the simplest form, with no more than two changes from place to place.*
+| 16 | **The law has the simplest form:** *only products of what is there, and [no waves with negative energy.](YARDSTICK.md#4-the-law) Before, this was said only in passing. In its place [the balance between matter and room](BENDING.md) is no longer needed: it leads to the same law by another way* |
 
 ## 3. The chain
 
@@ -73,8 +73,8 @@
 2. **[How matter moves:](MOTION.md)** a thing is found exactly once on every cut. *From this comes the law of motion, and that E² = p² + m²*
 3. **[How the forces move:](LIGHT.md)** the same must hold whatever they do. *Each has just one law, the known one*
 4. **[What distance is:](WEAVE.md)** how matter here is related to matter there. *[One single moment is enough](RECORDS.md) to read sizes and clocks, if matter has weight*
-5. **[Why space bends:](BENDING.md)** what matter takes in relations, the room has to give, and it can only give edge. *That gives [Einstein's space around a star,](STAR.md) and that gravity attracts, since everything weighs something. [Of the two known gravities it chooses one](ROOM.md#5-which-gravity)*
-6. **[How it began:](YARDSTICK.md#6-the-beginning)** the mirrored turning swung back, drove a burst that ended by itself, and became heat. *The same burst made [the dark matter:](YARDSTICK.md#7-dark-matter) what compares yardsticks from place to place*
+5. **[Why space bends:](BENDING.md)** what matter takes in relations, the room has to give, and it can only give edge. *That gives [Einstein's space around a star,](STAR.md) and that gravity attracts, since everything weighs something. [The law of the turning gives the same,](YARDSTICK.md#5-gravity-makes-itself) and there the world makes the strength of gravity itself*
+6. **[How it began:](YARDSTICK.md#6-the-beginning)** the mirrored turning swung back, drove a burst that ended by itself, and became heat. *The same burst made [the dark matter:](SHAKE.md#4-the-three-corrections) the lengthwise twist of space, which compares yardsticks from place to place. [And the Higgs relation survived it](SHAKE.md#5-the-shaking)*
 7. **[When each part came into play:](MAP.md)** one rule for all, and all times that are known fit. *[How much matter there is was fixed only after things had become heavy](WHIRLS.md)*
 8. **[Facts stay](ONE_PASS.md#1-can-light-come-back)** when word of them has gone out on light, and so [time only grows](TIME.md). *[The parts can never come to know more of each other than there was unused capacity](CAPACITY.md#3-the-law-of-unused-capacity)*
 
@@ -91,37 +91,39 @@
 | **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **Measured is a slight lean towards it, 1.7 sigma** |
 | [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
-| **[Long ripples in space weaker than 0.0035 or stronger than 0.0055,](YARDSTICK.md#10-what-it-says-written-down-on-31-december-2026)** *and going with the slant* | 31 December | *It leaves it open.* **It can be measured.** *(I have changed this statement twice in one day, with the beginning)* |
+| **[Long ripples in space that do not go with the slant:](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003* | 31 December | *It leaves it open.* **It can be measured.** *(I have changed this statement twice in one day, with the beginning, and then made it narrower)* |
+| **[Fewer than 3.07 or more than 3.13 kinds of neutrinos,](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *counted by their warmth* | 31 December | **No. It says 3.04.** *Measured is 2.99 ± 0.07, so it leans the wrong way, by 1.1 to 2 sigma* |
 
-> **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for others say the same. The last one hangs on the beginning.*
+> **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for others say the same. The last two hang on the beginning.*
 
 ## 5. The theory in one line
 
-**Without a yardstick,** *with R for the turning, X for the turning seen in the mirror, and W for what compares yardsticks:*
+**Without a yardstick,** *with R for the turning, X for the turning seen in the mirror, and W for what is left over of the lengthwise twist after a small circle:*
 
-> **L = a R² + 2b R X + c X² + (ξ R + ζ X) |H|² − W² / 4g_W² − Σ F² / 4g² + ψ† iσD ψ + |DH|² − λ |H|⁴ + (ψ Y H ψ + the same the other way round)**
+> **L = a (R + e X + η|H|²)² + c (X + s|H|²)² − λ|H|⁴ − W² / 4g_W² − Σ F² / 4g² + ψ† iσD ψ + |DH|² + (ψ Y H ψ + the same the other way round)**
+
+**[Six numbers in two squares, each with one job:](SHAKE.md#4-the-three-corrections)** *a: how fast empty space grows. e: how slanted the first pattern is. c: how strong it is. η: how large the Higgs relation is. s: how hot it became, and how many kinds of neutrinos there seem to be. λ: how heavy the Higgs particle is. Written so by the researcher*
 
 **Seen from inside, when the world has made its own yardstick, it becomes the line that everybody knows:**
 
-> **L = (R − 2Λ) / 16πG − Σ F² / 4g² + ψ† iσD ψ + |DH|² − λ (|H|² − v²)² + (ψ Y H ψ + …),** *and in addition the mirrored swing, very heavy, and W, very light and dark*
+> **L = (R − 2Λ) / 16πG − Σ F² / 4g² + ψ† iσD ψ + |DH|² − λ (|H|² − v²)² + (ψ Y H ψ + …),** *and in addition the mirrored swing, very heavy, and the lengthwise twist, very light and dark*
 
-*[How that happens](YARDSTICK.md#5-gravity-makes-itself) is calculated. [What each piece means.](COMPLETE.md#5-the-theory-in-one-line)* **One thing does not fit: v, the size of the Higgs relation,** *does not come out of the first line, and has to be put in.* **And the beginning: only room, and X far from rest.**
+*[How that happens](YARDSTICK.md#5-gravity-makes-itself) is calculated. [What each piece means.](COMPLETE.md#5-the-theory-in-one-line)* **v, the size of the Higgs relation, is η in the first line.** *~~It does not come out and contradicts our sentence.~~ [That was my mistake.](SHAKE.md#4-the-three-corrections)* **And the beginning: only room, and X far from rest.**
 
 ## 6. The numbers that are put in
 
 | | How many |
 |---|---:|
 | Strength of the three forces, and one angle of the strong force | 4 |
-| The Higgs relation: its size, its own mass, and how it meets the turning, ξ and ζ | 4 |
+| Gravity and the Higgs relation: a, e, c, η, s, λ | 6 |
 | Masses of all matter, and how the families mix | 20 |
-| The law of the turning: a, b, c. *From them come the growth of empty space, and how strong and how slanted the first pattern is* | 3 |
-| The weight of what compares yardsticks. *From it comes the amount of dark matter* | 1 |
+| The weight of the dark twist. *From it comes the amount of dark matter* | 1 |
 | How many families | 1 |
 | How much matter was left over | 1 |
 | How warm the world is today, and how large the whole is | 2 |
-| **Together** | **36** |
+| **Together** | **35** |
 
-**The usual theory needs 35, and 34 if one takes the strength of gravity as the unit there too, as we do.** *So we need two more: ξ and ζ.* **What we get for them:** *how strong the ripples in space are, that the neutrinos are 3.04 and not more, and what dark matter is.*
+**The usual theory needs 35, and 34 if one takes the strength of gravity as the unit there too, as we do.** *So we need one more.* **What we get for it:** *how strong the ripples in space are, how many kinds of neutrinos there seem to be, how hot it became, and what dark matter is.*
 
 ## 7. Does it fit reality?
 
@@ -129,8 +131,8 @@
 - **The whole measured sky:** *as well as the usual theory, [600.0 for 613 points](COMPLETE.md#4-the-whole-theory-against-the-whole-sky) and the distances of the galaxies*
 - **[The history as one calculation:](chain.py)** *slant, dark matter, the size of the spots and the age, one from the other*
 - **[All eight times](MAP.md) at which something came into play,** *as far as they are known*
-- **[The beginning](YARDSTICK.md#6-the-beginning) fits,** *slant 0.971 with one number chosen. Ripples 0.0049, not seen yet*
-- **In danger:** *a growth of empty space that seems to change (2.4 to 4.2 sigma), and the shape of space (1.7 sigma)*
+- **[The beginning](YARDSTICK.md#6-the-beginning) fits,** *slant 0.972 with one number chosen. Ripples 0.0049, not seen yet.* **[The Higgs relation survives it,](SHAKE.md#5-the-shaking)** *in a narrow window*
+- **In danger:** *a growth of empty space that seems to change (2.4 to 4.2 sigma), and the shape of space (1.7 sigma). And the kinds of neutrinos (1.1 to 2 sigma)*
 
 ![GRUT against the oldest light in the sky](sky_grut_burst.png)
 
@@ -143,23 +145,28 @@
 | What matter there is | **Yes,** *one family* | **Why three, it does not say.** [Six ways have failed](THREE.md#2-the-verdict) |
 | Which forces there are, and their laws | **Yes** | |
 | What space and time are | **Yes** | |
-| Why there is gravity, and its law | **Yes** | *[It makes itself,](YARDSTICK.md#5-gravity-makes-itself) if the yardstick is free at every place. Or with [the balance](BENDING.md) as a demand* |
-| How it began | **Yes, with one number chosen** | *[It fits.](YARDSTICK.md#6-the-beginning) Whether it is right, the ripples will tell* |
-| Why matter was left over | **No** | *[A trace](WHIRLS.md#8-why-it-does-not-explain-us): the neutrino halves without force, and whirls. What is missing is something that prefers one side* |
-| What dark matter is | **A candidate** | *[What compares yardsticks.](YARDSTICK.md#7-dark-matter) Its amount follows from its weight, and the weight is put in. It cannot be seen in any detector* |
-| How strong and how heavy everything is | **No** | *36 numbers. [We have tried,](STRENGTH.md) and it failed* |
+| Why there is gravity, and its law | **Yes** | *[It makes itself,](YARDSTICK.md#5-gravity-makes-itself) if the yardstick is free at every place* |
+| How it began | **Yes, with two numbers chosen** | *[It fits,](YARDSTICK.md#6-the-beginning) and [three measurable numbers](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026) come from it. They will decide* |
+| Why matter was left over | **No** | **[With these parts alone there would be none left.](SHAKE.md#8-no-matter-is-left-over)** *So something is missing. The swing cannot do it* |
+| What dark matter is | **A candidate** | *[The twist of space itself.](SHAKE.md#4-the-three-corrections) Its amount follows from its weight, about 2 · 10⁻⁹ eV, and the weight is put in. It cannot be seen in any detector* |
+| How strong and how heavy everything is | **No** | *35 numbers. [We have tried,](STRENGTH.md) and it failed* |
 | What happens at the finest size | **No** | *Nobody knows* |
 | Which of the possibilities happens | **No** | *[It cannot follow](ONE_PASS.md#3-what-makes-one-definite-event) from what we assume* |
-| Something new that is then found | **No** | *Several statements are open, but others have made them too* |
+| Something new that is then found | **No** | *[3.07 to 3.13 kinds of neutrinos](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026) would be something. Not found, and today it leans the other way* |
 
-> **So GRUT is a working theory of what there can be: matter, forces, space, time and gravity from two lines and sixteen assumptions. It is not yet a theory of everything.** *Four things are missing for that: three families, the matter that is left over, the size of the Higgs relation, which contradicts our own sentence, and the pure numbers. And nothing of its own has been confirmed.*
+> **So GRUT is a working theory of what there can be: matter, forces, space, time and gravity from two lines and sixteen assumptions. It is not yet a theory of everything.** *Four things are missing for that: three families, the matter that is left over, the 35 numbers, and what happens at the finest size. And nothing of its own has been confirmed.*
 
 ## 9. What is known, and what is ours
 
 **The mathematics is known,** and so are the laws. *That a family fits into these numbers, that such products give waves in space, that a balance at the edge gives Einstein's law, and that the Higgs relation can drive a burst, others have found.* **Ours is that it is one chain, and that the same two lines come back at every stage.** *Perhaps also [the reason for three directions.](ENDLESS.md#6-why-three-directions)* Whether that is more than a good way to tell it, only something can decide that nobody has measured yet.
 
-## 10. What comes next
+## 10. What is not in version 1.0
 
-**1. The size of the Higgs relation.** *All weights hang on it, and it is the only number with a yardstick that is left in the law. If it comes out by itself, the last ready-made constant is gone.* **2. The matter that is left over.** *The swing of the turning is mirrored, so it knows left from right. That is just what is needed for a surplus, and nobody has looked yet whether it is enough here.* **3. The ripples.** *They decide about the beginning.*
+- **Why matter was left over.** *Here a piece is missing, and not just a number. Whatever it is, it has to act after the burst and prefer one side*
+- **Why three families.** *[Six ways](THREE.md#2-the-verdict) and [a seventh](SHAKE.md#6-copies-of-the-higgs-relation) have failed*
+- **Why the size of the Higgs relation is so small,** *and what cancels the pull of the swing on it*
+- **Whether the free yardstick survives quantum theory.** *The strengths of the forces change with distance, and that is a yardstick already*
+
+**What decides about it:** *[the kinds of neutrinos and the ripples,](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026) a growth of empty space that changes, and a neutrino that is its own opposite.*
 
 **B/C stands, with zero confirmed novel predictions.**

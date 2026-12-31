@@ -2,7 +2,7 @@
 title: How Everything Came to Be
 subtitle: A textbook of the Grand Responsive Universe Theory
 author: D. Ryan Grover for the GRUT research program
-date: First edition, revised · 31 December 2026
+date: GRUT 1.0 · First edition, revised · 31 December 2026
 lang: en-US
 toc-depth: 2
 ---
@@ -24,7 +24,7 @@ You can follow the whole story with school mathematics. Some formulas go well be
 
 ### Said plainly at the start
 
-**GRUT has so far no experimentally confirmed difference from the usual theory of particles, with neutrinos that are not their own opposite, together with Einstein's gravity.** The laws it arrives at are the known ones. What GRUT adds is a reason why they are as they are, and one story from beginning to end. Two of its beginnings have been refuted by measurements. The third one fits, with one number chosen. Part III tells how. The laws in Part II do not hang on it. A few more of its statements are under pressure from measurements. They are in Part IV.
+**GRUT has so far no experimentally confirmed difference from the usual theory of particles, with neutrinos that are not their own opposite, together with Einstein's gravity.** The laws it arrives at are the known ones. What GRUT adds is a reason why they are as they are, and one story from beginning to end. Two of its beginnings have been refuted by measurements. The third one fits, with two numbers chosen, and it says three things that can be measured. Part III tells how. This book describes version 1.0 of the theory, frozen on 31 December 2026. The laws in Part II do not hang on it. A few more of its statements are under pressure from measurements. They are in Part IV.
 
 ### Five labels
 
@@ -552,6 +552,8 @@ One sentence has carried this book furthest: nobody outside says how what is her
 
 Two things follow. First, no number that needs a yardstick may be in the law: not the strength of gravity, and not how fast empty space grows. Second, what compares has a law of its own, the same one that every force has: what is left over after a small circle, times itself. For the turning that is $R^2$. We went through all other squares of this kind. Only the turning seen in the mirror, $X^2$, and the mixed piece $RX$ have no waves with negative energy.
 
+And what compares the yardsticks? We first added a new part for it. It was there already. The turning can differ from what the steps alone would give. This difference is called **twist**. If one changes the yardstick, the lengthwise part of the twist changes in just the way that is needed.
+
 Then we took $R^2$ alone and put a star in it. **Out came Einstein's space, exactly.** The strength of gravity was not put in. It is twice the turning of empty space times the number in the law, so it is the yardstick that the world makes for itself. The growth of empty space comes with it. Gravity attracts because empty space grows, and its waves act on everything alike, also on themselves.
 
 ### Einstein in GRUT
@@ -567,7 +569,7 @@ Then we took $R^2$ alone and put a star in it. **Out came Einstein's space, exac
 | How strongly | **Made by the world itself.** It is the unit for everything else |
 | How fast empty space grows | It comes out, but how fast is a number that is put in |
 
-> **Follows:** the step, the form of the law, what a star does, that space is contained in the relations of matter, why space bends, that gravity attracts, and its strength as the unit. **Demanded:** that the balance holds everywhere, or that each place may choose its own yardstick. Each of them gives Einstein's law. **Put in:** one pure number, for $\Lambda$.
+> **Follows:** the step, the form of the law, what a star does, that space is contained in the relations of matter, why space bends, that gravity attracts, and its strength as the unit. **Demanded:** that the balance holds everywhere, or that each place may choose its own yardstick and the law has the simplest form. Each of them gives Einstein's law, and in GRUT 1.0 we use the second. **Put in:** one pure number, for $\Lambda$.
 
 ## Maybe, and fact
 
@@ -603,9 +605,20 @@ Every state in which a thing can be is one more question: there or not there. Fr
 
 ### All of it in one line
 
-Now we can write down the whole theory. With $R$ for the turning, $X$ for the turning seen in the mirror, and $W$ for what compares yardsticks, it has no ready-made constant for gravity in it:
+Now we can write down the whole theory. With $R$ for the turning, $X$ for the turning seen in the mirror, and $W$ for what is left over of the lengthwise twist after a small circle, it has no ready-made constant for gravity in it:
 
-$$L = a R^2 + 2b\, R X + c X^2 + (\xi R + \zeta X)|H|^2 - \frac{W^2}{4g_W^2} \;+\; \text{forces and matter}$$
+$$L = a\left(R + eX + \eta|H|^2\right)^2 + c\left(X + s|H|^2\right)^2 - \lambda|H|^4 - \frac{W^2}{4g_W^2} \;+\; \text{forces and matter}$$
+
+Gravity and the Higgs relation are just two squares. They hold six numbers, and each has one job:
+
+| Number | What it decides |
+|---|---|
+| $a$ | How fast empty space grows |
+| $e$ | How slanted the first pattern is |
+| $c$ | How strong the first pattern is |
+| $\eta$ | How large the Higgs relation is |
+| $s$ | How hot the world became |
+| $\lambda$ | How heavy the Higgs particle is |
 
 The chapter on gravity tells how the world makes its own yardstick from this. Seen from inside, it then becomes
 
@@ -619,13 +632,13 @@ $$L = \frac{R - 2\Lambda}{16\pi G} \;-\; \sum \frac{F^2}{4g^2} \;+\; \psi^\dagge
 | $\lvert DH\rvert^2 - \lambda(\dots)^2$ | How things became heavy | What mass is |
 | $\psi\, Y H\, \psi$ | How heavy each kind is | What mass is |
 
-In addition there is the swing of $X$, which is very heavy, and $W$, which is very light and dark. **And the beginning: only room, and $X$ far from rest.**
+In addition there is the swing of $X$, which is very heavy, and the twist, which is very light and dark. **And the beginning: only room, and $X$ far from rest.**
 
-One thing does not fit. The size $v$ of the Higgs relation does not come out of the first line. We have to put it in, against our own rule.
+The size $v$ of the Higgs relation is the number $\eta$ in the first line. It is tiny, about $2.6 \times 10^{-33}$, and nobody knows why.
 
 If you know physics, you will recognize it. This is the line of the usual theory, with neutrinos that are not their own opposite. **With GRUT each piece has a reason.** For the law of the Higgs relation we took the simplest form, and that is chosen. One more piece is possible that changes nothing in how things move by themselves. It is an angle of the strong force, and as far as anyone can tell it is zero.
 
-To calculate with it, 36 numbers have to be put in. They are listed in the back.
+To calculate with it, 35 numbers have to be put in. They are listed in the back.
 
 # Part III. How it developed
 
@@ -661,7 +674,7 @@ $$\Gamma = n\,\sigma$$
 
 ![When each part is in play. The scale is stretched: equal steps to the right are equal factors in time.](textbook_figures/map.png)
 
-We count the doublings of the room as if there had been heat from the finest size on. Until today that makes **321.** It is only a scale, for the heat began at about the 86th. You can see the order at once:
+We count the doublings of the room as if there had been heat from the finest size on. Until today that makes **321.** It is only a scale, for the heat began at about the 85th. You can see the order at once:
 
 - The forces are there from the fourth look. They **come into play** as soon as there is heat, at about the 86th doubling.
 - They **hold something together** much later: the strong force at the 196th, the electric one at the 291st, gravity at the 308th.
@@ -676,7 +689,7 @@ The laws have been tested in experiments up to the warmth that the world had at 
 
 ### Work it out
 
-8. In the early world the size of space grows like $\sqrt t$, so the room grows like $t^{3/2}$. How many doublings lie between $3 \times 10^{-28}$ seconds, when the heat began, and $10^{-11}$ seconds? Compare with the map.
+8. In the early world the size of space grows like $\sqrt t$, so the room grows like $t^{3/2}$. How many doublings lie between $2 \times 10^{-28}$ seconds, when the heat began, and $10^{-11}$ seconds? Compare with the map.
 
 ## The beginning: only room
 
@@ -694,37 +707,47 @@ Suppose this swing was far from rest at the beginning, and everything else was i
 
 1. **The room grew by the same factor in equal times.** The space of the sixth look does just that. It is smallest at one moment, and then it grows faster and faster. No two things could compare themselves in it. So there was a time in which no force could be noticed. The world was not too full for it. The room ran away.
 2. **The swing came to rest by itself, and the growth ended.** Nobody has to stop it.
-3. **It fell apart into the Higgs relation, and that became heat.** From there came everything else, through the forces. The halves of the neutrinos without force got nothing.
+3. **It fell apart into the Higgs relation, and that became heat.** From there came everything else, through the forces. The halves of the neutrinos without force got nothing. A small part went into waves of the twist. They move like light, and they are still there.
+
+### The Higgs relation nearly fell
+
+When the swing came to rest, it shook the Higgs relation hard. The hill in which this relation sits is not infinitely high. Shaken too hard, it falls over the edge, and then there are no atoms and no stars.
+
+One number decides how hard: how strongly the Higgs relation meets the swing. We call it $k$. If it is large, the relation falls. If it is small, too much of the energy goes into the waves of the twist, and they would make the world grow faster than is measured.
+
+We let it run on a grid with two million points, and first checked it against [a study by others][s28]. **There is a window. Between 1.13 and about 1.6 the Higgs relation holds, and there are not too many waves.** Above it there would be no world. Below it one would measure something else.
 
 ### Dark matter
 
 Five sixths of all matter is dark. We notice it only by its pull. What is it?
 
-Each place may choose its own yardstick, and something has to compare them. **That something is a thing of its own, like light, but with a weight.** We looked at what it acts on. How matter moves does not depend on the yardstick, and neither does light. So it acts on nothing but gravity. **It is dark because yardsticks do not matter to matter.**
+Each place may choose its own yardstick, and something has to compare them. **That something is the twist of space itself. It makes waves of its own, like light, but with a weight.** We looked at what it acts on. How matter moves does not depend on the yardstick, and neither does light. So it acts on nothing but gravity. **It is dark because yardsticks do not matter to matter.**
 
-How much of it there is can be calculated. The burst shook it, and how strongly depends only on how fast the room grew. That we know from the first pattern. If it weighs between 0.007 and 0.015 electron volts, there is as much of it as is measured. It is slow, it lasts, and it does not spoil the first pattern.
+How much of it there is can be calculated. The burst shook it, and how strongly depends only on how fast the room grew. That we know from the first pattern. If it weighs about two billionths of an electron volt, there is as much of it as is measured. It is slow, it lasts, and it does not spoil the first pattern.
 
 ### What this beginning says
 
 | | It says | Measured | |
 |---|---:|---:|---|
-| Slant of the first pattern | 0.971, *one number chosen* | [0.968 ± 0.003 in the sky alone, 0.973 ± 0.003 with galaxies][s21] | Fits |
-| Kinds of neutrinos | 3.04 | [2.99 ± 0.07][s1] | Fits |
+| Slant of the first pattern | 0.972, *one number chosen* | [0.968 ± 0.003 in the sky alone, 0.973 ± 0.003 with galaxies][s21] | Fits |
+| **Kinds of neutrinos,** counted by their warmth | **3.07 to 3.13** | [2.99 ± 0.07][s1] | Leans the other way, 1.1 to 2 sigma |
 | Dark matter, share of the world | 0.26, *its weight chosen* | 0.264 | Fits |
-| **Long ripples in space** | **0.0035 to 0.0055** | below 0.034 | Not seen yet |
+| **Long ripples in space** | **0.0049** | below 0.034 | Not seen yet |
 | **Dark matter in a detector** | **never** | not seen | Stands |
 
 The slant says how much weaker the small spots of the first pattern are than the large ones. **We chose one number so that it fits, and one for the weight of the dark thing.** Two measured numbers come out right with them, so that is no success yet. Without choosing the first one, the slant would be 0.963, and with the galaxies that is refuted.
 
-But the two hang together. If one changes the number for the slant, there is another amount of dark matter, and the world gets another age. And then the ripples are fixed: the larger the slant, the stronger they are. A [satellite][s24] is planned that could see them. **If they are not there, this beginning is wrong.**
+But the two hang together. If one changes the number for the slant, there is another amount of dark matter, and the world gets another age. And then the ripples are fixed: the larger the slant, the stronger they are. Slant 0.963 goes with 0.0039, 0.968 with 0.0045, and 0.973 with 0.0051. A [satellite][s24] is planned that could see them. **If they are not there, this beginning is wrong.**
 
-*All pieces of this are known. Others have shown that the [turning can drive a burst][s26], and that [what compares yardsticks can be dark matter][s27]. Ours is that both follow from the sentence that also gives the forces.*
+The kinds of neutrinos are the other test. There are three kinds. But the waves of the twist warm the world like a small piece of a fourth, so one seems to count a little more than three. The usual theory says 3.04. **This is a number in which GRUT differs from it.** Today's measurements lean towards the usual one. The [next large survey][s29] can refute ours. To confirm it, one would have to measure four to five times better still.
+
+*All pieces of this are known. Others have shown that the [turning can drive a burst][s26], and that [what compares yardsticks can be dark matter][s27]. Ours is that both follow from the sentence that also gives the forces. That the twist itself does the comparing was [known too][s30].*
 
 ### The same everywhere
 
 Apart from our own motion, the oldest light in the sky is equally warm in all directions, to one part in a hundred thousand. Why? Because of the burst. Everything that we see today was one tiny piece before it, and had long been the same.
 
-> **Follows:** a burst that ends by itself, the heat, a dark thing that acts only through gravity, and how much of it there is if one knows its weight. **Assumed:** that the turning was far from rest at the beginning. **Put in:** how strong and how slanted the first pattern is, and the weight of the dark thing.
+> **Follows:** a burst that ends by itself, the heat, a dark thing that acts only through gravity, and how much of it there is if one knows its weight. **Assumed:** that the turning was far from rest at the beginning. **Put in:** how strong and how slanted the first pattern is, how strongly the Higgs relation meets the swing, and the weight of the dark thing.
 
 ## What a world needs to recognize itself
 
@@ -821,7 +844,7 @@ $$t \approx \frac{2.4 \text{ seconds}}{\sqrt{g}\; T^2}$$
 
 ### Forces begin to act
 
-At very great heat no force can keep up with the growth of the room. Below about 200 to 400 million million billion electron volts all three can. The heat of the burst began far below that, at about 30 thousand million billion, if the numbers of the law are of ordinary size. **So the three forces were in play as soon as there was heat,** about 10⁻²⁸ seconds after the end of the burst.
+At very great heat no force can keep up with the growth of the room. Below about 200 to 400 million million billion electron volts all three can. The heat of the burst began far below that, at about 40 thousand million billion. **So the three forces were in play as soon as there was heat,** about 10⁻²⁸ seconds after the end of the burst.
 
 *And gravity?* It is there from the start as the law by which the room grows. Between two single things it is far too weak to matter. **It will come back at the very end of the story, when enough things pull together.**
 
@@ -1077,7 +1100,7 @@ We compared 613 measured points of the oldest light, without the very largest sp
 | Oldest light | 583.1 | 583.1 |
 | **Oldest light and galaxies** | **600.0** | **600.0** |
 
-**GRUT and the usual theory are the same here.** The strength and the slant of the pattern and the amount of dark matter were adjusted for both. In GRUT they are three numbers of the law: two for the turning, and the weight of the dark thing.
+**GRUT and the usual theory are the same here.** The strength and the slant of the pattern and the amount of dark matter were adjusted for both. In GRUT they are three numbers of the law: two in the squares, and the weight of the dark thing.
 
 **Then we asked for the shape of space.** GRUT needs a ball. If the bend is left free, the measurements give 0.0022 ± 0.0013, where a ball would have to be below zero. That is 1.7 sigma on the wrong side. The [surveyors themselves][s15] find 0.0021 ± 0.0011, which is 1.9. Less than 2 we count as standing. So the ball stands, but the measurements lean the other way.
 
@@ -1089,11 +1112,11 @@ They show that nothing got lost on the way from "it looks at itself" to the hydr
 
 These are the gaps, the largest first. None of them is hidden in the rest of the book.
 
-1. **How large the Higgs relation is.** All weights hang on it. If each place may choose its own yardstick, the law must not contain it, and it does not come out by itself either. So we put it in, against our own rule. That is an open wound.
-2. **Three families.** Everything we are made of comes three times, with different masses. GRUT gives one family. We have tried six ways to get three, and all have failed.
-3. **Why matter was left over.** Our parts prefer neither matter nor its opposite. Two things could shift the balance: the six changes that turn the sign round, which we forbid, and the whirls, which are allowed. But whirls come equally often both ways.
+1. **Why matter was left over.** This is the worst gap. Our laws keep the number of quarks and of electron-like things in every single meeting, and whirls come equally often both ways. What there was before the burst has been thinned out to nothing. The swing cannot make an excess either, it is too weak by a factor of a thousand at the least. **So with the parts in this book alone, there would be no matter left, and nobody to read it.** Something is missing. The usual theory has the same hole.
+2. **Three families.** Everything we are made of comes three times, with different masses. GRUT gives one family. We have tried seven ways to get three, and all have failed.
+3. **Why the Higgs relation is so small.** All weights hang on it. Its size is one of the numbers in the law, and it is tiny. Besides, the swing pulls on it, and something has to cancel that to one part in a million million. That is an old riddle, and it stays one here.
 4. **All the numbers.** How strong the forces are, how heavy things are, how fast space grows. GRUT says what can be. How much of it there is, it does not say.
-5. **Why it began as it did.** The beginning fits, but why the turning was far from rest, we do not know. And two numbers of its law have to cancel to about 110 digits, or empty space would grow far too fast. That is an old riddle, and nobody has solved it.
+5. **Why it began as it did.** The beginning fits, but why the turning was far from rest, we do not know. And one number of its law has to be about $10^{119}$, or empty space would grow far too fast. That is an old riddle, and nobody has solved it.
 6. **Which possibility happens.** This cannot follow from what we assume.
 7. **The deepest level of quantum gravity.** At the finest size nobody can calculate what happens, and we cannot either.
 
@@ -1107,7 +1130,8 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 
 | GRUT is wrong in this form if | How it stands |
 |---|---|
-| **Long ripples in space are weaker than 0.0035 or stronger than 0.0055,** or do not go with the slant *(this concerns the beginning)* | Not measured yet. Below 0.034 |
+| **Long ripples in space do not go with the slant:** 0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003 *(this concerns the beginning)* | Not measured yet. Below 0.034 |
+| **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off |
 | **The growth of empty space changes** | **At the edge.** There are hints of it, 2.4 sigma in our own test and [2.8 to 4.2][s6] for the surveyors, depending on what is included |
 | **Space is bent like a saddle and not like a ball** | **It stands,** but the measurements lean that way, by 1.7 to 1.9 sigma |
 | **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma. It is not confirmed |
@@ -1120,9 +1144,9 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 
 "In danger" means 2 to 3 sigma off. More than 3 we count as refuted, once it is confirmed.
 
-**Two of our beginnings were refuted in just this way.** The growth of empty space and the shape of space lean the wrong way too, but they are not refuted yet. They come partly from the same measured distances, so they are not two separate witnesses. The statement about the ripples we have changed twice, each time with the beginning. It is only as good as the beginning.
+**Two of our beginnings were refuted in just this way.** The growth of empty space and the shape of space lean the wrong way too, but they are not refuted yet. They come partly from the same measured distances, so they are not two separate witnesses. The statement about the ripples we have changed twice, each time with the beginning, and then made it narrower. It is only as good as the beginning.
 
-Most of the statements say the same as the usual theory, or decide something that it leaves open. So they can refute GRUT, but if they hold, that proves little. **GRUT has at present nothing to say that is its own and that could be confirmed.**
+Most of the statements say the same as the usual theory, or decide something that it leaves open. So they can refute GRUT, but if they hold, that proves little. **Only one of them is a number that differs from the usual theory: the kinds of neutrinos.** It is not confirmed, and the measurements lean the other way.
 
 The project's own verdict is written at the end of every page we publish, and it stands here too: **B/C, with zero confirmed novel predictions.** In plain words: nothing that is new in GRUT has been confirmed by a measurement yet.
 
@@ -1140,6 +1164,7 @@ All the mathematics in this book is known, and so are all the laws. That a famil
 - **Empty space as one fact times itself,** and perhaps the reason for three directions.
 - **The bending as $0 = 1 - 1$ between matter and room.** The way there is Ted Jacobson's.
 - **One sentence, used three times:** for the inner numbers, the facts and the yardstick. It gives the forces, gravity and dark matter.
+- **The narrow window at the beginning,** and with it three numbers that hang together. The way to it was found by the project's researcher.
 - **One rule for the whole history** that separates where a part comes from and when it comes into play.
 
 ### Who found what
@@ -1158,11 +1183,12 @@ If a theory gives the known laws from fewer and simpler assumptions, it is worth
 |---|---|
 | What matter there is, and which forces | **Yes,** for one family. Not why there are three |
 | What space and time are | **Yes** |
-| Why there is gravity, and its law | **Yes,** if one demands the balance between matter and room |
-| How it began | **Yes,** with one number chosen. The ripples will decide |
-| Why matter was left over | **No.** There is [a trace][s19]: an excess hidden in the halves without force would do it, by way of the whirls. But nothing in GRUT makes one |
-| What dark matter is | **A candidate.** Its amount follows from its weight |
-| How strong and how heavy everything is | **No.** 36 numbers are put in. The size of the Higgs relation contradicts our own rule |
+| Why there is gravity, and its law | **Yes,** if each place may choose its own yardstick |
+| How it began | **Yes,** with two numbers chosen. The ripples and the kinds of neutrinos will decide |
+| Why matter was left over | **No.** There is [a trace][s19]: an excess hidden in the halves without force would do it, by way of the whirls. But nothing in GRUT makes one, so with these parts none would be left |
+| What dark matter is | **A candidate:** the twist of space. Its amount follows from its weight |
+| How strong and how heavy everything is | **No.** 35 numbers are put in |
+| What happens at the finest size | **No.** Nobody knows |
 
 **So GRUT is a working theory of what there can be, and not yet a theory of everything.**
 
@@ -1176,7 +1202,7 @@ If a theory gives the known laws from fewer and simpler assumptions, it is worth
 2. Something joined with something never gives nothing.
 3. It acts on itself: after = change × before.
 4. It tells itself from its opposite, everywhere in the same way.
-5. What keeps the sign acts. When several things meet, the sum of their signs counts. *(Whirls change that sum. What is kept without any exception is the difference between quark-like and electron-like things.)*
+5. What keeps the sign acts. *(That the sum of the signs counts when things meet, follows from 7 and 16. Whirls change that sum. What is kept without any exception is the difference between quark-like and electron-like things.)*
 6. Something stays exactly the same, also when it is compared with itself, under as many carriers as possible.
 7. Nothing comes from outside: no other parts, no yardstick, nobody who says what "now" is, and nobody who says how what is here belongs to what is there. That holds for the inner numbers, for the facts, and for the yardstick.
 
@@ -1193,28 +1219,27 @@ If a theory gives the known laws from fewer and simpler assumptions, it is worth
 13. The sixth look means places: there are readings that can all be made together. The tenth change gives the places their size.
 14. At a place there is only what is made of its two facts.
 15. The order in which a fact is multiplied by itself does not matter.
-16. What matter weighs, the room gives in relations, at every place, and room is measured by its own edges.
+16. The law has the simplest form: only products of what is there, and no waves with negative energy.
 
-For the law of the forces we also take the simplest form, with no more than two changes from place to place, for the law of the Higgs relation, and for how all of them act together. And we take it that at each moment all of our closed space is there.
+The balance between matter and room is no longer in this list. It leads to the same law of gravity by another way. And we take it that at each moment all of our closed space is there.
 
-## The 36 numbers that are put in
+## The 35 numbers that are put in
 
 | | How many |
 |---|---:|
 | Strength of the three forces | 3 |
 | One angle of the strong force | 1 |
-| The Higgs relation: its size, its own mass, and how it meets the turning, $\xi$ and $\zeta$ | 4 |
+| Gravity and the Higgs relation, the six in the two squares: $a$, $e$, $c$, $\eta$, $s$, $\lambda$ | 6 |
 | Masses of all matter | 12 |
 | How the families mix | 8 |
-| The law of the turning, $a$, $b$ and $c$: growth of empty space, strength and slant of the first pattern | 3 |
 | Weight of the dark thing | 1 |
 | How many families | 1 |
 | How much matter was left over | 1 |
 | How warm the world is today | 1 |
 | How large the whole is | 1 |
-| **Together** | **36** |
+| **Together** | **35** |
 
-The usual theory needs 35, and 34 if one takes the strength of gravity as the unit there too, as we do. So GRUT needs two more, $\xi$ and $\zeta$. In return it says how strong the long ripples are, why there are 3.04 kinds of neutrinos and not more, and what dark matter is. The usual theory often leaves out the size of the whole, by taking space to be flat and endless.
+The usual theory needs 35, and 34 if one takes the strength of gravity as the unit there too, as we do. So GRUT needs one more. In return it says how strong the long ripples are, how many kinds of neutrinos one seems to count, how hot the world became, and what dark matter is. The usual theory often leaves out the size of the whole, by taking space to be flat and endless.
 
 ## What we got wrong on the way
 
@@ -1223,6 +1248,8 @@ We keep our mistakes visible, because they show how much a claim has been tested
 - That the world began with all kinds equally there. The number of neutrinos refutes it, 3.5 sigma.
 - That the Higgs relation drove the burst. Its slant is wrong, and with a free yardstick it cannot do it.
 - That there is no particle of dark matter at all. In the present form there is one, but no detector can find it.
+- That the dark thing is a part of its own and weighs 0.007 to 0.015 electron volts. Written that way it would have been far too heavy during the burst.
+- That the size of the Higgs relation contradicts our rule. It had been in the law all along, and we had overlooked it.
 - That GRUT needs fewer numbers than the usual theory.
 - That relations can only be counted upwards. They can become fewer. What always counts upwards is weight.
 - That our laws give no phase of fast growth. We had forgotten a piece of the law of gravity.
@@ -1253,14 +1280,14 @@ We keep our mistakes visible, because they show how much a claim has been tested
 5. There are about $n^2/2$ pairs, each worth $\tfrac12$. So $\tau^2 \approx n^2/4$, and $\tau \approx n/2$. **Time grows evenly, by one half for each fact.**
 6. $\cosh 0 = 1$, $\cosh 1 = 1.54$, $\cosh 2 = 3.76$. In the second step it grows by more than in the first.
 7. $v = p/\sqrt{p^2+1} = 0.99$ gives $p = 0.99/\sqrt{1 - 0.99^2} = 7.0$.
-8. $\tfrac32 \log_2(10^{-11} / 3\times10^{-28}) = \tfrac32 \times 54.9 \approx 82$. On the map the heat begins at about the 86th doubling, and things become heavy at the 168th.
+8. $\tfrac32 \log_2(10^{-11} / 2\times10^{-28}) = \tfrac32 \times 55.5 \approx 83$. On the map the heat begins at about the 85th doubling, and things become heavy at the 168th.
 9. $2.86 \times 0.75/15.25 = 0.14$, and $3.04 + 0.14 = 3.18$. For $f = 1$: $2.86/15 = 0.19$, and $3.04 + 0.19 = 3.23$.
 10. Take 2 neutrons and 14 protons. They make one helium with a weight of 4, and 12 protons are left. $4/16 = 25$ percent.
 11. Gravity wins only from about $10^{57}$ particles on. In a drop there are $10^{35}$ times too few. What gives it its size is the electric force and the rule that no two electrons can be in the same state.
 
 ## How to check it yourself
 
-Every number that we have calculated comes from a short program that anyone can run. One of them, `whole.py`, checks 26 links by 153 values in about a minute. Then it checks itself: it replaces every one of these values by wrong ones and makes sure that it notices. It also says what is known to fail. The programs are open, together with the pages that tell how each result was found. For the three tests of Part IV, and for most of the later steps, what would count as failing was written down and published first.
+Every number that we have calculated comes from a short program that anyone can run. One of them, `whole.py`, checks 30 links by 169 values in about a minute. Then it checks itself: it replaces every one of these values by wrong ones and makes sure that it notices. It also says what is known to fail. The programs are open, together with the pages that tell how each result was found. For the three tests of Part IV, and for most of the later steps, what would count as failing was written down and published first.
 
 | Chapters | Page | Program |
 |-----|--------|---------|
@@ -1271,6 +1298,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | The laws | [Motion][p8], [Light][p9], [Gravity][p10], [Joined][p11] | `motion_law.py`, `carriers.py`, `gravity_law.py`, `join.py` |
 | **All of it in one run** | [The theory][p17] | `whole.py` |
 | **The beginning, dark matter, and gravity without a constant** | [The beginning and dark matter together][p33] | `yardstick_law.py`, `yardstick_burst.py`, `chain.py` |
+| **The two squares, and whether the Higgs relation survives** | [Does the Higgs relation survive the beginning?][p34] | `shake_law.py`, `shake.py`, `shake_numbers.py` |
 | The history after it | [The map][p14] | `map.py` |
 | The beginning that was given up | [A beginning that fits?][p31], [What is room?][p32] | `burst.py`, `room.py` |
 | The overload, dark matter | [One after another][p12], [Dark][p13] | `becoming.py`, `dark.py` |
@@ -1306,6 +1334,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | Gravity | That one does not come back to the same facts after going round in a circle |
 | Overload | All kinds possible at once and equally |
 | Yardstick | What a place measures with. Each place may choose its own |
+| Twist | How far the turning differs from what the steps alone would give. Physicists say torsion |
 | Burst | The time at the beginning in which the room grew by the same factor in equal times. Physicists say inflation |
 | Opposite | The same thing with all charges turned over. Physicists say antiparticle |
 | Unused capacity | How many yes-or-no questions a world can hold, less how many are undecided |
@@ -1334,6 +1363,10 @@ Every number that we have calculated comes from a short program that anyone can 
 [s26]: https://arxiv.org/abs/2207.08830
 [s27]: https://arxiv.org/abs/1904.04493
 [s24]: https://arxiv.org/abs/2202.02773
+[s28]: https://arxiv.org/abs/2206.05926
+[s29]: https://arxiv.org/abs/2503.00636
+[s30]: https://arxiv.org/abs/2108.05897
+[p34]: https://github.com/ryangrvr/TestingGRUT/blob/aea0cbbba60121f4b97347d9e18b77f4d4b6d9bc/research/reality_framework/zero_and_one_20261230/SHAKE.md
 [p33]: https://github.com/ryangrvr/TestingGRUT/blob/aea0cbbba60121f4b97347d9e18b77f4d4b6d9bc/research/reality_framework/zero_and_one_20261230/YARDSTICK.md
 [p32]: https://github.com/ryangrvr/TestingGRUT/blob/aea0cbbba60121f4b97347d9e18b77f4d4b6d9bc/research/reality_framework/zero_and_one_20261230/ROOM.md
 [p31]: https://github.com/ryangrvr/TestingGRUT/blob/aea0cbbba60121f4b97347d9e18b77f4d4b6d9bc/research/reality_framework/zero_and_one_20261230/BURST.md

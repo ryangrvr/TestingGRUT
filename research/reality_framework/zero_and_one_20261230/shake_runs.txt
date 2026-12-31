@@ -1,0 +1,33 @@
+# Runs of shake.py behind SHAKE.md. 'STAYS t' or 'FALLS t': t in beats (1 / weight of the swing). A share in the Higgs relation below zero belongs to the moment of the fall.
+# finer grid
+N 128 k 1.20 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: STAYS 25.02 | share in Higgs 4.1e-08, in dark wave 8.0e-09, room x4.3
+N 128 k 1.30 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: STAYS 25.02 | share in Higgs 4.8e-08, in dark wave 8.0e-09, room x4.3
+N 128 k 1.40 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: STAYS 25.02 | share in Higgs 5.9e-08, in dark wave 8.0e-09, room x4.3
+N 128 k 1.50 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: STAYS 25.02 | share in Higgs 7.8e-08, in dark wave 8.0e-09, room x4.3
+N 128 k 1.65 mt 172.52 al 0.1180 seed 1 L 20 mixed 90 parts 4 waves to 8: FALLS 21.09 | share in Higgs -9.5e-08, in dark wave 9.0e-09, room x3.9
+N 128 k 1.80 mt 172.52 al 0.1180 seed 1 L 20 mixed 90 parts 4 waves to 8: FALLS 17.23 | share in Higgs 8.7e-08, in dark wave 9.7e-09, room x3.5
+N 128 k 1.50 mt 172.76 al 0.1179 seed 1 L 20 mixed 10000 parts 1 waves to 16: STAYS 25.02 | share in Higgs 1.3e-07, in dark wave 1.2e-07, room x4.3
+N 128 k 1.80 mt 172.76 al 0.1179 seed 1 L 20 mixed 10000 parts 1 waves to 16: FALLS 20.08 | share in Higgs -5.7e-08, in dark wave 1.3e-07, room x3.8
+# coarser grid, first survey
+N 64 k 1.20 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: STAYS 25.03
+N 64 k 1.50 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: FALLS 24.91
+N 64 k 1.70 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: FALLS 20.72
+N 64 k 1.90 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: FALLS 19.19
+N 64 k 2.10 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: FALLS 14.00
+N 64 k 2.50 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: FALLS 12.38
+N 64 k 3.20 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: FALLS 11.19
+N 64 k 5.00 mt 172.52 al 0.1180 seed 1 L 20 mixed 90: FALLS 9.19
+# coarser grid, 60 beats, two starts each: k = 1.15, 1.25, 1.35, 1.45 with seed 1 and 2: all STAY 60.03
+# coarser grid, other weights of the top quark
+N 64 k 1.15 mt 172.85 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: STAYS 25.03 | share in Higgs 3.7e-08, in dark wave 7.4e-09, room x4.3
+N 64 k 1.15 mt 173.18 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: STAYS 25.03 | share in Higgs 3.7e-08, in dark wave 7.4e-09, room x4.3
+N 64 k 1.30 mt 172.52 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: STAYS 25.03 | share in Higgs 4.6e-08, in dark wave 7.4e-09, room x4.3
+N 64 k 1.30 mt 172.85 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: STAYS 25.03 | share in Higgs 4.5e-08, in dark wave 7.4e-09, room x4.3
+N 64 k 1.30 mt 173.18 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: STAYS 25.03 | share in Higgs 4.5e-08, in dark wave 7.4e-09, room x4.3
+N 64 k 1.50 mt 172.85 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: STAYS 25.03 | share in Higgs 7.3e-08, in dark wave 7.4e-09, room x4.3
+N 64 k 1.60 mt 172.19 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: STAYS 25.03 | share in Higgs 1.1e-07, in dark wave 7.4e-09, room x4.3
+N 64 k 2.00 mt 171.86 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: FALLS 19.78 | share in Higgs 9.1e-07, in dark wave 8.6e-09, room x3.7
+N 64 k 2.00 mt 172.19 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: FALLS 19.44 | share in Higgs 6.6e-07, in dark wave 8.6e-09, room x3.7
+N 64 k 2.40 mt 172.19 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: FALLS 13.06 | share in Higgs -2.2e-05, in dark wave 1.0e-08, room x3.0
+N 64 k 3.00 mt 171.86 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: FALLS 12.44 | share in Higgs 1.4e-06, in dark wave 1.2e-08, room x2.9
+N 64 k 4.00 mt 171.86 al 0.1180 seed 2 L 20 mixed 90 parts 4 waves to 8: FALLS 11.22 | share in Higgs 1.7e-06, in dark wave 1.2e-08, room x2.8

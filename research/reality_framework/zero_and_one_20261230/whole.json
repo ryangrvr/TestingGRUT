@@ -244,7 +244,7 @@
    ]
   },
   {
-   "link": "What compares yardsticks does not act on matter or light, and has a weight",
+   "link": "The lengthwise twist does not act on matter or light, and has a weight that is always positive",
    "origin": "follows",
    "holds": true,
    "read": [
@@ -252,7 +252,28 @@
     0.0,
     0.0,
     "True",
-    "2*g**2*k/(3*k"
+    "True",
+    "True",
+    3.0
+   ]
+  },
+  {
+   "link": "The law of gravity and Higgs relation is two squares with six numbers, and the size of the Higgs relation is in it",
+   "origin": "follows; the numbers are put in",
+   "holds": true,
+   "read": [
+    6.0,
+    "True",
+    2.64e-33
+   ]
+  },
+  {
+   "link": "No meeting of two parts of matter changes the number of quarks or of light parts: a neutrino is not its own opposite",
+   "origin": "follows from \"no yardstick\" and the simplest form",
+   "holds": true,
+   "read": [
+    "True",
+    "breaks"
    ]
   },
   {
@@ -261,8 +282,31 @@
    "holds": true,
    "read": [
     6.92e-06,
-    0.0145,
-    2e-13
+    1.8e-09,
+    2030.0,
+    2e-09
+   ]
+  },
+  {
+   "link": "The swing falls apart into the Higgs relation and the dark wave: heat and kinds of neutrinos hang on one number k",
+   "origin": "follows",
+   "holds": true,
+   "read": [
+    "(6*k",
+    1.127,
+    40000000000.0,
+    3.106,
+    3.758
+   ]
+  },
+  {
+   "link": "The Higgs relation survives the burst if k is not too large (coarse grid here, the finer one in SHAKE.md)",
+   "origin": "calculated, not proved",
+   "holds": true,
+   "read": [
+    "STAYS",
+    "FALLS",
+    6.8e-09
    ]
   },
   {
@@ -309,16 +353,16 @@
   },
   {
    "link": "The history as one calculation",
-   "origin": "mixed piece, heat, dark weight put in",
+   "origin": "mixed piece, k, dark weight put in",
    "holds": true,
    "read": [
-    0.97141,
-    0.97141,
-    0.00493326,
-    3.044,
-    0.262342,
-    1.04393,
-    13.6556
+    0.971503,
+    0.971503,
+    0.00491841,
+    3.1058,
+    0.257964,
+    1.03968,
+    13.7098
    ]
   },
   {
@@ -329,6 +373,7 @@
     4.0,
     1.0,
     3.0,
+    1.0,
     2.0,
     2.0
    ]
@@ -338,21 +383,13 @@
    "origin": "within 3 sigma",
    "holds": false,
    "read": [
-    0.962885
-   ]
-  },
-  {
-   "link": "OPEN: how large the Higgs relation is (246 GeV)",
-   "origin": "within 1 in 100",
-   "holds": false,
-   "read": [
-    3e-12
+    0.962921
    ]
   }
  ],
  "caught": [
-  604,
-  604
+  672,
+  672
  ],
  "reviewer": [
   true,
