@@ -62,7 +62,7 @@
 - **[When each part comes into play](MAP.md)** is another matter than where it comes from. *One rule gives it for all parts, and all eight times that are known fit*
 - [Comparing takes time](COMPARE.md)
 - **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's.** *[Our places obey it](JOINED.md) for the world as a whole, and [a star bends them just as he says:](STAR.md) light by 1.751", Mercury by 42.98", from carried facts alone*
-- **[Space is how matter here is related to matter there.](WEAVE.md)** Whoever knows the relations knows space and time, around a star too. *Why the relations are such that there is a near and a far, is open*
+- **[Space is how matter here is related to matter there.](WEAVE.md)** Whoever knows the relations knows space and time, around a star too. *And [near, far and three directions](ENDLESS.md) come from one fact times itself without end: 1 = 1 × 1 × 1 × …, for empty space. Why it bends, does not follow from that*
 - **[Facts stay](ONE_PASS.md#1-can-light-come-back)** when word of them has gone out on light. *In our world it cannot come back*
 
 ## 4. What it forbids

@@ -90,6 +90,8 @@
 
 **And one can say how much is missing.** *In the relations of 1,000 things one can choose 500,000 numbers. A space of so many places has about 6,000.* **So something has to choose, and 1 = 1 × 1 does not choose enough.**
 
+> **Later the same day: [1 = 1 × 1 × 1 × … does, for empty space.](ENDLESS.md)** *Near and far and three directions come from one fact times itself without end*
+
 ## 8. What is needed now
 
 > **A law that says which relations there are, so that near and far come from it, and three directions, without anybody mentioning a place.**
@@ -113,6 +115,6 @@
 | What is a step? | *How two states differ* | **How matter here is related to matter there** |
 | Who carries it where there is nothing? | *A life of its own* | **The lowest state of matter** |
 | How much star there is | *Put in* | **What is in it** |
-| Why there is a near and a far | *From the sixth look, one place at a time* | **Open. This is the question now** |
+| Why there is a near and a far | *From the sixth look, one place at a time* | **Open. This is the question now** *([Answered](ENDLESS.md) for empty space)* |
 
 **B/C stands, with zero confirmed novel predictions.**
