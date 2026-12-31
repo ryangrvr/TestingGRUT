@@ -92,8 +92,8 @@
 **Could matter say by itself how facts are to be compared?** *I have tried it:*
 
 - *If the states are the same everywhere and only turned, nothing is left over after a circle.* **One set of facts for all is never gravity**
-- *If they differ from place to place, there is something left over.* **With four states at each place one can make every kind of bending, and we have sixteen**
-- **But outside of a star there is no matter, and so nobody who could say it.** *And there the light is bent*
+- *If they differ from place to place, there is something left over.* ~~**With four states at each place one can make every kind of bending, and we have sixteen**~~ *[Wrong:](#12-after-the-reviewers-check) with the states that can be at a place it does not work, no matter how many*
+- **But outside of a star there is no matter, and so nobody who could say it.** *And there the light is bent* *(Later: [the lowest state of matter is there](WEAVE.md) as well)*
 
 **So the comparing has a life of its own, as light has.** *It starts at matter and goes on where there is none.*
 
@@ -133,5 +133,21 @@
 | That gravity attracts, and how strongly | *Put in* |
 
 > **GRUT now builds Einstein's gravity all the way to the star.** *It gives the same as his, and says nothing that he did not.*
+
+## 12. After the reviewer's check
+
+*The same day.* The reviewer has gone through it [in](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8252114545) [four](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8252126229) [notes,](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8252143920) [and](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8252160125) I have calculated all of it again. Program: [star_check](star_check.py)
+
+| | |
+|---|---|
+| **Light and Mercury** | *Come out by another way as well: 1.7512" and 42.981"* |
+| **"Four states are enough"** | **Wrong.** *I had taken states that belong to no place. Those that are at a place fix only 6 of the 10 turnings and one direction of a step, no matter how many there are. My second mistake: the bending that I had aimed at was not one that can exist* |
+| **Two facts carried together** | *One fact can be carried along light. Two that are tied cannot both be carried without change, or they would have to stand still.* **What changes on the way is just the tie times the partner. That is [our law of motion:](MOTION.md#6-how-something-rests) they turn into each other.** *I had left this out; it does not change the path. That both go the same way, I have put in* |
+| **"Any circle"** | *Holds in the space like a ball. In a space that is joined to itself in another way, [as in the order of the owner,](ORDER.md) it holds only for circles that one can draw together* |
+| **Is there another law that a star does not notice?** | *Of the laws of this simplest kind: none. If one also allows a law that divides by the size of a piece of space, there is one, with one more wave.* **So "as simple as possible" is a real choice** |
+| **Is it found exactly once around a star?** | *Yes, if one counts what falls into the star* |
+| **Is it a test of GRUT?** | *No. The two numbers show that I have calculated right with Einstein's law. They do not show that GRUT is right* |
+
+**And something for the [dark matter:](DARK.md)** *around something round, empty space alone cannot hold the stars of a galaxy at their speed.* At twice the distance they are slower by at least 29 in 100, and in nature they are not. **So empty round space is not the dark matter.**
 
 **B/C stands, with zero confirmed novel predictions.**
