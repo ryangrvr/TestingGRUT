@@ -35,6 +35,8 @@
 | **5** | The other two numbers have a meaning | **Passed.** *And it is simpler than I had thought* |
 
 > **By the rule written down before: the mirror image is settled. There is none.**
+>
+> *Added the same day:* **[under the condition that at a place there is only what is made of its two facts.](MOTION.md#7-corrections-from-the-reviewer)**
 
 ## 3. What the other two numbers are
 
@@ -69,7 +71,7 @@ A state has four numbers, and a place is a pair of facts. **Only what is made of
 - **[A place is where two such facts cross](PLACES.md#3-what-is-a-place)**
 - **Its spin always lies along its path, and always the same way round.** *Checked for 200 facts.* Neutrinos are like that in nature
 - *A fact that is more inside than outside is nowhere*
-- **Two opposite facts meet at one place and part again, and their middle stays where it was.** *That is how something could rest:* two that always move, tied together. **For it to stay together they have to be turned round again and again, and I have not calculated that**
+- **Two opposite facts meet at one place and part again, and their middle stays where it was.** *That is how something could rest:* two that always move, tied together. **For it to stay together they have to be turned round again and again, and I have not calculated that** *(Later the same day: [now I have.](MOTION.md#6-how-something-rests))*
 
 **And light never comes back.** *From the endless past to the endless future it gets just halfway around this space, never further.* [That facts stay because they cannot be caught](ONE_PASS.md#1-can-light-come-back) had rested on measured numbers. **In our own space it is always so.**
 

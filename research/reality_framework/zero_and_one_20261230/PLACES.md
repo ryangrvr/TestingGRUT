@@ -78,6 +78,8 @@
 | Size of space | 3.76 | 1.54 | **1** | 1.54 | 3.76 |
 
 > **A space that is smallest in the middle, grows away from it on both sides of time, and speeds up for ever.**
+>
+> *Corrected the same day:* **[this holds if a change is something that acts,](MOTION.md#7-corrections-from-the-reviewer) and every observer has a middle of his own.**
 
 **That is the owner's picture:** *time goes outward from a beginning.* [We had it once already](ONE_PASS.md#2-does-expansion-give-time-its-direction) for what things know of each other. **Now space does it too.** And it is 0 = 1 − 1 once more: one middle, and two times that go away from it.
 
