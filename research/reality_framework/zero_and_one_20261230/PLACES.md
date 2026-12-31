@@ -87,11 +87,11 @@
 
 ## 6. What must be said against it
 
-- **Matter comes out twice.** *At a place the four numbers of a state fall into two and two, and the second pair is the mirror image of the first.* If both are things, there would be to each electron a second one on which the weak force acts the wrong way round. **Nobody has seen that.** *There is a way out that Penrose took: the four numbers do not say what something is, but where it is and which way it goes.* **I have not shown that it works for us. That is now the most important question**
+- **Matter comes out twice.** *At a place the four numbers of a state fall into two and two, and the second pair is the mirror image of the first.* If both are things, there would be to each electron a second one on which the weak force acts the wrong way round. **Nobody has seen that.** *There is a way out that Penrose took: the four numbers do not say what something is, but where it is and which way it goes.* **I have not shown that it works for us. That is now the most important question.** *Later the same day:* **[settled. There is no mirror image. The other two numbers are the distance.](MIRROR.md)**
 - **The size hangs on a choice.** With the sixth look comes an eleventh change. *If one takes that one, no space comes out at all, and with both together not either.* I have taken the tenth. **It is the only one that gives a space, but that I know only afterwards**
 - **That the sixth look means places** and not two families is a choice as well, as with [spin](SPIN.md#5-what-i-had-to-choose)
 - **The mathematics is known.** *It is [Penrose's](https://arxiv.org/abs/1712.02196) from 1967, and [that a space which speeds up](https://arxiv.org/abs/1505.06123) belongs to one such size is known too.* What is ours is that it comes from one more look
-- **Nothing moves yet.** *The places are there, but not what is at them,* and not how something gets from one to the next
+- **Nothing moves yet.** *(Later the same day: [it does, with the speed of light.](MIRROR.md#5-something-moves))* *The places are there, but not what is at them,* and not how something gets from one to the next
 - *The reviewer asked for more:* an answer of things to each other that one can **measure.** **We have the relation between places, but not how it shows itself**
 
 ## 7. Look by look

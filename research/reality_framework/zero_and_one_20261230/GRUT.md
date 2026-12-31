@@ -37,7 +37,7 @@
 | 11 | The first eight parts stay apart from what comes after |
 | 12 | [The two copies at the fifth look are spin](SPIN.md#5-what-i-had-to-choose) and not two families |
 | 13 | [The sixth look means places,](PLACES.md#6-what-must-be-said-against-it) and the tenth change gives them their size |
-| 14 | Carriers and matter move from place to place |
+| 14 | [At a place is what is made of its two facts](MIRROR.md#3-what-the-other-two-numbers-are) |
 
 ## 3. What follows
 
@@ -48,7 +48,7 @@
 | Three times | 8 | [Color, and charges in thirds](CHARGES.md) | Yes |
 | Four times | 16 | [The second half of matter, the weak force, exactly twelve carriers, all charges, the Higgs relation, left and right](SECOND_HALF.md) | Yes |
 | Five times | 32 | [Spin, three directions of space, and time with them](SPIN.md) | Yes |
-| Six times | 64 | [Places, and a space that grows and speeds up](PLACES.md) | Yes. *But matter then comes with a mirror image, and that has not been seen* |
+| Six times | 64 | [Places, and a space that grows and speeds up.](PLACES.md) [Things that are at one place at a time and move with the speed of light](MIRROR.md) | Yes |
 
 **And besides**
 
@@ -66,6 +66,7 @@
 | [Four neutrons that decay without neutrinos](SIGN.md#4-what-this-decides) | 30 December | *It leaves it open* |
 | [A second weak force, however heavy](SECOND_HALF.md#5-the-neutrino) | 30 December | *It does not have one* |
 | **[Two masses that cannot be tied to each other by gravity alone](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026)** | 31 December | *Most expect it, but it is open.* It can be tested |
+| [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
 
 > **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for the usual theory with such neutrinos says the same.*
@@ -88,7 +89,7 @@
 
 ## 7. What comes next
 
-**The most important question is now: [what is at the places?](PLACES.md#6-what-must-be-said-against-it)** *If each kind of matter has a mirror image there, this form is wrong.*
+**The most important question is now how something rests, and how a force gets from one place to another.** *[What is at the places](MIRROR.md) is settled: one family, without a mirror image.*
 
 **One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* *The mixing of the families was a hope, and [it has failed.](COMPARE.md#1-what-falls)* **Two of our statements are open and can be decided by experiment:** that a neutrino is not its own opposite, and [that gravity can tie two things together.](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026) *Many others say the same. So they can refute us, but hardly prove us right.*
 
