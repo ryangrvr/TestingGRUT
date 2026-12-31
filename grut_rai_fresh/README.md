@@ -9,6 +9,7 @@
 - Charge, a force that reaches far and light matter come out, on networks that stand still.
 - The three do not yet work together. On a network that stands still, gravity fails as soon as matter is active. On one that is built anew it can live with one kind of matter, and in small worlds it freezes with 24.
 - **The builder has set the network form aside** and works on [a law of the beginning](https://github.com/ryangrvr/TestingGRUT/tree/claude/zero-and-one-20261230/research/reality_framework/zero_and_one_20261230). It gives one conditional prediction that can fail: color 0.964 and ripples 0.0025 in the oldest light. [Audit](../research/overlooked_audit_20261230/AUDIT_ZERO_AND_ONE.md). *Known theories give the same numbers.*
+- **31 December: this draft still describes the older form.** The newer law has one line for gravity, the beginning and the dark matter. [The direction for it](../research/direction_20261231/DIRECTION.md) says what has to pass before it is frozen as GRUT 1.0. *This copy will then be rebuilt from exactly that.*
 - GRUT has no confirmed prediction.
 
 | Read | For |
