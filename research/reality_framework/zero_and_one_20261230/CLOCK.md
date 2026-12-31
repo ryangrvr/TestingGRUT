@@ -36,9 +36,11 @@
 
 *3 is one space with its time. 6 are two of them, and 9 are three.*
 
-> **If the masses of the families line up, each family has a space and a time of its own. If they do not line up, there is exactly one for all.** *It is the mixing that holds them together.*
+> ~~**If the masses of the families line up, each family has a space and a time of its own. If they do not line up, there is exactly one for all.** *It is the mixing that holds them together.*~~
+>
+> **[Withdrawn the same day.](COMPARE.md#1-what-falls)** *The count depends on how one writes the families down. What holds them together is a carrier that acts on all of them.*
 
-*In nature they do not line up:* a down quark and a strange one mix, and neutrinos do as well. **If one family did not mix, it would have a space of its own.**
+*In nature they do not line up:* a down quark and a strange one mix, and neutrinos do as well. ~~**If one family did not mix, it would have a space of its own.**~~
 
 **How much is that worth?** *It is a thought that I like, and a calculation that is right. But:*
 

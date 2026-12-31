@@ -51,6 +51,7 @@
 **And besides**
 
 - **[Time only grows](TIME.md)** if facts stay. *It begins with [two facts that differ](CLOCK.md#1-time-begins-with-two-facts)*
+- **[Comparing takes time,](COMPARE.md)** and only in three directions of space does it grow just like the distance
 - **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's**
 - **[Facts stay](ONE_PASS.md#1-can-light-come-back)** when word of them has gone out on light. *In our world it cannot come back*
 
@@ -61,6 +62,7 @@
 | **[A neutrino that is its own opposite](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)** | 30 December | *It leaves it open.* It is being looked for |
 | [Four neutrons that decay without neutrinos](SIGN.md#4-what-this-decides) | 30 December | *It leaves it open* |
 | [A second weak force, however heavy](SECOND_HALF.md#5-the-neutrino) | 30 December | *It does not have one* |
+| **[Two masses that cannot be tied to each other by gravity alone](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026)** | 31 December | *Most expect it, but it is open.* It can be tested |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
 
 > **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for the usual theory with such neutrinos says the same.*
@@ -83,6 +85,6 @@
 
 ## 7. What comes next
 
-**One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* The best place to look is where the assumptions do something that the usual theory leaves open: **that all matter is tied together by one relation, and that one shared space needs [masses that do not line up.](CLOCK.md#2-three-families-in-one-space)**
+**One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* *The mixing of the families was a hope, and [it has failed.](COMPARE.md#1-what-falls)* **Two of our statements are open and can be decided by experiment:** that a neutrino is not its own opposite, and [that gravity can tie two things together.](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026) *Many others say the same. So they can refute us, but hardly prove us right.*
 
 **B/C stands, with zero confirmed novel predictions.**
