@@ -128,7 +128,7 @@
 
 ![GRUT against the oldest light in the sky](sky_grut_burst.png)
 
-*(Drawn with a slant of 0.965. With 0.961 or 0.970 one could not tell the difference by eye.)*
+*(With the slant put in.)*
 
 ## 8. What is needed for a full theory
 
@@ -154,6 +154,6 @@
 
 ## 10. What comes next
 
-**1. Dark matter.** *It is five sixths of all matter, and our list of parts is complete. So either it is made of what we have, or the list is wrong.* **2. What prefers one side.** *Both the matter that is left over and the three families may hang on it: [a difference between matter and its opposite needs at least three.](MATTER.md)* **3. A beginning that fits.** *It must give a slant between 0.965 and 0.978, and hardly any ripples, since [our idea of room](ROOM.md#5-which-gravity) says that they are weak.*
+**1. Dark matter.** *It is five sixths of all matter, and our list of parts is complete. So either it is made of what we have, or the list is wrong.* **2. What prefers one side.** *Both the matter that is left over and the three families may hang on it: [a difference between matter and its opposite needs at least three.](MATTER.md)* **3. A beginning that fits.** *It must give a slant of about 0.97, and no more than 3.04 to 3.1 kinds of neutrinos, [and it must work with the gravity that our idea of room chooses.](ROOM.md#5-which-gravity)*
 
 **B/C stands, with zero confirmed novel predictions.**

@@ -57,4 +57,4 @@ if len(sys.argv)>2:
     o+=f'<polyline fill="none" stroke="{B}" stroke-width="2.5" points="'+' '.join(f'{X(i+2):.1f},{Yv(v):.1f}' for i,v in enumerate(c['cl']) if 28<=i<2496)+'"/>'
     for l,y,e in zip(c['l'],c['y'],c['e']):
         if l<=2500:o+=f'<line x1="{X(l):.1f}" x2="{X(l):.1f}" y1="{Yv(y-e):.1f}" y2="{Yv(y+e):.1f}" stroke="{ink}" stroke-width="1"/><circle cx="{X(l):.1f}" cy="{Yv(y):.1f}" r="2" fill="{ink}"/>'
-    lx=W-Rr-330;o+=f'<circle cx="{lx}" cy="84" r="3" fill="{ink}"/>'+T(lx+14,89,'Measured by the Planck satellite','s')+f'<line x1="{lx-12}" x2="{lx+6}" y1="110" y2="110" stroke="{B}" stroke-width="2.5"/>'+T(lx+14,115,'Calculated with GRUT, slant not adjusted','s');page('sky',W,H,o)
+    lx=W-Rr-330;o+=f'<circle cx="{lx}" cy="84" r="3" fill="{ink}"/>'+T(lx+14,89,'Measured by the Planck satellite','s')+f'<line x1="{lx-12}" x2="{lx+6}" y1="110" y2="110" stroke="{B}" stroke-width="2.5"/>'+T(lx+14,115,'Calculated with GRUT','s');page('sky',W,H,o)
