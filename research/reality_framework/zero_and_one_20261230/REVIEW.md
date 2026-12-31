@@ -48,7 +48,7 @@ I have written that [the overload is the blank beginning.](BECOMING.md#4-the-ove
 | Measured, with our number of neutrinos | ~~0.0025 ± 0.0011~~ **0.0022 ± 0.0013** |
 | *[By the surveyors themselves,](https://arxiv.org/abs/2607.27410) July 2026* | 0.0021 ± 0.0011 |
 
-*More than zero is a saddle, less than zero is a ball.* **Ours has to be a ball.** *It follows if all places of the sixth look belong to the world. A flat or a saddle-shaped world would be only a part of them, with an edge.*
+*More than zero is a saddle, less than zero is a ball.* **Ours has to be a ball.** *It follows if all places of the sixth look belong to the world. A flat or a saddle-shaped world would be only a part of them, with an edge.* *(Later the same day: [in time the world does not fill them,](CAPACITY.md#9-the-other-points-of-the-reviewer) so for space it is an assumption.)*
 
 > **Space is not bent like a saddle.** *(Written down on 31 December 2026.)* **If the bend is confirmed on the other side, GRUT is wrong in this form.**
 
@@ -69,7 +69,7 @@ I have written that [the overload is the blank beginning.](BECOMING.md#4-the-ove
 
 - **If everything were equally possible, nothing would ever happen.** *No law can change what is the same in every respect.* So [my sentence](BECOMING.md#4-the-overload) that overload and blank are the same **is right for the kinds and wrong for the whole**
 - **With empty room it works, and just as the owner has said:** *there is an overload, then comes room, and only then something can be noticed.* A force that only turns the kinds cannot be noticed even now. *One that ties them to the room can*
-- *The number 3.18 is not touched by it.* **But one assumption says more than before: the room begins empty.** *Why, I do not know*
+- *The number 3.18 is not touched by it.* **But one assumption says more than before: the room begins empty.** *Why, I do not know* *(Later the same day: **[now I do.](CAPACITY.md#5-where-it-comes-from)** It need not be empty, only something has to be unused, and each look brings that with it. The number has fallen.)*
 
 ## 5. The growth of empty space
 
@@ -100,7 +100,7 @@ I have written that [the overload is the blank beginning.](BECOMING.md#4-the-ove
 
 | Statement of GRUT that is being measured | Off by |
 |---|---:|
-| 3.18 kinds of neutrinos | 2.8 sigma |
+| ~~3.18 kinds of neutrinos~~ *[withdrawn](CAPACITY.md#7-why-the-number-falls)* | 2.8 sigma |
 | Space is not a saddle | ~~2.3~~ 1.7 sigma |
 | The growth of empty space never changes | 2.4 to 4.2 sigma |
 

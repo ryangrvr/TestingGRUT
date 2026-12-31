@@ -122,7 +122,7 @@
 2. **Why matter was left over.** *[Our parts prefer neither side](MATTER.md)*
 3. **Dark matter.** *Five sixths of all matter, and I had not said a word about it*
 4. The numbers
-5. Something new that turns out to be right. *There is now [a number of our own, 3.18,](DARK.md#4-the-number-of-neutrinos) and the measurements speak rather against it*
+5. Something new that turns out to be right. *There is now [a number of our own, 3.18,](DARK.md#4-the-number-of-neutrinos) and the measurements speak rather against it* *([withdrawn the same day](CAPACITY.md#7-why-the-number-falls))*
 
 ## 8. Dark matter *(written down on 31 December 2026)*
 

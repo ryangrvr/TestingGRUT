@@ -24,6 +24,8 @@
 
 ## 2. What is missing
 
+*Added the same day:* **[the real history fills only 8 in 100 of the time that our empty space has.](CAPACITY.md#9-the-other-points-of-the-reviewer)** *At each moment space can be the whole ball, but that is assumed.*
+
 **A star bends our places themselves, and I cannot yet say how.** *This is a known and hard question.* Penrose has found in 1976 how places of this kind bend, but only for waves that turn one way. **[For the other way](https://arxiv.org/abs/1704.07464) there are [proposals,](https://arxiv.org/abs/2104.07031) and it is not a finished chapter.**
 
 *For the bending by the sun and for the path of Mercury we therefore use the [law](GRAVITY.md#4-the-law) alone, and not the places.*

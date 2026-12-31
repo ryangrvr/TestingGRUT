@@ -116,7 +116,7 @@
 
 *The usual theory needs the same ones.* **The number of neutrinos is not in the list, because GRUT says it.**
 
-> **Corrected the same day: [there are 35.](REVIEW.md#3-the-shape-of-space)** *I had forgotten how large the whole is.*
+> **Corrected the same day: [there are 35.](REVIEW.md#3-the-shape-of-space)** *I had forgotten how large the whole is.* **And then 36:** *[how much of the first energy was in matter](CAPACITY.md#7-why-the-number-falls) has to be put in as well, so GRUT does not say the number of neutrinos.*
 
 ## 7. So is it a working theory now?
 
@@ -132,7 +132,7 @@
 
 **Where it can fail:**
 
-1. **The number of neutrinos turns out to be 3.04 and not 3.18.** *This is the most likely one, and it is being measured now*
+1. ~~**The number of neutrinos turns out to be 3.04 and not 3.18.** *This is the most likely one, and it is being measured now*~~ *[Withdrawn:](CAPACITY.md#7-why-the-number-falls) our assumptions do not fix it*
 2. A particle of dark matter is found. *There is [one possible event](WORKING.md#8-dark-matter-written-down-on-31-december-2026)*
 3. A neutrino is its own opposite
 4. A second weak force, or mirror matter, is found

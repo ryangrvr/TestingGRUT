@@ -71,7 +71,7 @@
 
 **And there is exactly one state that prefers nothing: this one.** *In it no part knows anything of another.* **So the overload is the [blank beginning](ONE_PASS.md#2-does-expansion-give-time-its-direction) that I had assumed.** *Too much to tell anything apart is the same as nothing.* I had not seen that these are two words for one thing. *(Narrowed the same day: [this holds for the kinds. The room has to begin empty,](REVIEW.md#4-what-the-overload-can-be) or nothing would ever happen. And that no force can be noticed [does not by itself make all kinds equal.](NEUTRINOS.md#3-is-it-forced))* **It is what the owner had said at the start: nothing is infinite without order.**
 
-*It has a consequence that can be measured:* **[the number of kinds of neutrinos has to be 3.18,](DARK.md#4-the-number-of-neutrinos)** and that does not look good.
+*It has a consequence that can be measured:* **[the number of kinds of neutrinos has to be 3.18,](DARK.md#4-the-number-of-neutrinos)** and that does not look good. *([Withdrawn the same day:](CAPACITY.md#7-why-the-number-falls) it needs one more assumption.)*
 
 ## 5. How it goes away
 

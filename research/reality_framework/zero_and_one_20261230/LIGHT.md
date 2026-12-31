@@ -56,6 +56,7 @@
 ## 4. What must be said against it
 
 - *All these laws are known.* **New for us is that they need not be put in**
+- *Added:* **[it holds for each force by itself.](CAPACITY.md#9-the-other-points-of-the-reviewer)** *How the forces act together with the Higgs relation and with gravity could be more complicated, and there we take the simplest form*
 - **The condition is a choice:** that the law is as simple as can be. *Others would act only over the shortest distances*
 - How strong the three forces are, it does not say
 - *It is still the law of one thing after another, and not of many at once*

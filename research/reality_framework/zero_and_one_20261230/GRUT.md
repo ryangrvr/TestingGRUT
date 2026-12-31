@@ -19,7 +19,7 @@
 | 3 | It acts on itself | after = change × before. *[That is how three facts hang together](THREE.md#our-rule-no-longer-has-to-be-put-in)* |
 | 4 | It tells itself from its opposite, everywhere in the same way | One sign for all |
 | 5 | What keeps the sign acts | Changes become carriers of forces |
-| 6 | Something stays the same, **under as many carriers as possible** | |
+| 6 | Something stays exactly the same, *[also when it is compared with itself,](CAPACITY.md#9-the-other-points-of-the-reviewer)* **under as many carriers as possible** | |
 | 7 | Nothing comes from outside | No other parts, no measure, and nobody who says what "now" is |
 
 **From known physics**
@@ -28,7 +28,7 @@
 |---|---|
 | 8 | Quantum theory, with one and the same *i* [for all changes](COMMON.md#the-ninth-change-has-a-better-reason) |
 | 9 | All observers are equal. *What all changes leave alone is how observers can differ* |
-| 10 | [A blank beginning.](ONE_PASS.md#2-does-expansion-give-time-its-direction) *[All kinds are equally there,](BECOMING.md#4-the-overload) and [the room is empty](REVIEW.md#4-what-the-overload-can-be)* |
+| 10 | [A blank beginning.](ONE_PASS.md#2-does-expansion-give-time-its-direction) *[All kinds are equally there.](BECOMING.md#4-the-overload) That something is unused need not be assumed: [each look brings it along](CAPACITY.md#5-where-it-comes-from)* |
 
 **Chosen, and not derived**
 
@@ -58,6 +58,7 @@
 - **[A thing is found exactly once on every cut, and so is every combination of things.](MOTION.md)** From this comes **the law of motion** for matter. *It also says in what form forces and mass can act on it: just as they do*
 - **[Each force has just one law,](LIGHT.md)** the known one, and **the sum of all charges in the world is zero**
 - **[A place is a pair of facts,](PLACES.md#3-what-is-a-place)** and two places are compared by comparing two pairs
+- **[The parts can never come to know more of each other than there was unused capacity,](CAPACITY.md#3-the-law-of-unused-capacity)** and each look brings one unused question with it
 - **[When each part comes into play](MAP.md)** is another matter than where it comes from. *One rule gives it for all parts, and all eight times that are known fit*
 - [Comparing takes time](COMPARE.md)
 - **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's.** *[Our places obey it](JOINED.md) for the world as a whole. For a single star that is not shown*
@@ -85,7 +86,7 @@
 
 **And the beginning: [everything is equally there.](BECOMING.md#4-the-overload)** *[What each piece means and where it comes from.](COMPLETE.md#5-the-theory-in-one-line)* It is the line of the usual theory with such neutrinos. **With GRUT each piece has a reason, and in the beginning it says something of its own.**
 
-*[35 numbers](COMPLETE.md#6-the-numbers-that-it-cannot-say) have to be put in, as in the usual theory.*
+*[36 numbers](COMPLETE.md#6-the-numbers-that-it-cannot-say) have to be put in, one more than in the usual theory.*
 
 ## 6. Does it fit reality?
 
@@ -95,7 +96,7 @@
 
 **[Twelve things that have been measured, all twelve right:](WORKING.md#5-reality-twelve-of-twelve)** from the color of hydrogen and the helium of the early world to the path of Mercury. *With 17 numbers put in that GRUT cannot say, just as the usual theory needs them. The laws are the known ones, so this shows that nothing is lost, and no more.*
 
-**And one number of its own, different from the usual one:** *[the number of kinds of neutrinos is 3.18 and not 3.04,](DARK.md#4-the-number-of-neutrinos) because in the overload everything was equally there.* **Measured is 2.99 ± 0.07. That is 2.8 sigma off, and so in danger.** *[It is a floor:](NEUTRINOS.md) at least 3.18, if all kinds were equally there. In our own test it is 1.5 sigma off.*
+**It has no number of its own.** *For one day we thought that 3.18 kinds of neutrinos was one. [It has been withdrawn:](CAPACITY.md#7-why-the-number-falls) our assumptions allow everything between 3.04 and 3.24.* Measured is 2.99 ± 0.07.
 
 ## 7. What it does not say
 

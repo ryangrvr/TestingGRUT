@@ -41,7 +41,7 @@
 
 **First: which changes may act on sixteen?** Our first demand says that something joined with something never gives nothing. *Then there are exactly nine:* the eight that we had, **and a single one from outside.** All others can give nothing. *(Corrected the same day: ["never nothing" alone is not enough for that.](COMMON.md#the-ninth-change-has-a-better-reason) It also takes that all changes share one i.)* **So nothing has to be chosen by hand,** and all ten ways of carrying things around survive, with the electric charge.
 
-**Second: the forces.** Of the nine, those act that keep the sign. *There are three, and one of them is the new one.* From this come fifteen carriers. Then the demand that something stays the same: **at most twelve can leave a state alone. They are the three forces of nature.**
+**Second: the forces.** Of the nine, those act that keep the sign. *There are three, and one of them is the new one.* From this come fifteen carriers. Then the demand that something stays the same: **at most twelve can leave a state alone. They are the three forces of nature.** *(Made exact on 31 December: [it has to stay the same also when it is compared with itself,](CAPACITY.md#9-the-other-points-of-the-reviewer) or it would be thirteen.)*
 
 | | y | Electric charge |
 |---|---:|---:|

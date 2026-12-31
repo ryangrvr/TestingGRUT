@@ -36,7 +36,9 @@
 
 ## 2. The verdict
 
-> **By the rule written down before: 3.18 is a floor.** *At least 3.18, and up to 3.22 if the world began very hot.* **Against the best measurement it is in danger, as before.**
+> ~~**By the rule written down before: 3.18 is a floor.** *At least 3.18, and up to 3.22 if the world began very hot.* **Against the best measurement it is in danger, as before.**~~
+>
+> **Withdrawn the same day.** *The reviewer has shown that "all kinds were equally there" leaves open how much of the energy was in light. Then the number can be anything between 3.04 and 3.24.* **[It is not forced, and "GRUT's own number" is withdrawn.](CAPACITY.md#7-why-the-number-falls)**
 
 **And one thing is weaker than I had said:** *the number does not follow from the forces being unnoticeable. It follows from the sentence that all kinds were equally there, and that sentence is assumed.*
 
@@ -75,10 +77,10 @@
 | | Measured | Ours is off by | The usual one by |
 |---|---:|---:|---:|
 | Oldest light by Planck, and galaxies | 3.07 ± 0.17 | 0.7 sigma | 0.1 |
-| **The same with [helium](https://arxiv.org/abs/2601.22238)** | **3.06 ± 0.08** | **1.5 sigma** | 0.1 |
+| **The same with [helium](https://arxiv.org/abs/2601.22238)** | ~~3.06 ± 0.08~~ **[2.98 ± 0.09](CAPACITY.md#8-measured-again)** | ~~1.5~~ **2.4 sigma** | 0.7 |
 | *[All together, by others](https://arxiv.org/abs/2603.13226)* | *2.990 ± 0.070* | ***2.8 sigma*** | *0.8* |
 
-**In my own test 3.18 stands.** *What speaks against it comes from what I do not have in it:* the newer telescopes at the south pole and in Chile, and heavy hydrogen. **The better measurement counts, and that is the last row.** *It allows only as much as 0.107 more than the usual, and we need at least 0.14.*
+~~**In my own test 3.18 stands.**~~ *(Wrong: I had compared two different measures of helium.)* *What speaks against it comes from what I do not have in it:* the newer telescopes at the south pole and in Chile, and heavy hydrogen. **The better measurement counts, and that is the last row.** *It allows only as much as 0.107 more than the usual, and we need at least 0.14.*
 
 *To be fair to both:* in every row the usual number is closer.
 
@@ -96,6 +98,6 @@
 |---|---|
 | Is 3.18 forced? | **By what we assume, yes. It is a floor.** *By the forces alone, no* |
 | Does it fit? | **In danger, 2.8 sigma.** *In my own test 1.5* |
-| Is it still ours? | **Yes.** *And now it is clear what falls with it* |
+| Is it still ours? | ~~**Yes.**~~ **[No](CAPACITY.md#10-where-it-stands)** |
 
 **B/C stands, with zero confirmed novel predictions.**
