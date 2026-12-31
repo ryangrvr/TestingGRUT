@@ -248,6 +248,8 @@ Not every change can pass on a force. Only those that keep the sign can, and the
 
 Count them with their colors: sixteen kinds, one family.
 
+**With this look the sign is complete.** It tells matter from its opposite, and it is there one look before time begins. Among all things that turn the same way, the weak force acts on matter and not at all on its opposite. So the weak force is what can tell the two apart.
+
 Look at the fourth row. **There is a half of the neutrino that feels nothing at all.** Remember it. It will be the one part that never comes into play.
 
 ### The Higgs relation
@@ -700,7 +702,7 @@ There is a catch. The part of the world that we can see today already had about 
 
 One pair always has exactly as much matter as opposite. What if two pairs meet?
 
-GRUT's rule *after = change × before* can also be read from the other side: **two things meet, become a change, and part again as two things.** We let two pairs do that, with all nine changes. Then the balance is no longer certain:
+GRUT's rule *after = change × before* can also be read from the other side: **two things meet, become a change, and part again as two things.** We let two pairs do that, with all nine changes. How strongly they do it, the rule does not say, so the table shows the most that is possible. Then the balance is no longer certain:
 
 | | More opposite | Equal | More matter |
 |---|---:|---:|---:|
@@ -710,6 +712,14 @@ GRUT's rule *after = change × before* can also be read from the other side: **t
 The whole still prefers nothing, and each part by itself still looks completely undecided. **Two relations can have what neither has alone.**
 
 But we also looked at which changes do it. The three that keep the sign contribute nothing. **It all comes from the six that turn the sign round,** and those are just the ones that cannot act with us. If they acted today, protons would decay. And it would not be enough: each two pairs draw their own lot, plus or minus, and on the whole next to nothing would be left over. So we know now where matter could come from, but not how it did.
+
+### Does remembering decide what can happen?
+
+The sign was there before time. But when could the world begin to *remember* it? Only the weak force treats matter and its opposite differently, and it comes into play at about the 49th doubling, 10⁻³⁵ seconds after the start. **So the sign is older than the memory of it.**
+
+Does it matter whether something is remembered? It does. We let two pairs meet again, and this time it was written down in between whether each still fits to its opposite. Without a record, the chance for an imbalance was 4.7 percent. With two records it was 2.3, with eight 1.1, and with 32 it was 0.3. **In most encounters, what is watched closely changes less.** In a few it is the other way round, because memory can also prevent that something is undone.
+
+It would be a beautiful thought that the six forbidden changes are held back by nothing but memory. We tested it on the proton, and it fails. A proton could fall apart in many ways, and whoever watches such a thing makes it fall apart *faster*. So memory does not replace the rule. The six have to be forbidden.
 
 ### What the neutrinos say about this beginning
 
@@ -1089,7 +1099,7 @@ All the mathematics in this book is known, and so are all the laws. That a famil
 
 ### Who found what
 
-Several of the decisive steps were found by the project's reviewer: the rule that gives the charges, the common $i$ that singles out the nine changes, the way to places, the law of motion from "found exactly once", that a beginning needs something unused and not empty space, the state in which all sixteen kinds are equal, and that two pairs can have what one cannot. The reviewer also refuted a number of our claims, and those corrections are in this book. [The whole exchange is public.][s10]
+Several of the decisive steps were found by the project's reviewer: the rule that gives the charges, the common $i$ that singles out the nine changes, the way to places, the law of motion from "found exactly once", that a beginning needs something unused and not empty space, the state in which all sixteen kinds are equal, that two pairs can have what one cannot, and what memory does to them. The reviewer also refuted a number of our claims, and those corrections are in this book. [The whole exchange is public.][s10]
 
 ### Did we steer it?
 
@@ -1099,7 +1109,7 @@ If a theory gives the known laws from fewer and simpler assumptions, it is worth
 
 ### What comes next
 
-One of the 36 numbers has to come out by itself, without fitting. Then GRUT is better than what we have, and not just as good. Before that, GRUT needs a beginning that fits to the neutrinos and leaves matter over. There is a trace: the six changes that we forbid turn the sign round. But was there a sign to turn round, before anything could tell plus from minus? If they acted at the very beginning, matter, neutrinos and the life of the proton would all hang together. **That is a question and not an answer. A reason for it has to come from our own rules, and before anybody looks at the numbers.** And one gap has to be closed: how a single star bends our places.
+One of the 36 numbers has to come out by itself, without fitting. Then GRUT is better than what we have, and not just as good. Before that, GRUT needs a beginning that fits. What it has to do can be said exactly. The halves of the neutrinos without force must have had less than 3.6 percent of all energy, where equal shares would give 6.25. There must have been a few parts in ten billion more matter than opposite, with the same sign everywhere. **The first cannot come from a beginning that prefers nothing. So something was preferred, and we do not know what.** And one gap has to be closed: how a single star bends our places.
 
 # In the back
 
@@ -1111,7 +1121,7 @@ One of the 36 numbers has to come out by itself, without fitting. Then GRUT is b
 2. Something joined with something never gives nothing.
 3. It acts on itself: after = change × before.
 4. It tells itself from its opposite, everywhere in the same way.
-5. What keeps the sign acts.
+5. What keeps the sign acts. For several things together, the sum of their signs counts.
 6. Something stays exactly the same, also when it is compared with itself, under as many carriers as possible.
 7. Nothing comes from outside: no other parts, no yardstick, and nobody who says what "now" is.
 
@@ -1169,6 +1179,7 @@ We keep our mistakes visible, because they show how much a claim has been tested
 - That the room had to be empty at the beginning. Something had to be unused, and the look brings it along.
 - That "all kinds are equally there" has to be assumed. It follows if the one is taken as a relation.
 - That there could have been light at a beginning that prefers nothing. We had counted 45 carriers, and there are twelve.
+- That there may have been a time before the sign. The sign is complete one look before time begins.
 - That 3.18 is only 1.5 sigma off in our own test. We had compared two different measures of helium. It is 2.4.
 - That the shape of space is 2.3 sigma off. We had worked out the error too small. It is 1.7.
 
@@ -1203,6 +1214,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | Shape of space, empty room, constant growth | [Going over the textbook][p18] | `bend.py`, `arrow.py`, `weaken.py` |
 | Unused capacity, and the number of neutrinos | [What a world needs so that it can recognize itself][p20], [Does the overload force 3.18?][p19] | `capacity.py`, `helium.py`, `neutrinos.py` |
 | How one becomes sixteen, and two pairs | [A thing and its opposite][p21], [Two self-references meet][p22] | `pair.py`, `two_pairs.py` |
+| Remembering | [Does what the world remembers decide what can happen in it?][p23] | `remember.py` |
 | Questions and boxes | | `check_textbook.py` |
 
 [All of it in one place][p17]
@@ -1246,26 +1258,27 @@ Every number that we have calculated comes from a short program that anyone can 
 [s14]: https://arxiv.org/abs/1203.3551
 [s15]: https://arxiv.org/abs/2607.27410
 [s17]: https://arxiv.org/abs/2601.22238
-[p22]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
-[p21]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/PAIR.md
-[p20]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/CAPACITY.md
-[p19]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
+[p23]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/REMEMBER.md
+[p22]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
+[p21]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/PAIR.md
+[p20]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/CAPACITY.md
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
-[p18]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/REVIEW.md
-[p1]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/UNFOLD.md
-[p2]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/CHARGES.md
-[p3]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
-[p4]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/SPIN.md
-[p5]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/TIME.md
-[p6]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/PLACES.md
-[p7]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/MIRROR.md
-[p8]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/MOTION.md
-[p9]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/LIGHT.md
-[p10]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/GRAVITY.md
-[p11]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/JOINED.md
-[p12]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/BECOMING.md
-[p13]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/DARK.md
-[p14]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/MAP.md
-[p15]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/WORKING.md
-[p16]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/COMPLETE.md
-[p17]: https://github.com/ryangrvr/TestingGRUT/blob/4732876c45135dda96dd54930ffc6b03fd31d239/research/reality_framework/zero_and_one_20261230/GRUT.md
+[p18]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/REVIEW.md
+[p1]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/UNFOLD.md
+[p2]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/CHARGES.md
+[p3]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
+[p4]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/SPIN.md
+[p5]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/TIME.md
+[p6]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/PLACES.md
+[p7]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/MIRROR.md
+[p8]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/MOTION.md
+[p9]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/LIGHT.md
+[p10]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/GRAVITY.md
+[p11]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/JOINED.md
+[p12]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/BECOMING.md
+[p13]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/DARK.md
+[p14]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/MAP.md
+[p15]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/WORKING.md
+[p16]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/COMPLETE.md
+[p17]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/GRUT.md
