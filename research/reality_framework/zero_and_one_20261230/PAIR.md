@@ -117,6 +117,7 @@
 
 - *That a pair in one state looks completely undecided from each side is known, and is used every day in laboratories.* **What may be ours is that it is the one of the doubling, taken as a relation**
 - **That a relation is also something that is there,** *is the step that the whole idea of GRUT takes. It is not derived. The reviewer asks for the law that makes such a pair, and I have none*
+- **It is too perfect.** *A thing and its opposite are there in exactly the same amount, and [our parts prefer neither.](MATTER.md#2-our-parts-prefer-nothing)* Then nothing would be left over, and we are here. **So there is a second thing that speaks against this beginning in its strict form, besides the neutrinos.** *The small excess has to be put in by hand, as before, and it does not fit well to "prefers nothing"*
 - **A look cannot make it out of something else.** *The reviewer has proven: if a look carries all nine changes along, the shares of the kinds never change. I have checked it.* So it has to be there from the start
 - *It is one family. Three have to be put in, as always*
 
@@ -135,6 +136,6 @@
 | Does it fit to the sky? | **With matter alone no, 3.5 sigma. With light as well it can** |
 | Does GRUT have a number of its own? | **No** |
 
-**One of three has to give way:** *that no change was preferred, that only matter was there, or that the measurement holds.* **The first is the most interesting one:** *the sky then says that not all nine changes counted alike at the beginning, but only those that act.* **I do not choose it because it would fit.** *There would have to be a reason, and I would have to say it before I look.*
+**One of these has to give way:** *that no change was preferred, that only matter was there, that nothing thinned the world out later, or that the measurement holds.* **The first is the most interesting one:** *the sky then says that not all nine changes counted alike at the beginning, but only those that act.* **I do not choose it because it would fit.** *There would have to be a reason, and I would have to say it before I look.*
 
 **B/C stands, with zero confirmed novel predictions.**

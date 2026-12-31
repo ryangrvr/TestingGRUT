@@ -552,7 +552,7 @@ $$L = \frac{R - 2\Lambda}{16\pi G} \;-\; \sum \frac{F^2}{4g^2} \;+\; \psi^\dagge
 | $\lvert DH\rvert^2 - \lambda(\dots)^2$ | How things became heavy | What mass is |
 | $\psi\, Y H\, \psi$ | How heavy each kind is | What mass is |
 
-**And the beginning: all kinds are equally there, and each look brings something unused.**
+**And the beginning: the whole is one state, and it prefers nothing.**
 
 If you know physics, you will recognize it. This is the line of the usual theory, with neutrinos that are not their own opposite. **With GRUT each piece has a reason.** For the law of the Higgs relation we took the simplest form, and that is chosen. One more piece is possible that changes nothing in how things move by themselves. It is an angle of the strong force, and as far as anyone can tell it is zero.
 
@@ -650,7 +650,7 @@ Complete overload means $C = 0$. We tried a world with two places whose room is 
 
 It is the same number each time, and that is no accident:
 
-> **The parts of a closed world can never come to know more of each other than there was unused capacity. And all of it can be used.**
+> **The parts of a closed world can never come to know more of each other than there was unused capacity.** If the parts are equally large and every law is allowed, all of it can be used.
 
 So the world did not need empty space to begin. It needed something unused.
 
@@ -662,13 +662,33 @@ To recognize itself, a world has to get the same answer when it asks again. We w
 
 It comes from the look. A look doubles the parts and keeps all that was there. What was there is the first half. The second half is its mirror image, and nothing is in it yet. **So each look brings exactly one unused question with it, even if everything was overloaded before.** That is just enough to recognize one yes or no.
 
-This gives the order in which things happened: first the overload, then a look, then room, and only then something that can be noticed. It also says why a world has to go on looking. Without a new look its capacity gets used up, and then nothing new can be recognized.
+This gives the order in which things happened: first the overload, then a look, then room, and only then something that can be noticed. It also says why a world has to go on looking. Without a new look the blank places get used up in which something can be written, and then nothing new can be recognized.
 
 ### An overload from inside
 
 How can everything be overloaded and the whole still go on? We took a world that is in one single state, made of four things with sixteen kinds each, and let them act on each other. After two rounds each thing by itself was 99.9 percent undecided, and no force could be noticed at it any more. But the whole was in perfect order and went on changing.
 
-**Each thing was overloaded because it was related to all the others.** That is an information overload in the literal sense. Not too little is known. There are too many relations. Whether the real world began like this, we do not know.
+**Each thing was overloaded because it was related to all the others.** That is an information overload in the literal sense. Not too little is known. There are too many relations.
+
+### How one becomes sixteen
+
+All sixteen kinds were there equally. Why? The answer is in the two lines with which this book began.
+
+**The one is not a part among others. It is a relation: "is itself".** Follow it through the looks. As a part it would sit in one place, and the others would stay empty. As a relation it stays "is itself" at every look. Read as a state of a thing and what it is compared with, it is this:
+
+$$|\Omega\rangle = \tfrac14 \sum_{a=1}^{16} |a\rangle\,|\bar a\rangle$$
+
+Here $a$ is one of the sixteen kinds and $\bar a$ is its opposite. In words: **a thing together with its opposite, in one single state, and on each side all sixteen kinds in exactly equal shares.**
+
+- The whole is one state. Nothing about it is undecided.
+- Each side by itself is completely undecided. That is the overload, seen from inside.
+- The charge of the whole is zero for every force, because each kind stands with its opposite.
+
+So $1 = 1 \times 1$ is the relation, and $0 = 1 - 1$ is its charge. **They are one and the same state.**
+
+We asked how many states there are that prefer nothing, so that none of the nine changes makes a difference. For one thing alone there is none. For two things that are alike there is none. **For a thing and its opposite there is exactly one,** and it is this one. A world that is one state and prefers nothing has to begin as a thing with its opposite.
+
+And something happens in it. Each side by itself always looks the same, but the two part with the speed of light. **How far something is from its opposite may have been the first thing that could be noticed.**
 
 ### The same everywhere
 
@@ -693,7 +713,11 @@ $$\Delta N = 2.86 \times \frac{f}{16 - f}$$
 
 **For a while we took 3.18 for GRUT's own number. It is not.** It needs one warmth for everything, and nothing in GRUT says so. "Off by" compares with the best measurement, 2.990 ± 0.070. Our assumptions allow every row of this table, and the last one is hardly different from the usual theory. By the rule that we had written down beforehand, the number is withdrawn.
 
-There is one reading of GRUT that does give a number. Light lives between places. Before the sixth look there are no places, so light would begin unused, and all energy would be in matter. That is the first row. **It is refuted by our own rule,** which counts more than 3 sigma as refuted. So if all kinds were equally there and nothing thinned them out later, light must have been there from the start.
+**The simplest beginning gives a number, and it is refuted.** If there was nothing but things and their opposites, all energy was in matter. That is the first row, and by our own rule more than 3 sigma counts as refuted. Could the halves without force have lost energy later? They would have to lose at least 17 percent. No force acts on them, their link to the Higgs relation is far too weak, and gravity can take at most 8 percent. So nothing in GRUT can do it. **Their share is a trace of the very first moment.**
+
+So something must be different. Light was there from the start as well, which our assumptions allow. Or not all nine changes counted alike at the beginning. Or something thinned the world out later, for which we have no reason. Or the measurement will still change.
+
+**And there is a second objection.** A thing and its opposite are there in exactly the same amount. Then nothing would be left over today, and yet we are here. The small excess has to be put in by hand, and that does not fit well with a beginning that prefers nothing.
 
 What is measured:
 
@@ -709,7 +733,7 @@ One can also turn it round. If all kinds were equally there and nothing thinned 
 
 **In the rest of this book we calculate with 3.18,** that is, with one warmth for matter and light. With it the world comes out a little younger, 13.6 billion years instead of the 13.8 that the usual number gives from the same measurements. Nothing else in the story changes noticeably.
 
-> **Follows:** in the overload no force can be noticed, something has to be unused, each look brings it along, and the sky is the same everywhere. **Assumed:** that all kinds were equally there. **Put in:** three families, how the first energy was shared, and a small excess of matter. If matter and its opposite had been *exactly* equal, nothing would be left over today.
+> **Follows:** in the overload no force can be noticed, something has to be unused, each look brings it along, the sky is the same everywhere, and all kinds are equally there. **Assumed:** that the whole is one state and prefers nothing. **Put in:** three families, how the first energy was shared, and a small excess of matter.
 
 ### Work it out
 
@@ -998,7 +1022,7 @@ These are the gaps, the largest first. None of them is hidden in the rest of the
 4. **All the numbers.** How strong the forces are, how heavy things are, how fast space grows. GRUT says what can be. How much of it there is, it does not say.
 5. **The first pattern.** If each look adds small differences of the same size, there are differences of equal strength at all sizes. The measurements show something close to that, but not the same: 0.975 ± 0.003, where equal would be 1. So the simplest version is wrong, and the strength is put in.
 6. **Gravity around single things.** Our places obey Einstein's law for the world as a whole. For a single star we have not shown it.
-7. **Why the beginning was as it was.** That all kinds were equally there is assumed. How the first energy was shared between matter and light, GRUT does not say.
+7. **How the first energy was shared between matter and light.** GRUT does not say it, and the simplest answer, matter alone, is refuted. There is also no law yet that makes the first pair of a thing and its opposite.
 8. **Which possibility happens.** This cannot follow from what we assume.
 9. **The deepest level of quantum gravity.** At the finest size nobody can calculate what happens, and we cannot either.
 
@@ -1042,12 +1066,13 @@ All the mathematics in this book is known, and so are all the laws. That a famil
 - **One idea for all of it:** one thing that looks at itself, and at each look one more piece of the world.
 - **The order.** What comes first, what it lacks, and what the next look brings.
 - **The overload as the beginning,** in which no force can be noticed.
+- **How one becomes sixteen.** The one is a relation, and its only form that prefers nothing is a thing with its opposite.
 - **Where the unused comes from.** That a world can only come to know as much as was unused is known in other words. That each look brings one unused question with it is ours.
 - **One rule for the whole history** that separates where a part comes from and when it comes into play.
 
 ### Who found what
 
-Several of the decisive steps were found by the project's reviewer: the rule that gives the charges, the common $i$ that singles out the nine changes, the way to places, the law of motion from "found exactly once", and that a beginning needs something unused and not empty space. The reviewer also refuted a number of our claims, and those corrections are in this book. [The whole exchange is public.][s10]
+Several of the decisive steps were found by the project's reviewer: the rule that gives the charges, the common $i$ that singles out the nine changes, the way to places, the law of motion from "found exactly once", that a beginning needs something unused and not empty space, and the state in which all sixteen kinds are equal. The reviewer also refuted a number of our claims, and those corrections are in this book. [The whole exchange is public.][s10]
 
 ### Did we steer it?
 
@@ -1077,7 +1102,7 @@ One of the 36 numbers has to come out by itself, without fitting. Then GRUT is b
 
 8. Quantum theory, with one and the same $i$ for all changes.
 9. All observers are equal.
-10. A blank beginning: all kinds are equally there.
+10. A beginning that is one state and prefers nothing. It follows that all kinds are equally there.
 
 **Chosen**
 
@@ -1125,6 +1150,7 @@ We keep our mistakes visible, because they show how much a claim has been tested
 - That GRUT leaves it open whether the growth of empty space can change. The law leaves no room for it.
 - That GRUT has a number of its own, 3.18 kinds of neutrinos. It would need one warmth for matter and light, and nothing in GRUT says so.
 - That the room had to be empty at the beginning. Something had to be unused, and the look brings it along.
+- That "all kinds are equally there" has to be assumed. It follows if the one is taken as a relation.
 - That 3.18 is only 1.5 sigma off in our own test. We had compared two different measures of helium. It is 2.4.
 - That the shape of space is 2.3 sigma off. We had worked out the error too small. It is 1.7.
 
@@ -1158,6 +1184,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | The three tests | [What a working theory needs][p15], [One theory][p16] | `reality.py`, `sky_test.py` |
 | Shape of space, empty room, constant growth | [Going over the textbook][p18] | `bend.py`, `arrow.py`, `weaken.py` |
 | Unused capacity, and the number of neutrinos | [What a world needs so that it can recognize itself][p20], [Does the overload force 3.18?][p19] | `capacity.py`, `helium.py`, `neutrinos.py` |
+| How one becomes sixteen | [A thing and its opposite][p21] | `pair.py` |
 | Questions and boxes | | `check_textbook.py` |
 
 [All of it in one place][p17]
@@ -1177,6 +1204,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | Cut | A set of places that everything passes just once |
 | Step | How much two states differ. It gives distance |
 | Overload | All kinds possible at once and equally |
+| Opposite | The same thing with all charges turned over. Physicists say antiparticle |
 | Unused capacity | How many yes-or-no questions a world can hold, less how many are undecided |
 | In play | Acting at least once while the room doubles |
 | Doubling | The time in which the room becomes twice as large |
@@ -1200,24 +1228,25 @@ Every number that we have calculated comes from a short program that anyone can 
 [s14]: https://arxiv.org/abs/1203.3551
 [s15]: https://arxiv.org/abs/2607.27410
 [s17]: https://arxiv.org/abs/2601.22238
-[p20]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/CAPACITY.md
-[p19]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
+[p21]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/PAIR.md
+[p20]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/CAPACITY.md
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
-[p18]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/REVIEW.md
-[p1]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/UNFOLD.md
-[p2]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/CHARGES.md
-[p3]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
-[p4]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/SPIN.md
-[p5]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/TIME.md
-[p6]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/PLACES.md
-[p7]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/MIRROR.md
-[p8]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/MOTION.md
-[p9]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/LIGHT.md
-[p10]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/GRAVITY.md
-[p11]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/JOINED.md
-[p12]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/BECOMING.md
-[p13]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/DARK.md
-[p14]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/MAP.md
-[p15]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/WORKING.md
-[p16]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/COMPLETE.md
-[p17]: https://github.com/ryangrvr/TestingGRUT/blob/32d9e02a9dd2314558e75fb575038cbad62884e8/research/reality_framework/zero_and_one_20261230/GRUT.md
+[p18]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/REVIEW.md
+[p1]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/UNFOLD.md
+[p2]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/CHARGES.md
+[p3]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
+[p4]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/SPIN.md
+[p5]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/TIME.md
+[p6]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/PLACES.md
+[p7]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/MIRROR.md
+[p8]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/MOTION.md
+[p9]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/LIGHT.md
+[p10]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/GRAVITY.md
+[p11]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/JOINED.md
+[p12]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/BECOMING.md
+[p13]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/DARK.md
+[p14]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/MAP.md
+[p15]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/WORKING.md
+[p16]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/COMPLETE.md
+[p17]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/GRUT.md
