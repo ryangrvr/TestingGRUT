@@ -94,7 +94,7 @@
 - **That the sixth look means places** and not two families is a choice as well, as with [spin](SPIN.md#5-what-i-had-to-choose)
 - **The mathematics is known.** *It is [Penrose's](https://arxiv.org/abs/1712.02196) from 1967, and [that a space which speeds up](https://arxiv.org/abs/1505.06123) belongs to one such size is known too.* What is ours is that it comes from one more look
 - **Is space closed like this?** *Later the same day: [the measurements lean the other way, by 1.7 sigma, and it stands](REVIEW.md#3-the-shape-of-space)*
-- **Do these places bend as gravity says?** *Later the same day: [for the world as a whole yes, for a single star it is not shown](JOINED.md)*
+- **Do these places bend as gravity says?** *Later the same day: [for the world as a whole yes,](JOINED.md) and [for a single star as well.](STAR.md)* **But two places can then no longer be compared directly. [It depends on the way between them](STAR.md#9-what-it-changes)**
 - **Nothing moves yet.** *(Later the same day: [it does, with the speed of light.](MIRROR.md#5-something-moves))* *The places are there, but not what is at them,* and not how something gets from one to the next
 - *The reviewer asked for more:* an answer of things to each other that one can **measure.** **We have the relation between places, but not how it shows itself**
 

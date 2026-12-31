@@ -38,7 +38,7 @@
 **His question about gravity.** *How can something bend that is nothing?* It is the question that we have open for [a single star.](JOINED.md#2-what-is-missing) *There are two ways to do it, and we should try both:*
 
 1. *The places bend*
-2. **The places stay, and a field between them does it.** *That is the way Tesla would have wanted it, and it has to come out as Einstein's law all the same, or it is wrong*
+2. **The places stay, and a field between them does it.** *That is the way Tesla would have wanted it, and it has to come out as Einstein's law all the same, or it is wrong* *([Done:](STAR.md#8-teslas-way) it does, if the field acts on itself, but then our places become mere names)*
 
 ## 5. Where it stands
 

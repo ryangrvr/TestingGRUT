@@ -61,7 +61,7 @@
 - **[The parts can never come to know more of each other than there was unused capacity,](CAPACITY.md#3-the-law-of-unused-capacity)** and each look brings one unused question with it
 - **[When each part comes into play](MAP.md)** is another matter than where it comes from. *One rule gives it for all parts, and all eight times that are known fit*
 - [Comparing takes time](COMPARE.md)
-- **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's.** *[Our places obey it](JOINED.md) for the world as a whole. For a single star that is not shown*
+- **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's.** *[Our places obey it](JOINED.md) for the world as a whole, and [a star bends them just as he says:](STAR.md) light by 1.751", Mercury by 42.98", from carried facts alone*
 - **[Facts stay](ONE_PASS.md#1-can-light-come-back)** when word of them has gone out on light. *In our world it cannot come back*
 
 ## 4. What it forbids

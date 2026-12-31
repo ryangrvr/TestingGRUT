@@ -7,6 +7,8 @@
 ## The answer first
 
 > **They fit together for the world as a whole. For single lumps in it, like a star, it is not shown.**
+>
+> **Later the same day: [now it is.](STAR.md)** *Facts have to be compared from place to place, and then a star bends our places just as Einstein says*
 
 ## 1. How one can tell
 
