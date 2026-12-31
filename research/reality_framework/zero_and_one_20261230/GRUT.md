@@ -62,6 +62,7 @@
 - **[When each part comes into play](MAP.md)** is another matter than where it comes from. *One rule gives it for all parts, and all eight times that are known fit*
 - [Comparing takes time](COMPARE.md)
 - **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's.** *[Our places obey it](JOINED.md) for the world as a whole, and [a star bends them just as he says:](STAR.md) light by 1.751", Mercury by 42.98", from carried facts alone*
+- **[Space is how matter here is related to matter there.](WEAVE.md)** Whoever knows the relations knows space and time, around a star too. *Why the relations are such that there is a near and a far, is open*
 - **[Facts stay](ONE_PASS.md#1-can-light-come-back)** when word of them has gone out on light. *In our world it cannot come back*
 
 ## 4. What it forbids
@@ -107,7 +108,7 @@
 - How fast space grows. *That it speeds up [does come out](PLACES.md#5-how-far-and-what-kind-of-space)*
 - **Which** of the possibilities happens. *[It cannot follow](ONE_PASS.md#3-what-makes-one-definite-event) from what we assume*
 - Why there is a first difference
-- **What dark matter is.** *[Five possibilities, and none works](DARK.md#3-the-verdict-on-dark-matter) without an amount that has to be put in. That is a serious failure*
+- **What dark matter is.** *[Five possibilities, and none works](DARK.md#3-the-verdict-on-dark-matter) without an amount that has to be put in. That is a serious failure.* *[Empty round space](STAR.md#12-after-the-reviewers-check) is not it either*
 
 > **GRUT says what can be. How much of it there is, it does not say.**
 

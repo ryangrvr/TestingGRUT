@@ -78,7 +78,7 @@ One number was fitted to the color. **Then the change of the color with size is 
 
 *The reviewer has looked at the two weakest points, [the slowness](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8220813291) and [the start.](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8220827784) Sections 1 to 6 are unchanged.* [Program](onset.py) · [other rings](rings_early.py)
 
-**The golden ratio does not give the slowness.** One can ask how often two places of the ring agree, and one has to choose nothing for it. For second neighbours it takes 1.618 times as long as for direct ones, *and not 40 times.* That is a clean answer, and it is no.
+*(31 December: [the same relation gives an order of 120](ORDER.md#5-the-sentence-that-is-enough) with the two star bodies in it.)* **The golden ratio does not give the slowness.** One can ask how often two places of the ring agree, and one has to choose nothing for it. For second neighbours it takes 1.618 times as long as for direct ones, *and not 40 times.* That is a clean answer, and it is no.
 
 **And I had let the burst begin too late.** I had the waves of one certain size made at the very first moment. *But we see waves that are larger, and they were made at least 3.2 steps earlier.* So the burst was running already. **This was a mistake, and I had only called it an assumption.**
 

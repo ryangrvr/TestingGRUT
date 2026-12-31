@@ -98,7 +98,7 @@
 *Others have [used this order for the three families in 2008.](https://arxiv.org/abs/0812.1057) It has room for just three things that turn into one another.*
 
 - **Where it says everything:** *there are ten different patterns.* **The best is off by 10 sigma**
-- **Where it says half:** *of eight possible ones, two fit what is measured. If one takes directions at random without any order, three to four fit.* **So that is no hint**
+- **Where it says half:** *of eight possible ones, two fit what is measured. If one takes directions at random without any order, three to five fit.* **So that is no hint**
 
 *The numbers are from [NuFIT](https://arxiv.org/abs/2410.05380) and [JUNO.](https://arxiv.org/abs/2511.14593)*
 

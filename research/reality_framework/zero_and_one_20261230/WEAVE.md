@@ -96,7 +96,7 @@
 
 *[Others are at the same point.](https://arxiv.org/abs/1502.03587) They also start with the relations of all states, get matter, forces and gravity from it, and need one more law for that, which they have to put in.*
 
-**A trace of our own:** *what we have not used here is that it sees itself* again and again. *1 = 1 × 1 is one look. The [sixth look](PLACES.md) gives places, but one at a time.* **What has to be found is how many looks become many places.** *I have [looked at that before in another form of GRUT](THREE.md) and not found it, so I promise nothing.*
+**A trace of our own:** *what we have not used here is that it sees itself* again and again. *1 = 1 × 1 is one look. The [sixth look](PLACES.md) gives places, but one at a time.* **What has to be found is how many looks become many places.** *In an older form of GRUT I looked for that for a long time and did not find it, so I promise nothing.*
 
 ## 9. What must be said against it
 

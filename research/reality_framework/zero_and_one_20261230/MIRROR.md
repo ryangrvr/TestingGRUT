@@ -84,7 +84,7 @@ A state has four numbers, and a place is a pair of facts. **Only what is made of
 - *A fact that is more inside than outside is nowhere*
 - **Two opposite facts meet at one place and part again, and their middle stays where it was.** *That is how something could rest:* two that always move, tied together. **For it to stay together they have to be turned round again and again, and I have not calculated that** *(Later the same day: [now I have.](MOTION.md#6-how-something-rests))*
 
-**And light never comes back.** *From the endless past to the endless future it gets just halfway around this space, never further.* [That facts stay because they cannot be caught](ONE_PASS.md#1-can-light-come-back) had rested on measured numbers. **In our own space it is always so.**
+**And light never comes back.** *From the endless past to the endless future it gets just halfway around this space, never further.* [That facts stay because they cannot be caught](ONE_PASS.md#1-can-light-come-back) had rested on measured numbers. **In our own space it is always so.** *(It holds for the plain ball. [In a space that is joined to itself more closely](ORDER.md#6-which-space) light could come back)*
 
 ## 6. What it forbids *(written down on 31 December 2026)*
 
