@@ -53,6 +53,8 @@
 
 **There are twos, a three and a seven, but never a five. And both stars live from the five.**
 
+*(Later the same day the reviewer [adds:](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8252681210) this holds for exchanging whole parts. If one may also mix the parts, one can turn by any angle, by a fifth too. **So self-reference allows a five, but does not choose it.** And: [with six records one could tell](ENDLESS.md) whether the order is finite.)*
+
 *One place where a five could come from I have looked at as well:* our nine changes are all alike as long as one only does them one after the other, and if one exchanges five like things among each other, one gets just this order. **But color ties six of the nine into three pairs, and then the five is gone.**
 
 ## 5. The sentence that is enough
