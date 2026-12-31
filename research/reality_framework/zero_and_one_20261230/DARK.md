@@ -73,6 +73,7 @@
 |---|---:|---:|---:|
 | **[All together, 2026, the most exact](https://arxiv.org/abs/2603.13226)** | **2.990 ± 0.070** | **2.8 sigma** | 0.8 |
 | [Oldest light, three telescopes, 2026](https://www.aanda.org/articles/aa/full_html/2026/06/aa58015-25/aa58015-25.html) | 3.03 ± 0.14 | 1.1 | 0.1 |
+| *The same three, put together in another way (added later the same day; I had calculated it and left it out)* | 2.85 ± 0.12 | **2.8** | 1.6 |
 | [Planck, 2018](https://arxiv.org/abs/1807.06209) | 2.99 ± 0.17 | 1.1 | 0.3 |
 
 *Added the same day:* **[against the whole sky of Planck and the galaxies of DESI it stands,](COMPLETE.md#4-the-whole-theory-against-the-whole-sky)** worse by only 0.5.
