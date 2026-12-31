@@ -1,6 +1,6 @@
 # What Nikola Tesla's ideas give
 
-31 December 2026. *The owner: "Have we properly applied Nikola Tesla's ideas, to see how they may better describe reality, as a way to bring GRUT to a full working theory?"* **No, we had not. In our whole record his name stands only for the unit of magnetism.** *This is a first pass, and nothing was written down beforehand.* Program: [tesla](tesla.py)
+31 December 2026. *The owner: "Have we properly applied Nikola Tesla's ideas, to see how they may better describe reality, as a way to bring GRUT to a full working theory?"* **No, we had not. In our whole record his name stands only for the unit of magnetism.** *This is a first pass, and nothing was written down beforehand.* ***(Later the same day: [it was too quick, and in part unfair.](WHIRLS.md) I had gone by his late remarks and not by his physics.)*** Program: [tesla](tesla.py)
 
 ## 1. What he said himself
 
@@ -31,7 +31,7 @@
 
 > **Neither of the two prefers a direction. Only that one is a little behind the other makes one.** *And if it is so everywhere, the direction is the same everywhere.*
 
-*That is just the kind of thing that a [better beginning](REMEMBER.md#9-where-it-stands) needs. In physics it is known as one way in which matter could have come to be.* **But something that carries the sign would have to turn.** *The only relation that we have for it is the one that gives weight, and I have calculated what it carries: no sign, and no matter.* **So with what GRUT has, nothing is left over by it.** *That is the third thing that a better beginning would need: something that turns and carries the sign.*
+*That is just the kind of thing that a [better beginning](REMEMBER.md#9-where-it-stands) needs. In physics it is known as one way in which matter could have come to be.* **But something that carries the sign would have to turn.** *The only relation that we have for it is the one that gives weight, and I have calculated what it carries: no sign, and no matter.* **So with what GRUT has, nothing is left over by it.** *(Not complete: [whirls of the same relation do change how much matter there is.](WHIRLS.md#7-whirls-and-matter-what-i-had-overlooked))* *That is the third thing that a better beginning would need: something that turns and carries the sign.*
 
 ## 4. What we take with us
 

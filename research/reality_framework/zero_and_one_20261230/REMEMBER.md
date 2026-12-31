@@ -48,7 +48,7 @@
 
 *It is known in physics as a possible stage of the early world.* **With us there is no time for it,** as the sign is there first. *And it would not help with the neutrinos: none of the 24 touches the halves without force.*
 
-**One thing had to be made exact:** *the six keep the **product** of two signs and not their **sum.*** Two times plus becomes two times minus. **We have to demand the sum.** *If only the product counted, a neutrino could be its own opposite, and we have [said that it is not.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)*
+**One thing had to be made exact:** *the six keep the **product** of two signs and not their **sum.*** Two times plus becomes two times minus. **We have to demand the sum.** *([Made exact:](WHIRLS.md#7-whirls-and-matter-what-i-had-overlooked) for each single meeting. Without any exception only the difference of quark-like and electron-like things is kept, and our statements rest on that.)* *If only the product counted, a neutrino could be its own opposite, and we have [said that it is not.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)*
 
 ## 4. What remembering does
 

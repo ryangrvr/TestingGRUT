@@ -18,7 +18,7 @@
 | 2 | Something joined with something never gives nothing | |
 | 3 | It acts on itself | after = change × before. *[That is how three facts hang together](THREE.md#our-rule-no-longer-has-to-be-put-in)* |
 | 4 | It tells itself from its opposite, everywhere in the same way | One sign for all |
-| 5 | What keeps the sign acts, *[and for several things together the sum of their signs](REMEMBER.md#3-the-sign-is-older-than-time)* | Changes become carriers of forces |
+| 5 | What keeps the sign acts, *[and when things meet, the sum of their signs](REMEMBER.md#3-the-sign-is-older-than-time)* | Changes become carriers of forces |
 | 6 | Something stays exactly the same, *[also when it is compared with itself,](CAPACITY.md#9-the-other-points-of-the-reviewer)* **under as many carriers as possible** | |
 | 7 | Nothing comes from outside | No other parts, no measure, and nobody who says what "now" is |
 

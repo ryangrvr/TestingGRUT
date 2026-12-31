@@ -62,7 +62,7 @@
 | **The one, or one of the three changes that keep the sign** | **Yes** | **0** |
 | **One of the six changes that turn the sign round** | **[No](EXTRA.md#3-what-comes-instead)** | **2.34 % each** |
 
-> **All of it comes from the six changes that we have forbidden, and nothing from those that we allow.** *It has to be so: what tells matter from its opposite is the sign, and only what turns the sign round can shift the one against the other.*
+> **All of it comes from the six changes that we have forbidden, and nothing from those that we allow.** *It has to be so: what tells matter from its opposite is the sign, and only what turns the sign round can shift the one against the other.* *(This holds when single things meet. [Whirls can do it as well, and they are allowed.](WHIRLS.md#7-whirls-and-matter-what-i-had-overlooked))*
 
 *Our twelve carriers, passed to and fro as often as one likes, do nothing of the kind.* **And the six are forbidden for a good reason:** *if they acted today, [protons would decay.](EXTRA.md#4-could-it-be-there-all-the-same-and-not-as-a-carrier)*
 
