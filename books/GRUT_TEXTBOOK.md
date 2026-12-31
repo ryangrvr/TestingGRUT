@@ -54,7 +54,7 @@ After the fourth look all kinds of matter and all three forces are there. After 
 | 10⁻⁴⁵ seconds | The room begins to grow by its law |
 | 10⁻³⁸ to 10⁻³⁵ seconds | The heaviest kind is told apart. The three forces begin to act |
 | Until 10⁻¹⁵ seconds | One kind after another is told apart, the electron last |
-| 10⁻¹¹ seconds | Things become heavy and can rest |
+| 10⁻¹¹ seconds | Things become heavy and can rest. How much matter there is becomes fixed |
 | 4 millionths of a second | Color closes itself off. There are protons |
 | 0.15 seconds | The weak force becomes too slow. Neutrinos fly free |
 | 4 minutes | Helium |
@@ -711,7 +711,7 @@ GRUT's rule *after = change × before* can also be read from the other side: **t
 
 The whole still prefers nothing, and each part by itself still looks completely undecided. **Two relations can have what neither has alone.**
 
-But we also looked at which changes do it. The three that keep the sign contribute nothing. **It all comes from the six that turn the sign round,** and those are just the ones that cannot act with us. If they acted today, protons would decay. And it would not be enough: each two pairs draw their own lot, plus or minus, and on the whole next to nothing would be left over. So we know now where matter could come from, but not how it did.
+But we also looked at which changes do it. The three that keep the sign contribute nothing. **When things meet, it all comes from the six that turn the sign round,** and those are just the ones that cannot act with us. If they acted today, protons would decay. And it would not be enough: each two pairs draw their own lot, plus or minus, and on the whole next to nothing would be left over. So we know now where matter could come from, but not how it did.
 
 ### Does remembering decide what can happen?
 
@@ -824,7 +824,19 @@ With the measured numbers put in, this happens at a heat of 153 billion electron
 
 Three carriers of the weak force become heavy as well, and with that the weak force reaches only a very short distance. Light stays without mass. **Electricity and the weak force, which had been one family of carriers, part for good.**
 
-> **Follows:** that things become heavy by themselves when the overload thins out. **Put in:** the size of the relation.
+### Waves of what fills all space
+
+The Higgs relation fills all space, and it has waves of its own. When it makes the three carriers of the weak force heavy, each of them gets a third way to swing: **lengthwise,** along its path. Light has only two ways, both across. This can be checked. When the heaviest quark falls apart, the W that comes out should swing lengthwise in 70 of 100 cases. [Measured][s18] are 69.3 ± 1.4.
+
+### Whirls
+
+The Higgs relation can also be wound round itself in space, like a whirl. Such whirls are counted in whole numbers. One can bend a whirl, but there is no half of one. In the hot world whirls came and went all the time, and **each one that was undone changed how much matter there is,** by one unit in each family. So the amount of matter was not fixed. It became fixed only at 10⁻¹¹ seconds, one doubling after things had become heavy. Since then the relation is so stiff that no whirl is undone any more, and matter stays.
+
+Whirls and their mirror images come equally often, so this alone does not explain why matter was left over.
+
+*That matter could be a whirl in something that fills all space was Lord Kelvin's idea, and Nikola Tesla held on to it. They thought of a gas, and it is not one. But that a thing at rest is a movement of what fills all space is just what our law of motion says.*
+
+> **Follows:** that things become heavy by themselves when the overload thins out, the lengthwise waves, and the whirls. **Put in:** the size of the relation.
 
 ## Protons
 
@@ -1045,7 +1057,7 @@ These are the gaps, the largest first. None of them is hidden in the rest of the
 
 1. **What is dark matter?** Five sixths of all matter is dark, and we do not know what it is. We tested the five things in GRUT that could be dark. None works. The only one that nothing forbids is what is left of the overload: tiny places at which everything is still possible at once, so that no force can notice them and only gravity feels them. That is just how dark matter behaves. But we have no reason for the right amount, and so it explains nothing.
 2. **Three families.** Everything we are made of comes three times, with different masses. GRUT gives one family. We have tried six ways to get three, and all have failed.
-3. **Why matter was left over.** Our parts prefer neither matter nor its opposite. Only the six changes that turn the sign round could shift the balance, and those we forbid.
+3. **Why matter was left over.** Our parts prefer neither matter nor its opposite. Two things could shift the balance: the six changes that turn the sign round, which we forbid, and the whirls, which are allowed. But whirls come equally often both ways.
 4. **All the numbers.** How strong the forces are, how heavy things are, how fast space grows. GRUT says what can be. How much of it there is, it does not say.
 5. **The first pattern.** If each look adds small differences of the same size, there are differences of equal strength at all sizes. The measurements show something close to that, but not the same: 0.975 ± 0.003, where equal would be 1. So the simplest version is wrong, and the strength is put in.
 6. **Gravity around single things.** Our places obey Einstein's law for the world as a whole. For a single star we have not shown it.
@@ -1086,7 +1098,7 @@ The project's own verdict is written at the end of every page we publish, and it
 
 ### Known
 
-All the mathematics in this book is known, and so are all the laws. That a family of matter fits into sixteen has been known since the seventies. That the numbers with eight parts have to do with color is fifty years old. The places of the sixth look are Roger Penrose's, from 1967. The laws are those of Maxwell, Einstein, Weyl, Dirac, Yang and Mills.
+All the mathematics in this book is known, and so are all the laws. That a family of matter fits into sixteen has been known since the seventies. That the numbers with eight parts have to do with color is fifty years old. The places of the sixth look are Roger Penrose's, from 1967. The laws are those of Maxwell, Einstein, Weyl, Dirac, Yang and Mills. That whirls change the amount of matter was found by Gerard 't Hooft in 1976.
 
 ### Ours
 
@@ -1109,7 +1121,7 @@ If a theory gives the known laws from fewer and simpler assumptions, it is worth
 
 ### What comes next
 
-One of the 36 numbers has to come out by itself, without fitting. Then GRUT is better than what we have, and not just as good. Before that, GRUT needs a beginning that fits. What it has to do can be said exactly. The halves of the neutrinos without force must have had less than 3.6 percent of all energy, where equal shares would give 6.25. There must have been a few parts in ten billion more matter than opposite, with the same sign everywhere. **The first cannot come from a beginning that prefers nothing. So something was preferred, and we do not know what.** And one gap has to be closed: how a single star bends our places.
+One of the 36 numbers has to come out by itself, without fitting. Then GRUT is better than what we have, and not just as good. Before that, GRUT needs a beginning that fits. What it has to do can be said exactly. The halves of the neutrinos without force must have had less than 3.6 percent of all energy, where equal shares would give 6.25. There must have been a few parts in ten billion more matter than opposite, with the same sign everywhere. **The first cannot come from a beginning that prefers nothing. So something was preferred, and we do not know what.** There is one trace. Whirls do not touch the halves without force. If a small excess had been hidden there, whirls would have turned the rest into matter, and [others have shown][s19] that this works even if there was no matter at the start. Then both tasks would concern the same part. And one gap has to be closed: how a single star bends our places.
 
 # In the back
 
@@ -1121,7 +1133,7 @@ One of the 36 numbers has to come out by itself, without fitting. Then GRUT is b
 2. Something joined with something never gives nothing.
 3. It acts on itself: after = change × before.
 4. It tells itself from its opposite, everywhere in the same way.
-5. What keeps the sign acts. For several things together, the sum of their signs counts.
+5. What keeps the sign acts. When several things meet, the sum of their signs counts. *(Whirls change that sum. What is kept without any exception is the difference between quark-like and electron-like things.)*
 6. Something stays exactly the same, also when it is compared with itself, under as many carriers as possible.
 7. Nothing comes from outside: no other parts, no yardstick, and nobody who says what "now" is.
 
@@ -1179,6 +1191,7 @@ We keep our mistakes visible, because they show how much a claim has been tested
 - That the room had to be empty at the beginning. Something had to be unused, and the look brings it along.
 - That "all kinds are equally there" has to be assumed. It follows if the one is taken as a relation.
 - That there could have been light at a beginning that prefers nothing. We had counted 45 carriers, and there are twelve.
+- That only the six forbidden changes can shift the balance of matter. Whirls can do it as well.
 - That there may have been a time before the sign. The sign is complete one look before time begins.
 - That 3.18 is only 1.5 sigma off in our own test. We had compared two different measures of helium. It is 2.4.
 - That the shape of space is 2.3 sigma off. We had worked out the error too small. It is 1.7.
@@ -1214,6 +1227,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | Shape of space, empty room, constant growth | [Going over the textbook][p18] | `bend.py`, `arrow.py`, `weaken.py` |
 | Unused capacity, and the number of neutrinos | [What a world needs so that it can recognize itself][p20], [Does the overload force 3.18?][p19] | `capacity.py`, `helium.py`, `neutrinos.py` |
 | How one becomes sixteen, and two pairs | [A thing and its opposite][p21], [Two self-references meet][p22] | `pair.py`, `two_pairs.py` |
+| Whirls and lengthwise waves | [Matter as whirls][p24] | `whirls.py` |
 | Remembering | [Does what the world remembers decide what can happen in it?][p23] | `remember.py` |
 | Questions and boxes | | `check_textbook.py` |
 
@@ -1257,28 +1271,31 @@ Every number that we have calculated comes from a short program that anyone can 
 [s13]: https://arxiv.org/abs/1812.08235
 [s14]: https://arxiv.org/abs/1203.3551
 [s15]: https://arxiv.org/abs/2607.27410
+[s18]: https://arxiv.org/abs/2005.03799
+[s19]: https://arxiv.org/abs/hep-ph/9907562
 [s17]: https://arxiv.org/abs/2601.22238
-[p23]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/REMEMBER.md
-[p22]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
-[p21]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/PAIR.md
-[p20]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/CAPACITY.md
-[p19]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
+[p24]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/WHIRLS.md
+[p23]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/REMEMBER.md
+[p22]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
+[p21]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/PAIR.md
+[p20]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/CAPACITY.md
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
-[p18]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/REVIEW.md
-[p1]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/UNFOLD.md
-[p2]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/CHARGES.md
-[p3]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
-[p4]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/SPIN.md
-[p5]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/TIME.md
-[p6]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/PLACES.md
-[p7]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/MIRROR.md
-[p8]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/MOTION.md
-[p9]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/LIGHT.md
-[p10]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/GRAVITY.md
-[p11]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/JOINED.md
-[p12]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/BECOMING.md
-[p13]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/DARK.md
-[p14]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/MAP.md
-[p15]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/WORKING.md
-[p16]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/COMPLETE.md
-[p17]: https://github.com/ryangrvr/TestingGRUT/blob/e81f213abaee7bd552d54313a9f2e9b88f7d17b6/research/reality_framework/zero_and_one_20261230/GRUT.md
+[p18]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/REVIEW.md
+[p1]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/UNFOLD.md
+[p2]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/CHARGES.md
+[p3]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
+[p4]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/SPIN.md
+[p5]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/TIME.md
+[p6]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/PLACES.md
+[p7]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/MIRROR.md
+[p8]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/MOTION.md
+[p9]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/LIGHT.md
+[p10]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/GRAVITY.md
+[p11]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/JOINED.md
+[p12]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/BECOMING.md
+[p13]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/DARK.md
+[p14]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/MAP.md
+[p15]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/WORKING.md
+[p16]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/COMPLETE.md
+[p17]: https://github.com/ryangrvr/TestingGRUT/blob/360c3d052a8e9f49d69e7f3728109a52749c048d/research/reality_framework/zero_and_one_20261230/GRUT.md
