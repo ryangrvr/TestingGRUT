@@ -2,6 +2,8 @@
 
 30 December 2026. *A new form, on a branch of its own. The [older form](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), with a world made of cells, is closed.* This page says what the theory is, what follows, what was added, and how it can fail. Each step is marked.
 
+> **New, 31 December 2026: [GRUT on one page.](GRUT.md)** *What is assumed, what follows, what it forbids, and what it cannot say.* Start there. This page is the way we have come.
+>
 > **The theory in one page: [How nothing unfolds.](UNFOLD.md)** It sees itself, it acts on itself, it recognizes itself. From this come the forces and the charges of nature, without a number being put in. **[Look by look: from plus and minus to space.](SPIN.md#4-look-by-look)** **[As one assumption, with each part tested.](ONE.md)**
 >
 > **Where it stands on the evening of 30 December 2026:** *known things from one idea, and one statement that nobody has decided yet:* a neutrino is not its own opposite. **Also in it now: [time that goes only one way, and three directions of space.](TIME.md)** **Its [gravity](GRAVITY.md) has the right form.** *Its strength and its sign [have to be put in,](STRENGTH.md) as the strengths of all forces.* **Not in it:** masses, strengths, the three families, and why there is matter. *Sections 1 to 9 below are older, and are about the beginning of the world.*
@@ -40,6 +42,7 @@
 | **[GRUT's gravity](GRAVITY.md)** | **A step is how two states differ, and the only law that needs nothing from outside is Einstein's. But its strength comes from the parts: it attracts only with at least three families, and then with at most twelve carriers** | **Form right.** *The part about three families is withdrawn, see the next line* |
 | **[One rule for all forces](COMMON.md)** | **If only matter counts, gravity and all forces have the right sign at once, with one family. The rule that had asked for three would need nine for the strong force** | **The lead to the three families is closed.** *And the rule itself fails, see the next line* |
 | **[How strong are the forces?](STRENGTH.md)** | **Matter alone gives at most 28 where 72 is measured, and nothing in GRUT gives the rest.** The second weak force is forbidden, however heavy, and that hangs together with the neutrino | **The rule fails. GRUT gives the form of the forces and not their strength** |
+| **[Why five looks, and one space for all](CLOCK.md)** | **Only at the fifth look do two facts make time.** If the relation between the halves counts as well, three families share one space just when their masses do not line up | **Holds** as mathematics. *Both cannot be had at once. The masses are not constrained* |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 

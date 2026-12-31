@@ -68,12 +68,14 @@
 | 64 | 32 | 15 | 15 | **None** |
 
 > **Only at the fifth look is there a space with a measure.** *One look earlier there is no space, and one later there is no distance.*
+>
+> **Corrected on 31 December:** *one look later there is a measure too, but [it takes four facts and not two.](CLOCK.md#1-time-begins-with-two-facts)* That is a better reason to stop at five.
 
 ## 5. What I had to choose
 
 1. **That the two copies are spin and not two families.** *[I had taken them for families.](SECOND_HALF.md#6-why-does-it-stop-at-sixteen)* The calculation cannot tell the two apart. **But without this look nothing would have spin, and everything in nature that we are made of has it**
 2. **That a tenth change does not act.** With 32 parts [our first demand](ONE.md#1-the-assumption) allows one more. *It turns the i round, so it cannot be a carrier in quantum theory.* And it leaves the turns alone but not the changes of speed. **It would single out one state of rest, and then not all observers would be equal.** *That is a good reason, but it is not one of the five demands.* **Later the same day: [this need no longer be chosen,](COMMON.md#the-ninth-change-has-a-better-reason) since all changes have to share one i**
-3. **That it stops at the fifth look.** *The table gives a reason, but no necessity*
+3. **That it stops at the fifth look.** *The table gives a reason, but no necessity.* On 31 December: **[a better reason, and what it costs](CLOCK.md)**
 
 ## 6. What must be said against it
 

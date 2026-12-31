@@ -40,7 +40,7 @@ The reviewer had three possibilities on the table. In two of them a neutrino may
 
 > **1. A neutrino is not its own opposite.** *As before, and now without the extra step.*
 >
-> **2. Four neutrons do not turn into four protons and four electrons without neutrinos either.** *Written down on 30 December 2026.*
+> **2. Four neutrons do not turn into four protons and four electrons without neutrinos either.** *Written down on 30 December 2026.* *(Added on 31 December: [this is one statement more](CLOCK.md#5-corrections) and does not follow from the first.)*
 
 *Both can be wrong.* The second is [looked for as well,](https://arxiv.org/abs/1705.08847) and so far in more than 10²¹ years it has not been seen. [Others have worked out](https://arxiv.org/abs/1306.0580) what it would mean. **If the first is not seen and the second is, then neutrinos are as we say, and our reason for it is wrong.**
 

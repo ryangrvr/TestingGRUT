@@ -58,9 +58,9 @@ I had asked whether "something always stays the same" forbids it, or only that i
 - Whoever wants to have it must change the demand: then something would have to stay the same only *under what is left over at the end.* **I do not change it**
 - *And one more thing from the reviewer:* **from our own parts one can make it heavy only by joining two neutrinos that feel no force.** And then the neutrino would be its own opposite
 
-> **So two of our statements hang together:** *there is no second weak force,* and *a neutrino is not its own opposite.* **With our parts, whoever breaks the first breaks the second as well.** *(In the simplest way. One can put in new parts and avoid it.)*
+> **So two of our statements hang together:** *there is no second weak force,* and *a neutrino is not its own opposite.* ~~**With our parts, whoever breaks the first breaks the second as well.**~~ *(Corrected on 31 December: [that holds in the simplest way only.](CLOCK.md#5-corrections) With two families or more there is another one, without new parts.)*
 
-*[Both have a date](SECOND_HALF.md#5-the-neutrino) and both can be refuted.* It makes them stronger: **if one of the two is found to be wrong, the other is in danger too.**
+*[Both have a date](SECOND_HALF.md#5-the-neutrino) and both can be refuted.* *Each stands and falls by itself.*
 
 ## 5. Where it stands
 

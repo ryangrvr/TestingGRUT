@@ -69,7 +69,7 @@
 
 *These are four things less, and none of the five demands has become stronger.* [The outside is not something foreign either,](LAYERS.md#6-what-it-costs) which had been a trouble for the fifth demand. **The first step outside is our own other half.**
 
-**What I had to choose:** which sign holds outside. *There are two possibilities that are the same inside:* "times u", and what the six other changes give when they are done one after the other. **Only with the second does it work.** With the first the weak force acts on both halves, and nature is not like that. *There is a reason for the second:* it is made of changes alone. **But I found the reason after I knew the result.**
+**What I had to choose:** which sign holds outside. *There are two possibilities that are the same inside:* "times u", and what the six other changes give when they are done one after the other. **Only with the second does it work.** With the first the weak force acts on both halves, and nature is not like that. *There is a reason for the second:* it is made of changes alone. **But I found the reason after I knew the result.** *On 31 December:* **[it need not be chosen at all:](CLOCK.md#3-one-choice-less) the common i fixes it.** *But "something stays the same" has to say: under as many carriers as possible.*
 
 ## 5. The neutrino
 

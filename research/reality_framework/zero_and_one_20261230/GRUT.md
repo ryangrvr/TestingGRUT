@@ -1,0 +1,88 @@
+# GRUT on one page
+
+*31 December 2026. This is the theory as it stands. Everything else in this folder is how we got there, with all mistakes.*
+
+> **From a few assumptions GRUT gives the form of one family of matter with its three forces, spin, and the directions of space and time. So far it has said nothing that has been measured and that differs from the usual theory with neutrinos that are not their own opposite.**
+
+## 1. The idea
+
+**There is nothing but one thing, and it is related to nothing but itself.** *Zero is one minus one. One is one times one.* It looks at itself again and again, and what we call the world is what comes of it.
+
+## 2. What is assumed
+
+**From the idea**
+
+| | | |
+|---|---|---|
+| 1 | It sees itself | [Each look doubles the parts](UNFOLD.md#2-it-sees-itself) |
+| 2 | Something joined with something never gives nothing | |
+| 3 | It acts on itself | after = change × before. *[That is how three facts hang together](THREE.md#our-rule-no-longer-has-to-be-put-in)* |
+| 4 | It tells itself from its opposite, everywhere in the same way | One sign for all |
+| 5 | What keeps the sign acts | Changes become carriers of forces |
+| 6 | Something stays the same, **under as many carriers as possible** | |
+| 7 | Nothing comes from outside | No other parts, and no measure |
+
+**From known physics**
+
+| | |
+|---|---|
+| 8 | Quantum theory, with one and the same *i* [for all changes](COMMON.md#the-ninth-change-has-a-better-reason) |
+| 9 | All observers are equal. *What all changes leave alone is how observers can differ* |
+| 10 | [A blank beginning](ONE_PASS.md#2-does-expansion-give-time-its-direction) |
+
+**Chosen, and not derived**
+
+| | |
+|---|---|
+| 11 | The first eight parts stay apart from what comes after |
+| 12 | [The two copies at the fifth look are spin](SPIN.md#5-what-i-had-to-choose) and not two families |
+| 13 | There are places, and carriers and matter move from place to place |
+
+## 3. What follows
+
+| Look | Parts | What comes out | In nature |
+|---|---:|---|---|
+| Once | 2 | Plus and minus | Yes |
+| Twice | 4 | Before and after | Yes |
+| Three times | 8 | [Color, and charges in thirds](CHARGES.md) | Yes |
+| Four times | 16 | [The second half of matter, the weak force, exactly twelve carriers, all charges, the Higgs relation, left and right](SECOND_HALF.md) | Yes |
+| Five times | 32 | [Spin, three directions of space, and time with them](SPIN.md) | Yes |
+
+**And besides**
+
+- **[Time only grows](TIME.md)** if facts stay. *It begins with [two facts that differ](CLOCK.md#1-time-begins-with-two-facts)*
+- **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's**
+- **[Facts stay](ONE_PASS.md#1-can-light-come-back)** when word of them has gone out on light. *In our world it cannot come back*
+
+## 4. What it forbids
+
+| | Written down | Does the usual theory say so too? |
+|---|---|---|
+| **[A neutrino that is its own opposite](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)** | 30 December | *It leaves it open.* It is being looked for |
+| [Four neutrons that decay without neutrinos](SIGN.md#4-what-this-decides) | 30 December | *It leaves it open* |
+| [A second weak force, however heavy](SECOND_HALF.md#5-the-neutrino) | 30 December | *It does not have one* |
+| [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
+
+> **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for the usual theory with such neutrinos says the same.*
+
+## 5. What it does not say
+
+- **How strong** the forces and gravity are. *[We have tried,](STRENGTH.md) and it failed*
+- **How heavy** anything is. *[Strictly taken all would be equally heavy,](CLOCK.md#4-the-masses) and that is wrong*
+- **Why there are three families.** *[Six ways have failed](THREE.md#2-the-verdict)*
+- [Why there is matter](MATTER.md) and not as much of its opposite
+- How much empty space weighs
+- **Which** of the possibilities happens. *[It cannot follow](ONE_PASS.md#3-what-makes-one-definite-event) from what we assume*
+- Why there is a first difference
+
+> **GRUT says what can be. How much of it there is, it does not say.**
+
+## 6. What is known, and what is ours
+
+**The mathematics is known,** and so is that a family of matter fits into it. *Many have built it from the same numbers, and some better than we have.* **Ours is the order in which it comes:** one thing that looks at itself, and at each look one more piece of the world. *Whether that is more than a good way to tell it, only something can decide that nobody has measured yet.*
+
+## 7. What comes next
+
+**One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* The best place to look is where the assumptions do something that the usual theory leaves open: **that all matter is tied together by one relation, and that one shared space needs [masses that do not line up.](CLOCK.md#2-three-families-in-one-space)**
+
+**B/C stands, with zero confirmed novel predictions.**
