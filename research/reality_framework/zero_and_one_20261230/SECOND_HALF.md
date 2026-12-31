@@ -75,7 +75,7 @@
 
 [I had written](RELATIONS.md#what-it-costs) that with an outside the neutrino is no longer protected. **In this case it is.** *What would spoil it are the seven other changes from outside, and the first demand forbids just those.* All parts keep the number of quarks against electrons. **So the [statement of 30 December](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed) stands on the same ground as before:** a neutrino is not its own opposite.
 
-**And three more carriers are forbidden:** a second weak force, for the half that stays. *There would be room for it among the fifteen.* **If it is ever found, this is wrong.** *(Written down on 30 December 2026. It is a weak statement, for the usual theory does not have it either.)*
+**And three more carriers are forbidden:** a second weak force, for the half that stays. *There would be room for it among the fifteen.* **If it is ever found, this is wrong,** *[however heavy it is.](STRENGTH.md#4-the-second-weak-force)* *(Written down on 30 December 2026. It is a weak statement, for the usual theory does not have it either.)*
 
 ## 6. Why does it stop at sixteen?
 

@@ -34,7 +34,7 @@
 
 **But it is the first time that something in GRUT asks for three families.** *With three of them the sign is right, and with fewer it is not.*
 
-> **Corrected the same day: [sections 5 and 6 do not hold.](COMMON.md)** *Counted by the same rule, the strong force would need nine families and not three. If only matter counts, all signs are right, but one family is enough. The step and the law stay.*
+> **Corrected the same day: [sections 5 and 6 do not hold.](COMMON.md)** *Counted by the same rule, the strong force would need nine families and not three. If only matter counts, all signs are right, but one family is enough. The step and the law stay.* **On 31 December [that rule failed too.](STRENGTH.md) Strength and sign of gravity have to be put in.**
 
 ## 3. The step
 

@@ -10,6 +10,8 @@
 >
 > **The rule that had given three does not hold for the strong force.** *There it would need nine.* **So the lead to the three families is closed.**
 
+> **Corrected on 31 December: [this rule fails as well.](STRENGTH.md)** *It has the right signs, but matter alone would make the forces far too strong. So the sign of gravity is open again.*
+
 ## 1. The same rule for all
 
 *If there is nothing else in the world, not only gravity must get its strength from the parts, but every force.* I have counted how many families are needed at least, so that each has the right sign:
