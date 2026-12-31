@@ -66,6 +66,8 @@
 **This is the first number that GRUT has said by itself and that is different from the usual one:**
 
 > **3.18** *(written down on 31 December 2026)*
+>
+> *Looked at more closely the same day:* **[it is a floor, at least 3.18,](NEUTRINOS.md) and it hangs on the assumption that all kinds were equally there**
 
 *It comes from the overload and from nothing else:* the neutrino halves without force were there as well. They have cooled more than the others, but they are still there, and together they count for 0.14. **The usual theory says 3.04.** *Put in is that there are three families, and that nothing thinned the world out after the overload.*
 

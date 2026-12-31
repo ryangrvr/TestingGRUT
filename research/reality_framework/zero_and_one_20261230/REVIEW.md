@@ -38,20 +38,21 @@ I have written that [the overload is the blank beginning.](BECOMING.md#4-the-ove
 
 | | |
 |---|---|
-| **Is space closed, as we say?** | **In danger.** *The measured bend lies on the side of the saddle, by 2.3 sigma* |
+| **Is space closed, as we say?** | ~~**In danger.** *By 2.3 sigma*~~ **It stands.** *The measured bend lies on the side of the saddle, by 1.7 sigma. [The first number was calculated wrongly](NEUTRINOS.md#5-measured-by-myself)* |
 | **Can anything happen after the overload?** | **Only if the overload is narrowed.** *The kinds are equally there, and the room begins empty* |
 
 ## 3. The shape of space
 
 | Bend of space left free | |
 |---|---:|
-| Measured, with our number of neutrinos | **0.0025 ± 0.0011** |
-| *The same, with the usual number* | 0.0029 ± 0.0011 |
+| Measured, with our number of neutrinos | ~~0.0025 ± 0.0011~~ **0.0022 ± 0.0013** |
 | *[By the surveyors themselves,](https://arxiv.org/abs/2607.27410) July 2026* | 0.0021 ± 0.0011 |
 
 *More than zero is a saddle, less than zero is a ball.* **Ours has to be a ball.** *It follows if all places of the sixth look belong to the world. A flat or a saddle-shaped world would be only a part of them, with an edge.*
 
 > **Space is not bent like a saddle.** *(Written down on 31 December 2026.)* **If the bend is confirmed on the other side, GRUT is wrong in this form.**
+
+*Corrected the same day.* I had worked out the errors from small steps, and that makes them too small. **[Done safely,](bend.py) with everything fitted anew for each bend, it is 1.7 sigma and not 2.3.** *By the rule of section 1 that means: it stands. The surveyors' own number gives 1.9. It leans the wrong way, and no more.*
 
 **What follows for the size:** *if it is a ball all the same, then its bend is at most 0.0031, and once around it is at least 1,600 thousand million light years.* **The [89 to 97 of an older page](SIZE.md) belong to a flat world that is joined to itself, and that no longer fits to our places.** *With it falls the sentence that the whole is not larger than what can come together at one place. A ball would have to be far smaller for that than is measured.* **That light cannot go once around holds all the more.**
 
@@ -100,7 +101,7 @@ I have written that [the overload is the blank beginning.](BECOMING.md#4-the-ove
 | Statement of GRUT that is being measured | Off by |
 |---|---:|
 | 3.18 kinds of neutrinos | 2.8 sigma |
-| Space is not a saddle | 2.3 sigma |
+| Space is not a saddle | ~~2.3~~ 1.7 sigma |
 | The growth of empty space never changes | 2.4 to 4.2 sigma |
 
 > **Three statements, and all three lean the wrong way.** *None is refuted. The second and the third come from the same distances of the galaxies, so they are not two separate witnesses.* **But it has to stand in the book, and now it does.**

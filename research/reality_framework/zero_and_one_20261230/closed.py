@@ -1,4 +1,5 @@
 """As sky_test.py, but the bend of space is left free (less than 0: closed like a ball).
+NOTE: the errors come from small steps here and are too small. Use bend.py and neutrinos.py for them.
 The whole theory against the whole sky: 613 points of the oldest light (Planck 2018, binned, foregrounds taken out) and DESI's galaxy distances.
 python closed.py <number of neutrinos> <folder for the data>"""
 import sys,os,json,urllib.request

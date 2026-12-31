@@ -24,7 +24,7 @@ You can follow the whole story with school mathematics. Some formulas go well be
 
 ### Said plainly at the start
 
-**GRUT has so far no experimentally confirmed difference from the usual theory of particles, with neutrinos that are not their own opposite, together with Einstein's gravity.** The laws it arrives at are the known ones. What GRUT adds is a reason why they are as they are, one story from beginning to end, and one number of its own that can be checked. That number is in danger at the moment, and so are two other statements. You will find the number in the chapter on the overload, and all three together in Part IV.
+**GRUT has so far no experimentally confirmed difference from the usual theory of particles, with neutrinos that are not their own opposite, together with Einstein's gravity.** The laws it arrives at are the known ones. What GRUT adds is a reason why they are as they are, one story from beginning to end, and one number of its own that can be checked. That number is in danger at the moment, and two other statements are under pressure. You will find the number in the chapter on the overload, and all three together in Part IV.
 
 ### Five labels
 
@@ -648,7 +648,7 @@ All other kinds were later heated when heavier ones vanished. The halves without
 
 $$\Delta N = 3 \times \left(\frac{10.75}{106.75}\right)^{4/3} = 0.14$$
 
-> **GRUT says 3.18. The usual theory says 3.04.**
+> **GRUT says: at least 3.18. The usual theory says 3.04.**
 
 | Measured | | GRUT is off by | The usual theory by |
 |---|---:|---:|---:|
@@ -656,11 +656,32 @@ $$\Delta N = 3 \times \left(\frac{10.75}{106.75}\right)^{4/3} = 0.14$$
 | [Oldest light, three telescopes, 2026][s12] | 3.03 ± 0.14 | 1.1 sigma | 0.1 sigma |
 | [Planck satellite, 2018][s2] | 2.99 ± 0.17 | 1.1 sigma | 0.3 sigma |
 
+We also measured it ourselves, by fitting the whole sky anew for six different numbers of neutrinos:
+
+| Our own test | | GRUT is off by | The usual theory by |
+|---|---:|---:|---:|
+| Oldest light by Planck, and galaxies | 3.07 ± 0.17 | 0.7 sigma | 0.1 sigma |
+| The same with [helium][s17] | 3.06 ± 0.08 | 1.5 sigma | 0.1 sigma |
+
+In our own test 3.18 stands. What speaks against it are the newest telescopes and a measurement of heavy hydrogen, which we do not have in it. The better measurement counts, and that is 2.8 sigma.
+
 **This is the first number that GRUT has said by itself, and it does not look good.** 2.8 sigma is not a refutation, but it is close to one. (Another way of combining the three telescopes gives 2.85 ± 0.12, and that is 2.8 sigma off as well.) A [new telescope in Chile][s3] is measuring it more precisely. If the answer stays near 3.0, the world did not begin with an overload in which everything was equally there. We leave the number as it is.
+
+#### How firm is the 3.18?
+
+We asked what exactly forces it, and there were three findings.
+
+**It is a floor.** Waves of gravity feel no force either, so they never vanish. A very hot world makes some of them itself, and they count as well. Depending on how hot the beginning was, the number lies between 3.18 and 3.22. It cannot be lower, unless something thinned the world out afterwards. We have no reason for that.
+
+**It hangs on one assumption:** that all kinds were *equally* there. That no force could be noticed is not enough. For that alone, the halves without force might just as well have been missing, and then the number would be the usual one. So if 3.04 is confirmed, this assumption is refuted, and with it our only number.
+
+**"Equally" is not meant to the last digit.** If matter and its opposite had been exactly equal, nothing would be left over today. A few parts in a billion too much have to be put in.
+
+#### What else it does
 
 **The same halves make our world a little younger.** With them it grows faster, and it needs less time to become as large as it is. From the same measurements GRUT gets 13.6 billion years and the usual theory 13.8.
 
-> **Follows** from the overload: no force can be noticed, the sky is the same everywhere, and 3.18. **Assumed:** that all kinds were equally there and the room was empty. **Put in:** that there are three families. **Taken for granted:** that nothing thinned the world out afterwards, and that "everything equally" really includes the halves without force. The second is still being tested.
+> **Follows** from the overload: no force can be noticed, the sky is the same everywhere, and at least 3.18. **Assumed:** that all kinds were equally there and the room was empty. **Put in:** that there are three families, and the small excess of matter. **Taken for granted:** that nothing thinned the world out afterwards.
 
 ### Work it out
 
@@ -937,7 +958,7 @@ We compared 613 measured points of the oldest light, without the very largest sp
 
 **GRUT describes the whole sky tested here as well as the usual theory does.** Newer telescopes and the elements of the early world are not in this test. With them, our number of neutrinos is 2.8 sigma off.
 
-**Then we asked for the shape of space.** GRUT needs a ball. If the bend is left free, the measurements give 0.0025 ± 0.0011, where a ball would have to be below zero. That is 2.3 sigma on the wrong side. The [surveyors themselves][s15] find 0.0021 ± 0.0011.
+**Then we asked for the shape of space.** GRUT needs a ball. If the bend is left free, the measurements give 0.0022 ± 0.0013, where a ball would have to be below zero. That is 1.7 sigma on the wrong side. The [surveyors themselves][s15] find 0.0021 ± 0.0011, which is 1.9. Less than 2 we count as standing. So the ball stands, but the measurements lean the other way.
 
 ### What these tests show
 
@@ -967,9 +988,9 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 
 | GRUT is wrong in this form if | How it stands |
 |---|---|
-| **The number of kinds of neutrinos is 3.04 and not 3.18** | **In danger, 2.8 sigma.** It is being measured |
+| **The number of kinds of neutrinos is 3.04 and not at least 3.18** | **In danger, 2.8 sigma.** It is being measured |
 | **The growth of empty space changes** | **At the edge.** There are hints of it, 2.4 sigma in our own test and [2.8 to 4.2][s6] for the surveyors, depending on what is included |
-| **Space is bent like a saddle and not like a ball** | **In danger, 2.3 sigma** |
+| **Space is bent like a saddle and not like a ball** | **It stands,** but the measurements lean that way, by 1.7 to 1.9 sigma |
 | **A particle of dark matter is found** | [One possible event][s7] was reported in September 2026, at 2.6 sigma. It is not confirmed |
 | A neutrino is its own opposite | [Not seen][s8] in more than 10²⁶ years |
 | Four neutrons decay together without neutrinos | Not seen |
@@ -980,7 +1001,7 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 
 "In danger" means 2 to 3 sigma off. More than 3 we count as refuted, once it is confirmed.
 
-**Three of these statements are under pressure, and all three lean the wrong way.** None is refuted yet. The second and the third come partly from the same measured distances, so they are not two separate witnesses.
+**The first three lean the wrong way.** None is refuted yet. The second and the third come partly from the same measured distances, so they are not two separate witnesses.
 
 Most of the statements say the same as the usual theory, or decide something that it leaves open. So they can refute GRUT, but if they hold, that proves little. **The first one is different.** It is ours, and it is the one to watch.
 
@@ -998,7 +1019,7 @@ All the mathematics in this book is known, and so are all the laws. That a famil
 - **The order.** What comes first, what it lacks, and what the next look brings.
 - **The overload as the beginning.** All kinds equally there, the room empty, and no force that could be noticed.
 - **One rule for the whole history** that separates where a part comes from and when it comes into play.
-- **One number that differs,** 3.18.
+- **One number that differs:** at least 3.18 kinds of neutrinos.
 
 ### Who found what
 
@@ -1012,7 +1033,7 @@ If a theory gives the known laws from fewer and simpler assumptions, it is worth
 
 ### What comes next
 
-One of the 35 numbers has to come out by itself, without fitting. Then GRUT is better than what we have, and not just as good. And one question has to be answered first: does the overload really force the 3.18? Everything that is ours stands on it.
+One of the 35 numbers has to come out by itself, without fitting. Then GRUT is better than what we have, and not just as good. And the neutrinos will be measured. To tell 3.18 from 3.04 by nearly three sigma, one has to get to ± 0.05. The [new telescope in Chile][s3] is built for just about that. **Within a few years we will know whether the world can have begun with an overload.**
 
 # In the back
 
@@ -1077,6 +1098,8 @@ We keep our mistakes visible, because they show how much a claim has been tested
 - That space is flat and joined to itself. The sixth look gives a ball.
 - That the overload by itself is a blank beginning. If the room were one too, nothing would ever happen.
 - That GRUT leaves it open whether the growth of empty space can change. The law leaves no room for it.
+- That 3.18 follows from the forces being unnoticeable. It takes the stronger assumption that all kinds were equally there.
+- That the shape of space is 2.3 sigma off. We had worked out the error too small. It is 1.7.
 
 ## Answers
 
@@ -1106,7 +1129,8 @@ Every number that we have calculated comes from a short program that anyone can 
 | The overload | [One after another][p12], [Dark][p13] | `becoming.py`, `dark.py` |
 | The history | [The map][p14] | `map.py` |
 | The three tests | [What a working theory needs][p15], [One theory][p16] | `reality.py`, `sky_test.py` |
-| Shape of space, empty room, constant growth | [Going over the textbook][p18] | `closed.py`, `arrow.py`, `weaken.py` |
+| Shape of space, empty room, constant growth | [Going over the textbook][p18] | `bend.py`, `arrow.py`, `weaken.py` |
+| The number of neutrinos | [Does the overload force 3.18?][p19] | `neutrinos.py` |
 | Questions and boxes | | `check_textbook.py` |
 
 [All of it in one place][p17]
@@ -1147,6 +1171,8 @@ Every number that we have calculated comes from a short program that anyone can 
 [s13]: https://arxiv.org/abs/1812.08235
 [s14]: https://arxiv.org/abs/1203.3551
 [s15]: https://arxiv.org/abs/2607.27410
+[s17]: https://arxiv.org/abs/2601.22238
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/claude/zero-and-one-20261230/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
 [p18]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/REVIEW.md
 [p1]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/UNFOLD.md

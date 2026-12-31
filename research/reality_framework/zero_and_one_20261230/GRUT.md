@@ -73,7 +73,7 @@
 | **[A new particle of dark matter](WORKING.md#8-dark-matter-written-down-on-31-december-2026)** | 31 December | **No. Most expect one.** *One possible event was seen in September 2026* |
 | **[Two masses that cannot be tied to each other by gravity alone](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026)** | 31 December | *Most expect it, but it is open.* It can be tested |
 | **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it, 2.4 to 4.2 sigma** |
-| **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **Measured is a slight lean towards it, 2.3 sigma** |
+| **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **Measured is a slight lean towards it, 1.7 sigma** |
 | [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
 
@@ -95,7 +95,7 @@
 
 **[Twelve things that have been measured, all twelve right:](WORKING.md#5-reality-twelve-of-twelve)** from the color of hydrogen and the helium of the early world to the path of Mercury. *With 17 numbers put in that GRUT cannot say, just as the usual theory needs them. The laws are the known ones, so this shows that nothing is lost, and no more.*
 
-**And one number of its own, different from the usual one:** *[the number of kinds of neutrinos is 3.18 and not 3.04,](DARK.md#4-the-number-of-neutrinos) because in the overload everything was equally there.* **Measured is 2.99 ± 0.07. That is 2.8 sigma off, and so in danger.**
+**And one number of its own, different from the usual one:** *[the number of kinds of neutrinos is 3.18 and not 3.04,](DARK.md#4-the-number-of-neutrinos) because in the overload everything was equally there.* **Measured is 2.99 ± 0.07. That is 2.8 sigma off, and so in danger.** *[It is a floor:](NEUTRINOS.md) at least 3.18, if all kinds were equally there. In our own test it is 1.5 sigma off.*
 
 ## 7. What it does not say
 

@@ -69,7 +69,7 @@
 
 > **By the rule written down before: it stands.** *And it fits at all: 585 for 613 points.*
 >
-> *Added the same day:* this was calculated in a flat space. **[With the bend left free it leans towards the saddle, by 2.3 sigma,](REVIEW.md#3-the-shape-of-space)** and ours is a ball
+> *Added the same day:* this was calculated in a flat space. **[With the bend left free it leans towards the saddle, by 1.7 sigma,](REVIEW.md#3-the-shape-of-space)** and ours is a ball
 
 **With this GRUT describes the whole measured sky as well as the usual theory.** *What has to be said about it:*
 
