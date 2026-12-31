@@ -47,7 +47,7 @@
 | 2 | One of the two has none |
 | **3** | **The first case in which all have weight** |
 
-> **So three is the smallest number.** *I have not found this said anywhere, neither with us nor in a short search elsewhere.*
+> ~~**So three is the smallest number.**~~ **Wrong, corrected the same day.** *It holds only if ties are plain numbers. They carry a phase, and then two families are enough. [The builder has shown it.](https://github.com/ryangrvr/TestingGRUT/blob/d438a450/research/reality_framework/zero_and_one_20261230/DIFFERENT.md#4-why-weight-is-not-there-and-back) Also: weight is not a tie there and back in our law, so the tau below is a coincidence for us. [What came of it.](DIRECTION_3.md)*
 
 **And it gives a number.** Electron and muon alone then fix the tau: **1776.969 MeV. Measured is 1776.93 ± 0.09.** *The relation is [Koide's of 1981.](https://arxiv.org/abs/hep-ph/0505220)*
 
