@@ -75,6 +75,8 @@
 | [Oldest light, three telescopes, 2026](https://www.aanda.org/articles/aa/full_html/2026/06/aa58015-25/aa58015-25.html) | 3.03 ± 0.14 | 1.1 | 0.1 |
 | [Planck, 2018](https://arxiv.org/abs/1807.06209) | 2.99 ± 0.17 | 1.1 | 0.3 |
 
+*Added the same day:* **[against the whole sky of Planck and the galaxies of DESI it stands,](COMPLETE.md#4-the-whole-theory-against-the-whole-sky)** worse by only 0.5.
+
 > **By the rule written down before: in danger.** *Not refuted, but close to it.* The authors of the first one themselves give 0.107 as the most that could still be there. *We need 0.14.*
 
 **The measurements speak rather against us.** *The [Simons Observatory](https://arxiv.org/abs/1808.07445) in Chile is going to measure it more exactly.* **If it stays at 3.0 and becomes more exact, the overload as a beginning is refuted,** *at least one in which everything was equally there and nothing came after it.*

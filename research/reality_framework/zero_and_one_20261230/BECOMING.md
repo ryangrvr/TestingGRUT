@@ -53,7 +53,7 @@
 
 *That was hidden as long as I looked at all looks at once.* I had always asked what the seventh would bring, and why it stops at six. **It does not have to stop.** *The kinds are finished, and the world goes on growing.*
 
-**And time belongs to it:** each look adds one fact, and [time grows by a half for each,](TIME.md) steadily after the first few. **So the looks themselves are the ticking.** *Before the fifth there is no "when". From then on each look is one step of time.*
+**And time belongs to it:** each look adds one fact, and [time grows by a half for each,](TIME.md) steadily after the first few. **So the looks themselves are the ticking.** *(Corrected the same day: [they do not tick evenly.](COMPLETE.md#3-right-after-the-overload) The fuller the world, the faster.)* *Before the fifth there is no "when". From then on each look is one step of time.*
 
 ## 4. The overload
 
@@ -77,7 +77,7 @@
 
 **With each look there is twice as much room for the same things.** *So there is less and less at one place, and the overload thins out by itself.* Nobody has to end it.
 
-**In our space it is the same kind of growth, but not from the start:** *in even steps of time the room grows by 1.08, 1.26, 1.43, 1.71, 1.87, 1.98 and then always by 2.* **So the looks and the growth of space fit together only some time after the smallest moment.** *Before that they do not, and I do not know why.*
+**In our space it is the same kind of growth, but not from the start:** *in even steps of time the room grows by 1.08, 1.26, 1.43, 1.71, 1.87, 1.98 and then always by 2.* **So the looks and the growth of space fit together only some time after the smallest moment.** *Before that they do not, and I do not know why.* *(Later the same day: [now I do.](COMPLETE.md#3-right-after-the-overload))*
 
 ## 6. One force after another
 

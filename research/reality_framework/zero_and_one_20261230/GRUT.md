@@ -1,4 +1,4 @@
-# GRUT on one page
+# GRUT, the theory
 
 *31 December 2026, evening. This is the theory as it stands. Everything else in this folder is how we got there, with all mistakes.*
 
@@ -76,13 +76,25 @@
 
 > **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for the usual theory with such neutrinos says the same.*
 
-## 5. Does it fit reality?
+## 5. The theory in one line
+
+> **L = (R − 2Λ) / 16πG − Σ F² / 4g² + ψ† iσD ψ + |DH|² − λ (|H|² − v²)² + (ψ Y H ψ + the same the other way round)**
+
+**And the beginning: [everything is equally there.](BECOMING.md#4-the-overload)** *[What each piece means and where it comes from.](COMPLETE.md#5-the-theory-in-one-line)* It is the line of the usual theory with such neutrinos. **With GRUT each piece has a reason, and in the beginning it says something of its own.**
+
+*[34 numbers](COMPLETE.md#6-the-numbers-that-it-cannot-say) have to be put in, the same as in the usual theory.*
+
+## 6. Does it fit reality?
+
+**[The whole measured sky:](COMPLETE.md#4-the-whole-theory-against-the-whole-sky) as well as the usual theory.** *613 points of the oldest light and the distances of the galaxies, worse by 0.5, which is nothing.*
+
+![GRUT against the oldest light in the sky](sky_grut.png)
 
 **[Twelve things that have been measured, all twelve right:](WORKING.md#5-reality-twelve-of-twelve)** from the color of hydrogen and the helium of the early world to the path of Mercury. *With 17 numbers put in that GRUT cannot say, just as the usual theory needs them. The laws are the known ones, so this shows that nothing is lost, and no more.*
 
 **And one number of its own, different from the usual one:** *[the number of kinds of neutrinos is 3.18 and not 3.04,](DARK.md#4-the-number-of-neutrinos) because in the overload everything was equally there.* **Measured is 2.99 ± 0.07. That is 2.8 sigma off, and so in danger.**
 
-## 6. What it does not say
+## 7. What it does not say
 
 - **How strong** the forces and gravity are. *[We have tried,](STRENGTH.md) and it failed*
 - **How heavy** anything is. *[Strictly taken all would be equally heavy,](CLOCK.md#4-the-masses) and that is wrong*
@@ -95,11 +107,11 @@
 
 > **GRUT says what can be. How much of it there is, it does not say.**
 
-## 7. What is known, and what is ours
+## 8. What is known, and what is ours
 
 **The mathematics is known,** and so is that a family of matter fits into it. *Many have built it from the same numbers, and some better than we have.* **Ours is the order in which it comes:** one thing that looks at itself, and at each look one more piece of the world. *Whether that is more than a good way to tell it, only something can decide that nobody has measured yet.*
 
-## 8. What comes next
+## 9. What comes next
 
 **From now on [one stage after another,](BECOMING.md#8-what-changes-in-how-we-work) as the world has come to be.** *[Things becoming heavy](WORKING.md#4-becoming-heavy-passed) is done.* **What reality still demands: three families, the matter that is left over, and dark matter.** *[What is at the places](MIRROR.md) and [how it moves and rests](MOTION.md) is settled.*
 

@@ -2,7 +2,7 @@
 
 30 December 2026. *A new form, on a branch of its own. The [older form](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), with a world made of cells, is closed.* This page says what the theory is, what follows, what was added, and how it can fail. Each step is marked.
 
-> **New, 31 December 2026: [GRUT on one page.](GRUT.md)** *What is assumed, what follows, what it forbids, and what it cannot say.* Start there. This page is the way we have come.
+> **New, 31 December 2026: [GRUT, the theory.](GRUT.md)** *What is assumed, what follows, what it forbids, and what it cannot say.* Start there. This page is the way we have come.
 >
 > **The theory in one page: [How nothing unfolds.](UNFOLD.md)** It sees itself, it acts on itself, it recognizes itself. From this come the forces and the charges of nature, without a number being put in. **[Look by look: from plus and minus to space.](SPIN.md#4-look-by-look)** **[As one assumption, with each part tested.](ONE.md)**
 >
@@ -51,6 +51,7 @@
 | **[One after another](BECOMING.md)** | **The looks as a history.** After the fourth, kinds and forces are finished, and each further look adds only room and one step of time. At the beginning everything is possible at once, and no force can be noticed. Then they show one after another | **Three of five passed, two in part.** *From here on one stage at a time* |
 | **[What a working theory needs](WORKING.md)** | Ten demands. **Many things at once, and how things become heavy, are done. Twelve measured things come out right,** with 17 numbers put in. And a risky statement: there is no particle of dark matter | **Works as well as the usual theory, not better.** *Missing: three families, the matter left over, dark matter* |
 | **[What is dark in GRUT](DARK.md)** | Five possibilities for dark matter, and none explains it. **But the overload gives the first number of our own: 3.18 kinds of neutrinos and not 3.04** | **Dark matter: failed. The number: in danger,** 2.8 sigma off |
+| **[GRUT as one theory](COMPLETE.md)** | **One law, one beginning, 34 numbers that it cannot say. It fits the whole measured sky as well as the usual theory.** Right after the overload there is no fast growth, and the sky is the same everywhere by itself | **It works.** *It is not better than the usual one. Five places where it can fail* |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 
