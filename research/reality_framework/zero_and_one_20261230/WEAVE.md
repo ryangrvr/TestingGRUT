@@ -57,6 +57,8 @@
 | How fast clocks run there | 0.894 | 0.895 |
 
 > **Whoever knows how matter is related, knows space and time.** *One does not have to add it.*
+>
+> **Corrected the same day:** *for matter without weight I had put in more than the table: how much room each place has, and times.* **[With weight one single moment is enough,](RECORDS.md#4-what-one-moment-tells)** *up to one number: how fast all clocks run together*
 
 *And this answers [the question from the star:](STAR.md#7-who-does-the-comparing) who does the comparing where there is no matter?* **The lowest state of matter does. It is there too.** *That one place is not enough, was the reviewer's proof. Two are.*
 
@@ -103,7 +105,7 @@
 ## 9. What must be said against it
 
 - **In 2 the space was put in before I read it back.** *It shows that nothing gets lost, not where it comes from*
-- *I have taken matter without weight. It says all of this. With weight there is one more yardstick*
+- ~~*I have taken matter without weight. It says all of this. With weight there is one more yardstick*~~ *[Wrong way round:](RECORDS.md) without weight it does not say all of this, with weight it does*
 - **That the lowest state is there and counts, is quantum theory,** *and we have assumed that*
 - *Together with [the law from matter](COMMON.md#4-what-remains-of-gravity) gravity would come from matter altogether. But that rule still gets one number wrong*
 - *Everything here is known.* **New is only that the owner's two equations fit into it so directly**

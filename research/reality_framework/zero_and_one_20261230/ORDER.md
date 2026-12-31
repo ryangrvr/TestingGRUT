@@ -128,6 +128,6 @@
 | Self-reference makes this order | **No.** *One more sentence is needed* |
 | Our space has this shape | **No.** *What we demand gives the plain ball* |
 
-**What would bring it back:** *a reason why there can be only finitely many comparisons. If GRUT ever finds one, then there is only one order left, and it is this one.*
+~~**What would bring it back:** *a reason why there can be only finitely many comparisons. If GRUT ever finds one, then there is only one order left, and it is this one.*~~ *Later the same day: [as the set of all turnings it is refuted,](RECORDS.md#7-the-test-with-six-records-from-inside) also by what has been measured*
 
 **B/C stands, with zero confirmed novel predictions.**

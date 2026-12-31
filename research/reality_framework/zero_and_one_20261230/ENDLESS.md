@@ -83,6 +83,8 @@
 
 > **So this is why there is a near and a far: two places are two mixtures of the same one.** *Near ones have much in common, far ones little.*
 
+*(Later the same day: [the count alone does not make it a space.](RECORDS.md#5-steps-there-and-back) The reviewer has shown that each step needs its way back as well. With it, it is a ball)*
+
 ## 6. Why three directions?
 
 *This I did not have in the tests. It came up while I was calculating, so it counts as found and not as foretold.*
@@ -108,6 +110,8 @@
 **Only with two and two does every place that one can name have its room, and no room is without a place.**
 
 > **"The one is found exactly once" holds for facts of this kind only in three directions.**
+
+*(Later the same day: [a third reason,](RECORDS.md#5-steps-there-and-back) and: matter alone is there exactly once, but a little blurred. Sharp it is only together with its opposite)*
 
 *[That the sixth look means places](PLACES.md) was an assumption until now: why the sixth and not the seventh?* **Now there is a reason.** *Whether the assumption can go altogether, I leave open until somebody has tried to refute it.*
 
@@ -138,7 +142,7 @@
 
 *The reviewer [has found something that fits here:](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8252681210)* could one tell from inside whether there are [only 120 turnings](ORDER.md) or all? **With up to five records of the same turning nobody can. With six one can.** *I have checked it: 133 against 132.*
 
-**So "without end" decides it:** *if it goes on without end, one gets to the sixth, and then twelve directions would be special.* **The endless one of today and the finite order do not go together.** *Whoever wants nothing to be preferred gets all turnings.*
+**So "without end" decides it:** *if it goes on without end, one gets to the sixth, and then twelve directions would be special.* **The endless one of today and the finite order do not go together.** *(What counts here is times itself, not looks. [A look is not a record,](RECORDS.md#6-looks-and-records) and [an observer inside could do the test](RECORDS.md#7-the-test-with-six-records-from-inside))* *Whoever wants nothing to be preferred gets all turnings.*
 
 ## 10. What must be said against it
 
