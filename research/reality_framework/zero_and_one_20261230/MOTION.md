@@ -103,6 +103,16 @@
 
 > **To rest is to be turned round again and again. Mass is how often.** *Each half by itself goes with the speed of light, one this way and one that way, and together they stay where they are.*
 
+**It is one thing, and not two that fly apart.** *The reviewer asked for the difference, and it is large* ([program](handoff.py)). In all three cases the middle stays where it was:
+
+| How far spread after time | 0 | 50 | 100 |
+|---|---:|---:|---:|
+| Two halves that are free | 5 | 50 | 100 |
+| Turned round, seldom | 5 | 30 | 59 |
+| **Turned round, often** | 5 | **7** | **11** |
+
+*That the middle rests is not enough.* [What I had on the last page](MIRROR.md#5-something-moves) was the first row, and that is no thing at rest. **Only the turning round keeps it together. And how often that is has to be put in.**
+
 *Penrose has drawn it like this, and it is what the known equation of the electron says.* **What comes out is that it can be so. How often, for each kind, [GRUT does not say.](CLOCK.md#4-the-masses)**
 
 ## 7. Corrections from the reviewer
@@ -111,7 +121,7 @@
 - **"One middle" is too much.** *Every observer has a different one, and none is marked out.* A [blank beginning](ONE_PASS.md#2-does-expansion-give-time-its-direction) could mark one, and that is put in
 - **That at a place there is only what is made of its two facts** *is an assumption (number 14), and not only a definition.* [I had called it passed.](MIRROR.md#2-the-verdict) **It is passed under this condition**
 - **A single state can never say exactly where it is.** *In a region that is 3 in 100 of all space the best one can do is to find it 6 times in 100, twice as good as guessing.* For real things that are somewhere it takes very many states. **We do not have that yet**
-- *The reviewer has a [comparison of four facts](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8241078606) that tells before-and-after from side-by-side:* 9 to 1 against 1 to 9. **Right.** The old clock could not do that
+- *The reviewer has a [comparison of four facts](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8241078606) that tells before-and-after from side-by-side:* 9 to 1 against 1 to 9. **Right.** The old clock could not do that. *I have done it with nine places of which only tables of chances were handed over:* [four hidden pairs were foretold](handoff.py) to thirteen places, and there are four directions and one of time, as it should be
 
 ## 8. What must be said against it
 

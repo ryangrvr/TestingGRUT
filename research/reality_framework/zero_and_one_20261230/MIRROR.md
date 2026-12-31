@@ -48,6 +48,17 @@ A state has four numbers, and a place is a pair of facts. **Only what is made of
 
 *Penrose had already read these four numbers in this way.* **New is that it holds with all kinds of matter and all forces of our structure at once.**
 
+> **Made more exact on the same day, after the reviewer** ([program](handoff.py)). *There are three different things, and I had said "distance" for all of them:*
+>
+> | Angle between the two places | **Missed by** | Way through space | **Chance to find it there** |
+> |---:|---:|---:|---:|
+> | 0 | 0 | 0 | 2, *the most* |
+> | 30 degrees | 0.518 | 0.524 | 1.87 |
+> | 90 degrees | 1.41 | 1.57 | 1 |
+> | 180 degrees | 2 | 3.14 | 0 |
+>
+> *The two numbers give the **straight** distance, right through, and not the way that one would have to go in space.* **And the more it is missed, the smaller the chance to find it there.** That a fact **hits** just one place at a time does not mean that one could **find** it there for certain.
+
 ## 4. What is at a place
 
 *Calculated for a place taken at random:*
@@ -83,7 +94,7 @@ A state has four numbers, and a place is a pair of facts. **Only what is made of
 
 ## 7. What must be said against it
 
-- **"At a place is what is made of its two facts" is the way I read it.** *It is what the word means if a place is a pair of facts.* But whoever reads it differently gets the mirror image back
+- **"At a place is what is made of its two facts" is the way I read it.** *It is what the word means if a place is a pair of facts.* But whoever reads it differently gets the mirror image back. *Added the same day:* **there is a second reason against that.** *With a mirror image each kind of matter could be heavy with nothing but its own mirror image, and no carrier would forbid it ([24 such ways, against none](handoff.py)).* [What can be, is:](GRUT.md#2-what-is-assumed) then there would be no light matter, and we would not be here. **It is a reason, and not a proof**
 - **It is all still without quantum theory in motion.** *One fact, one path.* That things spread out like waves is not in it yet
 - **Nothing acts on anything.** *The forces are there, and the places are there, but not how a force gets from one place to another*
 - *Everything in it is known mathematics, by [Penrose](https://arxiv.org/abs/1712.02196) for the most part*
