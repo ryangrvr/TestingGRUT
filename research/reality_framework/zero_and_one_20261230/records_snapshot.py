@@ -2,9 +2,9 @@
 import numpy as np
 from scipy.optimize import brentq
 rg=np.random.default_rng(6)
-def world(M=1.,m=0.,N=40,K=1,bump=False,rate=1.):                  # around a star, r = 6 ... 15; two halves on places that alternate q0 g0 q1 g1 ...
+def world(M=1.,m=0.,N=40,K=1,bump=False,rate=1.,along=False):                  # around a star, r = 6 ... 15; two halves on places that alternate q0 g0 q1 g1 ...
     f=lambda r:1-2*M/r;tor=lambda r:r+(2*M*np.log(r/(2*M)-1) if M else 0);x=np.linspace(tor(6.),tor(15.),2*N);R=np.array([brentq(lambda r:tor(r)-a,5.99,15.01) for a in x]);u=np.sqrt(f(R))*rate
-    if bump:z=(R-10)/4;b=np.where(abs(z)<1,1+.02*np.exp(1-1/np.maximum(1-z*z,1e-9)),1.);u=u*b;Rr=R*b
+    if bump:z=(R-10)/4;b=np.where(abs(z)<1,1+.02*np.exp(1-1/np.maximum(1-z*z,1e-9)),1.);u=u*b;Rr=R*b;m=m/b if along else m
     else:Rr=R
     h=x[2]-x[0];W=K*u/Rr;H=np.zeros((2*N,2*N))
     for i in range(2*N-1):s=1 if i%2==0 else -1;H[i,i+1]=H[i+1,i]=s*rate/h+(W[i]+W[i+1])/4                  # q-g and g-q
@@ -45,3 +45,5 @@ for m in(.5,1.):
         size=L/m;k=np.median(uo/mu);print('   %s: only one rule of motion leaves the table as it is: %s; size read / size put in: %.4f to %.4f; clocks, up to one common factor: %.4f to %.4f'%(nm,['%.0e'%x for x in w],(size/ro)[t].min(),(size/ro)[t].max(),(mu*k/uo)[t].min(),(mu*k/uo)[t].max()))
 S,u,R,h=world(m=1.);S3,u3,_,_=world(m=1.,rate=1.7);print('3. all clocks 1.7 times as fast: tables differ by %.0e  -> this one number needs a second reading'%abs(S-S3).max())
 bad=sum(read(mix((lambda q:(q*np.sign(np.arange(80)-39.5))@q.T)(np.linalg.qr(rg.normal(size=(80,80)))[0]))) is None for _ in range(20));print('   tables made at random in which no chain is found: %d of 20'%bad)
+print('4. the reviewer: if weight goes along with the room (R b, clocks b, weight / b), the tables of the two worlds differ by',['%.0e'%abs(world(m=m)[0]-world(m=m,bump=True,along=True)[0]).max() for m in(.2,.5,1.,2.)])
+for nm,x in(('today',0.),('at the end of the burst',1.155),('when our waves were made',74.)):b=1.02;print('   the edge holds %.3f in 100 more in the second world, %s'%(100*(b*b*(1+x/b/b)/(1+x)-1),nm))

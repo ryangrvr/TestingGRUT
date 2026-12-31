@@ -44,4 +44,4 @@ print('   a whole thing in balls of size R (R, energy x depth x 2 pi, how much o
 rg=np.random.default_rng(3);worst=-9;a=np.where(r<20.)[0];C=P[np.ix_(a,a)];S0=ent(C);wt=np.where(rm<20,(400-rm*rm)/40,0);k=(w>0)&(w<.8);small=[]
 for _ in range(200):
     v=V[:,k]@(rg.normal(size=k.sum())*np.exp(-w[k]*rg.uniform(1,25)));v/=np.linalg.norm(v);p=rg.uniform(.02,1);q=(ent(C+p*np.outer(v[a],v[a]))-S0)-p*4*np.pi*(wt*e*v[:-1]*v[1:]).sum();worst=max(worst,q)
-print('   200 things of any strength: relations added minus energy is never above zero, largest %.5f  -> the lowest state is a true maximum'%worst)
+print('   200 things of any strength: relations added minus energy is never above zero, largest %.2e  -> the lowest state is a true maximum: %s'%(worst,worst<1e-6))

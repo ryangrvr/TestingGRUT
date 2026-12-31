@@ -60,7 +60,7 @@
 
 **Of what is left over after a circle, and of the place itself, one can make just three laws.** *Two of them say nothing about a star. The third is this one:*
 
-- **It says by itself how the turning hangs on the step.** *I had let the two be independent*
+- **It says by itself how the turning hangs on the step.** *I had let the two be independent* *([Later:](ROOM.md#5-which-gravity) this also decides which gravity there is when the room on the edge changes)*
 - **It is Einstein's law, and with it comes [the growth that empty space has](GRAVITY.md#4-the-law)**
 - *The strength of gravity is a pure number in it, as 1/137 is for light:* **10⁻¹²².** *Why it is so small, nobody knows, and we do not either*
 

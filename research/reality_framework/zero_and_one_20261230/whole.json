@@ -1,122 +1,261 @@
-[
- {
-  "link": "Nothing is one minus one, one is one times one: to see itself, a thing doubles, always with a minus",
-  "origin": "assumed",
-  "program": "unfold",
-  "holds": true
- },
- {
-  "link": "Something with something never gives nothing: that lasts for three looks",
-  "origin": "follows",
-  "program": "unfold",
-  "holds": true
- },
- {
-  "link": "Third look: color with eight carriers, charges in thirds",
-  "origin": "follows",
-  "program": "charges",
-  "holds": true
- },
- {
-  "link": "Fourth look: twelve carriers, left and right, all charges of a family of sixteen",
-  "origin": "follows",
-  "program": "second",
-  "holds": true
- },
- {
-  "link": "It is consistent as a quantum theory",
-  "origin": "follows",
-  "program": "second",
-  "holds": true
- },
- {
-  "link": "The relation of inside and outside: the Higgs relation. With it things become heavy and light does not",
-  "origin": "follows",
-  "program": "second",
-  "holds": true
- },
- {
-  "link": "Fifth look: three directions to turn, three to move, spin one half",
-  "origin": "follows, if the copies are spin",
-  "program": "spin",
-  "holds": true
- },
- {
-  "link": "Sixth look: places with three directions and time, and a closed space that grows",
-  "origin": "follows, if it means places",
-  "program": "places",
-  "holds": true
- },
- {
-  "link": "One thing at one place at a time, and no mirror matter",
-  "origin": "follows",
-  "program": "mirror",
-  "holds": true
- },
- {
-  "link": "1 = 1 x 1 x 1 x ...: near and far, and three directions, from one fact times itself",
-  "origin": "follows",
-  "program": "endless",
-  "holds": true
- },
- {
-  "link": "Each step has its way back: x^2+y^2+z^2+w^2 = 1, only with two and two",
-  "origin": "follows",
-  "program": "records",
-  "holds": true
- },
- {
-  "link": "Found exactly once on every cut: the law of motion, and E^2 = p^2 + m^2",
-  "origin": "follows",
-  "program": "motion_law",
-  "holds": true
- },
- {
-  "link": "The same whatever the carriers do: the law of light and of the weak and strong force",
-  "origin": "follows, in the simplest form",
-  "program": "carriers",
-  "holds": true
- },
- {
-  "link": "One moment tells sizes and clocks, if matter has weight",
-  "origin": "follows",
-  "program": "records_snapshot",
-  "holds": true
- },
- {
-  "link": "0 = 1 - 1 between matter and room: relations go with the edge, matter adds what it weighs",
-  "origin": "follows (balance demanded)",
-  "program": "bending_table",
-  "holds": true
- },
- {
-  "link": "So space bends: light 1.751\", Mercury 42.98\", and gravity attracts",
-  "origin": "follows",
-  "program": "bending_star",
-  "holds": true
- },
- {
-  "link": "The beginning: the Higgs relation drives a burst that ends by itself; slant and heat follow",
-  "origin": "assumed (that it was strong)",
-  "program": "burst",
-  "holds": true
- },
- {
-  "link": "Its hill holds up to there within 2 sigma of what is measured",
-  "origin": "put in (masses); tight",
-  "program": "burst_hill",
-  "holds": true
- },
- {
-  "link": "Whirls: how much matter there is, is fixed only after things have become heavy",
-  "origin": "follows",
-  "program": "whirls",
-  "holds": true
- },
- {
-  "link": "Twelve things that have been measured, with 17 numbers put in",
-  "origin": "put in (17 numbers)",
-  "program": "reality",
-  "holds": true
- }
-]
+{
+ "links": [
+  {
+   "link": "To see itself, a thing doubles, always with a minus",
+   "origin": "assumed",
+   "holds": true,
+   "numbers": [
+    "never",
+    "yes"
+   ]
+  },
+  {
+   "link": "Something with something never gives nothing: for three looks",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    "never",
+    "yes"
+   ]
+  },
+  {
+   "link": "Third look: color with eight carriers, charges in thirds",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    8.0,
+    -1.0,
+    "-1/3",
+    "2/3",
+    9e-16
+   ]
+  },
+  {
+   "link": "Fourth look: twelve carriers, and the charges of a family of sixteen",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    12.0,
+    8.0,
+    3.0,
+    3.0,
+    1.0
+   ]
+  },
+  {
+   "link": "It is consistent as a quantum theory: three sums are zero",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    -1e-16,
+    -1e-09,
+    4e-09
+   ]
+  },
+  {
+   "link": "The Higgs relation leaves nine carriers without mass, light among them",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    9.0
+   ]
+  },
+  {
+   "link": "Fifth look: three directions to turn, three to move, spin one half",
+   "origin": "follows, if the copies are spin",
+   "holds": true,
+   "numbers": [
+    3.0,
+    3.0,
+    0.75,
+    12.0
+   ]
+  },
+  {
+   "link": "Sixth look: places, three directions and time, a closed space that grows",
+   "origin": "follows, if it means places",
+   "holds": true,
+   "numbers": [
+    4.0,
+    10.0,
+    2.0,
+    4.0,
+    4e-14,
+    2.696641
+   ]
+  },
+  {
+   "link": "One kind of thing at a place, and no mirror matter",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    "True",
+    64.0,
+    12.0
+   ]
+  },
+  {
+   "link": "1 = 1 x 1 x 1 x ...: three directions, near and far, matter exactly once",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    2.998,
+    0.125,
+    0.125,
+    1.0,
+    1.0,
+    4.0
+   ]
+  },
+  {
+   "link": "Each step has its way back, and that works only with two and two",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    0.0,
+    140.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "link": "Found exactly once on every cut: the law of motion, and E^2 = p^2 + m^2",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    1e-13,
+    0.02,
+    3.1623,
+    2016.0
+   ]
+  },
+  {
+   "link": "The same whatever the carriers do: one law for light, one for the weak and strong force",
+   "origin": "follows, in the simplest form",
+   "holds": true,
+   "numbers": [
+    1.0,
+    1.0,
+    2e-14
+   ]
+  },
+  {
+   "link": "One moment tells sizes and clocks, if weight is the same everywhere",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    0.9999,
+    1.0,
+    0.9999,
+    1.0001,
+    1.0001,
+    20.0
+   ]
+  },
+  {
+   "link": "Relations go with the edge, and matter adds what it weighs",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    2.018,
+    -1.18e-06,
+    1.0022,
+    1.0021,
+    1.0025,
+    1.001,
+    0.9728,
+    0.999,
+    0.9997,
+    0.9991
+   ]
+  },
+  {
+   "link": "0 = 1 - 1 between matter and room: one kind of space around a star, light and Mercury",
+   "origin": "follows, with the balance",
+   "holds": true,
+   "numbers": [
+    1.7512,
+    42.9807,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "link": "Room is measured by its edges, and that chooses one gravity",
+   "origin": "follows, with the balance",
+   "holds": true,
+   "numbers": [
+    "3/2",
+    0.0,
+    "True"
+   ]
+  },
+  {
+   "link": "How much matter there is, is fixed only after things have become heavy",
+   "origin": "follows",
+   "holds": true,
+   "numbers": [
+    1.0,
+    0.0,
+    0.0,
+    131.7
+   ]
+  },
+  {
+   "link": "Twelve things that have been measured",
+   "origin": "put in: 17 numbers",
+   "holds": true,
+   "numbers": [
+    -0.0,
+    -0.231,
+    -0.116,
+    -0.516,
+    -0.271,
+    -0.419,
+    -3.853,
+    -1.401,
+    -0.963,
+    -0.067,
+    -0.001,
+    0.002
+   ]
+  },
+  {
+   "link": "The history as one calculation: a change at the start is noticed at the end",
+   "origin": "check",
+   "holds": true,
+   "numbers": [
+    "size of",
+    "share of",
+    "the hill"
+   ]
+  },
+  {
+   "link": "OPEN: the beginning, with everything as it is measured",
+   "origin": "the hill of the Higgs relation must hold",
+   "holds": false,
+   "numbers": [
+    "FAILS"
+   ]
+  },
+  {
+   "link": "OPEN: the beginning, if the quark is light enough: slant with galaxies",
+   "origin": "within 3 sigma",
+   "holds": false,
+   "numbers": [
+    "FAILS"
+   ]
+  }
+ ],
+ "caught": [
+  323,
+  323
+ ],
+ "reviewer": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ]
+}

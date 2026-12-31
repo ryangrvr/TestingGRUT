@@ -1,0 +1,108 @@
+{
+ "measured": {
+  "inputs": {
+   "mt": 172.52,
+   "als": 0.118,
+   "mh": 125.2,
+   "mnu": 0.05,
+   "h": 0.6826,
+   "omb": 0.02243,
+   "dark": 0.1192
+  },
+  "checks": [
+   {
+    "name": "the hill holds up to the beginning",
+    "value": -0.006174841481852974,
+    "ok": false,
+    "want": "> 0"
+   }
+  ],
+  "stopped": "no plateau: with these numbers there is no burst, and nothing after it follows"
+ },
+ "limit": 171.55859375,
+ "light_quark": {
+  "inputs": {
+   "mt": 171.45859375,
+   "als": 0.118,
+   "mh": 125.2,
+   "mnu": 0.05,
+   "h": 0.6826,
+   "omb": 0.02243,
+   "dark": 0.1192
+  },
+  "checks": [
+   {
+    "name": "the hill holds up to the beginning",
+    "value": 0.0006349066802605116,
+    "ok": true,
+    "want": "> 0"
+   },
+   {
+    "name": "slant, sky alone (0.9682 +- 0.0032)",
+    "value": 0.9606880608859777,
+    "ok": true,
+    "want": "within 3 sigma"
+   },
+   {
+    "name": "slant, with galaxies (0.9728 +- 0.0029)",
+    "value": 0.9606880608859777,
+    "ok": false,
+    "want": "within 3 sigma"
+   },
+   {
+    "name": "long ripples",
+    "value": 7.425200054837032e-11,
+    "ok": true,
+    "want": "< 0.034"
+   },
+   {
+    "name": "share of the heat for the halves without force",
+    "value": 8.257365570088521e-26,
+    "ok": true,
+    "want": "< 0.036"
+   },
+   {
+    "name": "kinds of neutrinos (2.99 +- 0.07)",
+    "value": 3.044,
+    "ok": true,
+    "want": "within 2 sigma"
+   },
+   {
+    "name": "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+    "value": 1.0407721037011126,
+    "ok": true,
+    "want": "within 0.01"
+   },
+   {
+    "name": "age, thousand million years (13.80)",
+    "value": 13.736703361016012,
+    "ok": true,
+    "want": "within 0.15"
+   },
+   {
+    "name": "matter outweighs light before atoms form",
+    "value": 3400.6005476335345,
+    "ok": true,
+    "want": "> 1092"
+   }
+  ],
+  "burst": {
+   "N": 50.875020254104186,
+   "xi": 10406645.844327766,
+   "ns": 0.9606880608859777,
+   "r": 7.425200054837032e-11,
+   "H": 2135981895.865677,
+   "T": 41894100675095.164,
+   "Tmax": 41894100675095.164,
+   "mu": 317024530776431.56,
+   "x": 4235515668.677059,
+   "xe": 9123.817344581024
+  }
+ },
+ "notices": {
+  "no dark matter": true,
+  "neutrinos a million million times heavier": true,
+  "heaviest quark 175": true,
+  "twice as much ordinary matter": true
+ }
+}

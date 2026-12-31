@@ -58,7 +58,7 @@
 
 **And how does one read clocks from a picture that stands still?** *There is only one rule of motion that leaves the picture as it is. One can find it from the picture alone, and it says how fast each spot runs.* **Only whether all of it runs fast or slow, one cannot see.** *That is as with a photograph of a clockwork: it shows how the wheels fit together, but not how fast it goes.*
 
-> **The yardstick is weight.** *Light tells only the way. A heavy thing brings its own length along.*
+> **The yardstick is weight.** *Light tells only the way. A heavy thing brings its own length along.* *(Later the same day: [only if it weighs the same everywhere.](ROOM.md#8-the-yardstick))*
 
 **So I correct:** *["Whoever knows how matter is related, knows space and time"](WEAVE.md#4-space-is-how-matter-is-related) holds for matter with weight. For matter without weight I had put in how much room each place has, and used times for the clocks and for the direction across.*
 

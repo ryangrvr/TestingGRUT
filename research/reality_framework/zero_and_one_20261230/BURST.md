@@ -49,6 +49,8 @@
 | **7** | It explains why matter was left over | **Fails** |
 
 > **By the rule written down before: we have a beginning that fits, and it is in danger.** *The old one is refuted. This one is not.*
+>
+> **Later the same day: [I had calculated with the wrong gravity.](ROOM.md)** *With the one that follows from GRUT the slant is 0.960 to 0.961, and by our rule* **this beginning is refuted too,** *4.0 to 4.3 sigma with galaxies, 2.2 to 2.5 without. All numbers on this page that hang on it are kept, but no longer hold*
 
 **A mistake of mine in the tests, and I leave it there.** *The number 0.9745 [comes from our own fit](COMPLETE.md#4-the-whole-theory-against-the-whole-sky) with 3.18 kinds of neutrinos. This beginning has 3.044, and with it the same fit gives 0.9702 ± 0.0033. That is 1.6 sigma, and not 3.* I have fitted the whole sky again with our slant: **602.6 against 600.0 if one may choose the slant freely.** *But others have measured with newer telescopes, and find [0.974 ± 0.003.](https://arxiv.org/abs/2503.14452)* **So "in danger" stays.**
 
@@ -83,13 +85,13 @@
 | Numbers put in | 36 | **34** |
 | The usual theory with such neutrinos | 35 | 35 |
 
-*How strong the pattern is, has still to be put in; it is now called ξ and is about 5,000.* **For the first time GRUT needs one number fewer than the usual theory.** *But I have to say: it is the number of Bezrukov and Shaposhnikov, from 2007. Whoever takes the usual theory and adds the forgotten piece, gets it as well.*
+*How strong the pattern is, has still to be put in; it is now called ξ and is about 5,000.* ~~**For the first time GRUT needs one number fewer than the usual theory.**~~ *[Taken back.](ROOM.md#11-what-i-have-to-take-back)* *But I have to say: it is the number of Bezrukov and Shaposhnikov, from 2007. Whoever takes the usual theory and adds the forgotten piece, gets it as well.*
 
 ## 7. What it says *(written down on 31 December 2026)*
 
 | | GRUT with this beginning | What is measured | Refuted if |
 |---|---|---|---|
-| **Long ripples in space** | **0.0033 to 0.0039** | Below 0.034 | One could see 0.003, and there are none, or there are more than 0.005 |
+| ~~**Long ripples in space**~~ *[Replaced:](ROOM.md#7-what-it-says-written-down-on-31-december-2026) none that can be seen* | ~~**0.0033 to 0.0039**~~ | Below 0.034 | One could see 0.003, and there are none, or there are more than 0.005 |
 | **Slant** | **0.963 to 0.966** | 0.968 ± 0.003 and 0.974 ± 0.003 | It settles above 0.972 |
 | **Heaviest quark** | **Lighter than about 171.4,** *if the strong force is 0.1180* | 172.5 ± 0.3, *and 0.5 for what "mass" means here* | It is found to be heavier for certain |
 | **Kinds of neutrinos** | **3.044** | 2.99 ± 0.07 | Anything else |

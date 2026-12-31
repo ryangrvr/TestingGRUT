@@ -54,7 +54,7 @@ If the burst ends slowly, fewer steps are left. Then the color is 0.956 to 0.964
 
 *It is one step beyond a translation, and it is not a theory yet.* The next question is the one in section 4: **why two?** If that can be derived, the color belongs to the theory. If not, it was picked.
 
-*(31 December: [the law has found its place.](BURST.md#5-the-owners-law-has-found-its-place) What gets organized is the room on the edge that the Higgs relation gives free, and it has to be two because it enters as |H|². The ripples are then 0.0036)*
+*(31 December: [the law has found its place.](BURST.md#5-the-owners-law-has-found-its-place) What gets organized is the room on the edge that the Higgs relation gives free, and it has to be two because it enters as |H|². The ripples are then ~~0.0036~~ [too weak to be seen,](ROOM.md#6-what-it-does-to-the-beginning) and the slant 0.960 to 0.961. The reviewer adds that every burst that runs out evenly follows O × O, so it does not single out the Higgs relation)*
 
 ## 6. Later the same day
 

@@ -77,7 +77,7 @@
 
 **Until now this was put in.** *[Earlier](GRAVITY.md#5-the-sign) it depended on which parts one counts, and once I drew a [wrong conclusion about the three families](COMMON.md#3-what-i-withdraw) from that.*
 
-**Now it follows.** *There cannot be less than no relation. So matter always takes and never gives back, the edge always becomes smaller, and light is always turned towards the star.* **Gravity attracts because relations can only be counted upwards.** *(How one has to count the carriers of forces at the edge, physicists do not agree on. Counted as relations, they are positive too.)*
+**Now it follows.** *There cannot be less than no relation. So matter always takes and never gives back, the edge always becomes smaller, and light is always turned towards the star.* ~~**Gravity attracts because relations can only be counted upwards.**~~ *[Corrected:](ROOM.md#11-what-i-have-to-take-back) relations can become fewer.* **Gravity attracts because everything weighs something, and because the edge has room for relations.** *(How one has to count the carriers of forces at the edge, physicists do not agree on. Counted as relations, they are positive too.)*
 
 **And an old trouble gets smaller.** *When one adds up the energy of the lowest state, one gets a growth of empty space that is far too fast,* [by more than a hundred powers of ten.](GRAVITY.md#7-what-must-be-said-against-it) **In the balance only that counts which is added to the lowest state.** *So this number does not become far too large. It stays free, and we have to measure it.*
 
@@ -96,6 +96,7 @@
 ## 8. What must be said against it
 
 - **The way is Ted Jacobson's, from 2015.** *Ours is that the table of relations comes from GRUT, and that his balance is the owner's 0 = 1 − 1*
+- *(Later the same day: ["what matter weighs, the room gives"](ROOM.md#11-what-i-have-to-take-back) is the right wording, and ["the same number of places"](ROOM.md#4-what-room-is) is measured by the edges)*
 - **The balance is a demand.** *I say that it is the same as "nothing comes from outside", but one can doubt it.* In particular I compare edges around the same number of places. Why the same number, is part of the demand
 - *That an edge has a fixed room for relations, needs a finest size.* What happens there, nobody knows
 - *Matter had no weight in the counting. For matter with weight this step is [not proven by anyone yet](https://arxiv.org/abs/1505.04753)*
