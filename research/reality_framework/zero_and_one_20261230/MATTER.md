@@ -30,6 +30,8 @@ The question behind it is more general. **Is there anything at all in our struct
 
 ## 3. What is refuted
 
+*Added on 31 December:* **[two pairs together can have more matter or more opposite,](TWO_PAIRS.md#3-two-pairs) though the whole prefers nothing.** *But it takes the six changes that turn the sign round, and both signs are equally likely.*
+
 > **"Nothing but our parts" and "a hot beginning that was even everywhere" cannot both be true. We are here.**
 
 *This is a loss, and I had announced it as one before I knew the answer.* It does not hit GRUT alone. **The usual theory of particles has the same trouble,** and it is one of its best known open questions. *But the usual theory does not claim that nothing else is there. We did.*

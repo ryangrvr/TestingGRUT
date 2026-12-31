@@ -43,7 +43,9 @@
 | **4** | The halves without force can give away enough energy later | **Fails** |
 | **5** | It is fixed how the first energy was shared | **Fails** |
 
-> **By the rule written down before: "all kinds were equally there" no longer has to be assumed. And the beginning that gives it, with matter alone, is refuted by the neutrinos, at 3.5 sigma.** *With light there from the start it stays possible, and then GRUT says no number.*
+> **By the rule written down before: "all kinds were equally there" no longer has to be assumed. And the beginning that gives it, with matter alone, is refuted by the neutrinos, at 3.5 sigma.** ~~*With light there from the start it stays possible, and then GRUT says no number.*~~
+>
+> **Corrected the same day:** *I had counted 45 carriers where we have twelve. [With twelve there can be no light at this beginning.](TWO_PAIRS.md#6-light-at-the-beginning-my-mistake)* **So it is refuted without an "if".**
 
 ## 4. One and sixteen
 
@@ -76,7 +78,7 @@
 
 ## 6. What happens then
 
-*A thing and its opposite at the same place, both with the speed of light:*
+*A thing and its opposite at the same place, both with the speed of light (in this picture that holds for long waves only, short ones are slower):*
 
 | Time | 0 | 1 | 2 | 4 | 8 |
 |---|---:|---:|---:|---:|---:|
@@ -94,7 +96,7 @@
 |---|---|
 | The twelve carriers | **Nothing.** *These halves feel none of them* |
 | The link to the Higgs relation | A millionth of a millionth per doubling |
-| Gravity, if the world began at the finest warmth | At most 8 in 100. *At half of it 1, at a tenth 0.008* |
+| Gravity, if the world began at the finest warmth | ~~At most 8 in 100.~~ *[That was no limit.](TWO_PAIRS.md#7-gravity) But what it takes it gives back as waves* |
 | **Needed for 3 sigma** | **17 in 100** |
 | *Needed for 3.18* | *25* |
 
@@ -109,7 +111,7 @@
 
 ## 8. Does self-reference also fix the energy?
 
-**That was the owner's question, and the answer is no.** *A pair of carriers prefers nothing either, and there is exactly one such state as well.* **So any mixture of matter and light is allowed:** with a tenth of the energy in matter it is 3.06, with nine tenths 3.21. *The kinds, the charges and the capacity are the same in both. Only the energy is not.*
+**That was the owner's question, and the answer is ~~no~~ [yes, and it is the wrong one.](TWO_PAIRS.md#6-light-at-the-beginning-my-mistake)** *(What follows here is crossed out by it: it holds for 45 carriers and not for our twelve.)* *A pair of carriers prefers nothing either, and there is exactly one such state as well.* **So any mixture of matter and light is allowed:** with a tenth of the energy in matter it is 3.06, with nine tenths 3.21. *The kinds, the charges and the capacity are the same in both. Only the energy is not.*
 
 **And holding on to a relation costs nothing that could help:** *if a thing and its opposite part, those that feel a force have to pay for it with light. The halves without force pay nothing. So their share stays.*
 
@@ -133,7 +135,7 @@
 |---|---|
 | Why are all sixteen kinds there? | **Because the one is a relation, and its only form that prefers nothing has all of them** |
 | Is the beginning now without assumptions? | **No.** *It is: the whole is one state, and it prefers nothing, not even what does not act* |
-| Does it fit to the sky? | **With matter alone no, 3.5 sigma. With light as well it can** |
+| Does it fit to the sky? | **No, 3.5 sigma.** ~~With light as well it can~~ |
 | Does GRUT have a number of its own? | **No** |
 
 **One of these has to give way:** *that no change was preferred, that only matter was there, that nothing thinned the world out later, or that the measurement holds.* **The first is the most interesting one:** *the sky then says that not all nine changes counted alike at the beginning, but only those that act.* **I do not choose it because it would fit.** *There would have to be a reason, and I would have to say it before I look.*

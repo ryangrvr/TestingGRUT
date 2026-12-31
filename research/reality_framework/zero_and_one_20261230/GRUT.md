@@ -28,7 +28,7 @@
 |---|---|
 | 8 | Quantum theory, with one and the same *i* [for all changes](COMMON.md#the-ninth-change-has-a-better-reason) |
 | 9 | All observers are equal. *What all changes leave alone is how observers can differ* |
-| 10 | [A blank beginning.](ONE_PASS.md#2-does-expansion-give-time-its-direction) **The whole is one state, and it prefers nothing.** *[There is only one such state:](PAIR.md#5-why-it-has-to-be-the-opposite) a thing with its opposite. From it follows that all kinds are equally there. That something is unused [each look brings along](CAPACITY.md#5-where-it-comes-from)* |
+| 10 | [A blank beginning.](ONE_PASS.md#2-does-expansion-give-time-its-direction) **The whole is one state, and it prefers nothing.** ***In this form [refuted](TWO_PAIRS.md#2-the-verdict) by the number of neutrinos, 3.5 sigma.*** *[There is only one such state:](PAIR.md#5-why-it-has-to-be-the-opposite) a thing with its opposite. From it follows that all kinds are equally there. That something is unused [each look brings along](CAPACITY.md#5-where-it-comes-from)* |
 
 **Chosen, and not derived**
 
@@ -96,7 +96,7 @@
 
 **[Twelve things that have been measured, all twelve right:](WORKING.md#5-reality-twelve-of-twelve)** from the color of hydrogen and the helium of the early world to the path of Mercury. *With 17 numbers put in that GRUT cannot say, just as the usual theory needs them. The laws are the known ones, so this shows that nothing is lost, and no more.*
 
-**It has no number of its own.** *For one day we thought that 3.18 kinds of neutrinos was one. [It has been withdrawn:](CAPACITY.md#7-why-the-number-falls) our assumptions allow everything between 3.04 and 3.24.* Measured is 2.99 ± 0.07. **[If only matter was there at the beginning, it is 3.23, and that is refuted at 3.5 sigma.](PAIR.md#7-why-the-sky-speaks-against-it)** *So light must have been there from the start, or the beginning was another one.*
+**It has no number of its own.** *For one day we thought that 3.18 kinds of neutrinos was one. [It has been withdrawn:](CAPACITY.md#7-why-the-number-falls) our assumptions allow everything between 3.04 and 3.24.* Measured is 2.99 ± 0.07. **[If only matter was there at the beginning, it is 3.23, and that is refuted at 3.5 sigma.](PAIR.md#7-why-the-sky-speaks-against-it)** *And [light cannot have been there](TWO_PAIRS.md#6-light-at-the-beginning-my-mistake) if the whole prefers nothing.* **So this beginning is refuted, and we have no better one yet.** *The laws do not hang on it.*
 
 ## 7. What it does not say
 

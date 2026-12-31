@@ -109,7 +109,7 @@
 
 - **3.18 needs one warmth for everything.** *I had taken that from "everything is possible at once and equally". But that does not hold for light: there is no end to how many light particles there can be, so they cannot all be equally possible, unless one prescribes an energy. And then the whole stands still*
 - **Whoever takes section 5 at its word gets the first row.** *Light lives between places, and before the sixth look there are none. So it begins unused, and all energy is in matter.* **That is refuted by our rule.** *One of three things is then wrong: that all kinds were equally there, that light began unused, or that nothing thinned the world out later*
-- **I do not choose the last row because it fits.** *It is allowed, and that is why there is no number*
+- **I do not choose the last row because it fits.** *It is allowed, and that is why there is no number* *(Later the same day: [if the whole prefers nothing, only the first row is allowed.](TWO_PAIRS.md#6-light-at-the-beginning-my-mistake) And that one is refuted)*
 
 **Turned round it says something:** *if all kinds were equally there and nothing thinned them out, then at most 83 in 100 of the first energy was in matter (3 sigma), and rather less than half (2 sigma).* **That is a measurement of the beginning, and not a prediction.**
 
