@@ -1228,7 +1228,7 @@ Every number that we have calculated comes from a short program that anyone can 
 [s14]: https://arxiv.org/abs/1203.3551
 [s15]: https://arxiv.org/abs/2607.27410
 [s17]: https://arxiv.org/abs/2601.22238
-[p21]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/PAIR.md
+[p21]: https://github.com/ryangrvr/TestingGRUT/blob/f27bc0f539f59c987b20074c69af7f670d0ca717/research/reality_framework/zero_and_one_20261230/PAIR.md
 [p20]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/CAPACITY.md
 [p19]: https://github.com/ryangrvr/TestingGRUT/blob/7b062f970ac7fb4da3d2527bf9b99e5c88259f14/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
