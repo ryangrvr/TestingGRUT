@@ -1,6 +1,6 @@
 # GRUT, the theory
 
-*31 December 2026, evening. This is the theory as it stands. Everything else in this folder is how we got there, with all mistakes.*
+*31 December 2026, evening. This is the theory as it stands. Everything else in this folder is how we got there, with all mistakes.* **[The textbook](../../../books/GRUT_TEXTBOOK.md) tells it as one story from the beginning until today** ([PDF](../../../books/GRUT_TEXTBOOK.pdf)).
 
 > **From a few assumptions GRUT gives the form of one family of matter with its three forces, spin, and the directions of space and time. So far it has said nothing that has been measured and that differs from the usual theory with neutrinos that are not their own opposite.**
 

@@ -46,7 +46,7 @@
 
 | | | |
 |---|---|---|
-| **1** | At the very beginning no force is in play | **Passed for the three forces.** *Each acts only once in 30,000 doublings or fewer.* Gravity between two single things is so strong there that nobody can calculate it |
+| **1** | At the very beginning no force is in play | **Passed for the three forces.** *Each acts only once in 30,000 doublings, or even more seldom.* Gravity between two single things is so strong there that nobody can calculate it |
 | **2** | One after another, and each needs what was before | **Passed.** *But the three forces come in so close together that my rough rule cannot separate them* |
 | **3** | The eight times fit | **Passed, 8 of 8** |
 | **4** | Nothing is lost | **Passed,** to one part in a thousand. *[Not at the first try](#6-what-must-be-said-against-it)* |
