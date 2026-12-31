@@ -124,9 +124,7 @@
 - **[All eight times](MAP.md) at which something came into play,** *as far as they are known*
 - **In danger:** *the slant (1.6 sigma in our own test, 3 with the newest telescopes), the heaviest quark (1.5 sigma), a growth of empty space that seems to change (2.4 to 4.2 sigma), and the shape of space (1.7 sigma)*
 
-![GRUT against the oldest light in the sky](sky_grut.png)
-
-*(The picture is from the fit with the old beginning. By eye one cannot tell the difference.)*
+![GRUT against the oldest light in the sky](sky_grut_burst.png)
 
 ## 8. What is needed for a full theory
 

@@ -55,6 +55,8 @@
 
 **And time belongs to it:** each look adds one fact, and [time grows by a half for each,](TIME.md) steadily after the first few. **So the looks themselves are the ticking.** *(Corrected the same day: [they do not tick evenly.](COMPLETE.md#3-right-after-the-overload) The fuller the world, the faster.)* *Before the fifth there is no "when". From then on each look is one step of time.*
 
+*(31 December: [as a beginning the overload is refuted, and there is a better one.](BURST.md) What is said here about recognizing stays)*
+
 ## 4. The overload
 
 *The owner:* **"There was likely an information overload before many elementary forces were able to become acknowledged."** *Calculated for all 45 turnings that there can be:*

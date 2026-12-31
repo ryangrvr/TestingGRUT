@@ -91,6 +91,8 @@
 
 *The two that hang on the rule are off by 5 and by 7.* **It is a rough rule, and it shows.**
 
+*(Later the same day: [with the new beginning](BURST.md#4-how-it-began-then) there is heat only from about the 50th doubling on. All that is written here about later times stays, within 2 in 100: `python map.py burst`)*
+
 ## 4. One part never comes into play
 
 > **The neutrino halves that feel no force are there from the beginning, and they never do anything.** *Even when it is easiest for them they act a millionth of a millionth of a time per doubling.*

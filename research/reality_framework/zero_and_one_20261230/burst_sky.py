@@ -23,4 +23,6 @@ for it in range(3):
     if gain<=0:break
     q=q+d;x=y
     if gain<.03:break
-o,Y,dp=model(q,True);print('slant %.4f, neutrinos %.3f, %s: together %.2f (light %.2f, galaxies %.2f) | growth %.2f, age %.2f, strength %.3f'%(ns,N,'with galaxies' if len(use)==3 else 'light alone',x@x,o[0]@o[0],o[1]@o[1],q[2],dp['age'],np.exp(q[4])),flush=True)
+o,Y,dp=model(q,True)
+if len(use)==3:json.dump({'oldest light and galaxies':dict(chi2=[float(a@a) for a in o],total=float(x@x),q=q.tolist(),YHe=Y,age=dp['age'],neutrinos=N)},open('sky_burst.json','w'),indent=1)
+print('slant %.4f, neutrinos %.3f, %s: together %.2f (light %.2f, galaxies %.2f) | growth %.2f, age %.2f, strength %.3f'%(ns,N,'with galaxies' if len(use)==3 else 'light alone',x@x,o[0]@o[0],o[1]@o[1],q[2],dp['age'],np.exp(q[4])),flush=True)

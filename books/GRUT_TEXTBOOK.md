@@ -24,7 +24,7 @@ You can follow the whole story with school mathematics. Some formulas go well be
 
 ### Said plainly at the start
 
-**GRUT has so far no experimentally confirmed difference from the usual theory of particles, with neutrinos that are not their own opposite, together with Einstein's gravity.** The laws it arrives at are the known ones. What GRUT adds is a reason why they are as they are, and one story from beginning to end. The beginning that follows most simply from its idea does give a number of its own, and measurements refute it. The chapter on the overload tells how. The laws in Part II do not hang on that beginning. Two more of its statements are under pressure from measurements. They are in Part IV.
+**GRUT has so far no experimentally confirmed difference from the usual theory of particles, with neutrinos that are not their own opposite, together with Einstein's gravity.** The laws it arrives at are the known ones. What GRUT adds is a reason why they are as they are, and one story from beginning to end. Its first beginning has been refuted by measurements. The present one fits, but only just. Part III tells both. The laws in Part II do not hang on it. A few more of its statements are under pressure from measurements. They are in Part IV.
 
 ### Five labels
 
@@ -33,7 +33,7 @@ The boxes in this book sort what has been said:
 | Label | What it means |
 |---|-----------|
 | **Follows** | It comes out of our assumptions by calculation |
-| **Assumed** | It is one of our fourteen assumptions. They are all listed in the back |
+| **Assumed** | It is one of our sixteen assumptions. They are all listed in the back |
 | **Put in** | A measured number or fact that GRUT cannot say by itself |
 | **In nature** | It has been measured |
 | **Known from others** | Others have calculated or found it, and we have not repeated it |
@@ -46,25 +46,24 @@ Whenever you doubt something, look at its label first. Honest theories are built
 
 ![Each look doubles the parts. Up to the fourth look new kinds of things appear. From the fifth on, what is new is space, time and room.](textbook_figures/looks.png){width=82%}
 
-After the fourth look all kinds of matter and all three forces are there. After the sixth there is a place for them to be. But **being there and doing something are two different things.** At the beginning all kinds were there at once and equally, so none could be told apart from any other. We call that the overload. Then the room grew, the crowd thinned out, and one part after another began to act:
+After the fourth look all kinds of matter and all three forces are there. After the sixth there is a place for them to be. But **being there and doing something are two different things.** At the beginning there was only room, and in it one single relation, far stronger than today. The room grew faster than anything could compare itself. Then that relation became heat, and one part after another began to act:
 
 | When | What came into play |
 |------|--------------|
-| Before any "when" | All kinds and all forces are there, and nothing can be noticed |
-| 10⁻⁴⁵ seconds | The room begins to grow by its law |
-| 10⁻³⁸ to 10⁻³⁵ seconds | The heaviest kind is told apart. The three forces begin to act |
+| Before the heat | Only room, and in it the Higgs relation. The room grows faster and faster |
+| About 10⁻³⁵ seconds | The relation becomes heat. The three forces act right away |
 | Until 10⁻¹⁵ seconds | One kind after another is told apart, the electron last |
 | 10⁻¹¹ seconds | Things become heavy and can rest. How much matter there is becomes fixed |
 | 4 millionths of a second | Color closes itself off. There are protons |
 | 0.15 seconds | The weak force becomes too slow. Neutrinos fly free |
 | 4 minutes | Helium |
 | 52,000 years | Heavy things outweigh light. Gravity can gather them |
-| 368,000 years | Atoms. Light flies free, and facts stay |
-| 180 million years | The first stars |
-| 7.4 billion years | Space's own growth takes over |
-| 13.6 billion years | Today. *The usual figure is 13.8. The chapter on the overload says where the difference comes from* |
+| 371,000 years | Atoms. Light flies free, and facts stay |
+| 190 million years | The first stars |
+| 7.5 billion years | Space's own growth takes over |
+| 13.8 billion years | Today |
 
-**One part never came into play:** the halves of the neutrinos that feel no force. They have been there from the start, and they have never done anything but be there.
+**One part never came into play:** the halves of the neutrinos that feel no force. They have an origin like all the others, but nothing ever reached them, not even the first heat.
 
 # Part I. What there is
 
@@ -280,7 +279,7 @@ In nature each kind of matter comes three times. Beside the electron there are t
 
 ### What all changes leave alone
 
-From here on **no new forces appear.** The same nine changes give the same twelve carriers. So we ask another question. What do they all leave alone?
+From here on **no new forces appear.** So we ask another question. What do all changes leave alone?
 
 With 32 parts it is exactly eight numbers. Two of them are the 1 and the $i$. **The other six are three ways of turning and three changes of speed.** They go together in exactly the way that turning and speed go together in our world.
 
@@ -310,15 +309,11 @@ Each term says how different two facts are. In words:
 
 From this follow three sentences that you can check in your head:
 
-- **One fact alone makes no time.** Nor does the same fact twice.
+- **One fact alone makes no time.** Nor does the same fact twice. Light is like that: no time passes on it.
 - **Two facts that differ make time.** The more they differ, the more time.
 - **A new fact never makes time shorter.** If facts stay, time has one direction.
 
-A single fact has $\tau = 0$. Light is like that: no time passes on it.
-
-### Why does time not run backward?
-
-Because what has been stated stays stated. For this we have to assume that **the beginning was blank,** which means that no part knew anything of another. From a blank moment, time goes outward. What this beginning looked like is told in the chapter on the overload.
+**Why does time not run backward?** Because what has been stated stays stated. For this we have to assume that **the beginning was blank,** so that no part knew anything of another. From there, time goes outward.
 
 > **Follows:** spin, three directions of space, one of time, and that they belong together as Einstein said. **Assumed:** that the two copies at this look are spin and not a second family, and that the beginning was blank.
 
@@ -601,21 +596,22 @@ Every state in which a thing can be is one more question: there or not there. Fr
 
 Now we can write down the whole theory:
 
-$$L = \frac{R - 2\Lambda}{16\pi G} \;-\; \sum \frac{F^2}{4g^2} \;+\; \psi^\dagger i\sigma D\,\psi \;+\; |DH|^2 - \lambda\left(|H|^2 - v^2\right)^2 \;+\; (\psi\, Y H\, \psi + \text{the same the other way round})$$
+$$L = \frac{R - 2\Lambda}{16\pi G} \;+\; \xi |H|^2 R \;-\; \sum \frac{F^2}{4g^2} \;+\; \psi^\dagger i\sigma D\,\psi \;+\; |DH|^2 - \lambda\left(|H|^2 - v^2\right)^2 \;+\; (\psi\, Y H\, \psi + \text{the same the other way round})$$
 
 | Piece | What it says | Chapter |
 |------|----------|------|
 | $(R - 2\Lambda)/16\pi G$ | How space bends, and how it grows by itself | Gravity |
+| $\xi \lvert H\rvert^2 R$ | How the Higgs relation gives room to the edge | The beginning |
 | $F^2/4g^2$ | How the forces move | How forces move |
 | $\psi^\dagger i\sigma D\,\psi$ | How matter moves, and how forces act on it | How matter moves |
 | $\lvert DH\rvert^2 - \lambda(\dots)^2$ | How things became heavy | What mass is |
 | $\psi\, Y H\, \psi$ | How heavy each kind is | What mass is |
 
-**And the beginning: the whole is one state, and it prefers nothing.**
+**And the beginning: only room, and in it $H$, far stronger than today.**
 
 If you know physics, you will recognize it. This is the line of the usual theory, with neutrinos that are not their own opposite. **With GRUT each piece has a reason.** For the law of the Higgs relation we took the simplest form, and that is chosen. One more piece is possible that changes nothing in how things move by themselves. It is an angle of the strong force, and as far as anyone can tell it is zero.
 
-To calculate with this line, 36 numbers have to be put in. That is one more than in the usual theory. They are listed in the back.
+To calculate with this line, 34 numbers have to be put in. That is one fewer than in the usual theory. They are listed in the back.
 
 # Part III. How it developed
 
@@ -649,11 +645,11 @@ $$\Gamma = n\,\sigma$$
 
 ### The map
 
-![When each part is in play. The scale is stretched: each step to the right is a billion times longer than the one before, up to one second.](textbook_figures/map.png)
+![When each part is in play. The scale is stretched: equal steps to the right are equal factors in time.](textbook_figures/map.png)
 
-We count the doublings of the room from the finest size on. Until today there have been **321.** You can see the order at once:
+We count the doublings of the room as if there had been heat from the finest size on. Until today that makes **321.** It is only a scale, for the heat began at about the 50th. You can see the order at once:
 
-- The forces are there from the fourth look. They **come into play** at about the 45th doubling.
+- The forces are there from the fourth look. They **come into play** as soon as there is heat, at about the 50th doubling.
 - They **hold something together** much later: the strong force at the 196th, the electric one at the 291st, gravity at the 308th.
 - The weak force goes **out** of play again. The strong and the electric force stay in play only where they hold something together: in protons, in nuclei and in atoms.
 - The halves of the neutrinos without force **never** come into play.
@@ -666,31 +662,80 @@ The laws have been tested in experiments up to the warmth that the world had at 
 
 ### Work it out
 
-8. In the early world the size of space grows like $\sqrt t$, so the room grows like $t^{3/2}$. How many doublings lie between $1.5 \times 10^{-45}$ seconds and $10^{-11}$ seconds? Compare with the map.
+8. In the early world the size of space grows like $\sqrt t$, so the room grows like $t^{3/2}$. How many doublings lie between $2 \times 10^{-35}$ seconds, when the heat began, and $10^{-11}$ seconds? Compare with the map.
 
-## The overload
+## The beginning: only room
 
-**What is there already?** All kinds, all forces, the first places.
+**What is there already?** The laws, and in the list of parts everything there will ever be.
 
-**What is missing?** Any difference that could be noticed.
+**What is missing?** Something that sets it going, and heat.
+
+### What can fill all space and look the same everywhere?
+
+Something must have driven the room apart, and it must have looked the same in every direction. A thing with spin has a direction, so it cannot have been that. If one goes through the list of parts, only one is left: **the Higgs relation.** It fills all space anyway.
+
+We overlooked this for a long time, because a piece was missing in our law of gravity. We had listed everything that can be made of steps and turnings. But once the Higgs relation is there, one more piece is just as simple:
+
+$$\xi\,|H|^2 R$$
+
+It says that an edge has more room for relations where the Higgs relation is strong. Nothing in GRUT forbids it, so it has to be there.
+
+### The burst
+
+Suppose the Higgs relation was far stronger at the beginning than it is today, and everything else was in its lowest state. We assume this, and we do not know why it was so. The rest follows:
+
+1. **The room grew by the same factor in equal times.** The space of the sixth look does just that. It is smallest at one moment, and then it grows faster and faster. No two things could compare themselves in it. So there was a time in which no force could be noticed. The world was not too full for it. The room ran away.
+2. **The relation became weaker by itself, and the growth ended.** Nobody has to stop it.
+3. **Then it swung back and forth and became heat.** The parts that it is tied to most strongly came first: the carriers of the weak force and the heaviest quark. From them came everything else, through the forces.
+
+### Order meets order
+
+One of the early thoughts in this project was: *it becomes organized in our universe, and our universe expands.* Written as a law, it said that what is organized in one step goes with what is organized already, times itself: $O \times O$. The law gave good numbers. But nobody could say what gets organized, why it has to be two, and how the hot world comes from it.
+
+The burst answers all three. What gets organized is the room on the edge that the Higgs relation gives free. It has to be two because it enters as $|H|^2$, a relation with its opposite. And it is tied to all matter, so it can become heat. We calculated how much is added in each step, and we did not put the law in. The power is 2.04, 2.02, 2.01, closer and closer to two.
+
+### What this beginning says
+
+| | It says | Measured | |
+|---|---:|---:|---|
+| Slant of the first pattern | 0.965 | 0.968 ± 0.003 in the sky alone, [0.974 ± 0.003][s21] with galaxies | **In danger** |
+| Long ripples in space | 0.0036 | below 0.034 | Stands |
+| Kinds of neutrinos | 3.04 | [2.99 ± 0.07][s1] | Stands |
+| Heaviest quark, in billion electron volts | below 171.4 | [172.5 ± 0.3][s22], and 0.5 for what "mass" means here | Stands, 1.5 sigma |
+
+The slant says how much weaker the small spots of the first pattern are than the large ones. It used to be one of the numbers that have to be put in. **Now it follows.**
+
+The heaviest quark is in the table because the Higgs relation has to hold up to the strength that it had at the beginning. If that quark is too heavy, the hill on which the relation sat would tip over.
+
+And the halves of the neutrinos without force? They are tied to the Higgs relation three million million times more weakly than the heaviest quark. **So they got nothing of the heat,** and there are 3.04 kinds of neutrinos and not more.
+
+A [satellite][s24] is planned that could see the long ripples. If they are not there, this beginning is wrong.
+
+*This burst was [worked out in 2007][s23] by Fedor Bezrukov and Mikhail Shaposhnikov. New for us is that it had been in our own law all along.*
+
+### The same everywhere
+
+Apart from our own motion, the oldest light in the sky is equally warm in all directions, to one part in a hundred thousand. Why? Because of the burst. Everything that we see today was one tiny piece before it, and had long been the same.
+
+> **Follows:** a burst that ends by itself, the heat, the slant, and that the halves without force got nothing. **Assumed:** that the Higgs relation was so strong at the beginning. **Put in:** $\xi$, which is about 5,000. **In danger:** the slant and the heaviest quark.
+
+## What a world needs to recognize itself
+
+**What is there already?** Heat, and in it all kinds.
+
+**What is missing?** A way to tell anything apart.
 
 ### Too much is like nothing
 
-The thought is this: *there was likely an information overload before many elementary forces were able to become acknowledged.* That can be calculated.
+An early thought of this project was: *there was likely an information overload before many elementary forces were able to become acknowledged.* In the beginning it was the growth of the room that hid the forces. But the thought itself can be calculated, and it says what a world needs.
 
 An overload is a state in which everything is possible at once and equally. For our sixteen kinds it is written like this:
 
 $$\rho = \frac{1}{16}\,\mathbf 1$$
 
-Each kind is there with the same share. Now let a force act. How well can anyone tell that it has acted? Quantum theory has a measure for it. If $p_i$ is the share of each state and $G$ is what the force does, it is
-
-$$F = 2 \sum_{i,j} \frac{(p_i - p_j)^2}{p_i + p_j}\, |G_{ij}|^2$$
-
-If all shares are equal, every bracket $(p_i - p_j)$ is zero, and so is $F$. **For every force, however strong, exactly zero.** Whatever turns into whatever, it looks the same as before.
+Each kind is there with the same share. Now let a force act. How well can anyone tell that it has acted? Quantum theory has a measure for it, and here it gives exactly zero, for every force, however strong. Whatever turns into whatever, it looks the same as before.
 
 > **In the overload the forces are there, and nobody can notice them.**
-
-And there is only one state of the kinds that prefers nothing: this one. Too much to tell anything apart is like nothing. One of the first sentences of GRUT says the same: *nothing is infinite without order.*
 
 ### Something has to be unused
 
@@ -711,27 +756,19 @@ It is the same number each time, and that is no accident:
 
 > **The parts of a closed world can never come to know more of each other than there was unused capacity.** If the parts are equally large and every law is allowed, all of it can be used.
 
-So the world did not need empty space to begin. It needed something unused.
-
 ### Recognizing takes more
 
 To recognize itself, a world has to get the same answer when it asks again. We wrote down a yes or no and asked again. If the place for the answer was unused, the answer was right every time. If it was a quarter filled, it was right 75 times in 100. **For each thing that a world wants to tell apart, it needs one question that is surely unused.** Whatever else there is may be in any disorder.
 
-### Where the unused comes from
+**The unused comes from the look.** What was there is the first half of the parts. The second half is its mirror image, and nothing is in it yet. So each look brings exactly one unused question with it. A look by itself is not yet a record. It gives a place to write. The writing is $1 = 1 \times 1$, the same thing once more.
 
-It comes from the look. A look doubles the parts and keeps all that was there. What was there is the first half. The second half is its mirror image, and nothing is in it yet. **So each look brings exactly one unused question with it, even if everything was overloaded before.** That is just enough to recognize one yes or no.
+> **Follows:** in an overload no force can be noticed, something has to be unused, and each look brings it along.
 
-This gives the order in which things happened: first the overload, then a look, then room, and only then something that can be noticed. It also says why a world has to go on looking. Without a new look the blank places get used up in which something can be written, and then nothing new can be recognized.
+## A beginning that we had to give up
 
-### An overload from inside
-
-How can everything be overloaded and the whole still go on? We took a world that is in one single state, made of four things with sixteen kinds each, and let them act on each other. After two rounds each thing by itself was 99.9 percent undecided, and no force could be noticed at it any more. But the whole was in perfect order and went on changing.
-
-**Each thing was overloaded because it was related to all the others.** That is an information overload in the literal sense. Not too little is known. There are too many relations.
+Before the burst we had another beginning. It is told here because it is beautiful, because parts of it are still true, and because it shows how a theory can be refuted.
 
 ### How one becomes sixteen
-
-All sixteen kinds were there equally. Why? The answer is in the two lines with which this book began.
 
 **The one is not a part among others. It is a relation: "is itself".** Follow it through the looks. As a part it would sit in one place, and the others would stay empty. As a relation it stays "is itself" at every look. Read as a state of a thing and what it is compared with, it is this:
 
@@ -745,105 +782,45 @@ Here $a$ is one of the sixteen kinds and $\bar a$ is its opposite. In words: **a
 
 So $1 = 1 \times 1$ is the relation, and $0 = 1 - 1$ is its charge. **They are one and the same state.**
 
-We asked how many states there are that prefer nothing, so that none of the nine changes makes a difference. For one thing alone there is none. For two things that are alike there is none. **For a thing and its opposite there is exactly one,** and it is this one. A world that is one state and prefers nothing has to begin as a thing with its opposite.
+We asked how many states there are that prefer nothing, so that none of the nine changes makes a difference. For one thing alone there is none. **For a thing and its opposite there is exactly one,** and it is this one. That is still true. We thought that the world had begun in this state.
 
-And something happens in it. Each side by itself always looks the same, but the two part. **How far something is from its opposite may have been the first thing that could be noticed.**
+Two such pairs that meet can even have a little more matter than opposite, or a little less. But only the six forbidden changes do that, and each two pairs draw their own lot, so next to nothing would be left over.
 
-### The same everywhere
+### What the neutrinos say about it
 
-Apart from our own motion, the oldest light in the sky is equally warm in all directions, to one part in a hundred thousand. Why? GRUT's answer is that a beginning that prefers nothing prefers no place either.
-
-There is a catch. The part of the world that we can see today already had about 10⁸⁸ places at the finest size. That is 293 doublings. They must have happened while everything was still equal, before any fact was stated, and so before there was any time. **That is how we read it, and it is not proven.**
-
-### Two pairs meet
-
-One pair always has exactly as much matter as opposite. What if two pairs meet?
-
-GRUT's rule *after = change × before* can also be read from the other side: **two things meet, become a change, and part again as two things.** We let two pairs do that, with all nine changes. How strongly they do it, the rule does not say, so the table shows the most that is possible. Then the balance is no longer certain:
-
-| | More opposite | Equal | More matter |
-|---|---:|---:|---:|
-| Before they meet | 0 | 100 % | 0 |
-| After | 2.3 % | 95.3 % | 2.3 % |
-
-The whole still prefers nothing, and each part by itself still looks completely undecided. **Two relations can have what neither has alone.**
-
-But we also looked at which changes do it. The three that keep the sign contribute nothing. **When things meet, it all comes from the six that turn the sign round,** and those are just the ones that cannot act with us. If they acted today, protons would decay. And it would not be enough: each two pairs draw their own lot, plus or minus, and on the whole next to nothing would be left over. So we know now where matter could come from, but not how it did.
-
-### Does remembering decide what can happen?
-
-The sign was there before time. But when could the world begin to *remember* it? Only the weak force treats matter and its opposite differently, and it comes into play at about the 49th doubling, 10⁻³⁵ seconds after the start. **So the sign is older than the memory of it.**
-
-Does it matter whether something is remembered? It does. We let two pairs meet again, and this time it was written down in between whether each still fits to its opposite. Without a record, the chance for an imbalance was 4.7 percent. With two records it was 2.3, with eight 1.1, and with 32 it was 0.3. **In most encounters, what is watched closely changes less.** In a few it is the other way round, because memory can also prevent that something is undone.
-
-It would be a beautiful thought that the six forbidden changes are held back by nothing but memory. We tested it on the proton, and it fails. A proton could fall apart in many ways, and whoever watches such a thing makes it fall apart *faster*. So memory does not replace the rule. The six have to be forbidden.
-
-### What the neutrinos say about this beginning
-
-If all kinds were equally there, then so were the halves of the neutrinos that feel no force. Nothing could make them vanish later, for nothing acts on them. **They must still be there.** Today they would be colder than one degree above absolute zero, and nobody knows how to catch one. But they carry energy, and so they make the world grow a little faster. Astronomers can measure this. They call it the number of kinds of neutrinos.
-
-How many are left depends on one thing: how much of the first energy was in matter, and how much in light and the other carriers. Call the share of matter $f$. Then the number rises above the usual 3.04 by
+If all kinds had been equally there, then so would have been the halves of the neutrinos that feel no force. Nothing could have made them vanish later. They would carry energy and make the world grow a little faster, and that can be measured. Astronomers call it the number of kinds of neutrinos. Call the share of matter in the first energy $f$. Then the number rises above the usual 3.04 by
 
 $$\Delta N = 2.86 \times \frac{f}{16 - f}$$
 
-| How the first energy was shared | $f$ | Number | Off by |
-|---|---:|---:|---:|
-| **All in matter** | 1 | **3.23** | **3.5 sigma** |
-| One warmth for matter and light | 0.75 | 3.18 | 2.8 sigma |
-| Half and half | 0.5 | 3.14 | 2.1 sigma |
-| Nearly all in light | 0.004 | 3.045 | 0.8 sigma |
+A beginning that prefers nothing has no light in it, so $f = 1$, and the number is 3.23. Measured is 2.99 ± 0.07. **That is 3.5 sigma off, and by our own rule more than 3 counts as refuted.** So we had to look for another beginning, and found the one with the burst.
 
-"Off by" compares with the best measurement, 2.990 ± 0.070.
-
-**Our beginning says which row it is: the first.** Could there have been pairs of light as well? Light and the other carriers are twelve. All that the nine changes could give would be 45. Whoever has only twelve of them has already preferred twelve. A whole that prefers nothing cannot do that, so there was only matter.
-
-> **This beginning gives 3.23 kinds of neutrinos. By our own rule, more than 3 sigma counts as refuted.**
-
-Could the halves without force have lost energy later? No force acts on them, and their link to the Higgs relation is far too weak. Gravity could take some, but it also makes waves of gravity, and those count as well. As far as one can calculate, it makes the waves at least as fast as it empties those halves. Then what it takes away on one side it gives back on the other, and the number stays between 3.235 and 3.238.
-
-**So "the whole is one state and prefers nothing" is wrong in this form,** unless the measurement changes or something thinned the world out later, for which we have no reason. We do not have a better beginning yet. The kinds, the forces, space, time and the laws do not hang on it.
-
-What is measured:
-
-| | | 3.23 is off by | 3.04 by |
-|---|---:|---:|---:|
-| [All data together, 2026][s1] | 2.990 ± 0.070 | 3.5 sigma | 0.8 sigma |
-| [Oldest light, three telescopes, 2026][s12] | 3.03 ± 0.14 | 1.5 sigma | 0.1 sigma |
-| [Planck satellite, 2018][s2] | 2.99 ± 0.17 | 1.4 sigma | 0.3 sigma |
-| Our own test, with [helium][s17] | 2.98 ± 0.09 | 3.0 sigma | 0.7 sigma |
-| Our own test, with heavy hydrogen as well | 3.00 ± 0.08 | 2.8 sigma | 0.5 sigma |
-
-A [new telescope in Chile][s3] is built to measure it to about ± 0.05 to 0.07.
-
-**In the rest of this book we calculate with 3.18,** that is, with one warmth for matter and light. We put that in. With it the world comes out a little younger, 13.6 billion years instead of the 13.8 that the usual number gives from the same measurements. Nothing else in the story changes noticeably.
-
-> **Follows:** in the overload no force can be noticed, something has to be unused, each look brings it along, the sky is the same everywhere, and all kinds are equally there. **Assumed, and refuted in this form:** that the whole is one state and prefers nothing. **Put in:** three families, how the first energy was shared, and a small excess of matter.
+> **Still true:** there is only one state of a thing and its opposite that prefers nothing. **Refuted:** that the world began in it.
 
 ### Work it out
 
 9. Put $f = 0.75$ into the formula, and then $f = 1$. What numbers of kinds of neutrinos do you get?
 
-## Room opens, and the forces come into play
+## The forces come into play
 
-**What is there already?** Everything, equally.
+**What is there already?** Heat, and everything in it.
 
 **What is missing?** Room, so that something can happen before something else comes between.
 
-### The room grows by itself
+### The room grows more slowly
 
-Nobody has to end the overload. The law of gravity makes the room grow, and the crowd thins out. While everything moves with the speed of light, the size of space grows like $\sqrt t$, and the warmth falls as the size grows.
+After the burst the law of gravity makes the room grow on, but more and more slowly, and the crowd thins out. While everything moves with the speed of light, the size of space grows like $\sqrt t$, and the warmth falls as the size grows.
 
 Physicists measure great heat by the energy that a single particle has on average, in **electron volts.** One electron volt corresponds to about 11,600 degrees. In the center of the sun it is about 1,300 electron volts. At one second after the start it was about a million, and before that far more. As a rule of thumb, with $T$ in millions of electron volts and $g$ for the number of kinds that take part:
 
 $$t \approx \frac{2.4 \text{ seconds}}{\sqrt{g}\; T^2}$$
 
-**The growth slows down from the first moment.** Each doubling takes 1.6 times as long as the one before. Many theories have a phase of very fast growth at the start. Our laws do not give one, so we do not claim it.
+**Each doubling now takes 1.6 times as long as the one before.**
 
 ### Forces begin to act
 
-At the first moment each force acts only once in 30,000 doublings, or even more rarely. Then the doublings take longer and longer, and between the 44th and the 49th, about 10⁻³⁶ to 10⁻³⁵ seconds after the start, all three catch up. From then on they are in play.
+At very great heat no force can keep up with the growth of the room. Below about 200 to 400 million million billion electron volts all three can. The heat of the burst began a little below that, [as others have calculated][s25]. **So the three forces were in play as soon as there was heat,** about 10⁻³⁵ seconds after the end of the burst.
 
-*And gravity?* It is there from the start as the law by which the room grows. Between two single things it is so strong at the finest size that nobody can calculate it, and a moment later it is far too weak to matter. **It will come back at the very end of the story, when enough things pull together.**
+*And gravity?* It is there from the start as the law by which the room grows. Between two single things it is far too weak to matter. **It will come back at the very end of the story, when enough things pull together.**
 
 ### One kind after another is told apart
 
@@ -851,7 +828,7 @@ An electron and a muon have the same charges and feel the same forces. Only thei
 
 | | Doubling | Seconds |
 |---|---:|---:|
-| Top | 37 | 6 · 10⁻³⁸ |
+| Top | from the start | |
 | Bottom, tau, charm | 70 to 80 | 10⁻³¹ to 10⁻²⁹ |
 | Muon, strange | about 101 | 5 · 10⁻²⁵ |
 | Down, up | 128, 135 | 10⁻¹⁹, 2 · 10⁻¹⁸ |
@@ -893,7 +870,7 @@ Whirls and their mirror images come equally often, so this alone does not explai
 
 *That matter could be a whirl in something that fills all space was Lord Kelvin's idea, and Nikola Tesla held on to it. They thought of a gas, and it is not one. But that a thing at rest is a movement of what fills all space is just what our law of motion says.*
 
-> **Follows:** that things become heavy by themselves when the overload thins out, the lengthwise waves, and the whirls. **Put in:** the size of the relation.
+> **Follows:** that things become heavy by themselves when the crowd thins out, the lengthwise waves, and the whirls. **Put in:** the size of the relation.
 
 ## Protons
 
@@ -965,7 +942,7 @@ When the weak force stops, there are fewer neutrons than protons, because neutro
 
 ### Heavy things outweigh light
 
-As space grows, light thins out faster than matter. There are fewer light particles in each piece of space, and each one also gets weaker as it is stretched. After **52,000 years** matter weighs more than light and neutrinos together. This matters because of gravity: only now can it really gather things into clumps.
+As space grows, light thins out faster than matter. There are fewer light particles in each piece of space, and each one also gets weaker as it is stretched. After **52,000 years** matter weighs more than light and neutrinos together. Only now can gravity really gather things into clumps.
 
 ![What the world consists of. It always adds up to the whole.](textbook_figures/shares.png)
 
@@ -973,19 +950,17 @@ Most of that matter is dark. We notice it only by its pull: galaxies turn faster
 
 ### The electric force holds
 
-The electric force has been in play since the first instant. But whenever a proton caught an electron, light tore them apart again. After **368,000 years** the world has cooled to about 3,000 degrees, and that is no longer hot enough. **The electric force can finally hold something: atoms.**
+The electric force has been in play since the first instant. But whenever a proton caught an electron, light tore them apart again. After **371,000 years** the world has cooled to about 3,000 degrees, and that is no longer hot enough. **The electric force can finally hold something: atoms.**
 
 How large are they? That follows from the strength $\alpha$ of the electric force and the mass of the electron:
 
 $$a = \frac{\hbar}{m_e\, c\, \alpha} = 0.053 \text{ billionths of a meter}$$
 
-Put a hundred million atoms side by side, and you have about one centimeter.
-
 ### Light goes free, and facts stay
 
 Atoms let light pass. So all the light that was there flew off, and it is still on its way. We can see it, and it is the **oldest light in the sky.** The pattern in it is the best test there is for the whole story up to here.
 
-For GRUT something else happens as well. When light carries word of something away, it can no longer be undone. In our world nobody can ever catch up with that light again. It cannot even come back by going around. From the first moment to the end of time light gets no farther than about 63 billion light years. If space is closed like a ball, it is so large that once around is at least 1,600 billion.
+For GRUT something else happens as well. When light carries word of something away, it can no longer be undone. In our world nobody can ever catch up with that light again. It cannot come back by going around either: from the first heat to the end of time light gets no farther than about 63 billion light years, and once around is at least 1,600 billion.
 
 > **From here on the world is full of things that have happened for good.**
 
@@ -1033,11 +1008,11 @@ Atoms join into molecules by the electric force and by the rule that no two elec
 
 **What is missing?** Only the end of the map.
 
-Matter thins out as space grows. But empty space has a growth of its own, the $\Lambda$ in the law of gravity, and that does not thin out. So one day it had to win. In our calculation it did so after **7.4 billion years,** about 6 billion years ago. Until then growth had been slowing down. Since then it has been speeding up.
+Matter thins out as space grows. But empty space has a growth of its own, the $\Lambda$ in the law of gravity, and that does not thin out. So one day it had to win. In our calculation it did so after **7.5 billion years,** about 6 billion years ago. Until then growth had been slowing down. Since then it has been speeding up.
 
 This part was there from the sixth look on. **It came into play after 319 of 321 doublings.** It was the last one.
 
-Today the world is **13.6 billion years** old. Of all that it contains, 5 percent is ordinary matter, 25 percent is dark matter, and 70 percent is the weight of empty space itself. It was the same story all along: each part was there long before anyone could have noticed it.
+Today the world is **13.8 billion years** old. Of all that it contains, 5 percent is ordinary matter, 25 percent is dark matter, and 70 percent is the weight of empty space itself. It was the same story all along: each part was there long before anyone could have noticed it.
 
 ### What comes next?
 
@@ -1060,9 +1035,9 @@ A theory of everything has to do more than tell a good story. It must give numbe
 | Neutrinos fly free | 0.15 s | 1 s | factor 10 |
 | Helium | 248 s | 200 to 250 s | factor 3 |
 | Heavy outweighs light | 51,800 years | 51,000 years | factor 3 |
-| Atoms | 368,000 years | 373,000 years | factor 3 |
-| First stars | 181 million years | 100 to 200 million | factor 3 |
-| Space speeds up | 7.4 billion years | 7.7 billion | factor 3 |
+| Atoms | 371,000 years | 373,000 years | factor 3 |
+| First stars | 190 million years | 100 to 200 million | factor 3 |
+| Space speeds up | 7.5 billion years | 7.7 billion | factor 3 |
 
 **All eight fit.** But look at what this test can show. Nobody has stood there with a clock. The times in the second column were calculated by others, with the same laws and from the same measurements. What has been *measured* is how much helium there is, the oldest light, and the distances of the galaxies. **So this test shows that one simple rule is enough for the whole history.** It is not independent proof of the times.
 
@@ -1083,7 +1058,7 @@ A theory of everything has to do more than tell a good story. It must give numbe
 | How much the sun bends light | 1.751" | 1.751"\*\* |
 | Turning of Mercury's path in 100 years | 42.98" | 42.98"\*\* |
 
-*\* Not measured, but calculated far more exactly by others. The age and the release of light were also worked out by others, from the same sky. In this test we used the usual number of neutrinos, 3.04, and that is why the age is 13.79 here and 13.6 in Part III.*
+*\* Not measured, but calculated far more exactly by others. The age and the release of light were also worked out by others, from the same sky.*
 
 *\*\* What Einstein's law says. It has been measured to about 2 parts in 10,000. Mercury's path turns by 575" in all, and most of that comes from the other planets.*
 
@@ -1093,16 +1068,16 @@ A theory of everything has to do more than tell a good story. It must give numbe
 
 The hardest test takes everything together. The oldest light in the sky is a little warmer here and a little cooler there. How strong this pattern is depends on almost everything in Part III: matter, dark matter, light, neutrinos, helium, atoms, and how space grew.
 
-![The oldest light in the sky. Black: measured by the Planck satellite. Blue: calculated with GRUT, with six numbers adjusted.](textbook_figures/sky.png)
+![The oldest light in the sky. Black: measured by the Planck satellite. Blue: calculated with GRUT, with the slant that follows and five numbers adjusted.](textbook_figures/sky.png)
 
-We compared 613 measured points of the oldest light, without the very largest spots, and the [distances of the galaxies][s6] with GRUT and with the usual theory. Six numbers were adjusted for each, as is always done, and space was taken to be flat:
+We compared 613 measured points of the oldest light, without the very largest spots, and the [distances of the galaxies][s6] with GRUT and with the usual theory. For the usual theory six numbers were adjusted, as is always done. For GRUT it was five, because the slant follows from the burst. Space was taken to be flat:
 
 | Misfit (less is better) | GRUT | Usual theory |
 |---|---:|---:|
-| Oldest light | 585.4 | 583.1 |
-| **Oldest light and galaxies** | **600.5** | **600.0** |
+| Oldest light | 583.3 | 583.1 |
+| **Oldest light and galaxies** | **602.6** | **600.0** |
 
-**GRUT describes the whole sky tested here as well as the usual theory does.** Newer telescopes and the elements of the early world are not in this test. With them, 3.18 is 2.8 sigma off and 3.04 is not.
+**GRUT describes the oldest light just as well, with one number fewer. With the galaxies it is a little worse,** by 1.6 sigma. Newer telescopes are not in this test. With them the slant is off by about 3 sigma, and that is why we call it in danger.
 
 **Then we asked for the shape of space.** GRUT needs a ball. If the bend is left free, the measurements give 0.0022 ± 0.0013, where a ball would have to be below zero. That is 1.7 sigma on the wrong side. The [surveyors themselves][s15] find 0.0021 ± 0.0011, which is 1.9. Less than 2 we count as standing. So the ball stands, but the measurements lean the other way.
 
@@ -1114,18 +1089,17 @@ They show that nothing got lost on the way from "it looks at itself" to the hydr
 
 These are the gaps, the largest first. None of them is hidden in the rest of the book.
 
-1. **What is dark matter?** Five sixths of all matter is dark, and we do not know what it is. We tested the five things in GRUT that could be dark. None works. Empty space around a galaxy cannot do it either. The only one that nothing forbids is what is left of the overload: tiny places at which everything is still possible at once, so that no force can notice them and only gravity feels them. That is just how dark matter behaves. But we have no reason for the right amount, and so it explains nothing.
+1. **What is dark matter?** Five sixths of all matter is dark, and we do not know what it is. We tested the five things in GRUT that could be dark. None works. Empty space around a galaxy cannot do it either. For a while one candidate was left that nothing forbids, tiny leftovers from before the heat. The burst takes it away as well, because it thins out everything that was there before. **So GRUT has nothing that could be dark.** That is the strongest sign that something is missing in it.
 2. **Three families.** Everything we are made of comes three times, with different masses. GRUT gives one family. We have tried six ways to get three, and all have failed.
 3. **Why matter was left over.** Our parts prefer neither matter nor its opposite. Two things could shift the balance: the six changes that turn the sign round, which we forbid, and the whirls, which are allowed. But whirls come equally often both ways.
 4. **All the numbers.** How strong the forces are, how heavy things are, how fast space grows. GRUT says what can be. How much of it there is, it does not say.
-5. **The first pattern.** If each look adds small differences of the same size, there are differences of equal strength at all sizes. The measurements show something close to that, but not the same: 0.975 ± 0.003, where equal would be 1. So the simplest version is wrong, and the strength is put in.
-6. **A beginning that fits.** The one that follows from our two first lines is refuted by the number of neutrinos. There is also no law yet that makes the first pair of a thing and its opposite.
-7. **Which possibility happens.** This cannot follow from what we assume.
-8. **The deepest level of quantum gravity.** At the finest size nobody can calculate what happens, and we cannot either.
+5. **Why it began as it did.** The burst fits, but only just. Why the Higgs relation was so strong at first, we do not know, and how strong the first pattern is has to be put in.
+6. **Which possibility happens.** This cannot follow from what we assume.
+7. **The deepest level of quantum gravity.** At the finest size nobody can calculate what happens, and we cannot either.
 
 ### What does not fit, for others and for us
 
-Two measurements fit neither the usual theory nor GRUT. The first is lithium. The second is how fast space grows today. From the oldest light and the galaxies GRUT gets 69.2 ± 0.3, and the usual theory 68.5. [Measurements nearby][s16] give 73.0 ± 1.0. GRUT is a little closer, but it is still 3.5 sigma off. **It does not solve this.**
+Two measurements fit neither the usual theory nor GRUT. The first is lithium. The second is how fast space grows today. From the oldest light and the galaxies GRUT gets 68.3 ± 0.3, and the usual theory 68.5. [Measurements nearby][s16] give 73.0 ± 1.0. **GRUT does not solve this.**
 
 ## How to prove it wrong
 
@@ -1133,7 +1107,9 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 
 | GRUT is wrong in this form if | How it stands |
 |---|---|
-| **The number of kinds of neutrinos is not 3.23** *(this concerns the beginning, not the laws)* | **Refuted, 3.5 sigma.** Our own test gives 2.8 to 3.0 |
+| **The slant of the first pattern settles above 0.972** *(this concerns the beginning, not the laws)* | **In danger.** The newest measurements give 0.974 ± 0.003 |
+| **The heaviest quark is above about 171.4 for certain** *(the beginning)* | **It stands,** 1.5 sigma |
+| **Long ripples in space are weaker than 0.003 or stronger than 0.005** *(the beginning)* | Not measured yet |
 | **The growth of empty space changes** | **At the edge.** There are hints of it, 2.4 sigma in our own test and [2.8 to 4.2][s6] for the surveyors, depending on what is included |
 | **Space is bent like a saddle and not like a ball** | **It stands,** but the measurements lean that way, by 1.7 to 1.9 sigma |
 | **A particle of dark matter is found** | [One possible event][s7] was reported in September 2026, at 2.6 sigma. It is not confirmed |
@@ -1146,7 +1122,7 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 
 "In danger" means 2 to 3 sigma off. More than 3 we count as refuted, once it is confirmed.
 
-**The first one has gone against us.** The next two lean the wrong way as well, but they are not refuted yet. They come partly from the same measured distances, so they are not two separate witnesses.
+**Our first beginning was refuted in just this way.** The slant, the growth of empty space and the shape of space all lean the wrong way too, but they are not refuted yet. All three come partly from the same measured distances, so they are not separate witnesses.
 
 Most of the statements say the same as the usual theory, or decide something that it leaves open. So they can refute GRUT, but if they hold, that proves little. **GRUT has at present nothing to say that is its own and that could be confirmed.**
 
@@ -1162,7 +1138,7 @@ All the mathematics in this book is known, and so are all the laws. That a famil
 
 - **One idea for all of it:** one thing that looks at itself, and at each look one more piece of the world.
 - **The order.** What comes first, what it lacks, and what the next look brings.
-- **The overload as the beginning,** in which no force can be noticed.
+- **The law $O \times O$** and that it is what the Higgs relation does at the beginning.
 - **How one becomes sixteen.** The one is a relation, and its only form that prefers nothing is a thing with its opposite.
 - **Where the unused comes from.** Each look brings one unused question with it.
 - **Empty space as one fact times itself,** and perhaps the reason for three directions.
@@ -1171,21 +1147,31 @@ All the mathematics in this book is known, and so are all the laws. That a famil
 
 ### Who found what
 
-Several of the decisive steps were found by the project's reviewer: the rule that gives the charges, the common $i$ that singles out the nine changes, the way to places, the law of motion from "found exactly once", that a beginning needs something unused and not empty space, the state in which all sixteen kinds are equal, that two pairs can have what one cannot, what memory does to them, the way to a star, that matter at one place cannot say how space bends, and that steps need their way back. The reviewer also refuted a number of our claims, and those corrections are in this book. [The whole exchange is public.][s10]
+Several of the decisive steps were found by the project's reviewer: the rule that gives the charges, the common $i$ that singles out the nine changes, the way to places, the law of motion from "found exactly once", that a beginning needs something unused and not empty space, the state in which all sixteen kinds are equal, that two pairs can have what one cannot, the way to a star, that matter at one place cannot say how space bends, and that steps need their way back. The reviewer also refuted a number of our claims, and those corrections are in this book. [The whole exchange is public.][s10]
 
 ### Did we steer it?
 
-You should ask this of every theory. **We knew what had to come out.** At some points there were two or three ways to go on, and only one led to our world. We mark those as assumed. That is why there are fourteen assumptions and not one.
+You should ask this of every theory. **We knew what had to come out.** At some points there were two or three ways to go on, and only one led to our world. We mark those as assumed. That is why there are sixteen assumptions and not one.
 
 If a theory gives the known laws from fewer and simpler assumptions, it is worth something, even if it says nothing new. Richard Feynman found a new way to do quantum theory that gave the same results as the old ones, and it changed how physicists think. **To be such a new view, GRUT has to start from less than it explains, and it must not be steered.** We are on the way to that. We are not there.
 
-### What comes next
+### What is needed for a full theory
 
-One of the 36 numbers has to come out by itself, without fitting. Then GRUT is better than what we have, and not just as good. Before that, GRUT needs a beginning that fits. What it has to do can be said exactly. The halves of the neutrinos without force must have had less than 3.6 percent of all energy, where equal shares would give 6.25. There must have been a few parts in ten billion more matter than opposite, with the same sign everywhere. **The first cannot come from a beginning that prefers nothing. So something was preferred, and we do not know what.** There is one trace. Whirls do not touch the halves without force. If a small excess had been hidden there, whirls would have turned the rest into matter, and [others have shown][s19] that this works even if there was no matter at the start. Then both tasks would concern the same part.
+| A full theory must say | GRUT |
+|---|---|
+| What matter there is, and which forces | **Yes,** for one family. Not why there are three |
+| What space and time are | **Yes** |
+| Why there is gravity, and its law | **Yes,** if one demands the balance between matter and room |
+| How it began | **In danger** |
+| Why matter was left over | **No.** There is [a trace][s19]: an excess hidden in the halves without force would do it, by way of the whirls. But nothing in GRUT makes one |
+| What dark matter is | **No** |
+| How strong and how heavy everything is | **No.** 34 numbers are put in |
+
+**So GRUT is a working theory of what there can be, and not yet a theory of everything.**
 
 # In the back
 
-## The fourteen assumptions
+## The sixteen assumptions
 
 **From the idea**
 
@@ -1201,43 +1187,45 @@ One of the 36 numbers has to come out by itself, without fitting. Then GRUT is b
 
 8. Quantum theory, with one and the same $i$ for all changes.
 9. All observers are equal.
-10. A beginning that is one state and prefers nothing. It follows that all kinds are equally there. *(In this form refuted by the number of neutrinos. We have no better one yet.)*
 
 **Chosen**
 
+10. At the beginning there was only room, and in it the Higgs relation, far stronger than today.
 11. The first eight parts stay apart from what comes after.
 12. The two copies at the fifth look are spin.
-13. The sixth look means places, and the tenth change gives them their size.
+13. The sixth look means places: there are readings that can all be made together. The tenth change gives the places their size.
 14. At a place there is only what is made of its two facts.
+15. The order in which a fact is multiplied by itself does not matter.
+16. What matter takes in relations, the room gives, at every place.
 
-For the law of the forces we also take the simplest form, with no more than two changes from place to place, for the law of the Higgs relation, and for how all of them act together. And we take it that at each moment all of our closed space is there. For gravity we demand that what matter takes in relations, the room gives, at every place. We read this as part of assumption 7, but one can count it as a fifteenth.
+For the law of the forces we also take the simplest form, with no more than two changes from place to place, for the law of the Higgs relation, and for how all of them act together. And we take it that at each moment all of our closed space is there.
 
-## The 36 numbers that are put in
+## The 34 numbers that are put in
 
 | | How many |
 |---|---:|
 | Strength of the three forces | 3 |
-| Size of the Higgs relation, and its own mass | 2 |
+| One angle of the strong force | 1 |
+| The Higgs relation: its size, its own mass, and $\xi$ | 3 |
 | Masses of all matter | 12 |
 | How the families mix | 8 |
-| One angle of the strong force | 1 |
 | Strength of gravity | 1 |
 | How fast empty space grows | 1 |
 | How many families | 1 |
 | How much matter was left over | 1 |
 | How much dark matter | 1 |
-| The first pattern: how strong, how slanted | 2 |
 | How warm the world is today | 1 |
 | How large the whole is | 1 |
-| How much of the first energy was in matter | 1 |
-| **Together** | **36** |
+| **Together** | **34** |
 
-The usual theory needs all but the last one. Our beginning would say it, all in matter, but that is refuted, so it has to be put in. It often leaves out the size of the whole as well, by taking space to be flat and endless. How much of the oldest light was caught by split atoms is adjusted too, but it should follow from the first stars.
+The usual theory needs 35. It also puts in how slanted the first pattern is, and in place of $\xi$ how strong it is. It often leaves out the size of the whole, by taking space to be flat and endless. How much of the oldest light was caught by split atoms is adjusted too, but it should follow from the first stars.
 
 ## What we got wrong on the way
 
 We keep our mistakes visible, because they show how much a claim has been tested. These are some that had to be withdrawn while this form of the theory was built:
 
+- That the world began with all kinds equally there. The number of neutrinos refutes it, 3.5 sigma.
+- That our laws give no phase of fast growth. We had forgotten a piece of the law of gravity.
 - That gravity needs exactly three families. It came from counting gravity differently from the other forces.
 - That the mixing of the families holds them in one space. It depended on how one writes it down.
 - That distance is the time it takes to compare. Three things in a row are enough to refute it.
@@ -1248,12 +1236,9 @@ We keep our mistakes visible, because they show how much a claim has been tested
 - That each look takes equally long. The fuller the world, the faster it looks.
 - That the electric force holds something together 7 doublings after the strong one. In the full calculation it is 95.
 - That space is flat and joined to itself. The sixth look gives a ball.
-- That the overload by itself is a blank beginning. If the room were one too, nothing would ever happen.
 - That GRUT leaves it open whether the growth of empty space can change. The law leaves no room for it.
 - That GRUT has a number of its own, 3.18 kinds of neutrinos. It would need one warmth for matter and light, and nothing in GRUT says so.
 - That the room had to be empty at the beginning. Something had to be unused, and the look brings it along.
-- That "all kinds are equally there" has to be assumed. It follows if the one is taken as a relation.
-- That there could have been light at a beginning that prefers nothing. We had counted 45 carriers, and there are twelve.
 - That only the six forbidden changes can shift the balance of matter. Whirls can do it as well.
 - That there may have been a time before the sign. The sign is complete one look before time begins.
 - That 3.18 is only 1.5 sigma off in our own test. We had compared two different measures of helium. It is 2.4.
@@ -1268,14 +1253,14 @@ We keep our mistakes visible, because they show how much a claim has been tested
 5. There are about $n^2/2$ pairs, each worth $\tfrac12$. So $\tau^2 \approx n^2/4$, and $\tau \approx n/2$. **Time grows evenly, by one half for each fact.**
 6. $\cosh 0 = 1$, $\cosh 1 = 1.54$, $\cosh 2 = 3.76$. In the second step it grows by more than in the first.
 7. $v = p/\sqrt{p^2+1} = 0.99$ gives $p = 0.99/\sqrt{1 - 0.99^2} = 7.0$.
-8. $\tfrac32 \log_2(10^{-11} / 1.5\times10^{-45}) = \tfrac32 \times 112.4 \approx 168$. That is the doubling at which things become heavy on the map.
+8. $\tfrac32 \log_2(10^{-11} / 2\times10^{-35}) = \tfrac32 \times 78.7 \approx 118$. On the map the heat begins at about the 50th doubling, and things become heavy at the 168th.
 9. $2.86 \times 0.75/15.25 = 0.14$, and $3.04 + 0.14 = 3.18$. For $f = 1$: $2.86/15 = 0.19$, and $3.04 + 0.19 = 3.23$.
 10. Take 2 neutrons and 14 protons. They make one helium with a weight of 4, and 12 protons are left. $4/16 = 25$ percent.
 11. Gravity wins only from about $10^{57}$ particles on. In a drop there are $10^{35}$ times too few. What gives it its size is the electric force and the rule that no two electrons can be in the same state.
 
 ## How to check it yourself
 
-Every number that we have calculated comes from a short program that anyone can run. The programs are open, together with the pages that tell how each result was found. For the three tests of Part IV, and for most of the later steps, what would count as failing was written down and published first.
+Every number that we have calculated comes from a short program that anyone can run. One of them, `whole.py`, runs the whole chain from the first line to the sky in half a minute and checks each of its 20 links. The programs are open, together with the pages that tell how each result was found. For the three tests of Part IV, and for most of the later steps, what would count as failing was written down and published first.
 
 | Chapters | Page | Program |
 |-----|--------|---------|
@@ -1284,8 +1269,10 @@ Every number that we have calculated comes from a short program that anyone can 
 | The fifth look | [Spin][p4], [Time][p5] | `spin.py`, `outward.py` |
 | The sixth look | [Places][p6], [Mirror][p7] | `places.py`, `mirror.py` |
 | The laws | [Motion][p8], [Light][p9], [Gravity][p10], [Joined][p11] | `motion_law.py`, `carriers.py`, `gravity_law.py`, `join.py` |
-| The overload | [One after another][p12], [Dark][p13] | `becoming.py`, `dark.py` |
-| The history | [The map][p14] | `map.py` |
+| **All of it in one run** | [The theory][p17] | `whole.py` |
+| The beginning | [A beginning that fits?][p31] | `burst.py`, `burst_hill.py`, `burst_sky.py` |
+| The overload, dark matter | [One after another][p12], [Dark][p13] | `becoming.py`, `dark.py` |
+| The history | [The map][p14] | `map.py burst` |
 | The three tests | [What a working theory needs][p15], [One theory][p16] | `reality.py`, `sky_test.py` |
 | Shape of space, empty room, constant growth | [Going over the textbook][p18] | `bend.py`, `arrow.py`, `weaken.py` |
 | Unused capacity, and the number of neutrinos | [What a world needs so that it can recognize itself][p20], [Does the overload force 3.18?][p19] | `capacity.py`, `helium.py`, `neutrinos.py` |
@@ -1318,6 +1305,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | Step | How much two states differ. It gives distance |
 | Gravity | That one does not come back to the same facts after going round in a circle |
 | Overload | All kinds possible at once and equally |
+| Burst | The time at the beginning in which the room grew by the same factor in equal times. Physicists say inflation |
 | Opposite | The same thing with all charges turned over. Physicists say antiparticle |
 | Unused capacity | How many yes-or-no questions a world can hold, less how many are undecided |
 | In play | Acting at least once while the room doubles |
@@ -1327,8 +1315,6 @@ Every number that we have calculated comes from a short program that anyone can 
 | Usual theory | The Standard Model of particles together with Einstein's gravity |
 
 [s1]: https://arxiv.org/abs/2603.13226
-[s2]: https://arxiv.org/abs/1807.06209
-[s3]: https://arxiv.org/abs/1808.07445
 [s4]: https://arxiv.org/abs/1508.07161
 [s5]: https://arxiv.org/abs/2505.11263
 [s6]: https://arxiv.org/abs/2503.14738
@@ -1337,42 +1323,46 @@ Every number that we have calculated comes from a short program that anyone can 
 [s9]: https://arxiv.org/abs/1707.06050
 [s10]: https://github.com/ryangrvr/TestingGRUT/issues/36
 [s11]: https://arxiv.org/abs/1904.03536
-[s12]: https://www.aanda.org/articles/aa/full_html/2026/06/aa58015-25/aa58015-25.html
 [s13]: https://arxiv.org/abs/1812.08235
 [s14]: https://arxiv.org/abs/1203.3551
 [s15]: https://arxiv.org/abs/2607.27410
 [s18]: https://arxiv.org/abs/2005.03799
 [s19]: https://arxiv.org/abs/hep-ph/9907562
 [s20]: https://arxiv.org/abs/0903.1615
-[s17]: https://arxiv.org/abs/2601.22238
-[p30]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/BENDING.md
-[p29]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/RECORDS.md
-[p28]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/ENDLESS.md
-[p26]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/WEAVE.md
-[p27]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/ORDER.md
-[p25]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/STAR.md
-[p24]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/WHIRLS.md
-[p23]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/REMEMBER.md
-[p22]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
-[p21]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/PAIR.md
-[p20]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/CAPACITY.md
-[p19]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
+[s21]: https://arxiv.org/abs/2503.14452
+[s22]: https://arxiv.org/abs/2402.08713
+[s23]: https://arxiv.org/abs/0710.3755
+[s24]: https://arxiv.org/abs/2202.02773
+[s25]: https://arxiv.org/abs/0812.3622
+[p31]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/BURST.md
+[p30]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/BENDING.md
+[p29]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/RECORDS.md
+[p28]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/ENDLESS.md
+[p26]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/WEAVE.md
+[p27]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/ORDER.md
+[p25]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/STAR.md
+[p24]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/WHIRLS.md
+[p23]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/REMEMBER.md
+[p22]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
+[p21]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/PAIR.md
+[p20]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/CAPACITY.md
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
-[p18]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/REVIEW.md
-[p1]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/UNFOLD.md
-[p2]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/CHARGES.md
-[p3]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
-[p4]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/SPIN.md
-[p5]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/TIME.md
-[p6]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/PLACES.md
-[p7]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/MIRROR.md
-[p8]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/MOTION.md
-[p9]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/LIGHT.md
-[p10]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/GRAVITY.md
-[p11]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/JOINED.md
-[p12]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/BECOMING.md
-[p13]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/DARK.md
-[p14]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/MAP.md
-[p15]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/WORKING.md
-[p16]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/COMPLETE.md
-[p17]: https://github.com/ryangrvr/TestingGRUT/blob/77cf7bb86a7971e0bd21e1f85ab8c248b42508af/research/reality_framework/zero_and_one_20261230/GRUT.md
+[p18]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/REVIEW.md
+[p1]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/UNFOLD.md
+[p2]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/CHARGES.md
+[p3]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
+[p4]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/SPIN.md
+[p5]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/TIME.md
+[p6]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/PLACES.md
+[p7]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/MIRROR.md
+[p8]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/MOTION.md
+[p9]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/LIGHT.md
+[p10]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/GRAVITY.md
+[p11]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/JOINED.md
+[p12]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/BECOMING.md
+[p13]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/DARK.md
+[p14]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/MAP.md
+[p15]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/WORKING.md
+[p16]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/COMPLETE.md
+[p17]: https://github.com/ryangrvr/TestingGRUT/blob/ed588ca57f4d89b0af7515a73b9aad7d22e9df9f/research/reality_framework/zero_and_one_20261230/GRUT.md

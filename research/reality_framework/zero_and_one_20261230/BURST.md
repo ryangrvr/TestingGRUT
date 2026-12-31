@@ -58,7 +58,7 @@
 2. **While it was strong, the room grew by the same factor in equal times.** *Our space [from the sixth look](PLACES.md#5-how-far-and-what-kind-of-space) does just that: smallest at one moment, and then faster and faster.* It grew so fast that no two things could have compared themselves
 3. **The relation became weaker by itself, and the growth ended.** *Nobody has to stop it*
 4. **Then it swung back and forth and became heat.** *What it is tied to most strongly came first: the carriers of the weak force and the heaviest quark.* **From them came everything else, by the forces.** *The neutrino halves without force are tied to it 3 · 10¹² times more weakly than the heaviest quark, and got nothing*
-5. **At 3 · 10¹⁴ billion electronvolts at the latest, the forces could keep up,** and from there on [the map](MAP.md) holds as before
+5. **Below about 2 to 4 · 10¹⁴ billion electronvolts the forces can keep up with the growth of the room.** *[Others have calculated](https://arxiv.org/abs/0812.3622) that the heat began at 0.3 to 1.5 · 10¹⁴.* So they were in play as soon as there was heat, and from there on [the map](MAP.md) holds as before
 
 *The owner had said: "There was likely an information overload before many elementary forces were able to become acknowledged."* **That there was a time in which no force could be noticed, stays true.** *But not because it was too full. The room grew too fast.*
 

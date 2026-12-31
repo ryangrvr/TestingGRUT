@@ -3,7 +3,7 @@ import json
 import numpy as np
 from scipy.integrate import quad,cumulative_trapezoid
 from scipy.optimize import brentq
-MP=1.2209e19;hb=6.582e-25;yr=3.15576e7;T0=2.7255*8.617333e-14;v=246.22;GF=1.16638e-5;mZ=91.19;q=json.load(open('sky_3.185.json'))['oldest light and galaxies']['q'];ob,oc,H0=q[:3];h=H0/100;N=3.185
+MP=1.2209e19;hb=6.582e-25;yr=3.15576e7;T0=2.7255*8.617333e-14;v=246.22;GF=1.16638e-5;mZ=91.19;import sys;NEW=len(sys.argv)>1;q=json.load(open('sky_burst.json' if NEW else 'sky_3.185.json'))['oldest light and galaxies']['q'];ob,oc,H0=q[:3];h=H0/100;N=3.044 if NEW else 3.185  # 'python map.py burst': with the beginning of BURST.md
 kinds=[('top',172.6,12),('Higgs',125.2,1),('Z',91.2,3),('W',80.4,6),('bottom',4.18,12),('tau',1.777,4),('charm',1.27,12),('strange',.0935,12),('muon',.10566,4),('down',.0047,12),('up',.0022,12),('electron',.000511,4)];bos={'Higgs','Z','W'}
 def th(m,T,b,k):                                                 # density (k=0) or pressure (k=1) of one state in units of T^4
     x=m/T
@@ -65,4 +65,4 @@ for nm,T in(('finest warmth',MP),('forces in play',1e13),('heavy',153.),('proton
 fine=[];
 for x in np.geomspace(1e-7,1,400):
     to=(Orad/x**4+Om/x**3+OL);fine.append([float(np.interp(np.log(x),np.log(al),t))/yr,(Orad/x**4+.06/93.14/x**3)/to,ob/x**3/to,oc/x**3/to,OL/to])
-json.dump(dict(fine=fine,nothing_lost=tot,events=ev,shares=sh,looks=float(looks[-1]),age=float(t[-1]/yr),Tin=[float(np.exp(x)) for x in Tin]),open('map.json','w'),indent=1)
+json.dump(dict(fine=fine,nothing_lost=tot,events=ev,shares=sh,looks=float(looks[-1]),age=float(t[-1]/yr),Tin=[float(np.exp(x)) for x in Tin]),open('map_burst.json' if NEW else 'map.json','w'),indent=1)

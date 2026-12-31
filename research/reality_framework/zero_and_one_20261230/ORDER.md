@@ -122,7 +122,7 @@
 
 | The owner's order | |
 |---|---|
-| Everything is inside: space, time, matter, observers | **Yes.** *In GRUT this is [assumption 7:](../../../books/GRUT_TEXTBOOK.md#the-fourteen-assumptions) nothing comes from outside* |
+| Everything is inside: space, time, matter, observers | **Yes.** *In GRUT this is [assumption 7:](../../../books/GRUT_TEXTBOOK.md#the-sixteen-assumptions) nothing comes from outside* |
 | Outside is only time | **Yes** |
 | One order makes both stars | **Yes, exactly** |
 | Self-reference makes this order | **No.** *One more sentence is needed* |
