@@ -78,7 +78,7 @@
 
 ## 6. Where it stands
 
-- **Closed:** *the pair with a name as the reason for three families. That was the eighth try*
+- **Closed:** *the pair with a name as the reason for three families. One more try that has failed*
 - **Corrected:** *"a real tie touches all kinds equally", and "exactly nothing is left over"*
 - **Open, and simpler than before:** *one single tie by three steps, alike on all sixteen parts, with one weight.* It would need about seven numbers, and none of them chosen from kind to kind. **But without something to measure it stays a road, and not a part of the theory**
 
