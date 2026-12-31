@@ -74,6 +74,8 @@
 
 ## 6. How much matter is left over
 
+> *Later the same day: [this holds only if the two are not mixed with each other.](NAMES.md#5-what-i-found-on-the-way) If they are, what the strong force does on the way down is enough to leave something over.*
+
 **If the ties act alike on all sixteen parts, nothing is left over, exactly.** *The two then have nothing in common, and a preference needs both.* So they must act differently on quarks and light parts, as those of the Higgs relation do. That is not forbidden, but it is chosen.
 
 **Then there is a second way in which they give weight to the neutrinos,** *with an electron, a muon or a tau on the way.* It cannot vanish for ties of this kind. It is smallest if only the electron is on the way.
