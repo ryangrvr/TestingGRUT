@@ -54,6 +54,7 @@
 
 - **[Time only grows](TIME.md)** if facts stay. *It begins with [two facts that differ](CLOCK.md#1-time-begins-with-two-facts)*
 - **[A thing is found exactly once on every cut, and so is every combination of things.](MOTION.md)** From this comes **the law of motion** for matter. *It also says in what form forces and mass can act on it: just as they do*
+- **[Each force has just one law,](LIGHT.md)** the known one, and **the sum of all charges in the world is zero**
 - **[A place is a pair of facts,](PLACES.md#3-what-is-a-place)** and two places are compared by comparing two pairs
 - [Comparing takes time](COMPARE.md)
 - **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's**
@@ -90,7 +91,7 @@
 
 ## 7. What comes next
 
-**The most important question is now how the forces themselves get from one place to another, and how many things behave together.** *[What is at the places](MIRROR.md) and [how it moves and rests](MOTION.md) is settled.*
+**The most important question is now [in what order all this came to be,](BECOMING.md) and how many things behave together.** *[What is at the places](MIRROR.md) and [how it moves and rests](MOTION.md) is settled.*
 
 **One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* *The mixing of the families was a hope, and [it has failed.](COMPARE.md#1-what-falls)* **Two of our statements are open and can be decided by experiment:** that a neutrino is not its own opposite, and [that gravity can tie two things together.](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026) *Many others say the same. So they can refute us, but hardly prove us right.*
 
