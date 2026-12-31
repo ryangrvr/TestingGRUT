@@ -124,4 +124,6 @@
 
 **So at least one thing must have been preferred at the beginning.** *What, and why, we do not know. Each way around it that we have tried on the last three pages has failed.*
 
+> **Later: [a beginning that does this](BURST.md) for the halves without force,** *the Higgs relation as a burst. For the matter that is left over it does not*
+
 **B/C stands, with zero confirmed novel predictions.**

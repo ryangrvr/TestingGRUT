@@ -51,7 +51,7 @@
 | **Why is the sky the same everywhere?** | **Answered.** *The beginning prefers nothing, so it prefers no place either* |
 | **Where does the pattern come from?** | **In part.** *The looks give the right kind, but not exactly the right one* |
 
-- **No fast growth.** *It would come only if new room were just as full as the old one.* Then something would have to come in, and that is what we have forbidden
+- *(Later the same day: [there is one,](BURST.md) driven by the Higgs relation. I had forgotten a piece of our law.)* **No fast growth.** *It would come only if new room were just as full as the old one.* Then something would have to come in, and that is what we have forbidden
 - **The looks do not tick evenly.** *I had [believed that.](BECOMING.md#3-what-is-new-at-each-look)* At the beginning each look takes 1.6 times as long as the one before, and only in empty space do they take equally long. **That is why [it did not fit at the start.](BECOMING.md#5-how-it-goes-away)** *The fuller the world, the faster it looks.* Since the finest size there have been **about 320 looks**
 - **At that moment the part of the world that we see had 10⁸⁸ places already.** *So there must have been at least 293 looks while everything was still equal.* No time passed in them: [time is differences between facts,](TIME.md) and none had been stated. **That is a reading, and I say so**
 - **The pattern.** *If each look adds a small difference of the same size, there are differences of equal strength at all sizes:* 1.02 calculated, 1 exactly. **Measured is 0.975 ± 0.003 with our number of neutrinos.** *Chance alone would give 4.* So it is close, and still certainly wrong in this simplest form. **How strong and how slanted it is, has to be put in**

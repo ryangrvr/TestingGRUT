@@ -51,7 +51,7 @@
 | The law | Passed | Passed |
 | It attracts | **Not passed** | **Passed, if only matter counts** |
 
-*Is that not just choosing what suits?* **To be honest: in part.** There is a reason for it: [step](GRAVITY.md#3-the-step) and Higgs relation are made of states, and a change is only what leads from one state to another. *So states are what there is.* **But I took this rule only after the other had failed.** *What speaks for it is that it is the same for all.*
+*Is that not just choosing what suits?* **To be honest: in part.** There is a reason for it: [step](GRAVITY.md#3-the-step) and Higgs relation are made of states, and a change is only what leads from one state to another. *So states are what there is.* **But I took this rule only after the other had failed.** *What speaks for it is that it is the same for all.* *(31 December: this rule is no longer needed for [gravity,](BENDING.md) and it does not go together with [the beginning](BURST.md#8-what-must-be-said-against-it))*
 
 *And it costs something, for it says one thing more:*
 

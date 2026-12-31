@@ -1,12 +1,25 @@
 # GRUT, the theory
 
-*31 December 2026, evening. This is the theory as it stands. Everything else in this folder is how we got there, with all mistakes.* **[The textbook](../../../books/GRUT_TEXTBOOK.md) tells it as one story from the beginning until today** ([PDF](../../../books/GRUT_TEXTBOOK.pdf)).
+*31 December 2026, night. This is the theory as it stands, brought together after a long pass. Everything else in this folder is how we got there, with all mistakes.* **[The textbook](../../../books/GRUT_TEXTBOOK.md) tells it as one story from the beginning until today** ([PDF](../../../books/GRUT_TEXTBOOK.pdf)). **[One program](whole.py) runs the whole chain and checks every link,** in half a minute.
 
-> **From a few assumptions GRUT gives the form of one family of matter with its three forces, spin, and the directions of space and time. So far it has said nothing that has been measured and that differs from the usual theory with neutrinos that are not their own opposite.**
+> **From a few assumptions GRUT gives one family of matter with its three forces, the directions of space and time, space itself, and why it bends. So far it has said nothing that has been measured and that differs from the usual theory with neutrinos that are not their own opposite.**
 
 ## 1. The idea
 
-**There is nothing but one thing, and it is related to nothing but itself.** *Zero is one minus one. One is one times one.* It looks at itself again and again, and what we call the world is what comes of it.
+**There is nothing but one thing, and it is related to nothing but itself.** *It looks at itself again and again, and what we call the world is what comes of it.* **Two lines are enough to write that down:**
+
+> **0 = 1 − 1**  *Nothing comes from outside. Whatever there is has its opposite.*
+>
+> **1 = 1 × 1 × 1 × …**  *The one is only itself, and it can be itself without end.*
+
+**Everything that is good about this theory comes from the fact that these two lines come back at every stage:**
+
+| | 0 = 1 − 1 | 1 = 1 × 1 |
+|---|---|---|
+| Parts | [Each look brings the mirror image, with a minus](UNFOLD.md) | [Something with something never gives nothing](UNFOLD.md) |
+| Forces | [All charges in the world add up to nothing](LIGHT.md) | [Each thing is found exactly once](MOTION.md) |
+| Space | [Each step has its way back](RECORDS.md#5-steps-there-and-back) | [One fact times itself makes the room](ENDLESS.md) |
+| Gravity | [What matter takes, the room has to give](BENDING.md) | [The relation by way of everything is the same as the direct one](WEAVE.md#5-1--1--1-as-a-law) |
 
 ## 2. What is assumed
 
@@ -14,7 +27,7 @@
 
 | | | |
 |---|---|---|
-| 1 | It sees itself | [Each look doubles the parts](UNFOLD.md#2-it-sees-itself) |
+| 1 | It sees itself | [Each look doubles the parts.](UNFOLD.md#2-it-sees-itself) *Now with a reason:* [there is no smaller way to become something else](ENDLESS.md#4-the-owners-infinity) |
 | 2 | Something joined with something never gives nothing | |
 | 3 | It acts on itself | after = change × before. *[That is how three facts hang together](THREE.md#our-rule-no-longer-has-to-be-put-in)* |
 | 4 | It tells itself from its opposite, everywhere in the same way | One sign for all |
@@ -28,18 +41,22 @@
 |---|---|
 | 8 | Quantum theory, with one and the same *i* [for all changes](COMMON.md#the-ninth-change-has-a-better-reason) |
 | 9 | All observers are equal. *What all changes leave alone is how observers can differ* |
-| 10 | [A blank beginning.](ONE_PASS.md#2-does-expansion-give-time-its-direction) **The whole is one state, and it prefers nothing.** ***In this form [refuted](TWO_PAIRS.md#2-the-verdict) by the number of neutrinos, 3.5 sigma.*** *[There is only one such state:](PAIR.md#5-why-it-has-to-be-the-opposite) a thing with its opposite. From it follows that all kinds are equally there. That something is unused [each look brings along](CAPACITY.md#5-where-it-comes-from)* |
 
 **Chosen, and not derived**
 
 | | |
 |---|---|
+| 10 | **At the beginning there was only room, and in it [the Higgs relation, far stronger than today.](BURST.md)** *It takes the place of "everything is equally there", which is [refuted](TWO_PAIRS.md#2-the-verdict)* |
 | 11 | The first eight parts stay apart from what comes after |
 | 12 | [The two copies at the fifth look are spin](SPIN.md#5-what-i-had-to-choose) and not two families |
-| 13 | [The sixth look means places,](PLACES.md#6-what-must-be-said-against-it) and the tenth change gives them their size |
+| 13 | [The sixth look means places:](PLACES.md#6-what-must-be-said-against-it) there are readings that can all be made together. *Now with [three](ENDLESS.md#6-why-three-directions) [reasons](RECORDS.md#5-steps-there-and-back) why the sixth and no other* |
 | 14 | [At a place is what is made of its two facts](MIRROR.md#3-what-the-other-two-numbers-are) |
+| 15 | *New:* [the order in which a fact is multiplied does not matter](ENDLESS.md#10-what-must-be-said-against-it) |
+| 16 | *New:* [what matter takes in relations, the room gives, at every place](BENDING.md#8-what-must-be-said-against-it) |
 
-## 3. What follows
+*For the laws of the forces and of the Higgs relation we take the simplest form, with no more than two changes from place to place.*
+
+## 3. The chain
 
 | Look | Parts | What comes out | In nature |
 |---|---:|---|---|
@@ -47,24 +64,19 @@
 | Twice | 4 | Before and after | Yes |
 | Three times | 8 | [Color, and charges in thirds](CHARGES.md) | Yes |
 | Four times | 16 | [The second half of matter, the weak force, exactly twelve carriers, all charges, the Higgs relation, left and right](SECOND_HALF.md) | Yes |
-| Five times | 32 | [Spin, three directions of space, and time with them](SPIN.md) | Yes |
+| Five times | 32 | [Spin, three directions to turn and to move, and time with them](SPIN.md) | Yes |
 | Six times | 64 | [Places, and a space that grows and speeds up.](PLACES.md) [Things that are at one place at a time and move with the speed of light](MIRROR.md) | Yes |
 
-*From the fifth look on nothing new in kind comes, only room:* **[each further look is one step of time.](BECOMING.md#3-what-is-new-at-each-look)**
+**And from there on:**
 
-**And besides**
-
-- **[Time only grows](TIME.md)** if facts stay. *It begins with [two facts that differ](CLOCK.md#1-time-begins-with-two-facts)*
-- **[A thing is found exactly once on every cut, and so is every combination of things.](MOTION.md)** From this comes **the law of motion** for matter. *It also says in what form forces and mass can act on it: just as they do*
-- **[Each force has just one law,](LIGHT.md)** the known one, and **the sum of all charges in the world is zero**
-- **[A place is a pair of facts,](PLACES.md#3-what-is-a-place)** and two places are compared by comparing two pairs
-- **[The parts can never come to know more of each other than there was unused capacity,](CAPACITY.md#3-the-law-of-unused-capacity)** and each look brings one unused question with it
-- **[When each part comes into play](MAP.md)** is another matter than where it comes from. *One rule gives it for all parts, and all eight times that are known fit*
-- [Comparing takes time](COMPARE.md)
-- **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's.** *[Our places obey it](JOINED.md) for the world as a whole, and [a star bends them just as he says:](STAR.md) light by 1.751", Mercury by 42.98", from carried facts alone*
-- **[Space is how matter here is related to matter there.](WEAVE.md)** Whoever knows the relations knows space and time, around a star too. *And [near, far and three directions](ENDLESS.md) come from one fact times itself without end: 1 = 1 × 1 × 1 × …, for empty space. Why it bends, does not follow from that. [For matter with weight one single moment is enough](RECORDS.md) to read sizes and clocks; how fast all of it runs takes a second reading*
-- **[Space bends because of 0 = 1 − 1:](BENDING.md)** what matter takes in relations, the room has to give, and it can only give edge. *Einstein's law follows from that, and that gravity attracts. How strongly, does not*
-- **[Facts stay](ONE_PASS.md#1-can-light-come-back)** when word of them has gone out on light. *In our world it cannot come back*
+1. **[Empty space:](ENDLESS.md)** one fact times itself without end. *Near and far come out, and three directions, since only then is matter there exactly once*
+2. **[How matter moves:](MOTION.md)** a thing is found exactly once on every cut. *From this comes the law of motion, and that E² = p² + m²*
+3. **[How the forces move:](LIGHT.md)** the same must hold whatever they do. *Each has just one law, the known one*
+4. **[What distance is:](WEAVE.md)** how matter here is related to matter there. *[One single moment is enough](RECORDS.md) to read sizes and clocks, if matter has weight*
+5. **[Why space bends:](BENDING.md)** what matter takes in relations, the room has to give, and it can only give edge. *That gives [Einstein's space around a star](STAR.md) and that gravity attracts*
+6. **[How it began:](BURST.md)** the Higgs relation drove a burst that ended by itself and became heat
+7. **[When each part came into play:](MAP.md)** one rule for all, and all times that are known fit. *[How much matter there is was fixed only after things had become heavy](WHIRLS.md)*
+8. **[Facts stay](ONE_PASS.md#1-can-light-come-back)** when word of them has gone out on light, and so [time only grows](TIME.md). *[The parts can never come to know more of each other than there was unused capacity](CAPACITY.md#3-the-law-of-unused-capacity)*
 
 ## 4. What it forbids
 
@@ -79,48 +91,67 @@
 | **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **Measured is a slight lean towards it, 1.7 sigma** |
 | [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
+| **[Long ripples in space weaker than 0.003 or stronger than 0.005](BURST.md#7-what-it-says-written-down-on-31-december-2026)** | 31 December | *It leaves it open.* **It can be measured** |
+| **[A heaviest quark above about 171.4](BURST.md#7-what-it-says-written-down-on-31-december-2026)** *(if the strong force is 0.1180)* | 31 December | *It leaves it open.* **Measured is 172.5 ± 0.3, and 0.5 for the meaning of "mass"** |
 
-> **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for the usual theory with such neutrinos says the same.*
+> **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for others say the same. The last two hang on the beginning and not on the laws.*
 
 ## 5. The theory in one line
 
-> **L = (R − 2Λ) / 16πG − Σ F² / 4g² + ψ† iσD ψ + |DH|² − λ (|H|² − v²)² + (ψ Y H ψ + the same the other way round)**
+> **L = (R − 2Λ) / 16πG + ξ |H|² R − Σ F² / 4g² + ψ† iσD ψ + |DH|² − λ (|H|² − v²)² + (ψ Y H ψ + the same the other way round)**
 
-**And the beginning: [everything is equally there.](BECOMING.md#4-the-overload)** *[What each piece means and where it comes from.](COMPLETE.md#5-the-theory-in-one-line)* It is the line of the usual theory with such neutrinos. **With GRUT each piece has a reason, and in the beginning it says something of its own.**
+**And the beginning: only room, and H far stronger than v.** *[What each piece means and where it comes from.](COMPLETE.md#5-the-theory-in-one-line) The second piece [I had forgotten.](BURST.md#1-what-is-needed-most)* It is the line of the usual theory with such neutrinos. **With GRUT each piece has a reason.**
 
-*[36 numbers](COMPLETE.md#6-the-numbers-that-it-cannot-say) have to be put in, one more than in the usual theory.*
+## 6. The numbers that are put in
 
-## 6. Does it fit reality?
+| | How many |
+|---|---:|
+| Strength of the three forces, and one angle of the strong force | 4 |
+| The Higgs relation: its size, its own mass, and ξ | 3 |
+| Masses of all matter, and how the families mix | 20 |
+| Strength of gravity, and how fast empty space grows | 2 |
+| How many families | 1 |
+| How much matter was left over, and how much dark matter | 2 |
+| How warm the world is today, and how large the whole is | 2 |
+| **Together** | **34** |
 
-**[The whole measured sky:](COMPLETE.md#4-the-whole-theory-against-the-whole-sky) as well as the usual theory.** *613 points of the oldest light and the distances of the galaxies, worse by 0.5, which is nothing.*
+**The usual theory needs 35.** *Two have dropped out: [the slant of the first pattern](BURST.md#6-one-number-comes-out-by-itself) now follows, and so does how the first energy was shared.* **On the other side two assumptions came in, 15 and 16.** *With them the law of gravity, its sign, and empty space follow and need not be chosen any more.*
+
+## 7. Does it fit reality?
+
+- **[Twelve things that have been measured, all twelve right,](WORKING.md#5-reality-twelve-of-twelve)** from the color of hydrogen to the path of Mercury. *With 17 numbers put in. The laws are the known ones, so this shows that nothing is lost, and no more*
+- **[The whole measured sky:](BURST.md#3-the-verdict)** 602.6 for 613 points and the distances of the galaxies, with the slant that follows. *The usual theory gets 600.0 with a slant of its choice*
+- **[All eight times](MAP.md) at which something came into play,** *as far as they are known*
+- **In danger:** *the slant (1.6 sigma in our own test, 3 with the newest telescopes), the heaviest quark (1.5 sigma), a growth of empty space that seems to change (2.4 to 4.2 sigma), and the shape of space (1.7 sigma)*
 
 ![GRUT against the oldest light in the sky](sky_grut.png)
 
-**[Twelve things that have been measured, all twelve right:](WORKING.md#5-reality-twelve-of-twelve)** from the color of hydrogen and the helium of the early world to the path of Mercury. *With 17 numbers put in that GRUT cannot say, just as the usual theory needs them. The laws are the known ones, so this shows that nothing is lost, and no more.*
+*(The picture is from the fit with the old beginning. By eye one cannot tell the difference.)*
 
-**It has no number of its own.** *For one day we thought that 3.18 kinds of neutrinos was one. [It has been withdrawn:](CAPACITY.md#7-why-the-number-falls) our assumptions allow everything between 3.04 and 3.24.* Measured is 2.99 ± 0.07. **[If only matter was there at the beginning, it is 3.23, and that is refuted at 3.5 sigma.](PAIR.md#7-why-the-sky-speaks-against-it)** *And [light cannot have been there](TWO_PAIRS.md#6-light-at-the-beginning-my-mistake) if the whole prefers nothing.* **So this beginning is refuted, and we have no better one yet.** *The laws do not hang on it.*
+## 8. What is needed for a full theory
 
-## 7. What it does not say
+| A full theory must say | GRUT | |
+|---|---|---|
+| What matter there is | **Yes,** *one family* | **Why three, it does not say.** [Six ways have failed](THREE.md#2-the-verdict) |
+| Which forces there are, and their laws | **Yes** | |
+| What space and time are | **Yes** | |
+| Why there is gravity, and its law | **Yes** | *With [the balance](BENDING.md) as a demand* |
+| How it began | **In danger** | *[It fits, but only just.](BURST.md) Why the Higgs relation was so strong is open* |
+| Why matter was left over | **No** | *[A trace](WHIRLS.md#8-why-it-does-not-explain-us): the neutrino halves without force, and whirls. What is missing is something that prefers one side* |
+| What dark matter is | **No** | *[Five possibilities](DARK.md#3-the-verdict-on-dark-matter) and [empty space](STAR.md#12-after-the-reviewers-check) have failed, and [the burst takes away the last one](BURST.md#8-what-must-be-said-against-it) that nothing had forbidden. **That is the most serious gap*** |
+| How strong and how heavy everything is | **No** | *34 numbers. [We have tried,](STRENGTH.md) and it failed* |
+| What happens at the finest size | **No** | *Nobody knows* |
+| Which of the possibilities happens | **No** | *[It cannot follow](ONE_PASS.md#3-what-makes-one-definite-event) from what we assume* |
+| Something new that is then found | **No** | *Several statements are open, but others have made them too* |
 
-- **How strong** the forces and gravity are. *[We have tried,](STRENGTH.md) and it failed*
-- **How heavy** anything is. *[Strictly taken all would be equally heavy,](CLOCK.md#4-the-masses) and that is wrong*
-- **Why there are three families.** *[Six ways have failed](THREE.md#2-the-verdict)*
-- [Why there is matter](MATTER.md) and not as much of its opposite
-- How fast space grows. *That it speeds up [does come out](PLACES.md#5-how-far-and-what-kind-of-space)*
-- **Which** of the possibilities happens. *[It cannot follow](ONE_PASS.md#3-what-makes-one-definite-event) from what we assume*
-- Why there is a first difference
-- **What dark matter is.** *[Five possibilities, and none works](DARK.md#3-the-verdict-on-dark-matter) without an amount that has to be put in. That is a serious failure.* *[Empty round space](STAR.md#12-after-the-reviewers-check) is not it either*
+> **So GRUT is a working theory of what there can be: matter, forces, space, time and gravity from two lines and sixteen assumptions. It is not yet a theory of everything.** *Four things are missing for that: three families, dark matter, the matter that is left over, and the numbers.*
 
-> **GRUT says what can be. How much of it there is, it does not say.**
+## 9. What is known, and what is ours
 
-## 8. What is known, and what is ours
+**The mathematics is known,** and so are the laws. *That a family fits into these numbers, that such products give waves in space, that a balance at the edge gives Einstein's law, and that the Higgs relation can drive a burst, others have found.* **Ours is that it is one chain, and that the same two lines come back at every stage.** *Perhaps also [the reason for three directions.](ENDLESS.md#6-why-three-directions)* Whether that is more than a good way to tell it, only something can decide that nobody has measured yet.
 
-**The mathematics is known,** and so is that a family of matter fits into it. *Many have built it from the same numbers, and some better than we have.* **Ours is the order in which it comes:** one thing that looks at itself, and at each look one more piece of the world. *Whether that is more than a good way to tell it, only something can decide that nobody has measured yet.*
+## 10. What comes next
 
-## 9. What comes next
-
-**From now on [one stage after another,](BECOMING.md#8-what-changes-in-how-we-work) as the world has come to be.** *[Things becoming heavy](WORKING.md#4-becoming-heavy-passed) is done.* **What reality still demands: three families, the matter that is left over, and dark matter.** *[What is at the places](MIRROR.md) and [how it moves and rests](MOTION.md) is settled.*
-
-**One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* *The mixing of the families was a hope, and [it has failed.](COMPARE.md#1-what-falls)* **Three of our statements are open and can be decided by experiment:** that there is no particle of dark matter, that a neutrino is not its own opposite, and [that gravity can tie two things together.](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026) *Many others say the same. So they can refute us, but hardly prove us right.*
+**1. Dark matter.** *It is five sixths of all matter, and our list of parts is complete. So either it is made of what we have, or the list is wrong.* **2. What prefers one side.** *Both the matter that is left over and the three families may hang on it: [a difference between matter and its opposite needs at least three.](MATTER.md)* **3. The two measurements that can bring down the beginning:** the heaviest quark, and the long ripples in space.
 
 **B/C stands, with zero confirmed novel predictions.**

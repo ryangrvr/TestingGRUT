@@ -54,6 +54,8 @@ If the burst ends slowly, fewer steps are left. Then the color is 0.956 to 0.964
 
 *It is one step beyond a translation, and it is not a theory yet.* The next question is the one in section 4: **why two?** If that can be derived, the color belongs to the theory. If not, it was picked.
 
+*(31 December: [the law has found its place.](BURST.md#5-the-owners-law-has-found-its-place) What gets organized is the room on the edge that the Higgs relation gives free, and it has to be two because it enters as |H|². The ripples are then 0.0036)*
+
 ## 6. Later the same day
 
 *Sections 1 to 5 are unchanged.* The reviewer has confirmed the numbers, and found that the law cannot lead into the hot world after the burst. [What came of it.](THIRD.md) **The numbers of section 2 hold only for a burst without light.** And [the one mechanism we have](MEMORY.md) does not give the law of two.
