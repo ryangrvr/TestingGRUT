@@ -130,7 +130,7 @@
 | The law of gravity | Follows |
 | **How a star bends space, light, and the path of Mercury** | **Follows,** *with how much star there is* |
 | Waves of gravity | Follows |
-| That gravity attracts, and how strongly | *Put in* |
+| That gravity attracts, and how strongly | *Put in* *([Later:](BENDING.md) that it attracts, follows)* |
 
 > **GRUT now builds Einstein's gravity all the way to the star.** *It gives the same as his, and says nothing that he did not.*
 

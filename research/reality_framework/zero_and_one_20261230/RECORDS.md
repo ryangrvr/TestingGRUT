@@ -135,6 +135,6 @@
 | Size and clocks from one moment | **Yes, with weight** |
 | How fast it all runs | **Only from a second reading** |
 | The order of 120 as all turnings | **Refuted** |
-| **Why it bends** | **Open** |
+| **Why it bends** | **Open** *([Answered](BENDING.md))* |
 
 **B/C stands, with zero confirmed novel predictions.**

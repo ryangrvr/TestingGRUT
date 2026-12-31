@@ -161,7 +161,7 @@
 | Why near and far? | *Open* | **Two places are two mixtures of the same one** |
 | Why three directions? | *From the sixth look, which was assumed* | **Because only then the one is there exactly once** |
 | Why does a look double? | *Assumed* | **It is the smallest way to be something else** |
-| **How does it bend?** | *Einstein's law, as the simplest* | **Open. This is the question now:** *many ones that act on each other* |
+| **How does it bend?** | *Einstein's law, as the simplest* | **Open. This is the question now:** *many ones that act on each other* *([Answered](BENDING.md))* |
 
 > **The owner's sentence, word by word:** *"Not nothing, but not necessarily anything but itself"* is the one that always gives 1 in sum. *"The equations find parts of itself"* are the products. *"Until it finds the way to emerge as something other than itself"* is doubling first, and then space.
 

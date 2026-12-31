@@ -74,7 +74,7 @@ If nothing is given from outside, there is no measure from outside either. *Then
 | Each number of the Higgs | +1 |
 | **Each carrier of a force** | **−4** |
 
-*If the sum is positive, gravity attracts.*
+*If the sum is positive, gravity attracts.* *(31 December: [by another way it always attracts,](BENDING.md#6-it-attracts) whatever one counts)*
 
 | Families | Matter | Higgs | Carriers | Sum | |
 |---:|---:|---:|---:|---:|---|
