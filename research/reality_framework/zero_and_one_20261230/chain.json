@@ -1,65 +1,37 @@
 {
- "measured": {
+ "chosen": {
   "inputs": {
-   "mt": 172.52,
-   "als": 0.118,
-   "mh": 125.2,
+   "mixed": 90.0,
+   "heat": 29000000000.0,
+   "mdark": 0.00742,
    "mnu": 0.05,
    "h": 0.6826,
-   "omb": 0.02243,
-   "dark": 0.1192
+   "omb": 0.02243
   },
   "checks": [
    {
-    "name": "the hill holds up to the beginning",
-    "value": -0.006174841481852974,
-    "ok": false,
-    "want": "> 0"
-   }
-  ],
-  "stopped": "no plateau: with these numbers there is no burst, and nothing after it follows"
- },
- "limit": 171.55859375,
- "light_quark": {
-  "inputs": {
-   "mt": 171.45859375,
-   "als": 0.118,
-   "mh": 125.2,
-   "mnu": 0.05,
-   "h": 0.6826,
-   "omb": 0.02243,
-   "dark": 0.1192
-  },
-  "checks": [
-   {
-    "name": "the hill holds up to the beginning",
-    "value": 0.0006349066802605116,
+    "name": "there is a burst with enough steps",
+    "value": 51.86069274069906,
     "ok": true,
-    "want": "> 0"
+    "want": "> 50"
    },
    {
     "name": "slant, sky alone (0.9682 +- 0.0032)",
-    "value": 0.9606880608859777,
+    "value": 0.971409762620729,
     "ok": true,
     "want": "within 3 sigma"
    },
    {
     "name": "slant, with galaxies (0.9728 +- 0.0029)",
-    "value": 0.9606880608859777,
-    "ok": false,
+    "value": 0.971409762620729,
+    "ok": true,
     "want": "within 3 sigma"
    },
    {
     "name": "long ripples",
-    "value": 7.425200054837032e-11,
+    "value": 0.004933263852813304,
     "ok": true,
     "want": "< 0.034"
-   },
-   {
-    "name": "share of the heat for the halves without force",
-    "value": 8.257365570088521e-26,
-    "ok": true,
-    "want": "< 0.036"
    },
    {
     "name": "kinds of neutrinos (2.99 +- 0.07)",
@@ -68,41 +40,151 @@
     "want": "within 2 sigma"
    },
    {
+    "name": "it begins to swing after there is heat (GeV)",
+    "value": 2297.974237406682,
+    "ok": true,
+    "want": "< heat"
+   },
+   {
+    "name": "dark matter made by the burst, share (0.264)",
+    "value": 0.2623422318019447,
+    "ok": true,
+    "want": "within 0.013"
+   },
+   {
     "name": "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
-    "value": 1.0407721037011126,
+    "value": 1.0439254945938028,
     "ok": true,
     "want": "within 0.01"
    },
    {
     "name": "age, thousand million years (13.80)",
-    "value": 13.736703361016012,
+    "value": 13.655588442329037,
     "ok": true,
     "want": "within 0.15"
    },
    {
     "name": "matter outweighs light before atoms form",
-    "value": 3400.6005476335345,
+    "value": 3473.1986482728234,
     "ok": true,
     "want": "> 1092"
    }
   ],
   "burst": {
-   "N": 50.875020254104186,
-   "xi": 10406645.844327766,
-   "ns": 0.9606880608859777,
-   "r": 7.425200054837032e-11,
-   "H": 2135981895.865677,
-   "T": 41894100675095.164,
-   "Tmax": 41894100675095.164,
-   "mu": 317024530776431.56,
-   "x": 4235515668.677059,
-   "xe": 9123.817344581024
+   "N": 51.86069274069906,
+   "ns": 0.971409762620729,
+   "r": 0.004933263852813304,
+   "H": 17410476600840.178,
+   "T": 29000000000.0,
+   "q": 1.003284165080946,
+   "m": 35180347407134.957,
+   "qm": 6.360085069503322
+  }
+ },
+ "not_chosen": {
+  "inputs": {
+   "mixed": 1000000.0,
+   "heat": 29000000000.0,
+   "mdark": 0.00742,
+   "mnu": 0.05,
+   "h": 0.6826,
+   "omb": 0.02243
+  },
+  "checks": [
+   {
+    "name": "there is a burst with enough steps",
+    "value": 51.82018446994155,
+    "ok": true,
+    "want": "> 50"
+   },
+   {
+    "name": "slant, sky alone (0.9682 +- 0.0032)",
+    "value": 0.9628846898936059,
+    "ok": true,
+    "want": "within 3 sigma"
+   },
+   {
+    "name": "slant, with galaxies (0.9728 +- 0.0029)",
+    "value": 0.9628846898936059,
+    "ok": false,
+    "want": "within 3 sigma"
+   },
+   {
+    "name": "long ripples",
+    "value": 0.003917421685745512,
+    "ok": true,
+    "want": "< 0.034"
+   },
+   {
+    "name": "kinds of neutrinos (2.99 +- 0.07)",
+    "value": 3.044,
+    "ok": true,
+    "want": "within 2 sigma"
+   },
+   {
+    "name": "it begins to swing after there is heat (GeV)",
+    "value": 2297.974237406682,
+    "ok": true,
+    "want": "< heat"
+   },
+   {
+    "name": "dark matter made by the burst, share (0.264)",
+    "value": 0.20832154504806033,
+    "ok": false,
+    "want": "within 0.013"
+   },
+   {
+    "name": "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+    "value": 1.0147098187189427,
+    "ok": false,
+    "want": "within 0.01"
+   },
+   {
+    "name": "age, thousand million years (13.80)",
+    "value": 14.39363747301805,
+    "ok": false,
+    "want": "within 0.15"
+   },
+   {
+    "name": "matter outweighs light before atoms form",
+    "value": 2871.401874471522,
+    "ok": true,
+    "want": "> 1090"
+   }
+  ],
+  "burst": {
+   "N": 51.82018446994155,
+   "ns": 0.9628846898936059,
+   "r": 0.003917421685745512,
+   "H": 15514709541046.902,
+   "T": 29000000000.0,
+   "q": 12.484928658540445,
+   "m": 31449898212849.316,
+   "qm": 17.769404156033733
   }
  },
  "notices": {
-  "no dark matter": true,
-  "neutrinos a million million times heavier": true,
-  "heaviest quark 175": true,
-  "twice as much ordinary matter": true
+  "mixed piece 1000": [
+   "slant, with galaxies (0.9728 +- 0.0029)",
+   "dark matter made by the burst, share (0.264)",
+   "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+   "age, thousand million years (13.80)"
+  ],
+  "no mixed piece": [
+   "there is a burst with enough steps"
+  ],
+  "dark weight four times as large": [
+   "dark matter made by the burst, share (0.264)",
+   "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+   "age, thousand million years (13.80)"
+  ],
+  "neutrinos a million million times heavier": [
+   "kinds of neutrinos (2.99 +- 0.07)",
+   "size of the spots in the oldest light, in hundredths of a radian (1.0411)"
+  ],
+  "twice as much ordinary matter": [
+   "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+   "age, thousand million years (13.80)"
+  ]
  }
 }

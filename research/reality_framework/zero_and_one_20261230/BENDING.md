@@ -104,6 +104,8 @@
 - **How strong gravity is, stays put in.** *It says how fine the world is: if the 48 halves of matter are all there is, the finest rim is about as wide as the Planck length, 1.6 · 10⁻³⁵ meters*
 - **It gives the same as Einstein.** *So there is nothing in it that one could measure and that others do not have*
 
+*(Later the same day: [there is a second way to the same law,](YARDSTICK.md#5-gravity-makes-itself) without the balance: the turning has the law that every force has)*
+
 ## 9. Where it stands
 
 | Gravity | Before | Now |

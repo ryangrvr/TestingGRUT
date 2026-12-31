@@ -41,6 +41,8 @@
 
 ## 3. The verdict on dark matter
 
+> **Later the same day there is a candidate:** *[what compares yardsticks from place to place.](YARDSTICK.md#7-dark-matter) It acts on nothing but gravity, and its amount follows from its weight*
+
 *Later the same day, a sixth one: [empty round space](STAR.md#12-after-the-reviewers-check) cannot do it either. At twice the distance stars would be slower by at least 29 in 100.*
 
 | | There | As much as measured | Not forbidden | Slow enough |

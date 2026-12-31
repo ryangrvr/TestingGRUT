@@ -47,6 +47,8 @@
 | **5** | Something of ours can be the dark matter | **Fails** |
 | **6** | The program really checks | **Holds now.** *It did not before* |
 
+> *Later: [this holds only under a further condition.](YARDSTICK.md#11-what-i-have-to-take-back) With a yardstick that is free at each place it is neither of the two gravities, and there is a better beginning.*
+>
 > **The owner's idea of room says which gravity GRUT has. And with this gravity our beginning is refuted by our own rule.** *I had said beforehand that I choose by the idea and not by the fit, and I stay with that.*
 
 ## 4. What room is
@@ -95,7 +97,7 @@
 
 | | Refuted if |
 |---|---|
-| **There are no long ripples in space from the beginning that anybody could ever see** | They are found, at 0.001 or anything like it. *Then this idea of room is wrong, or the beginning* |
+| ~~**There are no long ripples in space from the beginning that anybody could ever see**~~ *[Replaced](YARDSTICK.md#10-what-it-says-written-down-on-31-december-2026) the same day: 0.0035 to 0.0055* | ~~They are found, at 0.001 or anything like it. *Then this idea of room is wrong, or the beginning*~~ |
 
 *This takes the place of [the 0.0033 to 0.0039](BURST.md#7-what-it-says-written-down-on-31-december-2026) of the page before, which stays there, crossed out.* **It is a real difference: the two kinds of gravity are apart by a factor of a hundred million.** *Others have said both before us. Ours is only the reason for the one.*
 

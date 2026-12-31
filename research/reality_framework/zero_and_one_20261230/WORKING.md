@@ -126,6 +126,8 @@
 
 ## 8. Dark matter *(written down on 31 December 2026)*
 
+*(Later the same day: [in the form of now there is a thing that is dark matter.](YARDSTICK.md#11-what-i-have-to-take-back) What stays is that no detector can find it.)*
+
 **GRUT has a clear answer to it, and it is an uncomfortable one.** *With the fourth look [all kinds are finished:](BECOMING.md#3-what-is-new-at-each-look) sixteen kinds of matter, twelve carriers, one relation.* None of them is dark and heavy.
 
 > **There is no new particle of dark matter.**

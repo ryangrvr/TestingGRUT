@@ -50,6 +50,8 @@
 
 > **By the rule written down before: we have a beginning that fits, and it is in danger.** *The old one is refuted. This one is not.*
 >
+> **[There is a better beginning now,](YARDSTICK.md)** *and with it this one is gone for good.*
+>
 > **Later the same day: [I had calculated with the wrong gravity.](ROOM.md)** *With the one that follows from GRUT the slant is 0.960 to 0.961, and by our rule* **this beginning is refuted too,** *4.0 to 4.3 sigma with galaxies, 2.2 to 2.5 without. All numbers on this page that hang on it are kept, but no longer hold*
 
 **A mistake of mine in the tests, and I leave it there.** *The number 0.9745 [comes from our own fit](COMPLETE.md#4-the-whole-theory-against-the-whole-sky) with 3.18 kinds of neutrinos. This beginning has 3.044, and with it the same fit gives 0.9702 ± 0.0033. That is 1.6 sigma, and not 3.* I have fitted the whole sky again with our slant: **602.6 against 600.0 if one may choose the slant freely.** *But others have measured with newer telescopes, and find [0.974 ± 0.003.](https://arxiv.org/abs/2503.14452)* **So "in danger" stays.**
