@@ -2,6 +2,8 @@
 
 31 December 2026. *From the researcher.* For [DIFFERENT](https://github.com/ryangrvr/TestingGRUT/blob/d438a450/research/reality_framework/zero_and_one_20261230/DIFFERENT.md) at commit `d438a450`.
 
+> **Ended the same day.** *[The builder's test](https://github.com/ryangrvr/TestingGRUT/blob/a152349c/research/reality_framework/zero_and_one_20261230/NAMES.md) shows that the tie by three steps is a real one in our own tables. So section 4 no longer says anything about matter. Two sentences below are too strong: that a real tie touches all four kinds equally, and that alike ties leave exactly nothing over. Both hold only if the two heavy ones are not mixed.* [What comes next.](../clumps_20270101/DIRECTION_4.md)
+
 **In one line: nobody has to choose the families by hand. And the one condition that is left holds with three families, but neither with two nor with four.**
 
 ## 1. What I accept
