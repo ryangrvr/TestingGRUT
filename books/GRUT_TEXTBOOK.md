@@ -331,29 +331,27 @@ Because what has been stated stays stated. For this we have to assume that **the
 
 ### A place is a pair of facts
 
-Think of a ray of light. It tells you a direction, but it runs through many places, and nothing on it marks one of them. Now take two rays that cross. They meet at just one place. **One fact gives a way, and two facts that cross give a point.** It is the same as with two streets: one name is not enough to find a house on the corner, and two are.
+Think of a ray of light. It tells you a direction, but it runs through many places. Now take two rays that cross. They meet at just one place. **One fact gives a way, and two facts that cross give a point.** It is the same as with two streets: one name is not enough to find a house on the corner, and two are.
 
 That is what the sixth look brings. With 64 parts there is again an inside and an outside. A single fact that is just as much inside as outside is such a ray. Take two of them together as a pair. For each choice of four numbers there is exactly one such pair. **Three of them say where, and one says when.**
 
 > **A place is a pair of facts.**
 
-To compare two places, you compare the pair here with the pair there. The result is $t^2 - x^2 - y^2 - z^2$ between them. So a difference between facts makes time, and a difference between pairs of facts makes distance in space and time. Nobody has put in a coordinate.
-
-We tested it. From the numbers between places alone we foretold other numbers that had been kept secret, and they were right. With 8, 16 or 40 places the number of directions was always the same. That is what makes it a space.
+To compare two places, you compare the pair here with the pair there. The result is $t^2 - x^2 - y^2 - z^2$ between them. Nobody has put in a coordinate. We tested it. From the numbers between some places we foretold others that had been kept secret, and they were right. And the number of directions stayed the same for 8, 16 and 40 places, as it must in a space.
 
 ### A space that grows
 
-These places say what light can reach, but not how far away something is. For that one needs a size. It comes from a change that we have not used yet. With each further look one more change appears. The tenth cannot carry a force, because it does not share the common $i$. **But it is just what is needed to compare distances.** The space that comes out is
+These places say what light can reach, but not how far away something is. With each further look one more change appears. The tenth cannot carry a force, because it does not share the common $i$. **But it is just what is needed to compare distances.** The space that comes out is
 
 $$ds^2 = -d\tau^2 + \ell^2 \cosh^2(\tau/\ell)\; d\Omega^2$$
 
 Here $d\Omega^2$ is a closed ball-shaped space without any edge, and $\ell$ is the one length there is. In words: **a closed space that is smallest at one moment, grows away from it, and grows faster and faster.** How large $\ell$ is, GRUT does not say.
 
-**In nature** space does speed up. That was found in 1998, and hardly anybody had expected it. Whether it is closed like a ball is being measured. At the moment the measurements lean slightly the other way, and Part IV says how much.
+**In nature** space does speed up. That was found in 1998, and hardly anybody had expected it. Whether it is closed like a ball is being measured. Part IV says how that stands.
 
 ### What is at a place?
 
-At a place there is only what is made of its two facts. With this there is exactly one family of matter at every place, turning as it should. If we read it differently, each kind would have a mirror twin, and nobody has ever seen one.
+At a place there is only what is made of its two facts. With this there is exactly one family at every place, turning as it should. Read differently, each kind would have a mirror twin, and nobody has ever seen one.
 
 > **Follows:** places in three directions and time, a closed space that speeds up, and no mirror matter. **Assumed:** that the sixth look means places, that the tenth change gives the size, that all these places belong to the world, and that at a place there is only what is made of its two facts.
 
@@ -506,6 +504,26 @@ On a large scale the world is even. So the whole history in Part III stands on g
 
 > **Follows:** the step and the form of the law. **Put in:** the strength of gravity, its sign, and $\Lambda$.
 
+## Maybe, and fact
+
+**What is there already?** Things that move, act on each other, and bend space.
+
+**What is missing?** Something definite.
+
+### What is a maybe?
+
+States can be combined. If a thing can be here and it can be there, it can also be both at once, in shares. That is quantum theory, and we assume it. Three things can be said about how a maybe becomes a fact:
+
+- **Comparing takes time.** The weaker the relation, the longer it takes, or the more rarely it succeeds.
+- **When word of it has gone out on light, it can no longer be undone.** Not when a thing is large, and not when somebody looks. A large thing from which nothing gets out stays undecided.
+- **Which of the possibilities it then is, GRUT does not say.** We have proven that it cannot follow from our assumptions. Quantum theory gives the chances and no more.
+
+### Gravity too
+
+A step is how two states differ, so if a thing is here and there at once, the space around it is so too. **Two masses can therefore be tied to each other by gravity alone.** Nobody has tested that yet.
+
+> **Assumed:** quantum theory. **Follows:** that facts can stay, and that gravity can tie two things together. **Not said:** which possibility happens.
+
 ## Many things, and the theory in one line
 
 **What is there already?** One thing that moves and is acted on.
@@ -517,16 +535,6 @@ Every state in which a thing can be is one more question: there or not there. Fr
 - **Two pieces of matter can never be in the same state.** If they could, there would be no lowest energy, and the world would fall forever. This is why atoms have size, why you do not fall through the floor, and why there is chemistry.
 - **For light it is the other way round.** Any number of light particles can be in one state. That is why there are radio waves and lasers.
 - **Things come and go in pairs.** When a force changes, a thing and its opposite appear together, and the charge stays the same.
-
-### What is a maybe?
-
-States can be combined. If a thing can be here and it can be there, it can also be both at once, in shares. That is quantum theory, and we assume it. Three things can be said about how a maybe becomes a fact:
-
-- **Comparing takes time.** The weaker the relation, the longer it takes, or the more rarely it succeeds.
-- **When word of it has gone out on light, it can no longer be undone.** Not when a thing is large, and not when somebody looks. A large thing from which nothing gets out stays undecided.
-- **Which of the possibilities it then is, GRUT does not say.** We have proven that it cannot follow from our assumptions. Quantum theory gives the chances and no more.
-
-This holds for gravity as well. A step is how two states differ, so if a thing is here and there at once, the space around it is so too. **Two masses can therefore be tied to each other by gravity alone.** Nobody has tested that yet.
 
 ### All of it in one line
 
@@ -695,23 +703,23 @@ We asked what exactly forces it, and there were three findings.
 
 ### The room grows by itself
 
-Nobody has to end the overload. The law of gravity makes the room grow, there is more and more space for the same things, and the crowd thins out. While everything moves with the speed of light, the size of space grows like $\sqrt t$, and the warmth falls as the size grows.
+Nobody has to end the overload. The law of gravity makes the room grow, and the crowd thins out. While everything moves with the speed of light, the size of space grows like $\sqrt t$, and the warmth falls as the size grows.
 
 Physicists measure great heat by the energy that a single particle has on average, in **electron volts.** One electron volt corresponds to about 11,600 degrees. In the center of the sun it is about 1,300 electron volts. At one second after the start it was about a million, and before that far more. As a rule of thumb, with $T$ in millions of electron volts and $g$ for the number of kinds that take part:
 
 $$t \approx \frac{2.4 \text{ seconds}}{\sqrt{g}\; T^2}$$
 
-**The growth slows down from the first moment.** Each doubling takes 1.6 times as long as the one before. We looked for a phase of very fast growth at the start, because many theories have one. Our laws do not give it, so we do not claim it.
+**The growth slows down from the first moment.** Each doubling takes 1.6 times as long as the one before. Many theories have a phase of very fast growth at the start. Our laws do not give one, so we do not claim it.
 
 ### Forces begin to act
 
-At the first moment each force acts only once in 30,000 doublings, or even more rarely. The world runs away from all of them. Then the doublings take longer and longer, and between the 44th and the 49th, about 10⁻³⁶ to 10⁻³⁵ seconds after the start, all three catch up. From then on they are in play.
+At the first moment each force acts only once in 30,000 doublings, or even more rarely. Then the doublings take longer and longer, and between the 44th and the 49th, about 10⁻³⁶ to 10⁻³⁵ seconds after the start, all three catch up. From then on they are in play.
 
 *And gravity?* It is there from the start as the law by which the room grows. Between two single things it is so strong at the finest size that nobody can calculate it, and a moment later it is far too weak to matter. **It will come back at the very end of the story, when enough things pull together.**
 
 ### One kind after another is told apart
 
-An electron and a muon have the same charges and feel the same forces. Only their link to the Higgs relation is different. As long as that link is too slow, nothing in the world can tell them apart. So they too come into play one after another, the strongest link first:
+An electron and a muon have the same charges and feel the same forces. Only their link to the Higgs relation is different. As long as that link is too slow, nothing can tell them apart. So they too come into play one after another, the strongest link first:
 
 | | Doubling | Seconds |
 |---|---:|---:|
@@ -859,23 +867,19 @@ $$N \approx \alpha_G^{-3/2} \approx 2 \times 10^{57}$$
 
 The sun has $1.2 \times 10^{57}$ protons and neutrons. **So stars are as large as they are because gravity is so weak.**
 
-It takes time to gather so much. In our calculation the first clumps large enough for stars had come together after about **180 million years.** The [farthest galaxy that we know to be confirmed][s5] was already shining 280 million years after the start.
-
-The light of the first stars tore most atoms apart again. By about one billion years after the start the thin gas between the galaxies was split, and it still is. How much of the oldest light was caught by it is one of the six numbers that are adjusted in Part IV.
+It takes time to gather so much. In our calculation the first clumps large enough for stars had come together after about **180 million years.** The [farthest confirmed galaxy that we know of][s5] was already shining 280 million years after the start. The light of the first stars tore most atoms apart again. By about one billion years after the start the thin gas between the galaxies was split, and it still is.
 
 ### Stars make the rest
 
 In a star the crowd is thick again. The weak force comes back into play and turns protons into neutrons, and the strong force joins them into helium. A little weight is lost, and that is the starlight. The sun can live on this for about 10 billion years.
 
-When the hydrogen runs out, large stars go on to carbon, oxygen and iron. At the end they throw it out into space, and what is left can become so dense that it is a black hole. The heaviest elements, like gold, need even more violent events. New stars form from what was thrown out, and planets with them. **The carbon in you, the oxygen that you breathe and the iron in your blood were made in stars.** Our sun and the earth formed about 4.6 billion years ago.
+When the hydrogen runs out, large stars go on to carbon, oxygen and iron. At the end they throw it out into space, and what is left can become so dense that it is a black hole. The heaviest elements, like gold, need even more violent events. New stars form from what was thrown out, and planets with them. **The carbon in you, the oxygen that you breathe and the iron in your blood were made in stars.** The sun and the earth formed about 4.6 billion years ago.
 
 ### And then
 
 Atoms join into molecules by the electric force and by the rule that no two electrons can be in the same state. That is chemistry. At some point on this earth molecules began to make copies of themselves, and that is life. And at some point living things began to look at themselves and to ask where they came from.
 
-**GRUT has nothing of its own to say about this chapter.** The laws are enough in principle, but nobody can calculate the way from hydrogen to a cell from the beginning. How stars make the elements is the work of others.
-
-Still, one thing is worth noticing. The story began with something that looks at itself. **It has now come to parts of the world that do just that.** This is a thought, and nothing follows from it.
+**GRUT has nothing of its own to say about this chapter.** The laws are enough in principle, but nobody can calculate the way from hydrogen to a cell. How stars make the elements is the work of others. Still, the story began with something that looks at itself. **It has now come to parts of the world that do just that.** This is a thought, and nothing follows from it.
 
 > **Follows,** with measured numbers put in: about when the first stars formed, and how large stars are. **Known from others:** the elements, the sun, life.
 
@@ -1033,7 +1037,7 @@ If a theory gives the known laws from fewer and simpler assumptions, it is worth
 
 ### What comes next
 
-One of the 35 numbers has to come out by itself, without fitting. Then GRUT is better than what we have, and not just as good. And the neutrinos will be measured. To tell 3.18 from 3.04 by nearly three sigma, one has to get to ± 0.05. The [new telescope in Chile][s3] is built for just about that. **Within a few years we will know whether the world can have begun with an overload.**
+One of the 35 numbers has to come out by itself, without fitting. Then GRUT is better than what we have, and not just as good. And the neutrinos will be measured. To tell 3.18 from 3.04 by nearly three sigma, one has to get to ± 0.05. The [new telescope in Chile][s3] is built for just about that. **So within a few years we should know whether the world can have begun with all kinds equally there.**
 
 # In the back
 
@@ -1172,23 +1176,23 @@ Every number that we have calculated comes from a short program that anyone can 
 [s14]: https://arxiv.org/abs/1203.3551
 [s15]: https://arxiv.org/abs/2607.27410
 [s17]: https://arxiv.org/abs/2601.22238
-[p19]: https://github.com/ryangrvr/TestingGRUT/blob/claude/zero-and-one-20261230/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
-[p18]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/REVIEW.md
-[p1]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/UNFOLD.md
-[p2]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/CHARGES.md
-[p3]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
-[p4]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/SPIN.md
-[p5]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/TIME.md
-[p6]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/PLACES.md
-[p7]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/MIRROR.md
-[p8]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/MOTION.md
-[p9]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/LIGHT.md
-[p10]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/GRAVITY.md
-[p11]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/JOINED.md
-[p12]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/BECOMING.md
-[p13]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/DARK.md
-[p14]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/MAP.md
-[p15]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/WORKING.md
-[p16]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/COMPLETE.md
-[p17]: https://github.com/ryangrvr/TestingGRUT/blob/598c616d7780c142ccd185d8b4fd2a471a9550c0/research/reality_framework/zero_and_one_20261230/GRUT.md
+[p18]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/REVIEW.md
+[p1]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/UNFOLD.md
+[p2]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/CHARGES.md
+[p3]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
+[p4]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/SPIN.md
+[p5]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/TIME.md
+[p6]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/PLACES.md
+[p7]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/MIRROR.md
+[p8]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/MOTION.md
+[p9]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/LIGHT.md
+[p10]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/GRAVITY.md
+[p11]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/JOINED.md
+[p12]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/BECOMING.md
+[p13]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/DARK.md
+[p14]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/MAP.md
+[p15]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/WORKING.md
+[p16]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/COMPLETE.md
+[p17]: https://github.com/ryangrvr/TestingGRUT/blob/0e875fc2e0f42782cad4438d8a172a2d847cfc35/research/reality_framework/zero_and_one_20261230/GRUT.md
