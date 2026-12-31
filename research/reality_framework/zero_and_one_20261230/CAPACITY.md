@@ -30,7 +30,7 @@
 | | | |
 |---|---|---|
 | **1** | Unused capacity is needed | **Holds, exactly** |
-| **2** | It is enough | **Holds, exactly** |
+| **2** | It is enough | **Holds** *for parts of equal size and if every law is allowed ([made exact](PAIR.md#9-what-is-known-and-what-must-be-said-against-it))* |
 | **3** | Recognizing itself takes a definite amount | **Holds.** *As many questions must be **surely** unused as it wants to tell apart* |
 | **4** | It need not be put in: a look brings it along | **Holds** |
 | **5** | An overload and a world that goes on | **Holds.** *The overload is how it looks from inside* |
@@ -74,7 +74,7 @@
 
 > **So the empty room need not be assumed. Each look brings one unused question with it, even if everything was overloaded before.** *It is just enough to recognize one yes or no.*
 
-**That is the owner's order:** *first the overload, then a look, then room, and then something can be noticed.* **And it says why a world has to go on looking:** *without a new look its capacity gets used up, and then nothing new can be recognized.*
+**That is the owner's order:** *first the overload, then a look, then room, and then something can be noticed.* **And it says why a world has to go on looking:** *without a new look ~~its capacity gets used up~~ its blank places get used up, and then nothing new can be recognized.*
 
 *Others have thought of [a universe that keeps everything and becomes more.](https://arxiv.org/abs/2201.11658)* **What is ours is that it is the look that does it.** *That the growth of real space consists of such looks is a reading and not proven.*
 
@@ -93,6 +93,8 @@
 *That is an information overload in the literal sense:* **not too little is known, but there are too many relations.** *That small parts of a large whole look like this is [known.](https://arxiv.org/abs/quant-ph/0511225)*
 
 **A trouble that I have to name.** *If one takes the rule of section 5 from the very first look on, only one single kind is there after four looks, and not all sixteen.* Then the overload would have to come about by itself afterwards, as in the table. **But [at the finest size the forces are far too slow for it,](MAP.md#2-the-verdict) and the halves without force would not take part at all.** *So "all kinds are equally there" remains an assumption, and I do not know whether it is a good one.*
+
+> *Later the same day:* **[solved.](PAIR.md#4-one-and-sixteen)** *The one has to be followed as a relation and not as a part. Then all sixteen are there.* And it was not right that only one *kind* is there: it is one *state,* and that can have shares in several
 
 ## 7. Why the number falls
 
