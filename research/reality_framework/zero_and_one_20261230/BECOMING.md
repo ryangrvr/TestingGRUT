@@ -71,6 +71,8 @@
 
 **And there is exactly one state that prefers nothing: this one.** *In it no part knows anything of another.* **So the overload is the [blank beginning](ONE_PASS.md#2-does-expansion-give-time-its-direction) that I had assumed.** *Too much to tell anything apart is the same as nothing.* I had not seen that these are two words for one thing. **It is what the owner had said at the start: nothing is infinite without order.**
 
+*It has a consequence that can be measured:* **[the number of kinds of neutrinos has to be 3.18,](DARK.md#4-the-number-of-neutrinos)** and that does not look good.
+
 ## 5. How it goes away
 
 **With each look there is twice as much room for the same things.** *So there is less and less at one place, and the overload thins out by itself.* Nobody has to end it.

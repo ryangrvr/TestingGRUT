@@ -80,6 +80,8 @@
 
 **[Twelve things that have been measured, all twelve right:](WORKING.md#5-reality-twelve-of-twelve)** from the color of hydrogen and the helium of the early world to the path of Mercury. *With 17 numbers put in that GRUT cannot say, just as the usual theory needs them. The laws are the known ones, so this shows that nothing is lost, and no more.*
 
+**And one number of its own, different from the usual one:** *[the number of kinds of neutrinos is 3.18 and not 3.04,](DARK.md#4-the-number-of-neutrinos) because in the overload everything was equally there.* **Measured is 2.99 ± 0.07. That is 2.8 sigma off, and so in danger.**
+
 ## 6. What it does not say
 
 - **How strong** the forces and gravity are. *[We have tried,](STRENGTH.md) and it failed*
@@ -89,7 +91,7 @@
 - How fast space grows. *That it speeds up [does come out](PLACES.md#5-how-far-and-what-kind-of-space)*
 - **Which** of the possibilities happens. *[It cannot follow](ONE_PASS.md#3-what-makes-one-definite-event) from what we assume*
 - Why there is a first difference
-- What dark matter is. *It says only [what it is not](WORKING.md#8-dark-matter-written-down-on-31-december-2026)*
+- **What dark matter is.** *[Five possibilities, and none works](DARK.md#3-the-verdict-on-dark-matter) without an amount that has to be put in. That is a serious failure*
 
 > **GRUT says what can be. How much of it there is, it does not say.**
 

@@ -50,6 +50,7 @@
 | **[How the forces move](LIGHT.md)** | Matter has to be found exactly once whatever the forces do. **That leaves one law for each force, the known one.** And the sum of all charges in the world is zero | **Passed all six tests,** *under one condition* |
 | **[One after another](BECOMING.md)** | **The looks as a history.** After the fourth, kinds and forces are finished, and each further look adds only room and one step of time. At the beginning everything is possible at once, and no force can be noticed. Then they show one after another | **Three of five passed, two in part.** *From here on one stage at a time* |
 | **[What a working theory needs](WORKING.md)** | Ten demands. **Many things at once, and how things become heavy, are done. Twelve measured things come out right,** with 17 numbers put in. And a risky statement: there is no particle of dark matter | **Works as well as the usual theory, not better.** *Missing: three families, the matter left over, dark matter* |
+| **[What is dark in GRUT](DARK.md)** | Five possibilities for dark matter, and none explains it. **But the overload gives the first number of our own: 3.18 kinds of neutrinos and not 3.04** | **Dark matter: failed. The number: in danger,** 2.8 sigma off |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 

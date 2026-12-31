@@ -122,7 +122,7 @@
 2. **Why matter was left over.** *[Our parts prefer neither side](MATTER.md)*
 3. **Dark matter.** *Five sixths of all matter, and I had not said a word about it*
 4. The numbers
-5. Something new that turns out to be right
+5. Something new that turns out to be right. *There is now [a number of our own, 3.18,](DARK.md#4-the-number-of-neutrinos) and the measurements speak rather against it*
 
 ## 8. Dark matter *(written down on 31 December 2026)*
 
@@ -131,6 +131,8 @@
 > **There is no new particle of dark matter.**
 
 **With this GRUT is against what most expect.** *What is left is something made of known things or of gravity alone:* above all **[black holes from the earliest time.](https://arxiv.org/abs/2007.10722)** *Whether there can be enough of them is open and [hotly disputed.](https://arxiv.org/abs/2002.12778)*
+
+*Later the same day:* **[black holes do not work either.](DARK.md#3-the-verdict-on-dark-matter) GRUT does not explain dark matter.**
 
 **And it can be refuted soon.** *In September 2026 the largest experiment has [seen one single event](https://arxiv.org/abs/2609.02823) that could be such a particle.* It is not certain, 2.6 sigma. **If it is confirmed, GRUT is wrong in this form.**
 
