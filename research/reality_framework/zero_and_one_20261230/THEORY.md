@@ -52,6 +52,8 @@
 | **[What a working theory needs](WORKING.md)** | Ten demands. **Many things at once, and how things become heavy, are done. Twelve measured things come out right,** with 17 numbers put in. And a risky statement: there is no particle of dark matter | **Works as well as the usual theory, not better.** *Missing: three families, the matter left over, dark matter* |
 | **[What is dark in GRUT](DARK.md)** | Five possibilities for dark matter, and none explains it. **But the overload gives the first number of our own: 3.18 kinds of neutrinos and not 3.04** | **Dark matter: failed. The number: in danger,** 2.8 sigma off |
 | **[GRUT as one theory](COMPLETE.md)** | **One law, one beginning, 34 numbers that it cannot say. It fits the whole measured sky as well as the usual theory.** Right after the overload there is no fast growth, and the sky is the same everywhere by itself | **It works.** *It is not better than the usual one. Five places where it can fail* |
+| **[The map](MAP.md)** | **When each part comes into play, with one rule for all.** All eight known times fit. One part never comes into play | **Passed.** *One older statement corrected* |
+| **[Places and gravity](JOINED.md)** | **They fit together for the world as a whole** | *For a single star it is not shown* |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 

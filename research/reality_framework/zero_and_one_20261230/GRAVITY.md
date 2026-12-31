@@ -104,6 +104,7 @@ If nothing is given from outside, there is no measure from outside either. *Then
 - **It also depends on where the finest step ends.** *I have let it end at the same place for all.* It could be different for each, and then the sum is different. [Others have found](https://arxiv.org/abs/1209.3649) that this way of counting is the right one for matter, but that is disputed
 - **The sum was known.** *[In 2008 two physicists](https://arxiv.org/abs/0809.4203) have put in the numbers of nature and got the right sign and size.* **What I have not found anywhere is that it turns around just at three, and just at twelve.** *I may have overlooked it*
 - **The amount of space comes out far too large,** by more than a hundred powers of ten. *Everyone who calculates in this way has that problem, and nobody has solved it*
+- *Added on 31 December:* **[our own space and this law fit together](JOINED.md) for the world as a whole,** and not yet for single lumps in it
 - **I have not shown that steps made from states make a space that lasts.** *The simplest law of this kind, "the world is as large as all its steps together", gives no size at all as long as one leaves out quantum theory*
 
 ## 8. How large is the finest step?

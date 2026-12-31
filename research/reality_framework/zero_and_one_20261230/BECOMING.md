@@ -90,6 +90,8 @@
 | **Gravity,** between two protons | about 127 | One to several hundred million years: the first stars |
 
 > **Not everything at once, but one after another, and spaced by how much weaker they are.** *Twice as weak is one look later.*
+>
+> **Corrected the same day: [the order is right, the spacing is not.](MAP.md#5-what-i-have-to-correct)** *In the full calculation it is 95 and 112 doublings, and not 7 and 127.*
 
 *The order is right. That it is so is known:* what is bound more weakly holds only when it has become cooler. **The numbers in the second column are no times.** *How strong the forces are I have put in from measurement.*
 
