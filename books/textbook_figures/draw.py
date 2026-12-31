@@ -15,9 +15,10 @@ for n,k,a,b in rows:
 o+=f'<rect x="250" y="{y+4}" width="13" height="13" rx="2.5" fill="#b9c3cf"/>'+T(270,y+15,'there before','s')+f'<rect x="372" y="{y+4}" width="13" height="13" rx="2.5" fill="{B}"/>'+T(392,y+15,'new with this look: its mirror image','s');page('looks',W,y+34,o)
 # 2. the map ---------------------------------------------------------------------------------------------------------------
 m=json.load(open(P+'map_burst.json'));t={e['name']:e['t'] for e in m['events']};g=lambda s:next(v for k,v in t.items() if k.startswith(s));yr=3.15576e7;now=m['age']*yr
-W,H,L,Rr,Tp=1180,640,300,40,64;TH=2e-35;X=lambda s:L+(math.log10(s)+39)/(math.log10(now)+39)*(W-L-Rr);o='';rh=46
+W,H,L,Rr,Tp=1180,640,300,40,64;TH=3.3e-28;X=lambda s:L+(math.log10(s)+39)/(math.log10(now)+39)*(W-L-Rr);o='';rh=46
 R=[('Room, and gravity as its law','from the sixth look',[(1e-39,now)],[]),
-('Higgs relation, very strong','from the fourth look',[(1e-39,TH)],[(TH,'heat')]),
+('Swing of the turning','from the fifth look',[(1e-39,TH)],[(TH,'heat')]),
+('Dark matter','from the sixth look, acts only by gravity',[(1e-39,now)],[(4.4e-14,'begins to swing')]),
 ('Kinds told apart','from the fourth look',[(TH,now)],[(g('told apart by its weight-to-be: electron'),'electron')]),
 ('Strong force','from the fourth look',[(TH,now)],[(g('color'),'protons'),(g('helium'),'helium')]),
 ('Electric force','from the fourth look',[(TH,now)],[(g('atoms'),'atoms')]),
