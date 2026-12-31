@@ -53,7 +53,7 @@
 
 > **Two things meet, become the one or one of the nine changes, and part again as two things.**
 
-*That is ["after = change × before"](THREE.md#our-rule-no-longer-has-to-be-put-in) read from the other side:* **two states make a change.** *There is exactly one way to read two things as a change, and the ten possibilities, the one and the nine changes, give exactly this interaction.*
+*That is ["after = change × before"](THREE.md#our-rule-no-longer-has-to-be-put-in) read from the other side:* **two states make a change.** *There is exactly one way to read two things as a change, and the ten possibilities, the one and the nine changes, give exactly this ~~interaction~~ way to meet.* *([Made exact:](REMEMBER.md#8-corrections-to-the-last-page) how strongly, the rule does not say. The numbers are the most that is possible.)*
 
 **And now one can see which of them does it:**
 
@@ -98,7 +98,7 @@
 
 > **What gravity takes away on one side it gives back on the other.** *Whether it does much or little, it stays at 3.5 sigma.*
 
-*This holds if it makes the waves at least as fast as it empties those halves. [Others have calculated](https://arxiv.org/abs/2004.11392) that waves come rather faster, for with them one force more can help. At the finest size itself nobody knows.*
+*This holds if it makes the waves at least as fast as it empties those halves, and that is likely but not proven. [Others have calculated](https://arxiv.org/abs/2004.11392) that waves come rather faster, for with them one force more can help. At the finest size itself nobody knows.*
 
 ## 8. Only the twelve?
 
@@ -126,6 +126,6 @@
 | Does the beginning "one state that prefers nothing" stand? | **No. Refuted, 3.5 sigma,** *with matter alone, and it can be nothing else* |
 | What of GRUT falls with it? | *The beginning. The kinds, the forces, space, time and the laws do not hang on it* |
 
-**And there is a trace.** *We forbid the six changes because they turn the sign round. But before there was anything to tell plus from minus by, what was there to turn round?* **Did they act at the beginning, and stop when the sign was there?** *Then three things would change at once: where matter can come from, how much energy the halves without force have, and whether a proton can decay.* **I do not say that it is so.** *One would need a reason from our own rules, and it has to stand here before anybody calculates the number.*
+**And there is a trace.** *We forbid the six changes because they turn the sign round. But before there was anything to tell plus from minus by, what was there to turn round?* **Did they act at the beginning, and stop when the sign was there?** ***(Answered the same day: [no. The sign is older than time.](REMEMBER.md#3-the-sign-is-older-than-time))*** *Then three things would change at once: where matter can come from, how much energy the halves without force have, and whether a proton can decay.* **I do not say that it is so.** *One would need a reason from our own rules, and it has to stand here before anybody calculates the number.*
 
 **B/C stands, with zero confirmed novel predictions.**

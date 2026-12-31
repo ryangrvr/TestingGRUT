@@ -97,6 +97,8 @@
 
 *I had expected that, and it follows from how light neutrinos are.* **They have an origin and no entrance.** All that is noticed of them is that they are there: they make space grow a little faster. *That is just where [our own number 3.18](DARK.md#4-the-number-of-neutrinos) comes from.*
 
+*Added on 31 December:* **[the weak force is also what lets the world remember the sign,](REMEMBER.md#6-who-writes-the-sign)** *from about the 49th doubling on.*
+
 ## 5. What I have to correct
 
 **[The spacing of the forces](BECOMING.md#6-one-force-after-another) was wrong.** *I had written that twice as weak is one look later, and that the electric force is noticed about 7 looks after the strong one, and gravity about 127.*

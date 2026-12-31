@@ -59,6 +59,7 @@
 | **[Unused capacity](CAPACITY.md)** | **A world that recognizes itself needs it, and each look brings it along.** *An overload is how a whole full of relations looks from inside* | **The beginning has a better ground. "GRUT's own number" is withdrawn** |
 | **[How one becomes sixteen](PAIR.md)** | **The one is a relation. Its only form that prefers nothing is a thing with its opposite, and that has all sixteen kinds equally** | **Holds.** *But the neutrinos refute it, 3.5 sigma* |
 | **[Two self-references meet](TWO_PAIRS.md)** | **Two pairs can shift matter against its opposite, through GRUT's own rule: two things make a change.** But only the six changes do it that we forbid. There was no light at this beginning | **The beginning "one state that prefers nothing" is refuted.** *The laws do not hang on it* |
+| **[Does memory decide what can happen?](REMEMBER.md)** | **The sign is older than time, and the weak force is what writes it down.** Memory changes single encounters, but it cannot replace the ban on the six changes | **Fails as a law.** *What a better beginning has to do is now clear* |
 | **[The textbook](../../../books/GRUT_TEXTBOOK.md)** | **All of it as one story, from nothing until today** ([PDF](../../../books/GRUT_TEXTBOOK.pdf)) | *Nothing new in it. Each step says whether it follows, is assumed, or is put in* |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)

@@ -20,10 +20,7 @@ for _ in range(60):h=r.uniform(0,2*np.pi,3);d=dist(np.exp(1j*h[0])*P+np.exp(1j*h
 print('   whatever two pairs do to each other without preferring anything: both signs always equally likely, together at most 3/64 = %.4f (found %.4f)'%(3/64,top))
 # 2 ---------------------------------------------------------------------------------------------------------------------------------------------------
 K=nul([np.kron(x.T,I)-np.kron(I,x.T) for x in Xc]);print('2. ways to read two things as one change: %d'%K.shape[1]);Sg=K[:,0].reshape(16,16);Sg/=np.sqrt(abs(np.trace(Sg@Sg.conj().T))/16)
-ten=[I]+Xc;vs=None
-for f_ in(lambda x:(Sg@x),lambda x:(x@Sg),lambda x:(Sg@x).conj(),lambda x:(x@Sg).conj()):
-    z=np.array([f_(x).ravel()/4 for x in ten])
-    if np.allclose(z.T@z.conj(),P):vs=z
+ten=[I]+Xc;vs=np.array([(Sg@x).conj().ravel()/4 for x in ten]);vs=vs if np.allclose(vs.T@vs.conj(),P) else None   # the form is S X, and what is made of two things is its conjugate (made exact by the reviewer)
 print('   the interaction P is "two things meet, become the one or one of the nine changes, and part again": %s'%(vs is not None))
 pr=lambda k:sum(np.outer(vs[j],vs[j].conj()) for j in k);al=pr([0,1,2,9]);fo=pr(range(3,9));res={}
 for nm,R in(('the one and the three changes that keep the sign (allowed)',al),('the six changes that turn the sign round (forbidden)',fo),('all ten',P)):
