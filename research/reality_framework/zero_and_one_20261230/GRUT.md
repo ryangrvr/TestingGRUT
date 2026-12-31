@@ -1,6 +1,6 @@
 # GRUT on one page
 
-*31 December 2026. This is the theory as it stands. Everything else in this folder is how we got there, with all mistakes.*
+*31 December 2026, evening. This is the theory as it stands. Everything else in this folder is how we got there, with all mistakes.*
 
 > **From a few assumptions GRUT gives the form of one family of matter with its three forces, spin, and the directions of space and time. So far it has said nothing that has been measured and that differs from the usual theory with neutrinos that are not their own opposite.**
 
@@ -36,7 +36,8 @@
 |---|---|
 | 11 | The first eight parts stay apart from what comes after |
 | 12 | [The two copies at the fifth look are spin](SPIN.md#5-what-i-had-to-choose) and not two families |
-| 13 | There are places, and carriers and matter move from place to place |
+| 13 | [The sixth look means places,](PLACES.md#6-what-must-be-said-against-it) and the tenth change gives them their size |
+| 14 | Carriers and matter move from place to place |
 
 ## 3. What follows
 
@@ -47,11 +48,13 @@
 | Three times | 8 | [Color, and charges in thirds](CHARGES.md) | Yes |
 | Four times | 16 | [The second half of matter, the weak force, exactly twelve carriers, all charges, the Higgs relation, left and right](SECOND_HALF.md) | Yes |
 | Five times | 32 | [Spin, three directions of space, and time with them](SPIN.md) | Yes |
+| Six times | 64 | [Places, and a space that grows and speeds up](PLACES.md) | Yes. *But matter then comes with a mirror image, and that has not been seen* |
 
 **And besides**
 
 - **[Time only grows](TIME.md)** if facts stay. *It begins with [two facts that differ](CLOCK.md#1-time-begins-with-two-facts)*
-- **[Comparing takes time,](COMPARE.md)** and only in three directions of space does it grow just like the distance
+- **[A place is a pair of facts,](PLACES.md#3-what-is-a-place)** and two places are compared by comparing two pairs
+- [Comparing takes time](COMPARE.md)
 - **[A step is how two states differ,](GRAVITY.md#3-the-step)** and the only law of gravity that needs no measure from outside is **Einstein's**
 - **[Facts stay](ONE_PASS.md#1-can-light-come-back)** when word of them has gone out on light. *In our world it cannot come back*
 
@@ -73,7 +76,7 @@
 - **How heavy** anything is. *[Strictly taken all would be equally heavy,](CLOCK.md#4-the-masses) and that is wrong*
 - **Why there are three families.** *[Six ways have failed](THREE.md#2-the-verdict)*
 - [Why there is matter](MATTER.md) and not as much of its opposite
-- How much empty space weighs
+- How fast space grows. *That it speeds up [does come out](PLACES.md#5-how-far-and-what-kind-of-space)*
 - **Which** of the possibilities happens. *[It cannot follow](ONE_PASS.md#3-what-makes-one-definite-event) from what we assume*
 - Why there is a first difference
 
@@ -84,6 +87,8 @@
 **The mathematics is known,** and so is that a family of matter fits into it. *Many have built it from the same numbers, and some better than we have.* **Ours is the order in which it comes:** one thing that looks at itself, and at each look one more piece of the world. *Whether that is more than a good way to tell it, only something can decide that nobody has measured yet.*
 
 ## 7. What comes next
+
+**The most important question is now: [what is at the places?](PLACES.md#6-what-must-be-said-against-it)** *If each kind of matter has a mirror image there, this form is wrong.*
 
 **One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* *The mixing of the families was a hope, and [it has failed.](COMPARE.md#1-what-falls)* **Two of our statements are open and can be decided by experiment:** that a neutrino is not its own opposite, and [that gravity can tie two things together.](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026) *Many others say the same. So they can refute us, but hardly prove us right.*
 

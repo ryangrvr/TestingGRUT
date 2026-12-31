@@ -4,6 +4,8 @@
 
 *Nothing was written down beforehand. I had the numbers of section 2 on paper before the program ran.*
 
+> **Later the same day: [the sixth look is not useless. It gives places.](PLACES.md)** *It takes four facts there because two places are compared, with two facts each.*
+
 ## 1. Time begins with two facts
 
 [One fact alone makes no time. It takes two that are different.](TIME.md#2-what-comes-out) *That is the owner's sentence, and it is older than the fifth look.* **The reviewer turns it into a demand and asks: at which look is it true?**

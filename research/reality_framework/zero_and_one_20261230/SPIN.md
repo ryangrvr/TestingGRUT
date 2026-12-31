@@ -71,6 +71,8 @@
 >
 > **Corrected on 31 December:** *one look later there is a measure too, but [it takes four facts and not two.](CLOCK.md#1-time-begins-with-two-facts)* That is a better reason to stop at five.
 
+*On 31 December:* **[the sixth look gives places, and a space that grows.](PLACES.md)**
+
 ## 5. What I had to choose
 
 1. **That the two copies are spin and not two families.** *[I had taken them for families.](SECOND_HALF.md#6-why-does-it-stop-at-sixteen)* The calculation cannot tell the two apart. **But without this look nothing would have spin, and everything in nature that we are made of has it**

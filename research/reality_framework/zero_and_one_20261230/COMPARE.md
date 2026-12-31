@@ -8,7 +8,7 @@
 
 > **Yes, comparing takes time.** *How long depends on what is compared and on whether the result is to stay.*
 >
-> **And yes, from it one gets distance: but only in a space with just three directions.**
+> ~~**And yes, from it one gets distance: but only in a space with just three directions.**~~ *[Withdrawn the same day.](PLACES.md#8-corrections-to-the-last-page) Three things in a row are enough to refute it.*
 
 ## 1. What falls
 
@@ -60,7 +60,7 @@ I had written that [the mixing of the families holds them in one space.](CLOCK.m
 
 *With electricity it is 215 times slower than light, at every distance.*
 
-**So the owner's guess is right: time, strength and distance hang together, and three directions are what makes it possible.** *We had [three directions from the fifth look.](SPIN.md#3-what-comes-out)* This is a second road to the same number.
+~~**So the owner's guess is right: time, strength and distance hang together, and three directions are what makes it possible.**~~ *(Too much: it presupposes a space and does not make one.)* *We had [three directions from the fifth look.](SPIN.md#3-what-comes-out)* This is a second road to the same number.
 
 *To be honest:* it is known that in three directions the strength of electricity is a pure number, and this is the same fact in other words. **And with our own [law of branching](RELATIONS.md#2-my-law-was-wrong-here-is-the-right-one) it does not work:** *there the time goes with the number of things between, and not with the distance.*
 
@@ -75,9 +75,9 @@ I had written that [the mixing of the families holds them in one space.](CLOCK.m
 
 > **Two things can be tied to each other by gravity alone, just as by any other force.** *If each of them is in two places at once, then after some time neither has a state of its own any more.*
 
-*How long would it take?* For two grains of a hundredth of a billionth of a gram (10⁻¹⁴ kg), a fifth of a millimeter apart, **about five seconds.** *[This can be tested,](https://arxiv.org/abs/1707.06050) and [two groups](https://arxiv.org/abs/1707.06036) proposed how in 2017.* As far as I could find it has not been done yet. It is very hard.
+*How long would it take?* For two grains of a hundredth of a billionth of a gram (10⁻¹⁴ kg), a fifth of a millimeter apart, **about five seconds.** *(Corrected the same day: [this depends on the arrangement.](PLACES.md#8-corrections-to-the-last-page) It can be longer, or never.)* *[This can be tested,](https://arxiv.org/abs/1707.06050) and [two groups](https://arxiv.org/abs/1707.06036) proposed how in 2017.* As far as I could find it has not been done yet. It is very hard.
 
-**If it is done well and nothing is found, GRUT is wrong:** *either the step is not what we say, or there is something from outside.*
+**If it is done well, in an arrangement in which something would have to show, and nothing is found, GRUT is wrong:** *either the step is not what we say, or there is something from outside.*
 
 *It is not ours alone. Most who work on it expect the same.* **But it is open, it follows from what we assume, and it can be decided.**
 
