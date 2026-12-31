@@ -113,6 +113,6 @@
 | **Atoms, and light goes free** | *From here on [facts stay](ONE_PASS.md#1-can-light-come-back)* | *Gravity is noticed* |
 | **Stars** | | |
 
-*Only the first line is calculated.* **The next is the second one: what makes the Higgs relation set in?**
+*Only the first line is calculated.* *(Later the same evening: [the second and third as well.](WORKING.md#4-becoming-heavy-passed))* **The next is the second one: what makes the Higgs relation set in?**
 
 **B/C stands, with zero confirmed novel predictions.**

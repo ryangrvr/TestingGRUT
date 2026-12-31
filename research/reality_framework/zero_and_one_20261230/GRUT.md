@@ -69,13 +69,18 @@
 | **[A neutrino that is its own opposite](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)** | 30 December | *It leaves it open.* It is being looked for |
 | [Four neutrons that decay without neutrinos](SIGN.md#4-what-this-decides) | 30 December | *It leaves it open* |
 | [A second weak force, however heavy](SECOND_HALF.md#5-the-neutrino) | 30 December | *It does not have one* |
+| **[A new particle of dark matter](WORKING.md#8-dark-matter-written-down-on-31-december-2026)** | 31 December | **No. Most expect one.** *One possible event was seen in September 2026* |
 | **[Two masses that cannot be tied to each other by gravity alone](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026)** | 31 December | *Most expect it, but it is open.* It can be tested |
 | [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
 
 > **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for the usual theory with such neutrinos says the same.*
 
-## 5. What it does not say
+## 5. Does it fit reality?
+
+**[Twelve things that have been measured, all twelve right:](WORKING.md#5-reality-twelve-of-twelve)** from the color of hydrogen and the helium of the early world to the path of Mercury. *With 17 numbers put in that GRUT cannot say, just as the usual theory needs them. The laws are the known ones, so this shows that nothing is lost, and no more.*
+
+## 6. What it does not say
 
 - **How strong** the forces and gravity are. *[We have tried,](STRENGTH.md) and it failed*
 - **How heavy** anything is. *[Strictly taken all would be equally heavy,](CLOCK.md#4-the-masses) and that is wrong*
@@ -84,17 +89,18 @@
 - How fast space grows. *That it speeds up [does come out](PLACES.md#5-how-far-and-what-kind-of-space)*
 - **Which** of the possibilities happens. *[It cannot follow](ONE_PASS.md#3-what-makes-one-definite-event) from what we assume*
 - Why there is a first difference
+- What dark matter is. *It says only [what it is not](WORKING.md#8-dark-matter-written-down-on-31-december-2026)*
 
 > **GRUT says what can be. How much of it there is, it does not say.**
 
-## 6. What is known, and what is ours
+## 7. What is known, and what is ours
 
 **The mathematics is known,** and so is that a family of matter fits into it. *Many have built it from the same numbers, and some better than we have.* **Ours is the order in which it comes:** one thing that looks at itself, and at each look one more piece of the world. *Whether that is more than a good way to tell it, only something can decide that nobody has measured yet.*
 
-## 7. What comes next
+## 8. What comes next
 
-**From now on [one stage after another,](BECOMING.md#8-what-changes-in-how-we-work) as the world has come to be.** *The next: what makes the Higgs relation set in, so that things become heavy?* *[What is at the places](MIRROR.md) and [how it moves and rests](MOTION.md) is settled.*
+**From now on [one stage after another,](BECOMING.md#8-what-changes-in-how-we-work) as the world has come to be.** *[Things becoming heavy](WORKING.md#4-becoming-heavy-passed) is done.* **What reality still demands: three families, the matter that is left over, and dark matter.** *[What is at the places](MIRROR.md) and [how it moves and rests](MOTION.md) is settled.*
 
-**One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* *The mixing of the families was a hope, and [it has failed.](COMPARE.md#1-what-falls)* **Two of our statements are open and can be decided by experiment:** that a neutrino is not its own opposite, and [that gravity can tie two things together.](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026) *Many others say the same. So they can refute us, but hardly prove us right.*
+**One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* *The mixing of the families was a hope, and [it has failed.](COMPARE.md#1-what-falls)* **Three of our statements are open and can be decided by experiment:** that there is no particle of dark matter, that a neutrino is not its own opposite, and [that gravity can tie two things together.](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026) *Many others say the same. So they can refute us, but hardly prove us right.*
 
 **B/C stands, with zero confirmed novel predictions.**
