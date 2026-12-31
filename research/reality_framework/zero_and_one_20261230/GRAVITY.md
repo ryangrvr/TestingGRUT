@@ -58,7 +58,7 @@ If nothing is given from outside, there is no measure from outside either. *Then
 | | |
 |---|---|
 | Step × step × turning | **Einstein's law of gravity** |
-| Step × step × step × step | The amount of space. *That is what makes the growth of the world speed up or slow down* |
+| Step × step × step × step | The amount of space. *That is what makes the growth of the world speed up or slow down.* *Added on 31 December:* [it is one fixed number and never changes](REVIEW.md#5-the-growth-of-empty-space) |
 
 **So the form of gravity need not be put in.** *Checked:* it pulls with one over the distance squared, light is bent twice as much, and there are waves of just two kinds that travel like light. **As measured.**
 

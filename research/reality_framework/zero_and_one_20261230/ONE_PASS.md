@@ -36,7 +36,7 @@
 | **Together** | **62.8** |
 | [Once around, at least](SIZE.md) | **89.2** |
 
-> **No light, from the first moment to the end of time, can go once around the world. Even if it is closed.** *This holds if the speeding-up goes on as it is now.* **Added the same day:** *and for ways through our place. Elsewhere there could be shorter ones.*
+> **No light, from the first moment to the end of time, can go once around the world. Even if it is closed.** *This holds if the speeding-up goes on as it is now.* **Added the same day:** *and for ways through our place. Elsewhere there could be shorter ones.* **On 31 December:** *[in a space like a ball it is at least 1,600,](REVIEW.md#3-the-shape-of-space) so it holds all the more*
 
 *Something could still be in the way and throw it back.* Of light that goes out into empty space now, the thin gas will ever catch 7 parts in 10,000.
 

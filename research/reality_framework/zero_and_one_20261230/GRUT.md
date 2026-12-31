@@ -28,7 +28,7 @@
 |---|---|
 | 8 | Quantum theory, with one and the same *i* [for all changes](COMMON.md#the-ninth-change-has-a-better-reason) |
 | 9 | All observers are equal. *What all changes leave alone is how observers can differ* |
-| 10 | [A blank beginning.](ONE_PASS.md#2-does-expansion-give-time-its-direction) *[That is the same as everything being possible at once](BECOMING.md#4-the-overload)* |
+| 10 | [A blank beginning.](ONE_PASS.md#2-does-expansion-give-time-its-direction) *[All kinds are equally there,](BECOMING.md#4-the-overload) and [the room is empty](REVIEW.md#4-what-the-overload-can-be)* |
 
 **Chosen, and not derived**
 
@@ -72,6 +72,8 @@
 | [A second weak force, however heavy](SECOND_HALF.md#5-the-neutrino) | 30 December | *It does not have one* |
 | **[A new particle of dark matter](WORKING.md#8-dark-matter-written-down-on-31-december-2026)** | 31 December | **No. Most expect one.** *One possible event was seen in September 2026* |
 | **[Two masses that cannot be tied to each other by gravity alone](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026)** | 31 December | *Most expect it, but it is open.* It can be tested |
+| **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it, 2.4 to 4.2 sigma** |
+| **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **Measured is a slight lean towards it, 2.3 sigma** |
 | [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
 
@@ -83,7 +85,7 @@
 
 **And the beginning: [everything is equally there.](BECOMING.md#4-the-overload)** *[What each piece means and where it comes from.](COMPLETE.md#5-the-theory-in-one-line)* It is the line of the usual theory with such neutrinos. **With GRUT each piece has a reason, and in the beginning it says something of its own.**
 
-*[34 numbers](COMPLETE.md#6-the-numbers-that-it-cannot-say) have to be put in, the same as in the usual theory.*
+*[35 numbers](COMPLETE.md#6-the-numbers-that-it-cannot-say) have to be put in, as in the usual theory.*
 
 ## 6. Does it fit reality?
 

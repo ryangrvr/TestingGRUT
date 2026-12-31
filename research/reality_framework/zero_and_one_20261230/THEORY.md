@@ -54,6 +54,7 @@
 | **[GRUT as one theory](COMPLETE.md)** | **One law, one beginning, 34 numbers that it cannot say. It fits the whole measured sky as well as the usual theory.** Right after the overload there is no fast growth, and the sky is the same everywhere by itself | **It works.** *It is not better than the usual one. Five places where it can fail* |
 | **[The map](MAP.md)** | **When each part comes into play, with one rule for all.** All eight known times fit. One part never comes into play | **Passed.** *One older statement corrected* |
 | **[Places and gravity](JOINED.md)** | **They fit together for the world as a whole** | *For a single star it is not shown* |
+| **[Going over the textbook](REVIEW.md)** | **Is space closed? Can anything happen after the overload?** | **In danger, 2.3 sigma. And only if the room begins empty.** *Three statements now lean the wrong way* |
 | **[The textbook](../../../books/GRUT_TEXTBOOK.md)** | **All of it as one story, from nothing until today** ([PDF](../../../books/GRUT_TEXTBOOK.pdf)) | *Nothing new in it. Each step says whether it follows, is assumed, or is put in* |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)

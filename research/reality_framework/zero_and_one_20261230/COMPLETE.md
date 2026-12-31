@@ -68,6 +68,8 @@
 | **Oldest light and galaxies** | **600.5** | **600.0** | **0.5** |
 
 > **By the rule written down before: it stands.** *And it fits at all: 585 for 613 points.*
+>
+> *Added the same day:* this was calculated in a flat space. **[With the bend left free it leans towards the saddle, by 2.3 sigma,](REVIEW.md#3-the-shape-of-space)** and ours is a ball
 
 **With this GRUT describes the whole measured sky as well as the usual theory.** *What has to be said about it:*
 
@@ -113,6 +115,8 @@
 | **Together** | **34** |
 
 *The usual theory needs the same ones.* **The number of neutrinos is not in the list, because GRUT says it.**
+
+> **Corrected the same day: [there are 35.](REVIEW.md#3-the-shape-of-space)** *I had forgotten how large the whole is.*
 
 ## 7. So is it a working theory now?
 

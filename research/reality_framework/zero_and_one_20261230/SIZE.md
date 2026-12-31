@@ -1,5 +1,7 @@
 # How large is a world that has no outside?
 
+> **On 31 December this page was overtaken:** [the sixth look gives a space like a ball,](REVIEW.md#3-the-shape-of-space) *and not a flat one that is joined to itself. With it the sentence that is added in section 2 falls, and the 89 to 97.*
+
 30 December 2026. *The owner's starting lines: "The universe realized it is nothing, 0 = 1 − 1, but could be something, 1 = 1 × 1." The question here is whether they say how large the whole is.* It is the only place where a closed world and an endless one must differ. Sections 1 to 4 are thought and calculation. **Section 5 is the rule for the test, and it was pushed before the real sky was read.**
 
 ## 1. What the two lines alone say: nothing

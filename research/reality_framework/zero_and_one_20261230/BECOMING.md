@@ -2,7 +2,7 @@
 
 31 December 2026. *The owner: "I think you are condensing, or expecting everything to unravel at once. But the universe evolved. So we need to space out emergence as it contributes to universe development, as it comes to be." And: "There was likely an information overload before many elementary forces were able to become acknowledged."*
 
-**He is right about how I have worked.** *I had always taken the six looks as if they were there together, and had written that it is [an order of thought and not a history.](UNFOLD.md#6-what-must-be-said-against-it)* **Now I take it as a history: one thing after another, and each makes the next one possible.**
+**They are right about how I have worked.** *I had always taken the six looks as if they were there together, and had written that it is [an order of thought and not a history.](UNFOLD.md#6-what-must-be-said-against-it)* **Now I take it as a history: one thing after another, and each makes the next one possible.**
 
 ## 1. The test, written down before the calculation
 
@@ -69,7 +69,7 @@
 
 > **In the overload the forces are there, but nobody can notice them.** *Whatever they turn into whatever, it looks the same as before.*
 
-**And there is exactly one state that prefers nothing: this one.** *In it no part knows anything of another.* **So the overload is the [blank beginning](ONE_PASS.md#2-does-expansion-give-time-its-direction) that I had assumed.** *Too much to tell anything apart is the same as nothing.* I had not seen that these are two words for one thing. **It is what the owner had said at the start: nothing is infinite without order.**
+**And there is exactly one state that prefers nothing: this one.** *In it no part knows anything of another.* **So the overload is the [blank beginning](ONE_PASS.md#2-does-expansion-give-time-its-direction) that I had assumed.** *Too much to tell anything apart is the same as nothing.* I had not seen that these are two words for one thing. *(Narrowed the same day: [this holds for the kinds. The room has to begin empty,](REVIEW.md#4-what-the-overload-can-be) or nothing would ever happen.)* **It is what the owner had said at the start: nothing is infinite without order.**
 
 *It has a consequence that can be measured:* **[the number of kinds of neutrinos has to be 3.18,](DARK.md#4-the-number-of-neutrinos)** and that does not look good.
 
