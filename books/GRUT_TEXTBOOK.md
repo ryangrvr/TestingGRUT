@@ -679,7 +679,7 @@ In our own test 3.18 stands. What speaks against it are the newest telescopes an
 
 We asked what exactly forces it, and there were three findings.
 
-**It is a floor.** Waves of gravity feel no force either, so they never vanish. A very hot world makes some of them itself, and they count as well. Depending on how hot the beginning was, the number lies between 3.18 and 3.22. It cannot be lower, unless something thinned the world out afterwards. We have no reason for that.
+**It is a floor.** Waves of gravity feel no force either, so they never vanish. A very hot world makes some of them itself, and they count as well. Depending on how hot the beginning was, the number lies between 3.18 and 3.22. It cannot be lower, unless something thinned the world out afterwards. We have no reason for that. *One decision of ours matters here:* we count waves of gravity as part of the room, and the room began empty. If they had been there from the start like all else, the number would be 3.24. That is 3.5 sigma off, and we would have to call it refuted.
 
 **It hangs on one assumption:** that all kinds were *equally* there. That no force could be noticed is not enough. For that alone, the halves without force might just as well have been missing, and then the number would be the usual one. So if 3.04 is confirmed, this assumption is refuted, and with it our only number.
 
