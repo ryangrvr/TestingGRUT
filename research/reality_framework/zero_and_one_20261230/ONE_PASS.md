@@ -58,7 +58,7 @@
 |---|---:|---:|---:|---:|---:|---:|---:|
 | How much each part is tied to the rest, in bits | 0.99 | 0.93 | 0.59 | **0** | 0.59 | 0.93 | 0.99 |
 
-> **From a blank moment time goes outward. On both sides.**
+> **From a blank moment time goes outward. On both sides.** *(On 31 December: [blank is the same as an overload.](BECOMING.md#4-the-overload))*
 
 *That is the owner's picture, and it is 0 = 1 − 1 as well:* one beginning, and two times that go away from it. Others have [had that](https://arxiv.org/abs/1803.08928) before.
 

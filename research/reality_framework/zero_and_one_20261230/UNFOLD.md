@@ -89,6 +89,7 @@ There is nothing else that it could act on. So the same numbers are both: what i
 
 - **We knew where it had to lead.** *Each word here was chosen when the result was already there.* "It sees itself" is a name for a step in a calculation. The calculation is right. Whether the name is, nothing tells us
 - **The mathematics is old.** The four kinds of numbers, how they come from each other, and why it ends are in [every textbook on them.](https://arxiv.org/abs/math/0105155) *Others have built matter from them as well*
+- *On 31 December, after the owner:* **[now it is taken as a history, one look after another.](BECOMING.md)**
 - **It is an order of thought and not a history.** Nothing here says that this happened, or when. **There is no time in it, no space, and no gravity.** *(Time and three directions of space [came later the same day.](TIME.md))*
 - **It does not say** how heavy anything is, how strong the forces are, or [why there is matter](MATTER.md)
 - **Why three families?** *It is tempting:* it sees itself just three times. **I do not claim it.** I see no way from the one to the other, and a three can be found everywhere

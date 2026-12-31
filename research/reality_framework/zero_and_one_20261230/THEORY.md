@@ -48,6 +48,7 @@
 | **[The mirror image](MIRROR.md)** | **There is none. What looked like a second particle is exactly the distance of the one.** At each place there is one family as in nature. A fact is at one place at a time and goes with the speed of light, and never comes back | **Passed all five tests,** *under one condition* |
 | **[The law of motion](MOTION.md)** | **A thing is found exactly once on every cut, and so is every combination.** That leaves just one way to move, and it says in what form forces and mass can act: as they do. To rest is to be turned round again and again | **Passed all six tests.** *Known equations, but no longer put in* |
 | **[How the forces move](LIGHT.md)** | Matter has to be found exactly once whatever the forces do. **That leaves one law for each force, the known one.** And the sum of all charges in the world is zero | **Passed all six tests,** *under one condition* |
+| **[One after another](BECOMING.md)** | **The looks as a history.** After the fourth, kinds and forces are finished, and each further look adds only room and one step of time. At the beginning everything is possible at once, and no force can be noticed. Then they show one after another | **Three of five passed, two in part.** *From here on one stage at a time* |
 
 *What is still missing:* a statement of ours that nobody knew and that has been **confirmed**. One is now [written down.](HALVES.md#4-what-nobody-knows-yet-written-down-on-30-december-2026-and-not-to-be-changed)
 

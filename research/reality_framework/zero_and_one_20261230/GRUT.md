@@ -28,7 +28,7 @@
 |---|---|
 | 8 | Quantum theory, with one and the same *i* [for all changes](COMMON.md#the-ninth-change-has-a-better-reason) |
 | 9 | All observers are equal. *What all changes leave alone is how observers can differ* |
-| 10 | [A blank beginning](ONE_PASS.md#2-does-expansion-give-time-its-direction) |
+| 10 | [A blank beginning.](ONE_PASS.md#2-does-expansion-give-time-its-direction) *[That is the same as everything being possible at once](BECOMING.md#4-the-overload)* |
 
 **Chosen, and not derived**
 
@@ -49,6 +49,8 @@
 | Four times | 16 | [The second half of matter, the weak force, exactly twelve carriers, all charges, the Higgs relation, left and right](SECOND_HALF.md) | Yes |
 | Five times | 32 | [Spin, three directions of space, and time with them](SPIN.md) | Yes |
 | Six times | 64 | [Places, and a space that grows and speeds up.](PLACES.md) [Things that are at one place at a time and move with the speed of light](MIRROR.md) | Yes |
+
+*From the fifth look on nothing new in kind comes, only room:* **[each further look is one step of time.](BECOMING.md#3-what-is-new-at-each-look)**
 
 **And besides**
 
@@ -91,7 +93,7 @@
 
 ## 7. What comes next
 
-**The most important question is now [in what order all this came to be,](BECOMING.md) and how many things behave together.** *[What is at the places](MIRROR.md) and [how it moves and rests](MOTION.md) is settled.*
+**From now on [one stage after another,](BECOMING.md#8-what-changes-in-how-we-work) as the world has come to be.** *The next: what makes the Higgs relation set in, so that things become heavy?* *[What is at the places](MIRROR.md) and [how it moves and rests](MOTION.md) is settled.*
 
 **One question decides whether GRUT is more than a new way to say what is known: is there anything that follows from these assumptions and that the usual theory does not say?** *We have not found it.* *The mixing of the families was a hope, and [it has failed.](COMPARE.md#1-what-falls)* **Two of our statements are open and can be decided by experiment:** that a neutrino is not its own opposite, and [that gravity can tie two things together.](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026) *Many others say the same. So they can refute us, but hardly prove us right.*
 
