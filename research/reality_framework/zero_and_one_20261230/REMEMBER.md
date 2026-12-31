@@ -120,8 +120,8 @@
 
 1. *The halves without force had less than 3.6 in 100 of all energy* (95 in 100 sure, [by the best measurement](https://arxiv.org/abs/2603.13226)). *A sixteenth would be 6.25*
 2. *One sign for all that we see, and 6 parts in ten thousand million more matter*
-3. *Neither can come from something that prefers nothing, nor from anything that our carriers do later*
+3. *The first cannot come from something that prefers nothing, nor from anything that our carriers do later. The second could, but only if one single lot had been drawn for all that we see, and we know nothing that does it*
 
-**So something at the beginning must have been preferred.** *What, and why, we do not know. Each way around it that we have tried on the last three pages has failed.*
+**So at least one thing must have been preferred at the beginning.** *What, and why, we do not know. Each way around it that we have tried on the last three pages has failed.*
 
 **B/C stands, with zero confirmed novel predictions.**
