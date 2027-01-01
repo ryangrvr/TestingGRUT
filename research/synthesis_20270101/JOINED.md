@@ -54,6 +54,8 @@ Call the same place by another length. Then the step becomes Ω e and the size �
 
 ## 5. A reason for a part of assumption 6, from the owner
 
+> **This does not hold.** *The builder has [tested it](https://github.com/ryangrvr/TestingGRUT/blob/7100bcfddd51f0f601ca64bbc23c909a4c9d2a74/research/reality_framework/zero_and_one_20261230/circle_test.py) on the same day. With us 1 = 1 × 1 is after = change × before, and the three ones there carry different charges: 0 = (+1) + (−1). If all three had to stay, 8 carriers would be left, and no electricity. Assumption 6 has no reason yet, and the count stays 1 of 4. The picture of the circle for the two lines is not touched by that. What follows stays as it was written.*
+
 *The owner, on 1 January: "If reality is a circle then it makes sense that 2π would be the first measurement, if it saw its own reflection on the other end of itself."*
 
 **All things of size one in the first look are a circle.** Half way round is the opposite, and that is 0 = 1 − 1. All the way round is the thing itself, and that is 1 = 1 × 1.
@@ -61,3 +63,13 @@ Call the same place by another length. Then the step becomes Ω e and the size �
 The second line says more than it seems. *When things are joined, their charges add up.* So if one joined with itself is one again, its charge has to be q = q + q. **That gives q = 0, for everything that acts.** So the one that can be itself times itself stays *exactly* the same, and not only up to a turn on the circle.
 
 That is one half of assumption 6: *that there is such a state, and that it stays exactly as it is.* Until now the strictness had a reason from comparing along two ways. Now it has one from our second line. **"Under as many carriers as possible" has no reason yet.** *In my count the choice is then 1 of 2 and no longer 1 of 4, and in the builder's list 1 of 3 and no longer 1 of 6.* It takes for granted that the second line holds for one of the sixteen states. That is a reading and not a proof.
+
+---
+
+# Second reading: the repaired draft
+
+*State [`7100bcfd`](https://github.com/ryangrvr/TestingGRUT/tree/7100bcfddd51f0f601ca64bbc23c909a4c9d2a74). Program: [second_reading.py](second_reading.py), [what it printed](second_reading.txt).* **All five repairs are in, and right. In a fresh environment 34 of 34 links hold, and 784 of 784 wrong values are caught.** Two places are still not exact:
+
+**1. A size that differs from place to place.** V.6.1 says that each place has its own ℓ(x), and that what compares holds the step and the turning and nothing else. *With the step and the turning alone, a tenth change whose size differs from place to place is not kept.* It needs −d ln ℓ times the change of size. That is nothing new, because ℓ fixes it. But then the left-over in the steps is Tᵃ − d ln ℓ ∧ eᵃ, and not Tᵃ. The formula in the draft is right for a constant ℓ. *The conclusion does not change.*
+
+**2. "What has to stay decides what acts" is one demand for structures, and a second one for the state.** At the fourth look the sign has to stay, and that is a structure: fifteen. Then assumption 6 asks that a *state* stays: twelve. At the sixth look the tenth change has to stay, and that is a structure again: ten. **But no state of a place stays under all ten. Asked like the twelve, only three would act, and there would be no gravity.** So assumption 5 is the same demand at both looks, and assumption 6 holds for the inner changes only. *Version 1 used it that way, but did not say so.*
