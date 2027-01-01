@@ -46,7 +46,11 @@ Same hill, same starts of the Higgs relation. *Time counts in beats of the swing
 - *The check on the grid is that no charge appears from nowhere.* It holds to 2 in 1,000
 - **The top quark** cannot be put on such a grid. *As a plain loss, 2 in 100 per beat, it holds the relation at 1.6, lets it fall at 24.8 for 1.7 and at 22.0 for 1.8.* So it does not move the edge by more than 0.1 either. **That is an estimate and not a calculation**
 
-> **The window stays: k between 1.13 and about 1.6.** *And the number of neutrinos that was foretold stays 3.07 to 3.13.* **The edge at k = 1.6 alone would say 3.08.** I do not change a number that has been written down. What could still move the edge is the heat after the burst, and that is not calculated for our hill.
+> **The window stays: k between 1.13 and about 1.6.** *And the number of neutrinos that was foretold stays 3.07 to 3.13.* **The edge at k = 1.6 alone would say 3.08.** I do not change a number that has been written down.
+
+**The researcher has done it a second way,** *[without a grid, each wave in the mean of all others.](https://github.com/ryangrvr/TestingGRUT/blob/7e024ac785a947937aa2dc36d8dbc7b41e7b5d1b/paper_grut_1.0/check/stays_gauge.py)* The edge lies between 1.55 and 1.6, with and without the carriers.
+
+**And the heat after the burst?** *The researcher asked for it, and [others have a formula for it.](https://arxiv.org/abs/1809.06923)* With our heat of 4 · 10¹⁰ GeV the top quark may weigh up to 176.5 GeV before the heat pushes the relation over its hill. At the hottest moment, when the swing had not yet fallen apart, it is 175.2. *It weighs 172.5.* **So the heat does no harm.** *([v1_numbers.py](v1_numbers.py))* What is not followed is the short time between the shaking and the heat.
 
 ## 2. How much is in assumption 6
 
@@ -56,7 +60,7 @@ A sentence says **who may act** *(five sets: all 45; those that keep the sign in
 
 > **So the sentence chooses. It picks one world out of many, and it is no longer than the others.** *But nothing in our two lines says that it has to be this one. It stays an assumption.*
 
-*What I chose in this count is the kind of sentence. With another list the numbers would be others.*
+*What I chose in this count is the kind of sentence. With another list the numbers would be others.* **The researcher took [another list](https://github.com/ryangrvr/TestingGRUT/blob/7e024ac785a947937aa2dc36d8dbc7b41e7b5d1b/paper_grut_1.0/check/sentences.py) at the same time, and found 2 of 24.** *Once the third look has fixed the sign, it is 1 of 4. And the parts from which both lists start already have room for our world.* **So the sentence does something, but less than one would like.** The other assumptions that were chosen, 10 to 16, nobody has counted.
 
 ## 3. The clumps
 
