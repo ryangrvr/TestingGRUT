@@ -51,7 +51,7 @@ If the world begins with few looks, it can hold little. Then the swing cannot be
 
 | | |
 |---|---|
-| **Question 1** | **The rule from the owner's sentence carries a part of assumption 6.** *It gives the twelve in its stricter form. Assumptions 4 and 5 stay.* The second reviewer's rule carries nothing, in none of its three forms |
+| **Question 1** | **The rule from the owner's sentence carries a part of assumption 6.** *It gives the twelve in its stricter form. Assumptions 4 and 5 stay.* The second reviewer's rule carries nothing, in none of its four forms |
 | **Question 2** | **There is a gap.** *Only worlds that can hold at least about 3 × 10¹¹ questions go over into a long burst.* For them assumption 10 has a reason now |
 
 > **Capacity reaches from the first page to the last. It says why just these forces act, and why the world had to begin high on the hill. But between the sixth look and the first world that lasts lie about 300 thousand million questions, and of them our law says nothing.** *That is where the bridge is missing, and now we know how wide the river is.*
@@ -77,13 +77,14 @@ Let the changes stir the sixteen for as long as they like. What can still be unu
 - The book shows only that *something* has to be unused. That *all* of it has to be is more, and it is assumed here
 - **Without the sign the same rule gives 24 carriers, and protons that decay.** So the sign has to come from somewhere else
 
-**The second reviewer's rule, in three forms:**
+**The second reviewer's rule, in four forms:**
 
 | Form | What comes out |
 |---|---|
 | There is a state on which the change acts, and the result is one of the parts | All 45 pass. *It chooses nothing* |
 | It goes along with the i, never makes nothing out of something, and stays within the sixteen | **It throws out just the twelve.** *Each of them makes nothing out of the unchanged state. That is what "unchanged" means* |
 | On the 15: there is a state with T v = a number × v | *They had expected "exactly 12".* **14 of the 15 pass, by their simplest kinds.** The three of the mirrored weak force have such states too, only others. One state for all gives the twelve, and that is assumption 6 |
+| It does not lead out of the states without color, "the neutral state is the unique" one | **There are four states without color and not one:** two kinds of halves, each with a neutral and a charged one. All 15 pass. *If each of the four has to stay as it is, only color is left, 8* |
 
 *The thought behind it was right: to look for the choice in the capacity. It led to the table above.*
 

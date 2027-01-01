@@ -57,3 +57,6 @@ if __name__=='__main__':
     tw=s.span(leave(our,max(tries(our),key=lambda v:len(leave(our,v,False))),False));wl=w3([m for m in s.span([a_@b_-b_@a_ for a_ in tw for b_ in tw])],col);wr=w3(weak,wl)
     for nm,G in(('color',col),('the weak force',wl),('its mirror, which the book leaves out',wr),('the one left over',cen)):print('      %-40s %d kinds, %d of them have such a state'%(nm,len(G),sum(nul(m) for m in G)))
     print('      so the three that it wants to throw out pass as well, each with a state of its own. Only ONE state for all of them gives the twelve, and that is assumption 6 again')
+    c2=-sum(cx(m)@cx(m) for m in col);w,v=np.linalg.eigh(c2);Z=v[:,abs(w)<1e-8];n0=Z.shape[1];out_=lambda m:abs((np.eye(16)-Z@Z.conj().T)@cx(m)@Z).max()<1e-8
+    print('   its fourth form: a change is kept if it does not lead out of the states without color, of which the neutral one is the only one');print('      states without color: %d of 16. Of the 15, %d do not lead out of them, the three of the mirrored weak force among them: %s'%(n0,sum(out_(m) for m in our),all(out_(m) for m in wr)))
+    al=s.comb(our,np.array([np.concatenate([(cx(m)@Z).real.ravel(),(cx(m)@Z).imag.ravel()]) for m in our]).T);print('      if each of these %d has to stay exactly as it is: %d changes are left (color alone). If one of them: 12, and that is assumption 6'%(n0,len(al)))
