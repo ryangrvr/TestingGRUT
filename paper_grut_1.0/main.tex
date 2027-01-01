@@ -74,7 +74,7 @@ At sixteen parts zero divisors appear, so not every change may act. Changes that
 The products $\Gamma_a\Gamma_b$ and $i\Gamma_a$ generate $so(10)$ acting on its $\mathbf{16}$. Three reductions follow.
 \begin{enumerate}
 \item Keeping the sign of A\ref{a4} (A\ref{a5}) leaves 15 generators, $su(3)\oplus su(2)_L\oplus su(2)_R\oplus u(1)_{B-L}$.
-\item At most 12 of these annihilate a given vector (A\ref{a6}), and the maximum is reached at the state without charge, $\nu_R$. Its stabilizer is
+\item At most 12 of these annihilate a given vector (A\ref{a6}). The maximum is reached on the color singlets. These are related by $SU(2)_L\times SU(2)_R$ rotations and by the exchange of the two $su(2)$ factors, so the choice is unique up to naming: we call the invariant state $\nu_R$ and the surviving $su(2)$ the weak one. The stabilizer is
 \begin{equation} su(3)\oplus su(2)_L\oplus u(1)_Y .\end{equation}
 For a ray instead of a vector the count would be 13. We checked the maximum over 4000 states with independent code.
 \item Under it $\mathbf{16}=(\mathbf3,\mathbf2)_{1/6}+(\mathbf1,\mathbf2)_{-1/2}+(\bar{\mathbf3},\mathbf1)_{-2/3}+(\bar{\mathbf3},\mathbf1)_{1/3}+(\mathbf1,\mathbf1)_{1}+(\mathbf1,\mathbf1)_{0}$, written as left-handed fields.
@@ -120,7 +120,13 @@ No dimensionful constant is allowed. The most general polynomial of weight four 
 \begin{equation}\boxed{\;\begin{aligned}\frac{\mathcal L}{\sqrt{-g}}={}&a\,\big(R+eX+\eta|H|^2\big)^2+c\,\big(X+s|H|^2\big)^2-\lambda|H|^4\\&-\frac{1}{4g_W^2}W_{\mu\nu}W^{\mu\nu}-|D_\mu H|^2+\mathcal L_{\rm gauge}+\mathcal L_{\rm ferm}\end{aligned}\;}\label{eq:law}\end{equation}
 with $D_\mu H=(\dd_\mu+W_\mu-iA_\mu)H$.
 
-\paragraph{Why these squares.} We examined every quadratic invariant of the curvature of an independent Lorentz connection. Only $R^2$, $X^2$ and $RX$ have a kinetic form without a negative direction. This criterion is sufficient and not necessary: at the level of small fluctuations other quadratic torsion theories are free of ghosts and tachyons because constraints remove the dangerous modes~\cite{1812.02675}. The spin-zero modes are the ones known to remain healthy in the nonlinear theory~\cite{gr-qc/0112030}.
+\paragraph{Why these squares.} The following statement fixes the action, including parity-odd terms.
+
+\smallskip\noindent\emph{Proposition.} Let $Q$ be a Lorentz-invariant quadratic form in the curvature $R^{ab}{}_{\mu\nu}$ of an independent Lorentz connection. If its kinetic form, the part quadratic in $\dot\omega^{ab}_i$, has no negative direction, then up to total derivatives $Q$ is a combination of $R^2$, $RX$ and $X^2$.
+
+\smallskip\noindent\emph{Proof.} There are ten invariants, two of them total derivatives (Euler and Pontryagin). The 18 velocities split under rotations into spins $0$, $1$ and $2$, each occurring twice (boost and rotation parts), so that the kinetic form consists of three symmetric $2\times2$ blocks $K_0,K_1,K_2$. All ten invariants satisfy the single linear relation $\operatorname{tr}K_1+\operatorname{tr}K_2=0$. If no block has a negative direction, both traces are non-negative and hence zero, so $K_1=K_2=0$. The invariants with this property have three independent kinetic forms, those of $R^2$, $RX$ and $X^2$. The relation was obtained by solving the invariance conditions explicitly (\texttt{check/squares.py}). $\square$
+
+\smallskip\noindent The criterion is sufficient for health and not necessary: for small fluctuations other quadratic torsion theories are free of ghosts and tachyons because constraints remove the dangerous modes~\cite{1812.02675}. The spin-zero modes are the ones known to remain healthy in the nonlinear theory~\cite{gr-qc/0112030}. Selecting by the kinetic form is part of A\ref{a16}.
 \paragraph{What is left out.} Weyl invariance also allows explicit torsion terms, such as $a^2|H|^2$, $a^2R$ and $(a^2)^2$~\cite{2406.11956}. A\ref{a16} excludes them. They would not matter for the results below unless their coefficients exceeded about $10^6$: during inflation $a^2\lesssim10H^2$, so that a coefficient $\kappa$ changes the kinetic term of Eq.~\eqref{eq:einstein} by a relative amount of order $10^{-8}\kappa$.
 
 \subsection{Reduction}\label{sec:red}
@@ -240,7 +246,7 @@ We went through all six scalar representations that couple $\nu_R$ to a member o
 \item \emph{Three families.} Eight attempts to derive them failed and are documented~\cite{code}.
 \item \emph{The numbers.} 35 are put in (Table~\ref{tab:count}). Two are extreme, $a\sim10^{119}$ and $\eta\sim10^{-33}$, and unexplained.
 \item \emph{The initial state.} Why $\chi$ began far from its minimum is not known.
-\item \emph{Quantum gravity.} The theory is an effective one. Nothing is said about the Planck scale.
+\item \emph{Quantum gravity.} The theory is an effective one. Nothing is said about the Planck scale. The extremely small coupling $g_W\sim10^{-39}$ of the scale symmetry may conflict with general conjectures about gauge forces in quantum gravity.
 \item \emph{Measurement.} Which outcome occurs does not follow from the assumptions.
 \item \emph{Independence of the construction.} The chain was built with the result in view, and several assumptions (A\ref{a10}--A\ref{a16}) were selected because they lead to the observed world.
 \end{enumerate}
@@ -263,7 +269,7 @@ Earlier versions of the theory made statements that failed by criteria written d
 \end{itemize}
 
 \section{Reproducibility}
-The programs, raw outputs and the history of every claim are public~\cite{code}. One program, \texttt{whole.py}, checks 30 links of the chain by their numbers in about half a minute. It then replaces the values it reads by wrong ones, 672 in all, and must notice every one. It reads 169 of the 1740 numbers that the programs print, so it is a regression test and not a proof. The algebra of Section~\ref{sec:alg} and the numbers of Table~\ref{tab:nsr} were obtained a second time with independent code (\texttt{paper\_grut\_1.0/check}).
+The programs, raw outputs and the history of every claim are public~\cite{code}. One program, \texttt{whole.py}, checks 30 links of the chain by their numbers in about half a minute. It then replaces the values it reads by wrong ones, 672 in all, and must notice every one. It reads 169 of the 1740 numbers that the programs print, so it is a regression test and not a proof. The algebra of Section~\ref{sec:alg}, the reduction of Section~\ref{sec:red} and the numbers of Table~\ref{tab:nsr} were obtained a second time with independent code (\texttt{paper\_grut\_1.0/check}).
 
 \section{Conclusion}
 GRUT 1.0 connects, in one chain, the matter content and forces of one Standard Model family, space-time, gravity without dimensionful constants, an inflationary beginning and a dark matter candidate. Its laws are the known ones. What it adds is the chain, the two-square form of the gravity--Higgs sector with torsion as the origin of both inflation and dark matter, and a narrow window in which three observables are tied together. Measurements of $\Neff$, $n_s$ and $r$ in the coming years can refute it. It leaves the baryon asymmetry, the number of families and its 35 numbers unexplained.
@@ -356,7 +362,7 @@ Overload; unused capacity & maximally mixed state; $\log_2D-S$\\\bottomrule\end{
 \begin{itemize}
 \item Three assumptions made explicit (Section~\ref{sec:ass}); no number changed.
 \item The relation $r(n_s)$ confirmed with the exact mode equations; running $\alpha_s$ added as a consequence.
-\item The uniqueness of the quadratic action stated more carefully (Section~\ref{sec:grav}).
+\item The uniqueness of the quadratic action proved, including parity-odd terms, and its criterion stated (Section~\ref{sec:grav}).
 \item The status of evolving dark energy updated from $2.8$--$4.2\sigma$ to $2.7$--$3.2\sigma$; the bound on the sum of neutrino masses, which is now in tension with constant dark energy, added to the list of ways to fail.
 \item The lower edge of the $\Neff$ range described as the limit of the calculation.
 \end{itemize}

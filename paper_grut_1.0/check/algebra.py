@@ -51,3 +51,6 @@ for k in(1,3,5):
     V=[(B@mm([G[i] for i in t]))[np.ix_(hf,hf)] for t in it.combinations(range(10),k)];cnt[k]=(np.linalg.matrix_rank(np.array([v.ravel() for v in V])),'the same if exchanged' if np.allclose(V[0],V[0].T) else 'turned round')
 print('E. ties by 1, 3, 5 steps:',cnt)
 A=(B@G[6])[np.ix_(hf,hf)];twelve=s;left9=null(np.array([real(m.T@A+A@m) for m in twelve]).T);print('   carriers that leave one direction of the one-step tie alone: %d of %d'%(len(left9),len(twelve)))
+# F. is the neutral state of the right half the only one with twelve? one state of each kind
+nm={};[nm.setdefault(('weak' if l else 'single',round(float(yy),2)),[]).append(i) for i,(l,yy) in enumerate(zip(Lh,y))]
+print('F. how many of the fifteen leave a state of each kind alone:',{k:len(stab(np.eye(16)[v[0]])) for k,v in nm.items()})
