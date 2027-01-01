@@ -26,5 +26,8 @@ const {chromium}=require("playwright");(async()=>{const [page_,out,mark,name]=pr
 await p.goto("file://"+page_);await p.evaluate(()=>document.fonts.ready);
 const lost=await p.evaluate(()=>[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src));if(lost.length)throw Error("missing pictures: "+lost);
 await p.evaluate(([m,n])=>{const e=document.createElement("p");e.className="date";e.textContent="Built from "+n+".md · text fingerprint "+m;document.querySelector("#title-block-header").append(e)},[mark,name]);
+if(name.startsWith("GRUT_V"))await p.evaluate(()=>{ // brackets: as small as they can be around plain symbols, and really large where the text asks for it
+  for(const m of document.querySelectorAll("mo[minsize]")){const z=m.getAttribute("minsize");if(/^[0-9.]+$/.test(z)){m.setAttribute("minsize",z+"em");m.setAttribute("maxsize",z+"em");m.setAttribute("stretchy","true");m.setAttribute("symmetric","true")}}
+  for(const m of document.querySelectorAll("section[id^=part-v\\.] mo[stretchy=true]:not([minsize])")){const r=m.parentElement,e=parseFloat(getComputedStyle(m).fontSize);if(![...r.querySelectorAll("mfrac,mtable,munderover,msqrt,msubsup")].length&&r.getBoundingClientRect().height<1.75*e){const q=document.createElementNS("http://www.w3.org/1998/Math/MathML","mi");q.setAttribute("mathvariant","normal");q.textContent=m.textContent;m.replaceWith(q)}}});
 await p.pdf({path:out,preferCSSPageSize:true,printBackground:true,outline:true,tagged:true});await b.close()})().catch(e=>{console.error(e);process.exit(1)})' "$tmp/book.html" $pdf "$mark" "$name"
 sh ./build_pdf.sh check
