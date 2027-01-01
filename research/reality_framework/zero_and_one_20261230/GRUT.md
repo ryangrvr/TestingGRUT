@@ -35,9 +35,9 @@
 | 2 | Something joined with something never gives nothing | |
 | 3 | It acts on itself | after = change × before. *[That is how three facts hang together](THREE.md#our-rule-no-longer-has-to-be-put-in)* |
 | 4 | It tells itself from its opposite, everywhere in the same way | One sign for all |
-| 5 | What keeps the sign acts. *[That the sum of the signs counts when things meet,](REMEMBER.md#3-the-sign-is-older-than-time) had to be assumed before. [It follows now](SHAKE.md#8-no-matter-is-left-over) from 7 and 16* | Changes become carriers of forces |
-| 6 | Something stays exactly the same, *[also when it is compared with itself,](CAPACITY.md#9-the-other-points-of-the-reviewer)* **under as many carriers as possible** | |
-| 7 | Nothing comes from outside | No other parts, no measure, nobody who says what "now" is. **And nobody who says how what is here belongs to what is there:** [not for the inner numbers,](LIGHT.md) [not for the facts,](STAR.md) [and not for the yardstick.](YARDSTICK.md) *For the yardstick this is said of the law before quantum theory corrects it. [One can keep it with the corrections too,](https://arxiv.org/abs/2406.11956) and then GRUT is a theory for sizes that are not too small* |
+| 5 | What keeps the sign acts. **At the sixth look it must keep the tenth change as well.** *[That gives the steps and the turnings of space](AFTER_V1.md#how-they-hang-together)* *[That the sum of the signs counts when things meet,](REMEMBER.md#3-the-sign-is-older-than-time) had to be assumed before. [It follows now](SHAKE.md#8-no-matter-is-left-over) from 7 and 16* | Changes become carriers of forces |
+| 6 | Something stays exactly the same, *[also when it is compared with itself,](CAPACITY.md#9-the-other-points-of-the-reviewer)* **under as many of the inner carriers as possible** | *At a place no state stays under all that acts there* |
+| 7 | Nothing comes from outside | No other parts, no measure, nobody who says what "now" is. **And nobody who says how what is here belongs to what is there:** [not for the inner numbers,](LIGHT.md) [not for the facts,](STAR.md) [and not for the yardstick.](YARDSTICK.md) **How large a place is, is not a fact: the law is the same for every size.** *For the yardstick this is said of the law before quantum theory corrects it. [One can keep it with the corrections too,](https://arxiv.org/abs/2406.11956) and then GRUT is a theory for sizes that are not too small* |
 
 **From known physics**
 
@@ -53,10 +53,10 @@
 | 10 | **At the beginning there was only room, and [the mirrored turning was far from rest.](YARDSTICK.md#6-the-beginning) Everything else was in its lowest state.** *Two beginnings before it are refuted: [everything equally there,](TWO_PAIRS.md#2-the-verdict) and [the Higgs relation far stronger](ROOM.md#6-what-it-does-to-the-beginning)* |
 | 11 | The first eight parts stay apart from what comes after |
 | 12 | [The two copies at the fifth look are spin](SPIN.md#5-what-i-had-to-choose) and not two families |
-| 13 | [The sixth look means places:](PLACES.md#6-what-must-be-said-against-it) there are readings that can all be made together. *Now with [three](ENDLESS.md#6-why-three-directions) [reasons](RECORDS.md#5-steps-there-and-back) why the sixth and no other* |
+| 13 | [The sixth look means places:](PLACES.md#6-what-must-be-said-against-it) there are readings that can all be made together. The tenth change gives them their size. **Each place has its own, and it may differ in size only.** *Now with [three](ENDLESS.md#6-why-three-directions) [reasons](RECORDS.md#5-steps-there-and-back) why the sixth and no other* |
 | 14 | [At a place is what is made of its two facts](MIRROR.md#3-what-the-other-two-numbers-are) |
 | 15 | *New:* [the order in which a fact is multiplied does not matter](ENDLESS.md#10-what-must-be-said-against-it) |
-| 16 | **The law has the simplest form:** *only products of what is there, and [no form of motion with a negative direction.](YARDSTICK.md#4-the-law) [It can be proven](https://github.com/ryangrvr/TestingGRUT/blob/18d1df4d863ef9e76d034ce57a90c87eac8f18b4/paper_grut_1.0/check/squares.py) that then only the squares of the turning and of the mirrored turning are left. **The twist comes in only through the circles and through comparing yardsticks, and for that it has a law of its own, W².** Without this sentence [more pieces](https://arxiv.org/abs/2406.11956) would be allowed. They would not change what is foretold. Before, the simplest form was said only in passing. In its place [the balance between matter and room](BENDING.md) is no longer needed: it leads to the same law by another way* |
+| 16 | **The law has the simplest form.** *For what compares: every product of two left-overs that prefers no direction and needs no size, and [no form of motion with a negative direction.](YARDSTICK.md#4-the-law) It [can be proven](https://github.com/ryangrvr/TestingGRUT/blob/04e2654d18cee54c174b27e5ffe304f70e2ada22/research/synthesis_20270101/JOINED.md#1-the-proof-now-for-the-whole-law) that then only the squares of the turning and of the mirrored turning are left, and the squares of what compares the sizes and of the forces. **The sizes are compared by the lengthwise twist alone, and electricity and size do not mix*** |
 
 ## 3. The chain
 
@@ -168,7 +168,7 @@
 - **Why matter was left over.** *Here a piece is missing, and not just a number. Whatever it is, it has to act after the burst and prefer one side*
 - **Why three families.** *[Six ways](THREE.md#2-the-verdict), [a seventh](SHAKE.md#6-copies-of-the-higgs-relation) and [two](DIFFERENT.md) [more](NAMES.md) have failed*
 - **Why the size of the Higgs relation is so small,** *and what cancels the pull of the swing on it*
-- **Whether the two halves are one theory.** *The looks give matter, forces and places. The free yardstick gives the beginning and the dark matter. They share one sentence, and neither follows from the other yet. [What would join them](AFTER_V1.md)*
+- **A number that only the looks give.** *[The looks bring everything of which the law is made.](AFTER_V1.md) But the three numbers that GRUT foretells need only the law and the known matter, so they do not test the looks*
 - **Why the twist acts so much more weakly than gravity.** *Some suspect that no force can. That is not proven*
 - **Whether the free yardstick survives quantum theory.** *The strengths of the forces change with distance, and that is a yardstick already. There is a way to keep it, and the price is that GRUT does not say what happens at the finest size*
 - **A reason for assumption 6.** *[Two of 30 equally simple sentences](FINISH.md#2-how-much-is-in-assumption-6) give our world, and nothing says that it has to be this one*
