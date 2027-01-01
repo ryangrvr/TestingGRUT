@@ -1158,16 +1158,16 @@ Two measurements fit neither the usual theory nor GRUT. The first is lithium. Th
 
 ## How to prove it wrong
 
-A theory that cannot be wrong says nothing. This is what GRUT forbids. Each statement was written down with a date.
+A theory that cannot be wrong says nothing. This is what GRUT forbids, each with its date.
 
 | GRUT is wrong in this form if | How it stands |
 |---|---|
 | **Long ripples in space do not go with the slant:** 0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003 *(this concerns the beginning)* | Not measured yet. Below 0.034 |
-| **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off. The lower number holds for the lightest top quark that the measurements still allow. With its measured weight the range begins at 3.08 |
+| **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off. 3.07 holds for the lightest top quark still allowed. With its measured weight it is 3.08 |
 | **The growth of empty space changes** | **Most in danger.** There are hints of it, 2.5 sigma in our own test and [2.7 to 3.5][s32] for the surveyors, depending on what is included |
 | **All neutrinos together weigh less than 0.059 electron volts.** From how they turn into each other one knows that it must be at least that much, and with a constant growth of empty space the sky can weigh them | **In danger.** [Measured][s31] is less than 0.064, and less than 0.053 if one counts more carefully |
-| **Space is bent like a saddle and not like a ball** | **In danger.** The measurements lean that way, by 1.9 sigma in our own test and by [2.0 to 2.2][s32] for the surveyors. That space only looks flat cannot refute us, for the burst has made the ball too large to measure |
-| **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma if one counts all places where it could have shown up. It is not confirmed |
+| **Space is bent like a saddle and not like a ball** | **In danger.** The measurements lean that way, by 1.9 sigma in our own test and by [2.0 to 2.2][s32] for the surveyors. A space that looks flat does not refute us |
+| **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma over the whole search. It is not confirmed |
 | A neutrino is its own opposite | [Not seen][s8] in more than 10²⁶ years |
 | Four neutrons decay together without neutrinos | Not seen |
 | A second weak force is found, however heavy, or any thirteenth carrier | None seen |
