@@ -1,3 +1,3 @@
-# Candidate for Version 1, with both halves as one theory
+# The files of Version 1
 
-**Not released.** These are the files as they would go out: the book as PDF and Markdown, the complete package, and the description for Zenodo. The book is the one that the main reviewer accepted, `cdd351f5`. [MD5.txt](MD5.txt) has the fingerprints of the files.
+The book as PDF and Markdown, the complete package, and the description, as they were released on [GRUT-RAI](https://github.com/ryangrvr/GRUT-RAI) in the state `4d247296`. [MD5.txt](MD5.txt) has their fingerprints. They belong on Zenodo under [10.5281/zenodo.25857351](https://doi.org/10.5281/zenodo.25857351).
