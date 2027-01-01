@@ -1373,7 +1373,7 @@ A7 requires a connection for this algebra, $A=e^aP_a+\tfrac12\omega^{ab}M_{ab}$.
 
 **The Higgs relation as a connection.** The Higgs relation compares the two halves of matter at one place. Going over and back gives $\Phi^2\propto|H|^2\,\mathbf 1$, because a tie by one step squares to a number. Its curvature has the two parts $D_\mu H$ and $|H|^2$. Both have weight two, and $|H|^2$ can be multiplied with $R$ and $X$. That the Higgs field can be read as a connection is *known* [[44]](#sources).
 
-**One more product.** The product $B_{\mu\nu}W^{\mu\nu}$ of hypercharge and size also has weight four [[45]](#sources). It would give the dark matter a small electric coupling. Taken over all parts, as A16 says, it is proportional to $\sum Y=0$. Without this clause its coefficient would be a further number.
+**Two more products.** The product $B_{\mu\nu}W^{\mu\nu}$ of hypercharge and size also has weight four [[45]](#sources). It would give the dark matter a small electric coupling. Taken over all parts, as A16 says, it is proportional to $\sum Y=0$. Without this clause its coefficient would be a further number. The product $R_{[\mu\nu]}W^{\mu\nu}$ with the antisymmetric part of the Ricci tensor is excluded by the last clause of A16: with any amount of $W_{\mu\nu}W^{\mu\nu}$ its kinetic form has a negative direction (`one_theory_products.py`).
 
 With all 15 generators the construction fails. The four additional ones add a term without derivatives to $R$, and its variation sets the first square in Eq. (2) to zero. All of this was calculated in `one_theory.py` from the operators of the sixth doubling, and by another method in `one_theory_check.py`.
 
@@ -1890,7 +1890,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | The sixth look | [Places][p6], [Mirror][p7] | `places.py`, `mirror.py` |
 | The laws | [Motion][p8], [Light][p9], [Gravity][p10], [Joined][p11] | `motion_law.py`, `carriers.py`, `gravity_law.py`, `join.py` |
 | **All of it in one run** | [The theory][p17] | `whole.py` |
-| **One comparison for places, size and the Higgs relation** | [What joins the two halves][p42] | `one_theory.py`, `one_theory_check.py` |
+| **One comparison for places, size and the Higgs relation** | [What joins the two halves][p42] | `one_theory.py`, `one_theory_check.py`, `one_theory_products.py` |
 | **The beginning, dark matter, and gravity without a constant** | [The beginning and dark matter together][p33] | `yardstick_law.py`, `yardstick_burst.py`, `chain.py` |
 | **The two squares, and whether the Higgs relation survives** | [Does the Higgs relation survive the beginning?][p34] | `shake_law.py`, `shake.py`, `shake_numbers.py` |
 | **The loose ends** of this version: carriers on the grid, the count of sentences, the clumps, the length of the burst | [The loose ends][p38] | `shake_gauge.py`, `sentences.py`, `burst_length.py` |
