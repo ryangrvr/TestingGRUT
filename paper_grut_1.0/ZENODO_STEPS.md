@@ -1,16 +1,13 @@
-# Putting GRUT 1.0.1 on Zenodo
+# Putting GRUT, Version 1 on Zenodo
 
-**Decide first: new version or new record?**
-- **New version of your existing record** ([10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663)). *Every old link then leads to 1.0.1.* I recommend this
-- New record. *Then the old one keeps standing as if it were current*
+**Wait for the final files.** *Four corrections are being made (issue #36, 1 January 2027). Do not use the files of 1.0.1, and do not use the first files of Version 1.*
+
+**Use "New version" on the existing record** ([10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663)), **not a new record.** *The book itself names this DOI as the place where it can be found.*
 
 ## Steps
 
-1. Open your latest record on zenodo.org and press **New version**
-2. Remove the old files. Upload these three:
-   - `GRUT_1.0.1_paper.pdf` *(set it as the default preview)*
-   - `GRUT_1.0.1_textbook.pdf`
-   - `GRUT_1.0.1_programs_and_source.zip`
+1. Open [the latest version](https://doi.org/10.5281/zenodo.23069654) on zenodo.org and press **New version**
+2. Remove the old files and upload the final ones: the book as PDF *(set it as the preview)*, and the zip with the programs and the source
 3. Fill in the form from the table below
 4. Look at the preview. **After you press Publish, the files cannot be changed any more.** *Only a new version can follow*
 5. Send the new DOI to the builder, so that it goes into GRUT-RAI
@@ -19,19 +16,20 @@
 
 | Field | Put in |
 |---|---|
-| Resource type | Publication / Preprint |
-| Title | GRUT 1.0: One self-related structure, a Standard Model family, Weyl-invariant gravity with torsion, and three linked cosmological numbers |
+| Resource type | Publication / Working paper *(as before)* |
+| Title | GRUT: How Everything Came to Be. The Grand Responsive Universe Theory, Version 1 |
 | Publication date | The day on which you press Publish |
-| Creator | Grover, D. Ryan *(add your ORCID if you have one)* |
-| Version | 1.0.1 |
+| Creator | Grover, D. Ryan |
+| Version | Version 1 (January 2027) *(the last one was called "Working Theory v1-R2", so the date keeps them apart)* |
 | License | Creative Commons Attribution 4.0 |
 | Language | English |
-| Keywords | GRUT; Cayley-Dickson algebras; octonions; Standard Model; Einstein-Cartan gravity; torsion; Weyl invariance; inflation; dark matter; effective number of neutrinos; tensor-to-scalar ratio |
 | Related works | Is supplemented by: https://github.com/ryangrvr/GRUT-RAI and https://github.com/ryangrvr/TestingGRUT |
 
 ## Description *(copy the text below)*
 
 GRUT (Grand Responsive Universe Theory) starts from one idea: there is a single thing, and it is related to nothing but itself. With sixteen named assumptions this leads to one Standard Model family with exactly twelve gauge generators, to spin, space-time and gravity without dimensionful constants, and to a beginning in which torsion drives inflation and can supply the dark matter.
+
+This version replaces the earlier forms in this record as the current form of the theory. They rest on other foundations.
 
 Testable: with two numbers chosen, three observables are linked. N_eff = 3.07 to 3.13, the scalar tilt n_s, and the tensor-to-scalar ratio r(n_s), with r = 0.0048 at n_s = 0.9705.
 
@@ -43,16 +41,6 @@ Limits, stated plainly:
 - It is a working theory on known laws and not a complete theory of everything.
 - No external peer review.
 
-Contents: the technical paper, a textbook in plain language, the theory page, the predictions, and all programs. One command checks 30 links of the chain.
+Contents: one book (the story in plain words, the tests, the theory in formulas, and how it can grow), and all programs. One command checks 33 links of the chain.
 
 AI systems were used for calculation, programming, drafting and mutual review under the author's direction.
-
----
-
-*The three files are made from GRUT-RAI, commit `01781f353f8e752ed55d2de3490f1f104b4d9583`, folder `GRUT_1.0`.*
-
-| File | SHA-256 |
-|---|---|
-| `GRUT_1.0.1_paper.pdf` | `bf0798635a9ba1845b617487bb9d0a3408f2f3f06dc2c355c9639c5203919584` |
-| `GRUT_1.0.1_textbook.pdf` | `3ce3a9385ccee3c74ca3a053da28b552bd49d13ae6bb1f667bfd07d2b8e4ac58` |
-| `GRUT_1.0.1_programs_and_source.zip` | `a99ffb941df247eebf0a35369d50a62e216ce83a79351892ab4fce421679d28b` |
