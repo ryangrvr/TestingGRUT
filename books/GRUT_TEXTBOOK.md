@@ -1134,7 +1134,7 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 |---|---|
 | **Long ripples in space do not go with the slant:** 0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003 *(this concerns the beginning)* | Not measured yet. Below 0.034 |
 | **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off. The lower number is where our calculation ends, and not a wall. Light and the top quark are not in it yet, and with them it might go down to 3.05 |
-| **The growth of empty space changes** | **At the edge.** There are hints of it, 2.4 sigma in our own test and [2.7 to 3.2][s32] for the surveyors, depending on what is included |
+| **The growth of empty space changes** | **At the edge.** There are hints of it, 2.4 sigma in our own test and [2.7 to 3.5][s32] for the surveyors, depending on what is included |
 | **All neutrinos together weigh less than 0.059 electron volts.** From how they turn into each other one knows that it must be at least that much, and with a constant growth of empty space the sky can weigh them | **At the edge.** [Measured][s31] is less than 0.064, and less than 0.053 if one counts more carefully |
 | **Space is bent like a saddle and not like a ball** | **In danger.** The measurements lean that way, by 1.7 sigma in our own test and by [2.0 to 2.2][s32] for the surveyors |
 | **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma. It is not confirmed |

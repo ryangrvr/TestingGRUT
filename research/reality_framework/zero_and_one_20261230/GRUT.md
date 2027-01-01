@@ -89,7 +89,7 @@
 | [A second weak force, however heavy](SECOND_HALF.md#5-the-neutrino) | 30 December | *It does not have one* |
 | **[Dark matter that a detector can see](YARDSTICK.md#10-what-it-says-written-down-on-31-december-2026)** | 31 December | **No. Most expect one.** *One possible event was seen in September 2026.* *(Before that I had written: no particle of dark matter at all)* |
 | **[Two masses that cannot be tied to each other by gravity alone](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026)** | 31 December | *Most expect it, but it is open.* It can be tested |
-| **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it: 2.4 sigma in our own test, [2.7 to 3.2](https://arxiv.org/abs/2607.27410) for the surveyors, [3.0](https://arxiv.org/abs/2605.27221) for others** |
+| **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it: 2.4 sigma in our own test, [2.7 to 3.5](https://arxiv.org/abs/2607.27410) for the surveyors, depending on which exploding stars are included, [3.0](https://arxiv.org/abs/2605.27221) for others** |
 | **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **The measurements lean towards it:** 1.7 sigma in our own test, [2.0 to 2.2](https://arxiv.org/abs/2607.27410) for the surveyors. *By our own rule that is in danger* |
 | [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
@@ -135,7 +135,7 @@
 - **[The history as one calculation:](chain.py)** *slant, dark matter, the size of the spots and the age, one from the other*
 - **[All eight times](MAP.md) at which something came into play,** *as far as they are known*
 - **[The beginning](YARDSTICK.md#6-the-beginning) fits,** *slant 0.972 with one number chosen. Ripples 0.0049, not seen yet.* **[The Higgs relation survives it,](SHAKE.md#5-the-shaking)** *in a narrow window*
-- **In danger:** *a growth of empty space that seems to change (2.4 to 3.2 sigma), the shape of space (1.7 to 2.2 sigma), the kinds of neutrinos (1.1 to 2 sigma), and the weight of all neutrinos together, for which there is hardly any room left*
+- **In danger:** *a growth of empty space that seems to change (2.4 to 3.5 sigma), the shape of space (1.7 to 2.2 sigma), the kinds of neutrinos (1.1 to 2 sigma), and the weight of all neutrinos together, for which there is hardly any room left*
 
 ![GRUT against the oldest light in the sky](sky_grut_burst.png)
 
