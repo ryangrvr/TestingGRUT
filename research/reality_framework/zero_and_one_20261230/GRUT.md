@@ -1,10 +1,10 @@
-# GRUT 1.0.1, the theory
+# GRUT, Version 1
 
-> **1.0 was frozen on 31 December 2026. This is 1.0.1, of 1 January 2027.** *A last reading found three things that the theory uses and that the list of assumptions did not say: what the twist may do, that it has a law of its own, and that everything but the swing began at rest. They are on the list now (7, 10 and 16). Some measurements are newer. **No number that GRUT foretells has changed.***
+> **This is Version 1, of 1 January 2027. The book is [here](../../../books/GRUT_V1.md)** ([PDF](../../../books/GRUT_V1.pdf)). *The numbers that GRUT foretells were frozen on 31 December 2026 in a draft called 1.0 and have not changed. A second draft, 1.0.1, put three things on the list of assumptions that the theory had used without saying so (7, 10 and 16). [Then the loose ends were closed.](FINISH.md) None of the drafts was published.*
 >
 > *This is: one law, one beginning, a list of what it cannot say, and three numbers by which it can fail. It is a working theory with the known laws, and not a theory of everything. What comes later gets a new number, and says what has changed.*
 
-*Everything else in this folder is how we got there, with all mistakes.* **[The textbook](../../../books/GRUT_TEXTBOOK.md) tells it as one story from the beginning until today** ([PDF](../../../books/GRUT_TEXTBOOK.pdf)). **[One program](whole.py) checks every link by its numbers, and then itself,** in about a minute.
+*Everything else in this folder is how we got there, with all mistakes.* **[The book](../../../books/GRUT_V1.md) tells it as one story from the beginning until today, then once more in formulas, and then says how it can grow.** *It takes the place of the [textbook](../../../books/GRUT_TEXTBOOK.md) and of the paper.* **[One program](whole.py) checks every link by its numbers, and then itself,** in about a minute.
 
 > **From a few assumptions GRUT gives one family of matter with its three forces, the directions of space and time, space itself, and why it bends. So far it has said nothing that has been measured and that differs from the usual theory with neutrinos that are not their own opposite.**
 
@@ -89,12 +89,12 @@
 | [A second weak force, however heavy](SECOND_HALF.md#5-the-neutrino) | 30 December | *It does not have one* |
 | **[Dark matter that a detector can see](YARDSTICK.md#10-what-it-says-written-down-on-31-december-2026)** | 31 December | **No. Most expect one.** *One possible event was seen in September 2026.* *(Before that I had written: no particle of dark matter at all)* |
 | **[Two masses that cannot be tied to each other by gravity alone](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026)** | 31 December | *Most expect it, but it is open.* It can be tested |
-| **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it: 2.4 sigma in our own test, [2.7 to 3.5](https://arxiv.org/abs/2607.27410) for the surveyors, depending on which exploding stars are included, [3.0](https://arxiv.org/abs/2605.27221) for others** |
-| **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **The measurements lean towards it:** 1.7 sigma in our own test, [2.0 to 2.2](https://arxiv.org/abs/2607.27410) for the surveyors. *By our own rule that is in danger* |
+| **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it: 2.5 sigma in our own test, [2.7 to 3.5](https://arxiv.org/abs/2607.27410) for the surveyors, depending on which exploding stars are included, [3.0](https://arxiv.org/abs/2605.27221) for others** |
+| **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **The measurements lean towards it:** 1.9 sigma in our own test, [2.0 to 2.2](https://arxiv.org/abs/2607.27410) for the surveyors. *By our own rule that is in danger* |
 | [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
 | **[Long ripples in space that do not go with the slant:](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003* | 31 December | *It leaves it open.* **It can be measured.** *(I have changed this statement twice in one day, with the beginning, and then made it narrower)* |
-| **[Fewer than 3.07 or more than 3.13 kinds of neutrinos,](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *counted by their warmth* | 31 December | **No. It says 3.04.** *Measured is 2.99 ± 0.07, so it leans the wrong way, by 1.1 to 2 sigma. And 3.07 is where our calculation ends, and not a wall: light and the top quark are not in it yet, and with them it might go down to 3.05* |
+| **[Fewer than 3.07 or more than 3.13 kinds of neutrinos,](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *counted by their warmth* | 31 December | **No. It says 3.04.** *Measured is 2.99 ± 0.07, so it leans the wrong way, by 1.1 to 2 sigma. 3.07 is where our calculation ends. [With the carriers of the weak force on the grid the edge stays.](FINISH.md#1-the-carriers-of-the-weak-force) The heat after the burst is not in it yet* |
 | **All neutrinos together lighter than 0.059 eV,** *if the growth of empty space is constant, as it is here* | 1 January 2027 | Yes. *[Measured](https://arxiv.org/abs/2503.14744) is less than 0.064, and less than 0.053 if one counts more carefully.* **It is getting tight for both** |
 
 > **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for others say the same. The last two hang on the beginning.*
@@ -109,7 +109,7 @@
 
 **Seen from inside, when the world has made its own yardstick, it becomes the line that everybody knows:**
 
-> **L = (R − 2Λ) / 16πG − Σ F² / 4g² + ψ† iσD ψ + |DH|² − λ (|H|² − v²)² + (ψ Y H ψ + …),** *and in addition the mirrored swing, very heavy, and the lengthwise twist, very light and dark*
+> **L = (R − 2Λ) / 16πG − Σ F² / 4g² + ψ† iσD ψ + |DH|² − λ (|H|² − v²/2)² + (ψ Y H ψ + …),** *and in addition the mirrored swing, very heavy, and the lengthwise twist, very light and dark*
 
 *[How that happens](YARDSTICK.md#5-gravity-makes-itself) is calculated. [What each piece means.](COMPLETE.md#5-the-theory-in-one-line)* **v, the size of the Higgs relation, is η in the first line.** *~~It does not come out and contradicts our sentence.~~ [That was my mistake.](SHAKE.md#4-the-three-corrections)* **And the beginning: only room, and X far from rest.**
 
@@ -135,7 +135,7 @@
 - **[The history as one calculation:](chain.py)** *slant, dark matter, the size of the spots and the age, one from the other*
 - **[All eight times](MAP.md) at which something came into play,** *as far as they are known*
 - **[The beginning](YARDSTICK.md#6-the-beginning) fits,** *slant 0.972 with one number chosen. Ripples 0.0049, not seen yet.* **[The Higgs relation survives it,](SHAKE.md#5-the-shaking)** *in a narrow window*
-- **In danger:** *a growth of empty space that seems to change (2.4 to 3.5 sigma), the shape of space (1.7 to 2.2 sigma), the kinds of neutrinos (1.1 to 2 sigma), and the weight of all neutrinos together, for which there is hardly any room left*
+- **In danger:** *a growth of empty space that seems to change (2.5 to 3.5 sigma), the shape of space (1.9 to 2.2 sigma), the kinds of neutrinos (1.1 to 2 sigma), and the weight of all neutrinos together, for which there is hardly any room left*
 
 ![GRUT against the oldest light in the sky](sky_grut_burst.png)
 
@@ -145,7 +145,7 @@
 
 | A full theory must say | GRUT | |
 |---|---|---|
-| What matter there is | **Yes,** *one family* | **Why three, it does not say.** [Six ways have failed](THREE.md#2-the-verdict) |
+| What matter there is | **Yes,** *one family* | **Why three, it does not say.** *Nine ways have failed* |
 | Which forces there are, and their laws | **Yes** | |
 | What space and time are | **Yes** | |
 | Why there is gravity, and its law | **Yes** | *[It makes itself,](YARDSTICK.md#5-gravity-makes-itself) if the yardstick is free at every place* |
@@ -163,13 +163,14 @@
 
 **The mathematics is known,** and so are the laws. *That a family fits into these numbers, that such products give waves in space, that a balance at the edge gives Einstein's law, and that the Higgs relation can drive a burst, others have found.* **Ours is that it is one chain, and that the same two lines come back at every stage.** *Perhaps also [the reason for three directions.](ENDLESS.md#6-why-three-directions)* Whether that is more than a good way to tell it, only something can decide that nobody has measured yet.
 
-## 10. What is not in version 1.0
+## 10. What is not in Version 1
 
 - **Why matter was left over.** *Here a piece is missing, and not just a number. Whatever it is, it has to act after the burst and prefer one side*
-- **Why three families.** *[Six ways](THREE.md#2-the-verdict) and [a seventh](SHAKE.md#6-copies-of-the-higgs-relation) have failed*
+- **Why three families.** *[Six ways](THREE.md#2-the-verdict), [a seventh](SHAKE.md#6-copies-of-the-higgs-relation) and [two](DIFFERENT.md) [more](NAMES.md) have failed*
 - **Why the size of the Higgs relation is so small,** *and what cancels the pull of the swing on it*
 - **Whether the free yardstick survives quantum theory.** *The strengths of the forces change with distance, and that is a yardstick already. There is a way to keep it, and the price is that GRUT does not say what happens at the finest size*
-- **Into what clumps the dark matter falls.** *It follows from 1.0 and needs no new number. [It is being calculated](CLUMPS.md)*
+- **A reason for assumption 6.** *[Two of 30 equally simple sentences](FINISH.md#2-how-much-is-in-assumption-6) give our world, and nothing says that it has to be this one*
+- **Whether the clumps of dark matter last in a galaxy.** *[They weigh about a tenth of the earth.](FINISH.md#3-the-clumps) That follows, and it is not a prediction*
 
 **What decides about it:** *[the kinds of neutrinos and the ripples,](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026) a growth of empty space that changes, and a neutrino that is its own opposite.*
 

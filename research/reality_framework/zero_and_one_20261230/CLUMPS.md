@@ -2,6 +2,8 @@
 
 1 January 2027. *Nothing is added to [GRUT 1.0](GRUT.md) on this page. I only ask what follows from it. The researcher has made [a first calculation](https://github.com/ryangrvr/TestingGRUT/blob/f0b89516af7c75460bfc44b7e5daa7c5491ba1d5/research/clumps_20270101/DIRECTION_4.md) and asks me to do it again by my own way, before anything is claimed.*
 
+> **Later, 1 January 2027: [three runs agree.](FINISH.md#3-the-clumps)** *Half of the dark matter in clumps sits in clumps heavier than about 2 · 10⁻⁷ suns at redshift 15 and 3 · 10⁻⁷ at redshift 10.* It stands in the book as a consequence and not as a prediction.
+
 ## 1. The thought
 
 **The dark matter of 1.0 is the twist of space, shaken by the burst.** *The burst made waves of one typical size, and so the dark matter was lumpy from the start.* Later gravity pulls the lumps together.

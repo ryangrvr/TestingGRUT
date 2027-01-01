@@ -1,5 +1,5 @@
 /* The Higgs relation (four parts) with the three carriers of the weak force, shaken by the swing, on a grid. Same hill and units as shake_grid.c ; the swing and the room run ahead alone, since the shares in the others stay below 1e-6.
-   links U = exp(-i g dx A.sigma/2), all things as q0 + i q.sigma.   gcc -O3 -march=native -ffast-math -o shake_gauge shake_gauge.c -lm ; ./shake_gauge N L tend dt g < numbers and start */
+   links U = exp(-i g dx A.sigma/2), all things as q0 + i q.sigma.   gcc -O3 -march=native -ffast-math -o shake_gauge shake_gauge.c -lm ; ./shake_gauge N L tend dt g [loss per beat into top quarks] < numbers and start */
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
@@ -7,7 +7,7 @@ typedef float R;typedef struct{R a,b,c,d;}Q;static int N;
 static inline Q mul(Q p,Q q){Q r={p.a*q.a-p.b*q.b-p.c*q.c-p.d*q.d,p.a*q.b+q.a*p.b-(p.c*q.d-p.d*q.c),p.a*q.c+q.a*p.c-(p.d*q.b-p.b*q.d),p.a*q.d+q.a*p.d-(p.b*q.c-p.c*q.b)};return r;}
 static inline Q cj(Q p){Q r={p.a,-p.b,-p.c,-p.d};return r;}
 #define ID(i,j,k) ((size_t)(((i)*N+(j))*N+(k)))
-int main(int c,char**v){N=atoi(v[1]);double L=atof(v[2]),tend=atof(v[3]),dt=atof(v[4]),g=atof(v[5]),dx=L/N;size_t n=(size_t)N*N*N;double P[10];if(fread(P,8,10,stdin)!=10)return 1;double A=P[0],e=P[1],sm=P[2],x0h=P[4],l0=P[5],l1=P[6],l2=P[7],x=P[8],vx=P[9];const double k6=sqrt(2./3),c0=cosh(k6*x0h);
+int main(int c,char**v){N=atoi(v[1]);double L=atof(v[2]),tend=atof(v[3]),dt=atof(v[4]),g=atof(v[5]),top=c>6?atof(v[6]):0,dx=L/N;size_t n=(size_t)N*N*N;double P[10];if(fread(P,8,10,stdin)!=10)return 1;double A=P[0],e=P[1],sm=P[2],x0h=P[4],l0=P[5],l1=P[6],l2=P[7],x=P[8],vx=P[9];const double k6=sqrt(2./3),c0=cosh(k6*x0h);
  Q*f=malloc(n*sizeof(Q)),*p=malloc(n*sizeof(Q)),*G=malloc(n*sizeof(Q)),*U[3];R*E[3];for(int q=0;q<3;q++){U[q]=malloc(n*sizeof(Q));E[q]=malloc(3*n*sizeof(R));}
  if(fread(f,sizeof(Q),n,stdin)!=n||fread(p,sizeof(Q),n,stdin)!=n)return 2;for(int q=0;q<3;q++)if(fread(U[q],sizeof(Q),n,stdin)!=n||fread(E[q],sizeof(R),3*n,stdin)!=3*n)return 3;
  double a=1,t=0,next=0;int steps=(int)(tend/dt+.5),gauge=g>0;
@@ -24,7 +24,7 @@ int main(int c,char**v){N=atoi(v[1]);double L=atof(v[2]),tend=atof(v[3]),dt=atof
   }}}
   h2/=n;if(t>=next-1e-9){printf("%.2f %.4f %.5f %.4e %.4e %.4e %.4e\n",t,a,x,sqrt(h2),sqrt(h2m),ee/n/(2*pow(a,5)),4*eb/n/(g*g*pow(dx*a,4)+1e-30));fflush(stdout);next+=1;}
   if(!(h2m<1e6)){printf("FALLS %.2f\n",t);return 0;}
-  for(size_t o=0;o<n;o++){p[o].a+=dt*G[o].a;p[o].b+=dt*G[o].b;p[o].c+=dt*G[o].c;p[o].d+=dt*G[o].d;}
+  {R z=exp(-top*dt);for(size_t o=0;o<n;o++){p[o].a=z*(p[o].a+dt*G[o].a);p[o].b=z*(p[o].b+dt*G[o].b);p[o].c=z*(p[o].c+dt*G[o].c);p[o].d=z*(p[o].d+dt*G[o].d);}}
   /* swing and room, 4 small steps */
   for(int z=0;z<2;z++){double d=dt/4;for(int s=0;s<2;s++){double H=sqrt((vx*vx/2+A*pow(sinh(k6*(x+x0h))-e,2))/3);vx=(vx-d*2*A*(sinh(k6*(x+x0h))-e)*k6*cosh(k6*(x+x0h)))/(1+3*H*d);x+=d*vx;H=sqrt((vx*vx/2+A*pow(sinh(k6*(x+x0h))-e,2))/3);a*=exp(H*d);}
    if(z==0){double ym=cosh(k6*(x+x0h))/c0;R w=dt/(a*a*a*ym);for(size_t o=0;o<n;o++){f[o].a+=w*p[o].a;f[o].b+=w*p[o].b;f[o].c+=w*p[o].c;f[o].d+=w*p[o].d;}

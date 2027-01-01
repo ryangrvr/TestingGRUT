@@ -25,4 +25,4 @@ def fit(use,q):
         if done:break
     return q,np.sqrt(np.diag(np.linalg.inv(J.T@J)))
 k=float(sys.argv[3]);q0=np.array(json.load(open('sky_%.3f.json'%N))['oldest light and galaxies']['q'])+np.array([-.05*k,.25*k,130*k,0,0,-1.2*k,0]);q,e=fit((0,1,2),q0);o,Y,dp=model(q,True);c=[float(x@x) for x in o]
-print('N=%.3f bend %+.4f: together %.2f (light %.2f, galaxies %.2f) H0 %.2f age %.2f'%(N,k,sum(c),c[0],c[1],q[2],dp['age']),flush=True);json.dump(dict(bend=k,total=sum(c),q=q.tolist()),open('bend_%+.4f.json'%k,'w'))
+print('N=%.3f bend %+.4f: together %.2f (light %.2f, galaxies %.2f) H0 %.2f age %.2f'%(N,k,sum(c),c[0],c[1],q[2],dp['age']),flush=True);json.dump(dict(bend=k,total=sum(c),q=q.tolist()),open(('bend_%+.4f.json'%k if N==3.185 else 'bend_%.3f_%+.4f.json'%(N,k)),'w'))
