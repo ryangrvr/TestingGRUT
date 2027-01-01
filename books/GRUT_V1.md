@@ -574,13 +574,17 @@ So far it looks as if this were a second beginning: first the looks, and then a 
 
 **What keeps the sign acts.** That gave us the twelve carriers. At the sixth look there is something new to keep: the tenth change, which gives places their size. So we ask once more. Of the fifteen ways to change a pair of facts, **ten keep the tenth change.** Six of them leave a place where it is, and four move it. **Those are the six turnings and the four steps.** We did not put them in. The sixth look brings them, with one time and three directions.
 
-**Nobody outside says how what is here belongs to what is there.** So these ten are compared from place to place, like the twelve. What is left over after a small circle is the turning of space and its twist, and nothing else. And nobody says how large the tenth change is here and there. That is the free yardstick, and the lengthwise twist is what compares it.
+**Nobody outside says how what is here belongs to what is there.** So these ten are compared from place to place, like the twelve. What is left over after a small circle is the turning of space and its twist, and nothing else.
 
-**The law is what is left over, times itself.** Without a size the twist alone cannot be in it, for it would need one. The turning can.
+**How large a place is, is not a fact.** Each place has its own tenth change, and nobody says how large it is here and there. That is the free yardstick. The law has to be the same, whatever size one gives a place. And the lengthwise twist is there to compare the sizes.
 
-And the Higgs relation? It compares too: not two places, but the two halves of matter at one place. Go over to the other half and back, and what is left over is the size of the relation, times itself. It fits into the same squares.
+**The law is what is left over, times itself.** The twist times itself would need a size, so it is not in the law. The turning times itself needs none.
 
-> **Everything that acts is one sentence: what is left over after a circle, times itself.** For the inner numbers it gives light and the other forces. For the places it gives gravity, the burst and the dark matter. For the two halves of matter it gives the Higgs relation.
+And the Higgs relation? One can see it as a comparison too: not of two places, but of the two halves of matter at one place. Go over to the other half and back, and what is left over is the strength of the relation, times itself. It fits into the same squares. *This does not say how strong it is.*
+
+> **Everything that acts is one sentence: what is left over after a circle, times itself.** For the inner numbers it gives light and the other forces. For the places it gives gravity and the burst. For their sizes it gives the dark matter. For the two halves of matter it gives the Higgs relation.
+
+*The looks bring everything of which the law is made. The form of the law is still chosen: assumption 16 says how.*
 
 ### Einstein in GRUT
 
@@ -1279,11 +1283,11 @@ Conventions: $\hbar=c=k_B=1$, signature $(-,+,+,+)$, reduced Planck mass $M=2.43
 
 **A4.** It tells itself from its opposite, everywhere in the same way: one common sign, that is, one complex structure.
 
-**A5.** What preserves that sign acts, and appears as a gauge generator. At the sixth doubling the same holds for what preserves the tenth change.
+**A5.** What preserves that sign acts, and appears as a gauge generator. At the sixth doubling it must also preserve the tenth change.
 
 **A6.** One state is left exactly unchanged, as a vector and not only as a ray, by as many generators as possible.
 
-**A7.** Nothing comes from outside: no further parts, no units, no preferred slicing, and no external rule for how what is here belongs to what is there. What compares has a dynamics of its own, built from its curvature.
+**A7.** Nothing comes from outside: no further parts, no units, no preferred slicing, and no external rule for how what is here belongs to what is there. Which size a place has is not a fact: the law is the same for every choice. What compares has a dynamics of its own, built from its curvature.
 
 **From established physics**
 
@@ -1305,7 +1309,7 @@ Conventions: $\hbar=c=k_B=1$, signature $(-,+,+,+)$, reduced Planck mass $M=2.43
 
 **A15.** In the infinite product $1\times1\times\cdots$ the order does not matter.
 
-**A16.** The law has the simplest form: for what compares, products of two curvatures, each taken over all parts, and no kinetic term with a negative direction.
+**A16.** The law has the simplest form: for what compares, every invariant product of two curvatures that needs no size, and no kinetic term with a negative direction. The size is compared by the trace of the torsion alone, and hypercharge and size do not mix.
 
 The list in the back gives the same sixteen in plain words. One more thing is taken for granted throughout: at each moment all of closed space is there.
 
@@ -1367,15 +1371,15 @@ The step to gravity needs no second starting point. The operators that commute w
 
 A7 requires a connection for this algebra, $A=e^aP_a+\tfrac12\omega^{ab}M_{ab}$. It contains the tetrad and the Lorentz connection and nothing else. Its curvature is $$F=T^aP_a+\tfrac12\left(R^{ab}-\frac{1}{\ell^2}e^a\wedge e^b\right)M_{ab}.$$ Empty space, $F=0$, is the de Sitter space of Section [V.4.2](#f-v42). That tetrad and connection can be joined in this way is *known* (MacDowell and Mansouri [[43]](#sources)).
 
-**The size is free.** By A13 each place has its own $\ell(x)$, and the $P_a$ and $M_{ab}$ act on the place in the same way for every $\ell$. A change of $\ell$ with $\omega^{ab}$ fixed rescales $e^a$. Of the three irreducible parts of the torsion only the trace then changes, by $v_\mu\to v_\mu+3\partial_\mu\ln\Omega$. So $v_\mu/3$ is the connection for the size. It is part of $F$ and not an additional field.
+**The size is no fact.** By A13 each place has its own $\ell(x)$, and the $P_a$ and $M_{ab}$ act on the place in the same way for every $\ell$. Calling a place by another length changes $(e^a,\ell)$ into $(\Omega e^a,\Omega\ell)$ and leaves $A$ unchanged. This freedom alone restricts nothing. What restricts the law is A7: it has to be the same for every choice of $\ell$, with $e^a$ and $\omega^{ab}$ as they are, so $\ell$ must not occur in it. $F$ contains $\ell$, but its parts $T^a$ and $R^{ab}$ do not, and the law is made of these. What remains is local Weyl invariance under $e^a\to\Omega e^a$ with $\omega^{ab}$ fixed. Of the three irreducible parts of the torsion only the trace then changes, by $v_\mu\to v_\mu+3\partial_\mu\ln\Omega$. So $v_\mu/3$ can serve as the connection for the size, and no field has to be added. (So could $v_\mu/3+c\,a_\mu$ with any $c$. A16 sets $c=0$.)
 
-**What may be in the law.** By A16 each term is a product of two curvatures. Without $\ell$ it must have weight four. There are five invariants of the form $T\cdot T$, but they have weight two and would need $1/\ell^2$. There is none of the form $T\cdot R$, and ten are of the form $R\cdot R$. Torsion therefore enters only through $R$, $X$ and $W_{\mu\nu}$. This does not have to be assumed.
+**What may be in the law.** By A16 a term for what compares is a product of two curvatures, and without $\ell$ it must have weight four. There are five invariants of the form $T\cdot T$, but they have weight two. There is none of the form $T\cdot R$, and ten are of the form $R\cdot R$. Terms such as $a^2R$ have three factors.
 
-**The Higgs relation as a connection.** The Higgs relation compares the two halves of matter at one place. Going over and back gives $\Phi^2\propto|H|^2\,\mathbf 1$, because a tie by one step squares to a number. Its curvature has the two parts $D_\mu H$ and $|H|^2$. Both have weight two, and $|H|^2$ can be multiplied with $R$ and $X$. That the Higgs field can be read as a connection is *known* [[44]](#sources).
+**The Higgs relation as a connection.** The Higgs relation can be read as a comparison between the two halves of matter at one place. Going over and back gives $\Phi^2\propto|H|^2\,\mathbf 1$, because a tie by one step squares to a number. Its curvature has the two parts $D_\mu H$ and $|H|^2$, both of weight two, and $|H|^2$ can be multiplied with $R$ and $X$. That the Higgs field can be read in this way is *known* [[44]](#sources). The reading fixes none of the numbers $\eta$, $s$ and $\lambda$.
 
-**Two more products.** The product $B_{\mu\nu}W^{\mu\nu}$ of hypercharge and size also has weight four [[45]](#sources). It would give the dark matter a small electric coupling. Taken over all parts, as A16 says, it is proportional to $\sum Y=0$. Without this clause its coefficient would be a further number. The product $R_{[\mu\nu]}W^{\mu\nu}$ with the antisymmetric part of the Ricci tensor is excluded by the last clause of A16: with any amount of $W_{\mu\nu}W^{\mu\nu}$ its kinetic form has a negative direction (`one_theory_products.py`).
+**Electricity and size.** The product $B_{\mu\nu}W^{\mu\nu}$ of hypercharge and size is healthy and has weight four [[45]](#sources). A16 sets its coefficient to zero. The choice is stable: $|D_\mu H|^2$ contains no term $W^\mu B_\mu$, and because $W_\mu$ couples to a current that is even under charge conjugation and $B_\mu$ to an odd one, a loop of $H$ does not generate it. With a coefficient of order one the dark matter would carry a charge of order $g_W\sim10^{-39}$.
 
-With all 15 generators the construction fails. The four additional ones add a term without derivatives to $R$, and its variation sets the first square in Eq. (2) to zero. All of this was calculated in `one_theory.py` from the operators of the sixth doubling, and by another method in `one_theory_check.py`.
+With all 15 generators the construction fails. The four additional ones add a term without derivatives to $R$, and its variation sets the first square in Eq. (2) to zero. The calculations are in `one_theory.py`, from the operators of the sixth doubling, and by other methods in `one_theory_check.py` and `check/joined.py`.
 
 ### V.6.2 Fields {#f-v61}
 
@@ -1393,6 +1397,8 @@ No dimensionful constant is allowed. The most general polynomial of weight four 
 *Proposition.* Let $Q$ be a Lorentz-invariant quadratic form in the curvature $R^{ab}{}_{\mu\nu}$ of an independent Lorentz connection. If its kinetic form, the part quadratic in $\dot\omega^{ab}_i$, has no negative direction, then up to total derivatives $Q$ is a combination of $R^2$, $RX$ and $X^2$.
 
 *Proof.* There are ten invariants, two of them total derivatives (Euler and Pontryagin). The 18 velocities split under rotations into spins $0$, $1$ and $2$, each occurring twice (boost and rotation parts), so that the kinetic form consists of three symmetric $2\times2$ blocks $K_0,K_1,K_2$. All ten invariants satisfy the single linear relation $\operatorname{tr}K_1+\operatorname{tr}K_2=0$. If no block has a negative direction, both traces are non-negative and hence zero, so $K_1=K_2=0$. The invariants with this property have three independent kinetic forms, those of $R^2$, $RX$ and $X^2$. The relation was obtained by solving the invariance conditions explicitly (`check/squares.py`). $\square$
+
+*The whole law.* The proposition also holds with $W_{\mu\nu}$, a gauge field $B_{\mu\nu}$ and all mixed products beside the curvature: only $R^2$, $RX$, $X^2$, $W^2$, $B^2$ and $BW$ remain. $W_{0i}$ contains $\dot\omega_0^{0i}$ and $B_{0i}$ contains $\dot A_i$, which occur in no curvature. Minimizing over them turns a form $Q+m f^2+c\,f\cdot L$ into $Q-c^2L^2/4m$. This can be non-negative only if the spin-1 and spin-2 parts of $Q$ are, so they vanish as before, and then $c=0$ (`check/joined.py`).
 
 The criterion is sufficient for health and not necessary: for small fluctuations other quadratic torsion theories are free of ghosts and tachyons because constraints remove the dangerous modes [[6]](#sources). The spin-zero modes are the ones known to remain healthy in the nonlinear theory [[7]](#sources). Selecting by the kinetic form is part of A16.
 
@@ -1791,9 +1797,9 @@ A theory that is changed each time it meets a new number can never be wrong, and
 2. Something joined with something never gives nothing.
 3. It acts on itself: after = change × before.
 4. It tells itself from its opposite, everywhere in the same way.
-5. What keeps the sign acts, and at the sixth look what keeps the tenth change. *(That the sum of the signs counts when things meet, follows from 7 and 16. Whirls change that sum. What is kept without any exception is the difference between quark-like and electron-like things.)*
+5. What keeps the sign acts. At the sixth look it must keep the tenth change as well. *(That the sum of the signs counts when things meet, follows from 7 and 16. Whirls change that sum. What is kept without any exception is the difference between quark-like and electron-like things.)*
 6. Something stays exactly the same, also when it is compared with itself, under as many carriers as possible.
-7. Nothing comes from outside: no other parts, no yardstick, nobody who says what "now" is, and nobody who says how what is here belongs to what is there. What compares has a law of its own: what is left over after a circle, times itself. For the yardstick this is said of the law before quantum theory corrects it.
+7. Nothing comes from outside: no other parts, no yardstick, nobody who says what "now" is, and nobody who says how what is here belongs to what is there. How large a place is, is not a fact either: the law is the same for every size. What compares has a law of its own. For the yardstick this is said of the law before quantum theory corrects it.
 
 **From known physics**
 
@@ -1808,7 +1814,7 @@ A theory that is changed each time it meets a new number can never be wrong, and
 13. The sixth look means places: there are readings that can all be made together. The tenth change gives the places their size. Each place has its own, and it may differ in size only.
 14. At a place there is only what is made of its two facts.
 15. The order in which a fact is multiplied by itself does not matter.
-16. The law has the simplest form. For what compares, it has only products of two left-overs, each taken over all parts. And there is no form of motion with a negative direction.
+16. The law has the simplest form. For what compares, it has every product of two left-overs that prefers no direction and needs no size. There is no form of motion with a negative direction. The sizes are compared by the lengthwise twist alone, and electricity and size do not mix.
 
 The balance between matter and room is not in this list. It leads to the same law of gravity by another way. And we take it that at each moment all of our closed space is there.
 

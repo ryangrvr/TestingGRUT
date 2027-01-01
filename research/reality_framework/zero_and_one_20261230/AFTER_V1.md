@@ -50,13 +50,15 @@
 
 > **By the rule written down before: the two halves are one theory.**
 
+**Corrected after the second check, still before it went into any book:** *the researcher has [attacked it](https://github.com/ryangrvr/TestingGRUT/blob/99cb7ee7c4c92d6091743dae8ee153c60175d2fe/research/synthesis_20270101/JOINED.md). The steps and turnings stand, and the three squares are now proven for the whole law. Three sentences of mine did not stand, and they are crossed out below.*
+
 ## How they hang together
 
 **1. What keeps the sign acts.** *That is how the looks give the twelve carriers.* At the sixth look there is something new to keep: the tenth change, which gives places their size. **So we ask the same question once more: what keeps the tenth change?** *Ten of fifteen do.* Six of them leave a place where it is, and four move it. **Those are the six turnings and the four steps.** Even how far a step goes does not have to be put in: *the four steps have a measure of their own, with one time and three directions.*
 
 **2. Nobody outside says how what is here belongs to what is there.** So these ten have to be compared from place to place, just like the twelve. *In the second half we had put in step and turning one by one. Now they are one comparison.* What is left over after a small circle is in the steps just the twist, and in the turnings just the turning of space, less step times step divided by the size squared. **Nothing else.**
 
-**3. And nobody says how large the tenth change is here and there.** *For every size the place, the step and the turnings are the same. Only how strongly empty space bends is different.* So the size is free at each place. Take another one, and the lengthwise part of the twist changes by exactly that, and no other part of it does. **There is what compares the yardsticks. It did not have to be added.**
+**3. And nobody says how large the tenth change is here and there.** *(Added: that alone forbids nothing, because step and size can change together without anything being different. What counts is assumption 7: how large a place is, is not a fact, and the law is the same for every size.)* *For every size the place, the step and the turnings are the same. Only how strongly empty space bends is different.* So the size is free at each place. Take another one, and the lengthwise part of the twist changes by exactly that, and no other part of it does. **There is what compares the yardsticks. It did not have to be added.** *(Added: one could mix the sideways twist into it in any amount. That it is not there is chosen.)*
 
 **4. The law is what is left over, times itself.** *That is how it was for the twelve.* Now it has to do without a size.
 
@@ -66,17 +68,17 @@
 | Twist × turning | 0 | |
 | Turning × turning | 10 | **Yes.** *Three of them have no form of motion with a negative direction* |
 
-**Until now we had to assume that the twist is not in the law by itself. Now it follows.** That was part of assumption 16.
+~~**Until now we had to assume that the twist is not in the law by itself. Now it follows.** That was part of assumption 16.~~ *Twist × twist was out before as well. What had to be assumed is that it is not in products of three, and now that is assumed as "only products of two".*
 
 **5. The Higgs relation compares as well:** not one place with another, but one half of matter with the other, at the same place. *Go over to the other half and back. What is left over is a plain number, the size of the relation squared.* It has the same power of a length as the turning. **So it belongs into the same squares,** and one gets three squares of the turning, two products with the relation, and the relation times itself. *That makes six numbers. They are just the six that the two squares have.*
 
-> **Every piece of the law is now the same sentence:** *what is left over after a circle, times itself.* For the twelve inner changes it gives light and the other forces. For the ten changes of place it gives gravity, the burst and the dark matter. For the two halves of matter it gives the Higgs relation.
+> **Every piece of the law is now the same sentence:** *what is left over after a circle, times itself.* For the twelve inner changes it gives light and the other forces. For the ten changes of place it gives gravity and the burst. *For their size it gives the dark matter.* For the two halves of matter it gives the Higgs relation.
 
 ## What can be said against it
 
 - **The set of ten was the third that I looked at.** *With all fifteen it fails: the four extra kinds add a piece to the turning that has no motion of its own, and it makes the first square zero, and gravity with it. With eleven, the ten and the change of size, there is a second thing that compares yardsticks, and then the dark thing gets no weight from the turning (on paper only).* The ten are not picked because they work, though: they have stood in the [sixth look](PLACES.md) from the beginning, and "what keeps it acts" is our assumption 5. **But it is fair to say that I knew where I wanted to go**
 - **That the Higgs relation compares is a way to see it.** *It fits what we said of it from the start, that by it the two halves know that they are the same. Others have [the same thought](https://arxiv.org/abs/hep-th/9606001) in another form*
-- **One more product is possible, and Version 1 does not mention it: electric × size.** *If it were there, the dark matter would feel electric charge a little, and a detector could see it. [Others know it.](https://arxiv.org/abs/2104.15118)* It drops out if a product is taken over all parts, for then the sum of all charges stands in front of it, and that is zero. **That is a condition on what a product is, and it has to be on the list.** *Without it there is one more number*
+- **One more product is possible, and Version 1 does not mention it: electric × size.** *If it were there, the dark matter would feel electric charge a little, and a detector could see it. [Others know it.](https://arxiv.org/abs/2104.15118)* It drops out if a product is taken over all parts, for then the sum of all charges stands in front of it, and that is zero. ~~**That is a condition on what a product is, and it has to be on the list.**~~ *Wrong: the same rule would take out R times the relation squared and two of the healthy squares, and it would make one strength out of three.* **So it is a number that is set to zero.** *The choice is stable, and with a number of order one the dark matter would feel charge by only 10⁻³⁹. I had said that a detector could see it then. That was too much*
 - **A second product was not named either: size × the lopsided part of the turning.** *At first it looked harmless to me, because I had left out a part of the turning. With all of it, the product always has a negative direction, however much of size × size one puts beside it.* So the demand in assumption 16 takes it out. **[Here is the list of all products, and what becomes of each](one_theory_products.txt)** ([program](one_theory_products.py))
 - **One could mix the sideways part of the twist into what compares the yardsticks.** *It does not change with the size, so it compares nothing. I leave it out*
 - **None of the three numbers that we foretell changes, and they still do not test the looks.** *They need the known matter and the law, and not the way there. What is new is that the way there is one*
@@ -84,10 +86,17 @@
 
 ## What it changes in the assumptions
 
-*They stay sixteen. Three are said differently:*
+*They stay sixteen. Four are said differently:*
 
-- **7** *is used once for everything that compares, and no longer three times for three different things*
+- **5** *says now that at the sixth look the tenth change has to be kept as well*
+- **7** *is said once for everything that compares, and it says now that how large a place is, is not a fact*
 - **13** *says now that each place has its own tenth change, and that only its size may differ*
-- **16** *no longer has to say how the twist may come in. In its place it says what a product is: taken over all parts*
+- **16** *says now: every product of two left-overs that prefers no direction and needs no size. The sizes are compared by the lengthwise twist alone, and electricity and size do not mix*
+
+## Two more thoughts that came in
+
+**A reason for assumption 6?** *The researcher's thought, from a picture of the owner: if one times one is one, and charges add when things are joined, then q = q + q, and so the one has no charge and stays exactly the same.* I have tried it where the second line can be calculated, at the third look. There 1 = 1 × 1 is "after = change × before", **and the three ones carry different charges: 0 = (+1) + (−1).** So charges do add, but it is not q = q + q. If all three ones had to stay as they are, [8 carriers would be left,](circle_test.py) and no electricity. **It does not hold in this form.** *Assumption 6 stays as it is.*
+
+**A second review** *says that Version 1 is another theory than the [record line](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), which wanted to get space and time from local records, and that the two should not be merged.* **That is right.** *Version 1 does not solve the open questions of that line.* The review asks one thing for later: **can the common i of the fourth look be the phase between two records, without being assumed?** Then the two lines would meet. *Nothing is calculated.*
 
 **B/C stands, with zero confirmed novel predictions.**
