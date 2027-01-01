@@ -36,13 +36,15 @@ w,U=np.linalg.eigh(H);p=[sum(U[j,i]*St[j] for j in range(4))/np.sqrt(abs(w[i])) 
 # ---- 2. the size of the tenth change
 D=[x for x in stay(G)];Kb=[x for x in D if True]
 dil=sub(stay(G),lambda a:[C(a,m) for m in M]);print('\n2. among the 15, what leaves the place and goes along with all turnings: %d -> the change of size'%len(dil));d=dil[0]
+# its measure must not depend on the place: turned by s, a step that moves the place becomes exp(s) as long. (Before, the length of the matrix was used. That differs from place to place, and the numbers printed here meant nothing.)
+d=d/np.sqrt(np.trace(d@d)/(N/4));mv=lambda a:(E-P)@a@P;d=d*np.sign(np.vdot(mv(C(d,p[1])),mv(p[1])));print('   it makes a step longer and leaves its direction: off by %.0e'%(max(np.linalg.norm(mv(C(d,a))-mv(a))/np.linalg.norm(mv(a)) for a in p)))
 res=[]
 for s in(-.8,0.,.5,1.1):
-    g=expm(s*d/np.linalg.norm(d)*8);gi=expm(-s*d/np.linalg.norm(d)*8);I_=g@I10@gi;keep=sub(G,lambda a:[C(a,I_)]);m_=stay(keep);ps=[]
+    g=expm(s*d);gi=expm(-s*d);I_=g@I10@gi;keep=sub(G,lambda a:[C(a,I_)]);m_=stay(keep);ps=[]
     for a in p:                                                                        # the same step of the place, made with the other tenth change: its part outside the turnings that moves the place equally
         R=np.array([((E-P)@x@P).ravel() for x in keep]).T;c=np.linalg.lstsq(R,((E-P)@a@P).ravel(),rcond=None)[0];y=sum(u*v for u,v in zip(c,keep));Gk=np.array([[K(u,v) for v in m_] for u in m_]);c=np.linalg.solve(Gk,[K(u,y) for u in m_]);ps.append(y-sum(u*v for u,v in zip(c,m_)))
     q=C(ps[1],ps[2]);q0=C(p[1],p[2]);res.append((s,len(keep),len(m_),np.vdot(q,q0)/np.vdot(q0,q0),inM(q)))
-for s,a,b,f,z in res:print('   tenth change of another size (%+.1f): %d keep it, %d of them leave the place ; two steps there and back turn by %.4f x as much, and by nothing else %.0e'%(s,a,b,f,z))
+for s,a,b,f,z in res:print('   tenth change %.4f times as large: %d keep it, %d of them leave the place ; two steps there and back turn by %.4f x as much. 1/size^2 = %.4f, off by %.0e, and by nothing else %.0e'%(np.exp(s),a,b,f,np.exp(-2*s),abs(f*np.exp(2*s)-1),z))
 print('   -> the place, the step and the turnings are the same for every size. Only how strongly empty space bends, 1/size^2, is different')
 # ---- 3. what is left over after a small circle, if steps and turnings are ONE comparison
 pr=list(it.combinations(range(4),2));m_=[C(p[a],p[b]) for a,b in pr];bas=p+m_;BB=np.array([x.ravel() for x in bas]).T;dec=lambda x:np.linalg.lstsq(BB,x.ravel(),rcond=None)[0];back=lambda x:np.linalg.norm(x.ravel()-BB@dec(x))/np.linalg.norm(x)
@@ -90,5 +92,5 @@ scal=0
 Kn=[];
 for x in Kx:Kn.append(x)
 al=np.array([b.ravel() for b in p+m_+[d/np.linalg.norm(d)]+Kn]).T;dc=lambda x:np.linalg.lstsq(al,x.ravel(),rcond=None)[0]
-part=max(abs(dc(C(a,b))[4:10]).max() for a in p for b in Kn);print('   step times one of the four extra kinds gives a turning (%.2f): so the scalar turning R gets a piece that has no motion of its own. Changing it makes the first square zero, and with it all of gravity'%part)
+part=max(abs(dc(C(a,b))[4:10]).max() for a in p for b in Kn);print('   step times one of the four extra kinds gives a turning: %s. So the scalar turning R gets a piece that has no motion of its own. Changing it makes the first square zero, and with it all of gravity'%(part>1e-3))
 json.dump(dict(steps=len(St),turnings=len(M),all15=len(G),keep10=len(T10)),open('one_theory.json','w'),indent=1)

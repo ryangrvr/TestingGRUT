@@ -100,4 +100,8 @@
 
 **A second review** *says that Version 1 is another theory than the [record line](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), which wanted to get space and time from local records, and that the two should not be merged.* **That is right.** *Version 1 does not solve the open questions of that line.* The review asks one thing for later: **can the common i of the fourth look be the phase between two records, without being assumed?** Then the two lines would meet. *Nothing is calculated.*
 
+## A number that meant nothing
+
+*Found when the programs ran on another set-up, before the release.* `one_theory.py` printed how much two steps there and back turn if the tenth change has another size: 4.24 times here, and 1.08 times there, for the same case. **The number meant nothing,** because I had measured the size in a way that differs from place to place. *No page, no book and no check had used it.* Measured rightly it is [exactly 1/size²](one_theory.txt), in both set-ups. **So the sentence "only the size is different" is tested now. Before, it only looked tested.**
+
 **B/C stands, with zero confirmed novel predictions.**
