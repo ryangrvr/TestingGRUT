@@ -69,7 +69,7 @@
 | **What compares yardsticks, times itself** | ~~And its difference from the steps~~ *[It is the lengthwise part of the twist](SHAKE.md#4-the-three-corrections)* |
 | Turning, plain and mirrored, × \|H\|² | *Where the Higgs relation meets them* |
 
-**Why so few?** *I have gone through all squares that one can make of the turning.* **All others have waves with negative energy, and then nothing would last.** *With the forces of the inner numbers that does not happen, because there one can only turn. In space and time one can also change speed, and that is where the minus comes from.*
+**Why so few?** *I have gone through all squares that one can make of the turning.* **All others have waves with negative energy, and then nothing would last.** *(1 January 2027: said too strongly. All others have a form of motion with a negative direction. For small waves [harmless ones are known.](https://arxiv.org/abs/1812.02675) And pieces with the twist itself are left out by assumption, which now stands in [the list](GRUT.md#2-what-is-assumed))* *With the forces of the inner numbers that does not happen, because there one can only turn. In space and time one can also change speed, and that is where the minus comes from.*
 
 **And there is no strength of gravity in it, and no growth of empty space.** *They need a yardstick, and nobody hands us one.*
 

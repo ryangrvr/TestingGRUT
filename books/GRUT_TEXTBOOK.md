@@ -2,7 +2,7 @@
 title: How Everything Came to Be
 subtitle: A textbook of the Grand Responsive Universe Theory
 author: D. Ryan Grover for the GRUT research program
-date: GRUT 1.0 · First edition, revised · 31 December 2026
+date: GRUT 1.0.1 · First edition, revised · 1 January 2027
 lang: en-US
 toc-depth: 2
 ---
@@ -24,7 +24,7 @@ You can follow the whole story with school mathematics. Some formulas go well be
 
 ### Said plainly at the start
 
-**GRUT has so far no experimentally confirmed difference from the usual theory of particles, with neutrinos that are not their own opposite, together with Einstein's gravity.** The laws it arrives at are the known ones. What GRUT adds is a reason why they are as they are, and one story from beginning to end. Two of its beginnings have been refuted by measurements. The third one fits, with two numbers chosen, and it says three things that can be measured. Part III tells how. This book describes version 1.0 of the theory, frozen on 31 December 2026. The laws in Part II do not hang on it. A few more of its statements are under pressure from measurements. They are in Part IV.
+**GRUT has so far no experimentally confirmed difference from the usual theory of particles, with neutrinos that are not their own opposite, together with Einstein's gravity.** The laws it arrives at are the known ones. What GRUT adds is a reason why they are as they are, and one story from beginning to end. Two of its beginnings have been refuted by measurements. The third one fits, with two numbers chosen, and it says three things that can be measured. Part III tells how. This book describes the theory as it was frozen on 31 December 2026, with a few things said more fully on the day after: version 1.0.1. No number that it foretells was changed. The laws in Part II do not hang on it. A few more of its statements are under pressure from measurements. They are in Part IV.
 
 ### Five labels
 
@@ -550,7 +550,7 @@ We demanded this balance at every place and for everyone who passes by, and noth
 
 One sentence has carried this book furthest: nobody outside says how what is here belongs to what is there. For the inner numbers it gave us the forces. For the facts it gave us gravity. **It must hold for the yardstick too.** Each place may choose its own, and something has to compare them.
 
-Two things follow. First, no number that needs a yardstick may be in the law: not the strength of gravity, and not how fast empty space grows. Second, what compares has a law of its own, the same one that every force has: what is left over after a small circle, times itself. For the turning that is $R^2$. We went through all other squares of this kind. Only the turning seen in the mirror, $X^2$, and the mixed piece $RX$ have no waves with negative energy.
+Two things follow. First, no number that needs a yardstick may be in the law: not the strength of gravity, and not how fast empty space grows. Second, what compares has a law of its own, the same one that every force has: what is left over after a small circle, times itself. For the turning that is $R^2$. We went through all other squares of this kind. Only the turning seen in the mirror, $X^2$, and the mixed piece $RX$ have a form of motion without a negative direction. Others are known that are harmless for small waves, but not for all.
 
 And what compares the yardsticks? We first added a new part for it. It was there already. The turning can differ from what the steps alone would give. This difference is called **twist**. If one changes the yardstick, the lengthwise part of the twist changes in just the way that is needed.
 
@@ -1093,14 +1093,16 @@ The hardest test takes everything together. The oldest light in the sky is a lit
 
 ![The oldest light in the sky. Black: measured by the Planck satellite. Blue: calculated with GRUT, with six numbers adjusted.](textbook_figures/sky.png)
 
-We compared 613 measured points of the oldest light, without the very largest spots, and the [distances of the galaxies][s6] with GRUT and with the usual theory. Six numbers were adjusted, as is always done. Space was taken to be flat:
+We compared 613 measured points of the oldest light, without the very largest spots, and the [distances of the galaxies][s6] with GRUT and with the usual theory. Six numbers were adjusted, as is always done. Space was taken to be flat. For GRUT we took its own number of neutrinos, 3.11, and 3.04 for the usual theory:
 
 | Misfit (less is better) | GRUT | The usual theory |
 |---|---:|---:|
-| Oldest light | 583.1 | 583.1 |
-| **Oldest light and galaxies** | **600.0** | **600.0** |
+| Oldest light | 584.0 | 583.1 |
+| **Oldest light and galaxies** | **600.1** | **600.0** |
 
-**GRUT and the usual theory are the same here.** The strength and the slant of the pattern and the amount of dark matter were adjusted for both. In GRUT they are three numbers of the law: two in the squares, and the weight of the dark thing.
+The slant that fits best with GRUT's number of neutrinos is 0.972 ± 0.003, and GRUT says 0.972. With the oldest light alone it is 0.965 ± 0.004, which is 1.4 sigma lower.
+
+**GRUT and the usual theory do equally well here.** The strength and the slant of the pattern and the amount of dark matter were adjusted for both. In GRUT they are three numbers of the law: two in the squares, and the weight of the dark thing.
 
 **Then we asked for the shape of space.** GRUT needs a ball. If the bend is left free, the measurements give 0.0022 ± 0.0013, where a ball would have to be below zero. That is 1.7 sigma on the wrong side. The [surveyors themselves][s15] find 0.0021 ± 0.0011, which is 1.9. Less than 2 we count as standing. So the ball stands, but the measurements lean the other way.
 
@@ -1122,7 +1124,7 @@ These are the gaps, the largest first. None of them is hidden in the rest of the
 
 ### What does not fit, for others and for us
 
-Two measurements fit neither the usual theory nor GRUT. The first is lithium. The second is how fast space grows today. From the oldest light and the galaxies GRUT gets 68.3 ± 0.3, and the usual theory 68.5. [Measurements nearby][s16] give 73.0 ± 1.0. **GRUT does not solve this.**
+Two measurements fit neither the usual theory nor GRUT. The first is lithium. The second is how fast space grows today. From the oldest light and the galaxies GRUT gets 68.8 ± 0.3, and the usual theory 68.5. [Measurements nearby][s16] give 73.0 ± 1.0. **GRUT does not solve this.**
 
 ## How to prove it wrong
 
@@ -1131,8 +1133,9 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 | GRUT is wrong in this form if | How it stands |
 |---|---|
 | **Long ripples in space do not go with the slant:** 0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003 *(this concerns the beginning)* | Not measured yet. Below 0.034 |
-| **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off |
-| **The growth of empty space changes** | **At the edge.** There are hints of it, 2.4 sigma in our own test and [2.8 to 4.2][s6] for the surveyors, depending on what is included |
+| **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off. The lower number is where our calculation ends, and not a wall. Light and the top quark are not in it yet, and with them it might go down to 3.05 |
+| **The growth of empty space changes** | **At the edge.** There are hints of it, 2.4 sigma in our own test and [2.7 to 3.5][s32] for the surveyors, depending on what is included |
+| **All neutrinos together weigh less than 0.059 electron volts.** From how they turn into each other one knows that it must be at least that much, and with a constant growth of empty space the sky can weigh them | **At the edge.** [Measured][s31] is less than 0.064, and less than 0.053 if one counts more carefully |
 | **Space is bent like a saddle and not like a ball** | **It stands,** but the measurements lean that way, by 1.7 to 1.9 sigma |
 | **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma. It is not confirmed |
 | A neutrino is its own opposite | [Not seen][s8] in more than 10²⁶ years |
@@ -1204,7 +1207,7 @@ If a theory gives the known laws from fewer and simpler assumptions, it is worth
 4. It tells itself from its opposite, everywhere in the same way.
 5. What keeps the sign acts. *(That the sum of the signs counts when things meet, follows from 7 and 16. Whirls change that sum. What is kept without any exception is the difference between quark-like and electron-like things.)*
 6. Something stays exactly the same, also when it is compared with itself, under as many carriers as possible.
-7. Nothing comes from outside: no other parts, no yardstick, nobody who says what "now" is, and nobody who says how what is here belongs to what is there. That holds for the inner numbers, for the facts, and for the yardstick.
+7. Nothing comes from outside: no other parts, no yardstick, nobody who says what "now" is, and nobody who says how what is here belongs to what is there. That holds for the inner numbers, for the facts, and for the yardstick. For the yardstick it is said of the law before quantum theory corrects it.
 
 **From known physics**
 
@@ -1213,13 +1216,13 @@ If a theory gives the known laws from fewer and simpler assumptions, it is worth
 
 **Chosen**
 
-10. At the beginning there was only room, and the turning, seen in the mirror, was far from rest.
+10. At the beginning there was only room, and the turning, seen in the mirror, was far from rest. Everything else was in its lowest state.
 11. The first eight parts stay apart from what comes after.
 12. The two copies at the fifth look are spin.
 13. The sixth look means places: there are readings that can all be made together. The tenth change gives the places their size.
 14. At a place there is only what is made of its two facts.
 15. The order in which a fact is multiplied by itself does not matter.
-16. The law has the simplest form: only products of what is there, and no waves with negative energy.
+16. The law has the simplest form: only products of what is there, and no form of motion with a negative direction. The twist comes in only through the circles and through comparing yardsticks, and for that it has a law of its own.
 
 The balance between matter and room is no longer in this list. It leads to the same law of gravity by another way. And we take it that at each moment all of our closed space is there.
 
@@ -1348,6 +1351,8 @@ Every number that we have calculated comes from a short program that anyone can 
 [s4]: https://arxiv.org/abs/1508.07161
 [s5]: https://arxiv.org/abs/2505.11263
 [s6]: https://arxiv.org/abs/2503.14738
+[s32]: https://arxiv.org/abs/2607.27410
+[s31]: https://arxiv.org/abs/2503.14744
 [s7]: https://arxiv.org/abs/2609.02823
 [s8]: https://arxiv.org/abs/2406.11438
 [s9]: https://arxiv.org/abs/1707.06050

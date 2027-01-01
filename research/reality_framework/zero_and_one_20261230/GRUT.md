@@ -1,6 +1,8 @@
-# GRUT 1.0, the theory
+# GRUT 1.0.1, the theory
 
-> **Frozen on 31 December 2026.** *This is version 1.0: one law, one beginning, a list of what it cannot say, and three numbers by which it can fail. It is a working theory with the known laws, and not a theory of everything. What comes later gets a new number, and says what has changed.*
+> **1.0 was frozen on 31 December 2026. This is 1.0.1, of 1 January 2027.** *A last reading found three things that the theory uses and that the list of assumptions did not say: what the twist may do, that it has a law of its own, and that everything but the swing began at rest. They are on the list now (7, 10 and 16). Some measurements are newer. **No number that GRUT foretells has changed.***
+>
+> *This is: one law, one beginning, a list of what it cannot say, and three numbers by which it can fail. It is a working theory with the known laws, and not a theory of everything. What comes later gets a new number, and says what has changed.*
 
 *Everything else in this folder is how we got there, with all mistakes.* **[The textbook](../../../books/GRUT_TEXTBOOK.md) tells it as one story from the beginning until today** ([PDF](../../../books/GRUT_TEXTBOOK.pdf)). **[One program](whole.py) checks every link by its numbers, and then itself,** in about a minute.
 
@@ -35,7 +37,7 @@
 | 4 | It tells itself from its opposite, everywhere in the same way | One sign for all |
 | 5 | What keeps the sign acts. *[That the sum of the signs counts when things meet,](REMEMBER.md#3-the-sign-is-older-than-time) had to be assumed before. [It follows now](SHAKE.md#8-no-matter-is-left-over) from 7 and 16* | Changes become carriers of forces |
 | 6 | Something stays exactly the same, *[also when it is compared with itself,](CAPACITY.md#9-the-other-points-of-the-reviewer)* **under as many carriers as possible** | |
-| 7 | Nothing comes from outside | No other parts, no measure, nobody who says what "now" is. **And nobody who says how what is here belongs to what is there:** [not for the inner numbers,](LIGHT.md) [not for the facts,](STAR.md) [and not for the yardstick](YARDSTICK.md) |
+| 7 | Nothing comes from outside | No other parts, no measure, nobody who says what "now" is. **And nobody who says how what is here belongs to what is there:** [not for the inner numbers,](LIGHT.md) [not for the facts,](STAR.md) [and not for the yardstick.](YARDSTICK.md) *For the yardstick this is said of the law before quantum theory corrects it. [One can keep it with the corrections too,](https://arxiv.org/abs/2406.11956) and then GRUT is a theory for sizes that are not too small* |
 
 **From known physics**
 
@@ -48,13 +50,13 @@
 
 | | |
 |---|---|
-| 10 | **At the beginning there was only room, and [the mirrored turning was far from rest.](YARDSTICK.md#6-the-beginning)** *Two beginnings before it are refuted: [everything equally there,](TWO_PAIRS.md#2-the-verdict) and [the Higgs relation far stronger](ROOM.md#6-what-it-does-to-the-beginning)* |
+| 10 | **At the beginning there was only room, and [the mirrored turning was far from rest.](YARDSTICK.md#6-the-beginning) Everything else was in its lowest state.** *Two beginnings before it are refuted: [everything equally there,](TWO_PAIRS.md#2-the-verdict) and [the Higgs relation far stronger](ROOM.md#6-what-it-does-to-the-beginning)* |
 | 11 | The first eight parts stay apart from what comes after |
 | 12 | [The two copies at the fifth look are spin](SPIN.md#5-what-i-had-to-choose) and not two families |
 | 13 | [The sixth look means places:](PLACES.md#6-what-must-be-said-against-it) there are readings that can all be made together. *Now with [three](ENDLESS.md#6-why-three-directions) [reasons](RECORDS.md#5-steps-there-and-back) why the sixth and no other* |
 | 14 | [At a place is what is made of its two facts](MIRROR.md#3-what-the-other-two-numbers-are) |
 | 15 | *New:* [the order in which a fact is multiplied does not matter](ENDLESS.md#10-what-must-be-said-against-it) |
-| 16 | **The law has the simplest form:** *only products of what is there, and [no waves with negative energy.](YARDSTICK.md#4-the-law) Before, this was said only in passing. In its place [the balance between matter and room](BENDING.md) is no longer needed: it leads to the same law by another way* |
+| 16 | **The law has the simplest form:** *only products of what is there, and [no form of motion with a negative direction.](YARDSTICK.md#4-the-law) **The twist comes in only through the circles and through comparing yardsticks, and for that it has a law of its own, W².** Without this sentence [more pieces](https://arxiv.org/abs/2406.11956) would be allowed. They would not change what is foretold. Before, the simplest form was said only in passing. In its place [the balance between matter and room](BENDING.md) is no longer needed: it leads to the same law by another way* |
 
 ## 3. The chain
 
@@ -87,12 +89,13 @@
 | [A second weak force, however heavy](SECOND_HALF.md#5-the-neutrino) | 30 December | *It does not have one* |
 | **[Dark matter that a detector can see](YARDSTICK.md#10-what-it-says-written-down-on-31-december-2026)** | 31 December | **No. Most expect one.** *One possible event was seen in September 2026.* *(Before that I had written: no particle of dark matter at all)* |
 | **[Two masses that cannot be tied to each other by gravity alone](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026)** | 31 December | *Most expect it, but it is open.* It can be tested |
-| **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it, 2.4 to 4.2 sigma** |
+| **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it: 2.4 sigma in our own test, [2.7 to 3.5](https://arxiv.org/abs/2607.27410) for the surveyors, [3.0](https://arxiv.org/abs/2605.27221) for others** |
 | **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **Measured is a slight lean towards it, 1.7 sigma** |
 | [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
 | **[Long ripples in space that do not go with the slant:](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003* | 31 December | *It leaves it open.* **It can be measured.** *(I have changed this statement twice in one day, with the beginning, and then made it narrower)* |
-| **[Fewer than 3.07 or more than 3.13 kinds of neutrinos,](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *counted by their warmth* | 31 December | **No. It says 3.04.** *Measured is 2.99 ± 0.07, so it leans the wrong way, by 1.1 to 2 sigma* |
+| **[Fewer than 3.07 or more than 3.13 kinds of neutrinos,](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *counted by their warmth* | 31 December | **No. It says 3.04.** *Measured is 2.99 ± 0.07, so it leans the wrong way, by 1.1 to 2 sigma. And 3.07 is where our calculation ends, and not a wall: light and the top quark are not in it yet, and with them it might go down to 3.05* |
+| **All neutrinos together lighter than 0.059 eV,** *if the growth of empty space is constant, as it is here* | 1 January 2027 | Yes. *[Measured](https://arxiv.org/abs/2503.14744) is less than 0.064, and less than 0.053 if one counts more carefully.* **It is getting tight for both** |
 
 > **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for others say the same. The last two hang on the beginning.*
 
@@ -128,11 +131,11 @@
 ## 7. Does it fit reality?
 
 - **[Twelve things that have been measured, all twelve right,](WORKING.md#5-reality-twelve-of-twelve)** from the color of hydrogen to the path of Mercury. *With 17 numbers put in. The laws are the known ones, so this shows that nothing is lost, and no more*
-- **The whole measured sky:** *as well as the usual theory, [600.0 for 613 points](COMPLETE.md#4-the-whole-theory-against-the-whole-sky) and the distances of the galaxies*
+- **The whole measured sky:** *as well as the usual theory: [600.1 against 600.0](sky_3.106.json) for 613 points and the distances of the galaxies, with our own number of neutrinos, 3.11. The best slant is then 0.972 ± 0.003, and GRUT says 0.972. [How it is done](COMPLETE.md#4-the-whole-theory-against-the-whole-sky)*
 - **[The history as one calculation:](chain.py)** *slant, dark matter, the size of the spots and the age, one from the other*
 - **[All eight times](MAP.md) at which something came into play,** *as far as they are known*
 - **[The beginning](YARDSTICK.md#6-the-beginning) fits,** *slant 0.972 with one number chosen. Ripples 0.0049, not seen yet.* **[The Higgs relation survives it,](SHAKE.md#5-the-shaking)** *in a narrow window*
-- **In danger:** *a growth of empty space that seems to change (2.4 to 4.2 sigma), and the shape of space (1.7 sigma). And the kinds of neutrinos (1.1 to 2 sigma)*
+- **In danger:** *a growth of empty space that seems to change (2.4 to 3.5 sigma), the shape of space (1.7 to 2 sigma), the kinds of neutrinos (1.1 to 2 sigma), and the weight of all neutrinos together, for which there is hardly any room left*
 
 ![GRUT against the oldest light in the sky](sky_grut_burst.png)
 
@@ -165,7 +168,8 @@
 - **Why matter was left over.** *Here a piece is missing, and not just a number. Whatever it is, it has to act after the burst and prefer one side*
 - **Why three families.** *[Six ways](THREE.md#2-the-verdict) and [a seventh](SHAKE.md#6-copies-of-the-higgs-relation) have failed*
 - **Why the size of the Higgs relation is so small,** *and what cancels the pull of the swing on it*
-- **Whether the free yardstick survives quantum theory.** *The strengths of the forces change with distance, and that is a yardstick already*
+- **Whether the free yardstick survives quantum theory.** *The strengths of the forces change with distance, and that is a yardstick already. There is a way to keep it, and the price is that GRUT does not say what happens at the finest size*
+- **Into what clumps the dark matter falls.** *It follows from 1.0 and needs no new number. [It is being calculated](CLUMPS.md)*
 
 **What decides about it:** *[the kinds of neutrinos and the ripples,](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026) a growth of empty space that changes, and a neutrino that is its own opposite.*
 
