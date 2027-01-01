@@ -1,13 +1,13 @@
 # Putting GRUT, Version 1 on Zenodo
 
-**Wait for the final files.** *Four corrections are being made (issue #36, 1 January 2027). Do not use the files of 1.0.1, and do not use the first files of Version 1.*
+**These are the final files.** *Checked on 1 January 2027 in a new environment. The title page of the right book says: text fingerprint `39193a01ed531920`.*
 
 **Use "New version" on the existing record** ([10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663)), **not a new record.** *The book itself names this DOI as the place where it can be found.*
 
 ## Steps
 
 1. Open [the latest version](https://doi.org/10.5281/zenodo.23069654) on zenodo.org and press **New version**
-2. Remove the old files and upload the final ones: the book as PDF *(set it as the preview)*, and the zip with the programs and the source
+2. Remove the old files and upload the final ones: `GRUT_V1_book.pdf` *(set it as the preview)* and `GRUT_V1_programs_and_source.zip`
 3. Fill in the form from the table below
 4. Look at the preview. **After you press Publish, the files cannot be changed any more.** *Only a new version can follow*
 5. Send the new DOI to the builder, so that it goes into GRUT-RAI
@@ -44,3 +44,12 @@ Limits, stated plainly:
 Contents: one book (the story in plain words, the tests, the theory in formulas, and how it can grow), and all programs. One command checks 33 links of the chain.
 
 AI systems were used for calculation, programming, drafting and mutual review under the author's direction.
+
+---
+
+*Made from GRUT-RAI, commit `6ce7f401dc5a423aa98f69b50cb62e42b2d6f704`, folder `GRUT_V1`.*
+
+| File | SHA-256 |
+|---|---|
+| `GRUT_V1_book.pdf` | `cb0f9918dd12e7105db32108068560d18a6ee5148e0b21265195224708f873b9` |
+| `GRUT_V1_programs_and_source.zip` | `74c757026eb467b3429c066293dd6c89dffa8b8bf9b0ebecbbd85995bb45ed7a` |
