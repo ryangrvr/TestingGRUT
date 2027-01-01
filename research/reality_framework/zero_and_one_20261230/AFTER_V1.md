@@ -125,6 +125,8 @@
 - The source for "Connes and others around 1990" is missing in the list: A. Connes and J. Lott, *Particle models and noncommutative geometry*, Nucl. Phys. B Proc. Suppl. 18, 29
 - Is zero a stable choice for the sideways twist in what compares the sizes? *For electricity × size it is*
 
+**Begun for 1.1:** [does the algebra do work, or is it only a filing cabinet?](SWAP_TEST.md) and [the bridge from what the world can contain to how it runs](BRIDGE.md)
+
 **The large questions** are in Part VI of the book. *The first is why any matter was left over.* One more came from the second review: can the common i of the fourth look be the phase between two records, without being assumed?
 
 **B/C stands, with zero confirmed novel predictions.**
