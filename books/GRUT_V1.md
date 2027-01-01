@@ -754,7 +754,7 @@ Could anyone see them? They give no light. But some stars far away are magnified
 |---|---:|---:|---|
 | Slant of the first pattern | 0.972, *one number chosen* | [0.968 ± 0.003 in the sky alone, 0.973 ± 0.003 with galaxies][s21] | Fits |
 | **Kinds of neutrinos,** counted by their warmth | **3.07 to 3.13** | [2.99 ± 0.07][s1] | Leans the other way, 1.1 to 2 sigma |
-| Dark matter, share of the world | 0.25, *its weight chosen* | 0.25 | Fits |
+| Dark matter, share of the world | 0.25, *its weight chosen* | 0.25 to 0.26 | Fits |
 | **Long ripples in space** | **0.0049** | below 0.034 | Not seen yet |
 | **Dark matter in a detector** | **never** | not seen | Stands |
 
@@ -1166,7 +1166,7 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 | **The growth of empty space changes** | **At the edge.** There are hints of it, 2.5 sigma in our own test and [2.7 to 3.5][s32] for the surveyors, depending on what is included |
 | **All neutrinos together weigh less than 0.059 electron volts.** From how they turn into each other one knows that it must be at least that much, and with a constant growth of empty space the sky can weigh them | **At the edge.** [Measured][s31] is less than 0.064, and less than 0.053 if one counts more carefully |
 | **Space is bent like a saddle and not like a ball** | **In danger.** The measurements lean that way, by 1.9 sigma in our own test and by [2.0 to 2.2][s32] for the surveyors |
-| **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma. It is not confirmed |
+| **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma if one counts all places where it could have shown up. It is not confirmed |
 | A neutrino is its own opposite | [Not seen][s8] in more than 10²⁶ years |
 | Four neutrons decay together without neutrinos | Not seen |
 | A second weak force is found, however heavy, or any thirteenth carrier | None seen |
@@ -1246,7 +1246,7 @@ This part states GRUT in standard notation, so that each step can be checked. It
 | *Input*   | a measured number or fact that the theory does not supply                                 |
 | *Known*   | established by others; cited and not repeated here                                        |
 
-**What is claimed.** \(i\) One chain of reasoning leads from the two lines to the field content and the Lagrangian of the Standard Model with Dirac neutrinos plus gravity. (ii) The gravity--Higgs sector has a compact form in which inflation, reheating and dark matter come from the geometry. (iii) This gives three observables linked by two numbers, and a list of statements that would refute the theory.
+**What is claimed.** \(i\) One chain of reasoning leads from the two lines $0=1-1$ and $1=1\times1\times\cdots$ to the field content and the Lagrangian of the Standard Model with Dirac neutrinos plus gravity. (ii) The gravity--Higgs sector has a compact form in which inflation, reheating and dark matter come from the geometry. (iii) This gives three observables linked by two numbers, and a list of statements that would refute the theory.
 
 **What is not claimed.** No law of nature in this book is new. The mathematics is known, and most ingredients of the cosmology have been found before, as cited. No result specific to GRUT has been confirmed experimentally. The end point was known while the chain was built; wherever a choice was guided by it, we list the choice as an assumption.
 
