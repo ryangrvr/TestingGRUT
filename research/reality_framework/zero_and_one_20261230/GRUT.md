@@ -1,6 +1,6 @@
 # GRUT, Version 1
 
-> **This is Version 1, of 1 January 2027. The book is [here](../../../books/GRUT_V1.md)** ([PDF](../../../books/GRUT_V1.pdf)). *The numbers that GRUT foretells were frozen on 31 December 2026 in a draft called 1.0 and have not changed. A second draft, 1.0.1, put three things on the list of assumptions that the theory had used without saying so (7, 10 and 16). [Then the loose ends were closed.](FINISH.md) The drafts stood openly in the repository, but none was deposited on Zenodo.*
+> **This is Version 1, of 31 December 2026. The book is [here](../../../books/GRUT_V1.md)** ([PDF](../../../books/GRUT_V1.pdf)). *The numbers that GRUT foretells were frozen earlier the same day in a draft called 1.0 and have not changed. A second draft, 1.0.1, put three things on the list of assumptions that the theory had used without saying so (7, 10 and 16). [Then the loose ends were closed.](FINISH.md) The drafts stood openly in the repository, but none was deposited on Zenodo.*
 >
 > *This is: one law, one beginning, a list of what it cannot say, and three numbers by which it can fail. It is a working theory with the known laws, and not a theory of everything. What comes later gets a new number, and says what has changed.*
 
@@ -95,7 +95,7 @@
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
 | **[Long ripples in space that do not go with the slant:](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003* | 31 December | *It leaves it open.* **It can be measured.** *(I have changed this statement twice in one day, with the beginning, and then made it narrower)* |
 | **[Fewer than 3.07 or more than 3.13 kinds of neutrinos,](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *counted by their warmth* | 31 December | **No. It says 3.04.** *Measured is 2.99 ± 0.07, so it leans the wrong way, by 1.1 to 2 sigma. 3.07 is where our calculation ends. [With the carriers of the weak force on the grid the edge stays.](FINISH.md#1-the-carriers-of-the-weak-force) [The heat after the burst does no harm](FINISH.md#1-the-carriers-of-the-weak-force)* |
-| **All neutrinos together lighter than 0.059 eV,** *if the growth of empty space is constant, as it is here* | 1 January 2027 | Yes. *[Measured](https://arxiv.org/abs/2503.14744) is less than 0.064, and less than 0.053 if one counts more carefully.* **It is getting tight for both** |
+| **All neutrinos together lighter than 0.059 eV,** *if the growth of empty space is constant, as it is here* | 31 December | Yes. *[Measured](https://arxiv.org/abs/2503.14744) is less than 0.064, and less than 0.053 if one counts more carefully.* **It is getting tight for both** |
 
 > **If one of these is found, GRUT is wrong in this form.** *If none is found, that supports it only a little, for others say the same. The last two hang on the beginning.*
 

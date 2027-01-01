@@ -1,6 +1,6 @@
 # The loose ends
 
-1 January 2027. *The owner:* **"If something is incomplete then it isn't v1. So go ahead and close any loose ends."** *Here are the ones that can be closed, each with what decides about it. Written down before the calculation.*
+31 December 2026. *The owner:* **"If something is incomplete then it isn't v1. So go ahead and close any loose ends."** *Here are the ones that can be closed, each with what decides about it. Written down before the calculation.*
 
 | | The loose end | How it is closed | What it can change |
 |---|---|---|---|
