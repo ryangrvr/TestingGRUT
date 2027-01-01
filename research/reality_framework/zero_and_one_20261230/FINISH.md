@@ -43,7 +43,7 @@ Same hill, same starts of the Higgs relation. *Time counts in beats of the swing
 | 2.0 | Falls at 15.3 | Falls at 15.7 | Falls at 19.2 |
 
 - **They hold the relation back a little,** by up to four beats. *In one start it fell one and a half beats earlier*
-- *The check on the grid is that no charge appears from nowhere.* It holds to 2 in 1,000
+- *The check on the grid is that no charge appears from nowhere.* It holds to 2 in 1,000, and to 7 in 100 in the run with the loss into top quarks
 - **The top quark** cannot be put on such a grid. *As a plain loss, 2 in 100 per beat, it holds the relation at 1.6, lets it fall at 24.8 for 1.7 and at 22.0 for 1.8.* So it does not move the edge by more than 0.1 either. **That is an estimate and not a calculation**
 
 > **The window stays: k between 1.13 and about 1.6.** *And the number of neutrinos that was foretold stays 3.07 to 3.13.* **The edge at k = 1.6 alone would say 3.08.** I do not change a number that has been written down.

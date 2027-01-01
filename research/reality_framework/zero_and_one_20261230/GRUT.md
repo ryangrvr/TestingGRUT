@@ -1,6 +1,6 @@
 # GRUT, Version 1
 
-> **This is Version 1, of 1 January 2027. The book is [here](../../../books/GRUT_V1.md)** ([PDF](../../../books/GRUT_V1.pdf)). *The numbers that GRUT foretells were frozen on 31 December 2026 in a draft called 1.0 and have not changed. A second draft, 1.0.1, put three things on the list of assumptions that the theory had used without saying so (7, 10 and 16). [Then the loose ends were closed.](FINISH.md) None of the drafts was published.*
+> **This is Version 1, of 1 January 2027. The book is [here](../../../books/GRUT_V1.md)** ([PDF](../../../books/GRUT_V1.pdf)). *The numbers that GRUT foretells were frozen on 31 December 2026 in a draft called 1.0 and have not changed. A second draft, 1.0.1, put three things on the list of assumptions that the theory had used without saying so (7, 10 and 16). [Then the loose ends were closed.](FINISH.md) The drafts stood openly in the repository, but none was deposited on Zenodo.*
 >
 > *This is: one law, one beginning, a list of what it cannot say, and three numbers by which it can fail. It is a working theory with the known laws, and not a theory of everything. What comes later gets a new number, and says what has changed.*
 
