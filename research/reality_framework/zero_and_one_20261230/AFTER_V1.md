@@ -50,7 +50,7 @@
 
 > **By the rule written down before: the two halves are one theory.**
 
-**Corrected after the second check, still before it went into any book:** *the researcher has [attacked it](https://github.com/ryangrvr/TestingGRUT/blob/99cb7ee7c4c92d6091743dae8ee153c60175d2fe/research/synthesis_20270101/JOINED.md). The steps and turnings stand, and the three squares are now proven for the whole law. Three sentences of mine did not stand, and they are crossed out below.*
+**Corrected after the second check, still before it went into any book:** *the researcher has [attacked it](https://github.com/ryangrvr/TestingGRUT/blob/99cb7ee7c4c92d6091743dae8ee153c60175d2fe/research/synthesis_20270101/JOINED.md). The steps and turnings stand, and the three squares are now proven for the whole law. Three sentences of mine did not stand, and they are crossed out below.* **After a second reading three more were made exact:** *assumption 6, that a state stays, is asked of the inner changes only. No state of a place stays under all ten, and asked like the twelve only 3 of them would act, and there would be no gravity. If the size differs from place to place, what compares also holds the change of size. And it is not the dark matter that would carry a charge, but the dark waves that would act on charges.*
 
 ## How they hang together
 
@@ -86,9 +86,10 @@
 
 ## What it changes in the assumptions
 
-*They stay sixteen. Four are said differently:*
+*They stay sixteen. Five are said differently:*
 
 - **5** *says now that at the sixth look the tenth change has to be kept as well*
+- **6** *says now that it is asked of the inner changes only. Version 1 used it that way and did not say so*
 - **7** *is said once for everything that compares, and it says now that how large a place is, is not a fact*
 - **13** *says now that each place has its own tenth change, and that only its size may differ*
 - **16** *says now: every product of two left-overs that prefers no direction and needs no size. The sizes are compared by the lengthwise twist alone, and electricity and size do not mix*

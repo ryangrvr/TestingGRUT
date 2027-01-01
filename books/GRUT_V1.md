@@ -2,7 +2,7 @@
 title: "GRUT: How Everything Came to Be"
 subtitle: The Grand Responsive Universe Theory, Version 1
 author: D. Ryan Grover
-date: "31 December 2026 · DOI 10.5281/zenodo.25857351"
+date: "31 December 2026 · DOI 10.5281/zenodo.19803663"
 lang: en-US
 toc-depth: 2
 ---
@@ -572,7 +572,7 @@ Then we took $R^2$ alone and put a star in it. **Out came Einstein's space, exac
 
 So far it looks as if this were a second beginning: first the looks, and then a law of space. It is one thread.
 
-**What keeps the sign acts.** That gave us the twelve carriers. At the sixth look there is something new to keep: the tenth change, which gives places their size. So we ask once more. Of the fifteen ways to change a pair of facts, **ten keep the tenth change.** Six of them leave a place where it is, and four move it. **Those are the six turnings and the four steps.** We did not put them in. The sixth look brings them, with one time and three directions.
+**What keeps the sign acts.** That gave us the twelve carriers. At the sixth look there is something new to keep: the tenth change, which gives places their size. So we ask once more. This time it is not a state that has to stay, but only the tenth change itself. Of the fifteen ways to change a pair of facts, **ten keep the tenth change.** Six of them leave a place where it is, and four move it. **Those are the six turnings and the four steps.** We did not put them in. The sixth look brings them, with one time and three directions.
 
 **Nobody outside says how what is here belongs to what is there.** So these ten are compared from place to place, like the twelve. What is left over after a small circle is the turning of space and its twist, and nothing else.
 
@@ -582,9 +582,7 @@ So far it looks as if this were a second beginning: first the looks, and then a 
 
 And the Higgs relation? One can see it as a comparison too: not of two places, but of the two halves of matter at one place. Go over to the other half and back, and what is left over is the strength of the relation, times itself. It fits into the same squares. *This does not say how strong it is.*
 
-> **Everything that acts is one sentence: what is left over after a circle, times itself.** For the inner numbers it gives light and the other forces. For the places it gives gravity and the burst. For their sizes it gives the dark matter. For the two halves of matter it gives the Higgs relation.
-
-*The looks bring everything of which the law is made. The form of the law is still chosen: assumption 16 says how.*
+> **Everything that acts is one sentence: what is left over after a circle, times itself.** For the inner numbers it gives light and the other forces. For the places it gives gravity and the burst. For their sizes it gives the dark matter. For the two halves of matter it gives the Higgs relation. *The form of the law is still chosen: see assumption 16.*
 
 ### Einstein in GRUT
 
@@ -1285,7 +1283,7 @@ Conventions: $\hbar=c=k_B=1$, signature $(-,+,+,+)$, reduced Planck mass $M=2.43
 
 **A5.** What preserves that sign acts, and appears as a gauge generator. At the sixth doubling it must also preserve the tenth change.
 
-**A6.** One state is left exactly unchanged, as a vector and not only as a ray, by as many generators as possible.
+**A6.** One state is left exactly unchanged, as a vector and not only as a ray, by as many generators as possible. This is asked of the inner changes only. No state of a place is left unchanged by all ten that act on places.
 
 **A7.** Nothing comes from outside: no further parts, no units, no preferred slicing, and no external rule for how what is here belongs to what is there. Which size a place has is not a fact: the law is the same for every choice. What compares has a dynamics of its own, built from its curvature.
 
@@ -1369,15 +1367,15 @@ No external comparison of internal frames (A7) gives local gauge invariance. Wit
 
 The step to gravity needs no second starting point. The operators that commute with the nine changes and preserve the form of signature $(2,2)$ generate $su(2,2)$, of dimension 15. Those that also preserve the tenth change generate $so(4,1)$, of dimension 10 (Section [V.4.2](#f-v42)). By A5 these act. A place is a totally null two-plane. Its stabilizer in $so(4,1)$ is $so(3,1)$, and the remaining four generators $P_a$ move the place. With $\ell$ for the size of the tenth change, $$[M,P]\sim P,\qquad [P_a,P_b]=-\frac{1}{\ell^2}M_{ab},$$ and the invariant form of the algebra, restricted to the $P_a$, has signature $(-,+,+,+)$. It supplies the metric.
 
-A7 requires a connection for this algebra, $A=e^aP_a+\tfrac12\omega^{ab}M_{ab}$. It contains the tetrad and the Lorentz connection and nothing else. Its curvature is $$F=T^aP_a+\tfrac12\left(R^{ab}-\frac{1}{\ell^2}e^a\wedge e^b\right)M_{ab}.$$ Empty space, $F=0$, is the de Sitter space of Section [V.4.2](#f-v42). That tetrad and connection can be joined in this way is *known* (MacDowell and Mansouri [[43]](#sources)).
+A7 requires a connection for this algebra, $A=e^aP_a+\tfrac12\omega^{ab}M_{ab}$. It contains the tetrad and the Lorentz connection and no further field. Its curvature is $$F=T^aP_a+\tfrac12\left(R^{ab}-\frac{1}{\ell^2}e^a\wedge e^b\right)M_{ab}.$$ This is written for constant $\ell$. If $\ell(x)$ varies, $A$ also contains $-d\ln\ell$ times the dilation, which $\ell$ fixes, and $T^a$ is replaced by $T^a-d\ln\ell\wedge e^a$. Empty space, $F=0$, is the de Sitter space of Section [V.4.2](#f-v42). That tetrad and connection can be joined in this way is *known* (MacDowell and Mansouri [[43]](#sources)).
 
-**The size is no fact.** By A13 each place has its own $\ell(x)$, and the $P_a$ and $M_{ab}$ act on the place in the same way for every $\ell$. Calling a place by another length changes $(e^a,\ell)$ into $(\Omega e^a,\Omega\ell)$ and leaves $A$ unchanged. This freedom alone restricts nothing. What restricts the law is A7: it has to be the same for every choice of $\ell$, with $e^a$ and $\omega^{ab}$ as they are, so $\ell$ must not occur in it. $F$ contains $\ell$, but its parts $T^a$ and $R^{ab}$ do not, and the law is made of these. What remains is local Weyl invariance under $e^a\to\Omega e^a$ with $\omega^{ab}$ fixed. Of the three irreducible parts of the torsion only the trace then changes, by $v_\mu\to v_\mu+3\partial_\mu\ln\Omega$. So $v_\mu/3$ can serve as the connection for the size, and no field has to be added. (So could $v_\mu/3+c\,a_\mu$ with any $c$. A16 sets $c=0$.)
+**The size is no fact.** By A13 each place has its own $\ell(x)$, and the $P_a$ and $M_{ab}$ act on the place in the same way for every $\ell$. Calling a place by another length changes $(e^a,\ell)$ into $(\Omega e^a,\Omega\ell)$ and leaves $A$ unchanged up to a gauge transformation. This freedom alone restricts nothing. What restricts the law is A7: it has to be the same for every choice of $\ell$, with $e^a$ and $\omega^{ab}$ as they are, so $\ell$ must not occur in it. $F$ contains $\ell$, but its parts $T^a$ and $R^{ab}$ do not, and the law is made of these. What remains is local Weyl invariance under $e^a\to\Omega e^a$ with $\omega^{ab}$ fixed. Of the three irreducible parts of the torsion only the trace then changes, by $v_\mu\to v_\mu+3\partial_\mu\ln\Omega$. So $v_\mu/3$ can serve as the connection for the size, and no field has to be added. (So could $v_\mu/3+c\,a_\mu$ with any $c$. A16 sets $c=0$.)
 
 **What may be in the law.** By A16 a term for what compares is a product of two curvatures, and without $\ell$ it must have weight four. There are five invariants of the form $T\cdot T$, but they have weight two. There is none of the form $T\cdot R$, and ten are of the form $R\cdot R$. Terms such as $a^2R$ have three factors.
 
 **The Higgs relation as a connection.** The Higgs relation can be read as a comparison between the two halves of matter at one place. Going over and back gives $\Phi^2\propto|H|^2\,\mathbf 1$, because a tie by one step squares to a number. Its curvature has the two parts $D_\mu H$ and $|H|^2$, both of weight two, and $|H|^2$ can be multiplied with $R$ and $X$. That the Higgs field can be read in this way is *known* [[44]](#sources). The reading fixes none of the numbers $\eta$, $s$ and $\lambda$.
 
-**Electricity and size.** The product $B_{\mu\nu}W^{\mu\nu}$ of hypercharge and size is healthy and has weight four [[45]](#sources). A16 sets its coefficient to zero. The choice is stable: $|D_\mu H|^2$ contains no term $W^\mu B_\mu$, and because $W_\mu$ couples to a current that is even under charge conjugation and $B_\mu$ to an odd one, a loop of $H$ does not generate it. With a coefficient of order one the dark matter would carry a charge of order $g_W\sim10^{-39}$.
+**Electricity and size.** The product $B_{\mu\nu}W^{\mu\nu}$ of hypercharge and size is healthy and has weight four [[45]](#sources). A16 sets its coefficient to zero. The choice is stable: $|D_\mu H|^2$ contains no term $W^\mu B_\mu$, and because $W_\mu$ couples to a current that is even under charge conjugation and $B_\mu$ to an odd one, a loop of $H$ does not generate it. With a coefficient of order one the dark waves would act on electric charges with a relative strength of order $10^{-39}$.
 
 With all 15 generators the construction fails. The four additional ones add a term without derivatives to $R$, and its variation sets the first square in Eq. (2) to zero. The calculations are in `one_theory.py`, from the operators of the sixth doubling, and by other methods in `one_theory_check.py` and `check/joined.py`.
 
@@ -1565,7 +1563,7 @@ We went through all six scalar representations that couple $\nu_R$ to a member o
 | Mixing angles and phases                  |   8 | Spatial curvature radius |      1 |
 | Coupling $g_W$ (dark matter)              |   1 | **Total**                | **35** |
 
-: Table V.5. Numbers put in. The standard model with the same content needs 35, or 34 if the Planck mass is taken as the unit, as it is here.
+: Table V.5. Numbers put in. Two further coefficients are set to zero by A16. The standard model with the same content needs 35, or 34 if the Planck mass is taken as the unit, as it is here.
 
 ## V.11 Forms that were refuted {#f-v11}
 
@@ -1716,11 +1714,9 @@ A first version should say what it can carry, and leave the door open where it e
 
 ### 3. What would test the looks?
 
-**What we know.** The looks bring everything of which the law is made: the twelve carriers, the steps and turnings, the free size, and the Higgs relation. But the three numbers that we foretell follow from the law and from the known matter. Someone who put both in by hand would get the same numbers.
+**What we know.** The looks bring everything of which the law is made. But the three numbers that we foretell follow from the law and the known matter alone. Someone who put both in by hand would get the same. And what the looks forbid, a second weak force, mirror matter, a thirteenth carrier, others do not expect either.
 
-**What has been tried.** The looks forbid some things: a second weak force, mirror matter, a thirteenth carrier. None has been seen. But others do not expect them either.
-
-**What would close it.** A number that follows from the looks and that nobody gets without them. The best place to look is where the two kinds of comparison meet, the twelve and the ten. They come from the same parts, and so far nothing says how strong one is against the other.
+**What would close it.** A number that follows from the looks and that nobody gets without them. The best place to look is where the two kinds of comparison meet, the twelve and the ten. So far nothing says how strong one is against the other.
 
 ### 4. Why does one state stay exactly the same?
 
@@ -1748,7 +1744,7 @@ The laws give the chances. Nothing in them says what will happen in a single cas
 
 These need no new idea, only work:
 
-- **The Higgs relation and the top quark.** Our grid has the swing, the Higgs relation and the carriers of the weak force. The top quark is in it only as a loss, and the time between the shaking and the heat is not in it. With both, the range for the neutrinos could become narrower
+- **The Higgs relation and the top quark.** On our grid the top quark is only a loss, and the time between the shaking and the heat is missing. With both, the range for the neutrinos could become narrower
 - **Whether the clumps of dark matter last.** Near the middle of a galaxy, stars pull them apart. If one knew how many are left, one could look for them
 - **The weight of the dark thing.** Two calculations of our own differ by a fifth
 
@@ -1798,7 +1794,7 @@ A theory that is changed each time it meets a new number can never be wrong, and
 3. It acts on itself: after = change × before.
 4. It tells itself from its opposite, everywhere in the same way.
 5. What keeps the sign acts. At the sixth look it must keep the tenth change as well. *(That the sum of the signs counts when things meet, follows from 7 and 16. Whirls change that sum. What is kept without any exception is the difference between quark-like and electron-like things.)*
-6. Something stays exactly the same, also when it is compared with itself, under as many carriers as possible.
+6. Something stays exactly the same, also when it is compared with itself, under as many of the inner carriers as possible.
 7. Nothing comes from outside: no other parts, no yardstick, nobody who says what "now" is, and nobody who says how what is here belongs to what is there. How large a place is, is not a fact either: the law is the same for every size. What compares has a law of its own. For the yardstick this is said of the law before quantum theory corrects it.
 
 **From known physics**
@@ -1833,6 +1829,8 @@ The balance between matter and room is not in this list. It leads to the same la
 | How warm the world is today | 1 |
 | How large the whole is | 1 |
 | **Together** | **35** |
+
+Two more numbers would be possible and are set to zero by assumption 16: how strongly electricity and size mix, and how much of the sideways twist compares the sizes.
 
 The usual theory needs 35, and 34 if one takes the strength of gravity as the unit there too, as we do. So GRUT needs one more. In return it says how strong the long ripples are, how many kinds of neutrinos one seems to count, how hot the world became, and what dark matter is. The usual theory often leaves out the size of the whole, by taking space to be flat and endless.
 
@@ -1920,7 +1918,7 @@ Every number that we have calculated comes from a short program that anyone can 
 
 [All of it in one place][p17]
 
-This book and its programs have the DOI [10.5281/zenodo.25857351](https://doi.org/10.5281/zenodo.25857351). The newest version, and everything that was published under the name GRUT before, is at [10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663). Earlier forms of GRUT rest on other foundations. This book does not use them, and what was found about them there still holds.
+This book and its programs are at [10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663), together with everything that was published under the name GRUT before. This address always leads to the newest version. Earlier forms of GRUT rest on other foundations. This book does not use them, and what was found about them there still holds.
 
 **How it was made.** The research is directed by the author. AI systems did the calculations, the programs, the drafts and the mutual review under this direction, and the exchange is public. The reviewer named in Part IV refuted and corrected many steps on the way, but has not read this version as a whole. No one from outside has peer-reviewed this work. The book may be used by anyone who names it (CC BY 4.0).
 
