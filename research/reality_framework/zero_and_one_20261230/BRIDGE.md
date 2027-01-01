@@ -93,7 +93,7 @@ Let the changes stir the sixteen for as long as they like. What can still be unu
 
 | A world that can hold | What becomes of it |
 |---|---|
-| fewer than about **3 × 10¹¹** questions | **It falls back together.** *It grows by half at most, and then it is gone* |
+| fewer than about **3 × 10¹¹** questions | **It falls back together.** *It grows a little, and then it is gone* |
 | between 3 × 10¹¹ and 2 to 3 × 10¹² | **A long burst,** up to 173, 232 or 326 steps for e = 75, 100 or 140. *These last* |
 | more | It begins too near to rest. A short burst or none, and it falls back |
 
