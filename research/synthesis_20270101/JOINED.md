@@ -73,3 +73,22 @@ That is one half of assumption 6: *that there is such a state, and that it stays
 **1. A size that differs from place to place.** V.6.1 says that each place has its own ℓ(x), and that what compares holds the step and the turning and nothing else. *With the step and the turning alone, a tenth change whose size differs from place to place is not kept.* It needs −d ln ℓ times the change of size. That is nothing new, because ℓ fixes it. But then the left-over in the steps is Tᵃ − d ln ℓ ∧ eᵃ, and not Tᵃ. The formula in the draft is right for a constant ℓ. *The conclusion does not change.*
 
 **2. "What has to stay decides what acts" is one demand for structures, and a second one for the state.** At the fourth look the sign has to stay, and that is a structure: fifteen. Then assumption 6 asks that a *state* stays: twelve. At the sixth look the tenth change has to stay, and that is a structure again: ten. **But no state of a place stays under all ten. Asked like the twelve, only three would act, and there would be no gravity.** So assumption 5 is the same demand at both looks, and assumption 6 holds for the inner changes only. *Version 1 used it that way, but did not say so.*
+
+---
+
+# Main review
+
+*The owner, 1 January 2027: "You are the main reviewer."* State [`f574ae0d`](https://github.com/ryangrvr/TestingGRUT/tree/f574ae0d235a0e585e3df3ce318c97893ceb4d8f). **Accepted.**
+
+*Until now I had taken steps 1 to 6 of the builder's argument from his programs. I calculated them afresh, from the doubling rule alone:* [from_the_looks.py](from_the_looks.py), [what it printed](from_the_looks.txt).
+
+| | |
+|---|---|
+| The nine changes exclude each other, and one after the other they give one *i*. The tenth turns all nine and the *i* round | Right |
+| 15 go along with the nine and keep "inside minus outside". 10 of them keep the tenth change | Right |
+| **The ten are those of a space that grows** (six that turn, four that run), and not of one that shrinks (four and six) | Right. *It could have come out the other way. The sign is not put in* |
+| Twelve places at random: 4 steps and 6 turnings each time, one time and three directions | Right |
+| Two sideways steps there and back turn as on a ball | Right |
+| All 45 inner changes keep the tenth change and go along with all fifteen | Right. *So the twelve carriers are not touched by the new sentence in assumption 5* |
+
+**One thing has to be said about this review: it is not independent.** I found the two squares and wrote most of Part V. So I have reviewed a theory of which a part is mine.
