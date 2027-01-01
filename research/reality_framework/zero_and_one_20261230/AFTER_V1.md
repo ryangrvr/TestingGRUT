@@ -100,6 +100,19 @@
 
 **A second review** *says that Version 1 is another theory than the [record line](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), which wanted to get space and time from local records, and that the two should not be merged.* **That is right.** *Version 1 does not solve the open questions of that line.* The review asks one thing for later: **can the common i of the fourth look be the phase between two records, without being assumed?** Then the two lines would meet. *Nothing is calculated.*
 
+## What the two reviews of the joined form changed
+
+*1 January 2027.* The researcher, who is the main reviewer now, [calculated steps 1 to 6 afresh](https://github.com/ryangrvr/TestingGRUT/blob/509e601dbd370e40e7202d8b3396c84d94651490/research/synthesis_20270101/from_the_looks.py) without our programs and found them right. Then they named [twelve places](https://github.com/ryangrvr/TestingGRUT/issues/36#issuecomment-8275727862) in the older chapters that no longer fitted. All twelve are in. **A second AI system reviewed the argument as well.** Its points:
+
+| What it says | What I do with it |
+|---|---|
+| To keep the tenth change is a demand of its own, and not part of "what keeps the sign acts" | **Right.** Assumption 5 has two clauses now, and it says that the second does not follow from the first |
+| "How large a place is, is not a fact" is a demand of its own | **Right.** It is clause (c) of assumption 7 now. *It is not new: the first Version 1 already had "no external rule for comparing units of length at different places". But it did not say that this is a demand of its own.* The list says now that several assumptions have more than one clause, so that sixteen does not tell how much is assumed |
+| With MacDowell and Mansouri the size is fixed | **Right,** and the book says so |
+| "The looks bring everything, and the form is chosen" is slightly too strong | **Right.** *They bring the parts. What gives the form is named now: products of two, no size, no negative direction, and two numbers set to zero* |
+| Electricity × size could change how empty space grows, and so the measured curvature counts against setting it to zero | **Not so.** [I have calculated it.](mixing_check.txt) Its effect on gravity has no trace, so it is never like a constant of empty space. In a world that is the same everywhere it is zero. And seen in the mirror it stays the same. *That the curvature leans against us stays true, but it has nothing to do with this number* |
+
+
 ## A number that meant nothing
 
 *Found when the programs ran on another set-up, before the release.* `one_theory.py` printed how much two steps there and back turn if the tenth change has another size: 4.24 times here, and 1.08 times there, for the same case. **The number meant nothing,** because I had measured the size in a way that differs from place to place. *No page, no book and no check had used it.* Measured rightly it is [exactly 1/size²](one_theory.txt), in both set-ups. **So the sentence "only the size is different" is tested now. Before, it only looked tested.**
