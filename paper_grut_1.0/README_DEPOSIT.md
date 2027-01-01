@@ -23,6 +23,6 @@ cd ../../independent_checks && python algebra.py && python squares.py && python 
 
 - A working theory on known laws. **Not** a complete theory of everything
 - **Nothing specific to GRUT has been confirmed by measurement**
-- It can fail: kinds of neutrinos 3.07 to 3.13, and the ripples tied to the tilt. It requires constant dark energy, which recent surveys disfavor at 2.7 to 3.2 sigma, and closed space, against which they lean by about 2 sigma
+- It can fail: kinds of neutrinos 3.07 to 3.13, and the ripples tied to the tilt. It requires constant dark energy, which recent surveys disfavor at 2.7 to 3.5 sigma, and closed space, against which they lean by about 2 sigma
 - **With its present content it leaves no matter over, so a piece is missing.** Three families and 35 numbers are put in
 - No external peer review. AI systems calculated, programmed, drafted and reviewed under the author's direction

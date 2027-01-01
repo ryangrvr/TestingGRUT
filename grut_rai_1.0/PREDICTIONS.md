@@ -24,7 +24,7 @@
 
 | | How it stands |
 |---|---|
-| **A growth of empty space that changes** | **Under pressure.** 2.7 sigma with the oldest light, 3.2 with exploding stars ([DESI, 2026](https://arxiv.org/abs/2607.27410)), 3.0 ([DES, 2026](https://arxiv.org/abs/2605.27221)) |
+| **A growth of empty space that changes** | **Under pressure.** 2.7 sigma with the oldest light, 3.0 to 3.5 with exploding stars ([DESI, 2026](https://arxiv.org/abs/2607.27410)), 3.0 ([DES, 2026](https://arxiv.org/abs/2605.27221)) |
 | **All neutrinos together lighter than 0.059 electron volts** | **Under pressure.** With a constant growth [the sky says](https://arxiv.org/abs/2503.14744) less than 0.064, or less than 0.053 if one counts more strictly. *The usual theory with a constant growth has the same trouble, and the two points hang together* |
 | **Space bent like a saddle** | **Under pressure.** 1.7 sigma in our own test, 2.0 to 2.2 [in the newest survey](https://arxiv.org/abs/2607.27410) |
 | **A neutrino that is its own opposite** | Not seen |
