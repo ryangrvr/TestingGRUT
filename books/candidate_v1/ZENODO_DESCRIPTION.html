@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GRUT Version 1: description for Zenodo</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:46rem;margin:0 auto;padding:1.2rem;color:#1d2726;background:#fff}button{font:inherit;font-weight:600;padding:.6rem 1.1rem;border:0;border-radius:8px;background:#193c3b;color:#fff;cursor:pointer}.bar{position:sticky;top:0;background:#fff;padding:.6rem 0;border-bottom:1px solid #cfd8d5;margin-bottom:1rem}h3{margin:1.5em 0 .4em}li{margin:.3em 0}#m{margin-left:.8rem}</style></head><body><div class="bar"><button id="b">Copy the description</button><span id="m"></span></div><div id="d"><p><strong>How much of the known world follows if there is only one thing, and it is related to nothing but itself?</strong> GRUT, the Grand Responsive Universe Theory, takes that question as its starting point. This book follows it from the first step to the present day. It shows which parts of physics come out, which had to be assumed, which numbers were put in, and how the theory can be proven wrong.</p>
+<h3>What you will find in the book</h3>
+<p>81 pages in six parts. Parts I to IV are written in plain language for any curious reader. Part V is for physicists who want to check every step.</p>
+<ul>
+<li><strong>Part I. What there is.</strong> How one self-related thing, doubled step by step, leads to a family of matter particles, three forces, spin, time and space</li>
+<li><strong>Part II. How it works together.</strong> The laws of motion, forces, mass and gravity, and how a possibility becomes a fact</li>
+<li><strong>Part III. How it developed.</strong> The history of the universe: the beginning, the first heat, protons, atoms, stars, and today</li>
+<li><strong>Part IV. Does it model reality?</strong> Three tests against measurements, a list of what is missing, and a list of findings that would refute the theory</li>
+<li><strong>Part V. The theory in formulas.</strong> Assumptions, action, derivations, predictions and methods in standard notation, with a dictionary between both languages</li>
+<li><strong>Part VI. How it can grow.</strong> The open questions, what was tried and failed, what would settle each one, and the rules by which the theory may change</li>
+<li><strong>In the back:</strong> all 16 assumptions, all 35 numbers that are put in, a list of what we got wrong on the way, answers to the exercises, and 50 sources</li>
+</ul>
+<h3>Key points</h3>
+<ul>
+<li><strong>Matter and forces from one idea.</strong> With sixteen named assumptions, the construction leads to one family of the Standard Model with its charges, the Higgs field, and exactly twelve force carriers</li>
+<li><strong>One sentence for everything that acts.</strong> What is left over after a small circle, times itself. It gives light and the other forces, gravity, the beginning, the dark matter and the Higgs field. The form of this law is assumed, and the book says how</li>
+<li><strong>Gravity without a built-in constant.</strong> If each place may choose its own unit of length, gravity and the Higgs field can be written as two squares. Einstein's gravity comes out, and the world sets its own scale</li>
+<li><strong>One origin for the beginning and for dark matter.</strong> The twist of space (torsion) drives inflation, and it also supplies a dark matter candidate that acts only through gravity</li>
+<li><strong>Three linked numbers that can fail.</strong> With two numbers chosen, the theory gives an effective number of neutrinos N_eff = 3.07 to 3.13 (3.08 to 3.13 at the measured mass of the top quark), a scalar tilt n_s between 0.963 and 0.975, and a tensor-to-scalar ratio r tied to that tilt (r = 0.0048 at n_s = 0.9705, within 0.0003). They were written down on 31 December 2026</li>
+<li><strong>It fits the sky about as well as the standard theory.</strong> The misfit to the Planck cosmic microwave background data and the DESI galaxy distances is 600.1, against 600.0, with six numbers adjusted in both</li>
+<li><strong>Clear ways to be wrong.</strong> Among them: dark energy that changes, neutrinos that are their own antiparticles, dark matter seen in a detector, or a second weak force</li>
+</ul>
+<h3>Where it stands, said plainly</h3>
+<ul>
+<li>This is a working theory built on known laws. It is not a finished theory of everything</li>
+<li>Nothing specific to GRUT has been confirmed by measurement</li>
+<li>Some measurements lean against it: N_eff by 1.1 to 2 sigma, constant dark energy by 2.7 to 3.5 sigma, and closed space by about 2 sigma. There is also almost no room left for the masses of the neutrinos</li>
+<li>It does not explain why there are three families of matter, or the values of its 35 numbers</li>
+<li>With its present parts no matter would be left over after the beginning, so a piece is missing</li>
+<li>The three numbers that it foretells follow from its law and the known matter. They do not test how the theory arrives at either</li>
+<li>It has had no external peer review</li>
+</ul>
+<h3>About GRUT-RAI</h3>
+<p>GRUT is a long-term research program on the path toward a theory of everything, directed by D. Ryan Grover. <strong><a href="https://github.com/ryangrvr/GRUT-RAI">GRUT-RAI</a> is its public home:</strong> the book, the theory and every program, free to read, run and check. Earlier forms, including the ones that failed, are retired and can still be looked up there. The workshop, with every step and wrong turn that led to this version, is open in <a href="https://github.com/ryangrvr/TestingGRUT">TestingGRUT</a>.</p>
+<p>The program works by a few rules. For the main tests, what would count as failure was written down before the calculation. A number that was foretold is never changed afterwards. Mistakes stay visible. AI systems did the calculations, programming, drafting and mutual review under the author's direction.</p>
+<h3>What is in the files</h3>
+<ul>
+<li><strong>GRUT_V1_book.pdf:</strong> the book. Start here</li>
+<li><strong>GRUT_V1_theory_and_programs.zip:</strong> the theory in short, the predictions, the source of the book, all programs with their results, and the separately written programs of a second check within the project. One command, <code>python whole.py</code>, tests 34 links of the theory in about a minute. It then feeds itself 784 wrong values and has to notice every one</li>
+</ul>
+<h3>Earlier versions</h3>
+<p>Earlier forms of GRUT in this record, such as "Working Theory v1-R2", rest on other foundations. This version replaces them as the current form of the theory. What was found about them still holds for them.</p>
+</div><script>document.getElementById('b').onclick=()=>{const s=getSelection(),r=document.createRange();r.selectNodeContents(document.getElementById('d'));s.removeAllRanges();s.addRange(r);const ok=document.execCommand('copy');document.getElementById('m').textContent=ok?'Copied. Paste it into the description field on Zenodo.':'Selected. Press Ctrl+C or Cmd+C.'}</script></body></html>
