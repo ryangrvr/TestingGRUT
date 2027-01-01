@@ -1,6 +1,6 @@
 # Zero and one: GRUT as it now stands
 
-> **New, 31 December 2026: [the book, GRUT Version 1.](../../../books/GRUT_V1.md)** *One story, then the theory in formulas, then how it can grow.* **[The loose ends are closed:](FINISH.md)** the carriers of the weak force are on the grid and the edge stays; 2 of 30 equally simple sentences give our world; the clumps weigh about a tenth of the earth.
+> **New, 31 December 2026: [the book, GRUT Version 1.](../../../books/GRUT_V1.md)** *One story, then the theory in formulas, then how it can grow.* **[The loose ends are closed:](FINISH.md)** the carriers of the weak force are on the grid and the edge stays; 2 of 30 equally simple sentences give our world; the clumps weigh about a tenth of the earth. **[What comes after it](AFTER_V1.md)**
 
 30 December 2026. *A new form, on a branch of its own. The [older form](../grut_reciprocal_record_20261215/on_paper/WHERE_THIS_FORM_ENDS.md), with a world made of cells, is closed.* This page says what the theory is, what follows, what was added, and how it can fail. Each step is marked.
 
