@@ -35,4 +35,58 @@
 
 **If all four hold, assumption 7 is used only once, for everything, and the two halves are one theory.** *If it fails, the book has to say that they are two.* Others know the mathematics for it: what compares such pairs from place to place has been studied for a long time. I have not calculated anything yet.
 
+---
+
+*Everything below was written after the calculation.* Programs: [one_theory.py](one_theory.py) from our own 64 parts ([what it printed](one_theory.txt)), and [one_theory_check.py](one_theory_check.py) by another way, with symbols and without the 64 parts ([what it printed](one_theory_check.txt)). *Both say the same.*
+
+## The verdict
+
+| | | |
+|---|---|---|
+| **1** | What compares places brings the step, the turning, and the twist as what compares the yardsticks | **Holds.** *Exactly four steps and six turnings. The twist is what is left over in the steps* |
+| **2** | Nothing else is left | **Holds,** *if what compares has to keep the tenth change. If it does not have to, 20 more numbers at each place come in, and it fails* |
+| **3** | The same three squares | **Holds,** *and it says more than before: why the twist by itself is not in the law* |
+| **4** | The Higgs relation is in the squares | **Holds,** *if one sees the Higgs relation as what it is with us: a comparison between the two halves of matter* |
+
+> **By the rule written down before: the two halves are one theory.**
+
+## How they hang together
+
+**1. What keeps the sign acts.** *That is how the looks give the twelve carriers.* At the sixth look there is something new to keep: the tenth change, which gives places their size. **So we ask the same question once more: what keeps the tenth change?** *Ten of fifteen do.* Six of them leave a place where it is, and four move it. **Those are the six turnings and the four steps.** Even how far a step goes does not have to be put in: *the four steps have a measure of their own, with one time and three directions.*
+
+**2. Nobody outside says how what is here belongs to what is there.** So these ten have to be compared from place to place, just like the twelve. *In the second half we had put in step and turning one by one. Now they are one comparison.* What is left over after a small circle is in the steps just the twist, and in the turnings just the turning of space, less step times step divided by the size squared. **Nothing else.**
+
+**3. And nobody says how large the tenth change is here and there.** *For every size the place, the step and the turnings are the same. Only how strongly empty space bends is different.* So the size is free at each place. Take another one, and the lengthwise part of the twist changes by exactly that, and no other part of it does. **There is what compares the yardsticks. It did not have to be added.**
+
+**4. The law is what is left over, times itself.** *That is how it was for the twelve.* Now it has to do without a size.
+
+| Two left-overs | Ways that prefer no direction | Without a size? |
+|---|---:|---|
+| Twist × twist | 5 | **No.** *They would need 1 / size²* |
+| Twist × turning | 0 | |
+| Turning × turning | 10 | **Yes.** *Three of them have no form of motion with a negative direction* |
+
+**Until now we had to assume that the twist is not in the law by itself. Now it follows.** That was part of assumption 16.
+
+**5. The Higgs relation compares as well:** not one place with another, but one half of matter with the other, at the same place. *Go over to the other half and back. What is left over is a plain number, the size of the relation squared.* It has the same power of a length as the turning. **So it belongs into the same squares,** and one gets three squares of the turning, two products with the relation, and the relation times itself. *That makes six numbers. They are just the six that the two squares have.*
+
+> **Every piece of the law is now the same sentence:** *what is left over after a circle, times itself.* For the twelve inner changes it gives light and the other forces. For the ten changes of place it gives gravity, the burst and the dark matter. For the two halves of matter it gives the Higgs relation.
+
+## What can be said against it
+
+- **The set of ten was the third that I looked at.** *With all fifteen it fails: the four extra kinds add a piece to the turning that has no motion of its own, and it makes the first square zero, and gravity with it. With eleven, the ten and the change of size, there is a second thing that compares yardsticks, and the dark thing gets no weight.* The ten are not picked because they work, though: they have stood in the [sixth look](PLACES.md) from the beginning, and "what keeps it acts" is our assumption 5. **But it is fair to say that I knew where I wanted to go**
+- **That the Higgs relation compares is a way to see it.** *It fits what we said of it from the start, that by it the two halves know that they are the same. Others have [the same thought](https://arxiv.org/abs/hep-th/9606001) in another form*
+- **One more product is possible, and Version 1 does not mention it: electric × size.** *If it were there, the dark matter would feel electric charge a little, and a detector could see it. [Others know it.](https://arxiv.org/abs/2104.15118)* It drops out if a product is taken over all parts, for then the sum of all charges stands in front of it, and that is zero. **That is a condition on what a product is, and it has to be on the list.** *Without it there is one more number*
+- **One could mix the sideways part of the twist into what compares the yardsticks.** *It does not change with the size, so it compares nothing. I leave it out*
+- **None of the three numbers that we foretell changes, and they still do not test the looks.** *They need the known matter and the law, and not the way there. What is new is that the way there is one*
+- **That step and turning can be one comparison has been known since the seventies,** [and it is well understood](https://arxiv.org/abs/gr-qc/0611154). *Ours is that the ten come from the looks, and that the free size makes the law of the two squares out of it*
+
+## What it changes in the assumptions
+
+*They stay sixteen. Three are said differently:*
+
+- **7** *is used once for everything that compares, and no longer three times for three different things*
+- **13** *says now that each place has its own tenth change, and that only its size may differ*
+- **16** *no longer has to say how the twist may come in. In its place it says what a product is: taken over all parts*
+
 **B/C stands, with zero confirmed novel predictions.**
