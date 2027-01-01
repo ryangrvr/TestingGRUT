@@ -550,7 +550,7 @@ We demanded this balance at every place and for everyone who passes by, and noth
 
 One sentence has carried this book furthest: nobody outside says how what is here belongs to what is there. For the inner numbers it gave us the forces. For the facts it gave us gravity. **It must hold for the yardstick too.** Each place may choose its own, and something has to compare them.
 
-Two things follow. First, no number that needs a yardstick may be in the law: not the strength of gravity, and not how fast empty space grows. Second, what compares has a law of its own, the same one that every force has: what is left over after a small circle, times itself. For the turning that is $R^2$. We went through all other squares of this kind. Only the turning seen in the mirror, $X^2$, and the mixed piece $RX$ have a form of motion without a negative direction. Others are known that are harmless for small waves, but not for all.
+Two things follow. First, no number that needs a yardstick may be in the law: not the strength of gravity, and not how fast empty space grows. Second, what compares has a law of its own, the same one that every force has: what is left over after a small circle, times itself. For the turning that is $R^2$. We went through all other squares of this kind. Only the turning seen in the mirror, $X^2$, and the mixed piece $RX$ have a form of motion without a negative direction. That can be proven. Others are known that are harmless for small waves, but not for all.
 
 And what compares the yardsticks? We first added a new part for it. It was there already. The turning can differ from what the steps alone would give. This difference is called **twist**. If one changes the yardstick, the lengthwise part of the twist changes in just the way that is needed.
 
@@ -1104,7 +1104,7 @@ The slant that fits best with GRUT's number of neutrinos is 0.972 ± 0.003, and 
 
 **GRUT and the usual theory do equally well here.** The strength and the slant of the pattern and the amount of dark matter were adjusted for both. In GRUT they are three numbers of the law: two in the squares, and the weight of the dark thing.
 
-**Then we asked for the shape of space.** GRUT needs a ball. If the bend is left free, the measurements give 0.0022 ± 0.0013, where a ball would have to be below zero. That is 1.7 sigma on the wrong side. The [surveyors themselves][s15] find 0.0021 ± 0.0011, which is 1.9. Less than 2 we count as standing. So the ball stands, but the measurements lean the other way.
+**Then we asked for the shape of space.** GRUT needs a ball. If the bend is left free, the measurements give 0.0022 ± 0.0013, where a ball would have to be below zero. That is 1.7 sigma on the wrong side. The surveyors themselves find [2.0 to 2.2 sigma][s32]. From 2 on we say that a statement is in danger. So the ball is in danger, though not refuted.
 
 ### What these tests show
 
@@ -1134,9 +1134,9 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 |---|---|
 | **Long ripples in space do not go with the slant:** 0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003 *(this concerns the beginning)* | Not measured yet. Below 0.034 |
 | **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off. The lower number is where our calculation ends, and not a wall. Light and the top quark are not in it yet, and with them it might go down to 3.05 |
-| **The growth of empty space changes** | **At the edge.** There are hints of it, 2.4 sigma in our own test and [2.7 to 3.5][s32] for the surveyors, depending on what is included |
+| **The growth of empty space changes** | **At the edge.** There are hints of it, 2.4 sigma in our own test and [2.7 to 3.2][s32] for the surveyors, depending on what is included |
 | **All neutrinos together weigh less than 0.059 electron volts.** From how they turn into each other one knows that it must be at least that much, and with a constant growth of empty space the sky can weigh them | **At the edge.** [Measured][s31] is less than 0.064, and less than 0.053 if one counts more carefully |
-| **Space is bent like a saddle and not like a ball** | **It stands,** but the measurements lean that way, by 1.7 to 1.9 sigma |
+| **Space is bent like a saddle and not like a ball** | **In danger.** The measurements lean that way, by 1.7 sigma in our own test and by [2.0 to 2.2][s32] for the surveyors |
 | **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma. It is not confirmed |
 | A neutrino is its own opposite | [Not seen][s8] in more than 10²⁶ years |
 | Four neutrons decay together without neutrinos | Not seen |
@@ -1360,7 +1360,6 @@ Every number that we have calculated comes from a short program that anyone can 
 [s11]: https://arxiv.org/abs/1904.03536
 [s13]: https://arxiv.org/abs/1812.08235
 [s14]: https://arxiv.org/abs/1203.3551
-[s15]: https://arxiv.org/abs/2607.27410
 [s18]: https://arxiv.org/abs/2005.03799
 [s19]: https://arxiv.org/abs/hep-ph/9907562
 [s20]: https://arxiv.org/abs/0903.1615

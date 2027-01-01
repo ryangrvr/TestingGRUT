@@ -60,9 +60,11 @@
 |---|---:|---:|
 | Growth of the lumps | 317 and 461 times | **171 and 240 times** |
 | Clumps, on paper | 1.4 and 3.3 · 10⁻⁶ suns | **4.4 and 7.8 · 10⁻⁷ suns** |
-| Clumps, with bodies on a grid | 1.3 and 2.4 · 10⁻⁶ suns | **7.5 · 10⁻⁷ suns** |
+| Clumps, with bodies on a grid: the heavier half of them weighs more than | 4.7 and 9.9 · 10⁻⁷ suns | **2.1 and 3.1 · 10⁻⁷ suns** |
 
-**If all matter falls, I get the published numbers back.** *So the calculation is right.* **But ordinary matter does not fall at these sizes.** At first the light holds it, and later its own pressure does. *It makes up a sixth of all matter, and without its pull the lumps grow only half as much.* **So the clumps are about a fifth as heavy as the Earth, twice as heavy as Mars.** That is not in the published sum
+*(The bodies scatter more than the sum on paper, for a few heavy clumps hold much of the mass. But there too the clumps are two to three times lighter if only the dark matter falls.)*
+
+**If all matter falls, I get the published numbers back on paper.** *So the calculation is right.* **But ordinary matter does not fall at these sizes.** At first the light holds it, and later its own pressure does. *It makes up a sixth of all matter, and without its pull the lumps grow only half as much.* **So the clumps are about a fifth as heavy as the Earth, twice as heavy as Mars.** That is not in the published sum
 
 ## 7. Can one see it?
 

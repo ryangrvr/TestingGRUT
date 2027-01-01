@@ -33,3 +33,23 @@ all matter falls, nothing torn apart (as they have it)   z_f = 2: unevenness at 
 only the dark falls, stars tear apart                    z_f = 0: unevenness at 10, 100, 1000, 10000 AU: 2.8e-04 2.9e-04 2.3e-04 1.5e-04 ; largest 3.0e-04 ; left whole 0.24 ; became firm at about z = 9
 only the dark falls, stars tear apart                    z_f = 1: unevenness at 10, 100, 1000, 10000 AU: 3.1e-04 3.1e-04 2.5e-04 1.6e-04 ; largest 3.2e-04 ; left whole 0.28 ; became firm at about z = 11
 only the dark falls, stars tear apart                    z_f = 2: unevenness at 10, 100, 1000, 10000 AU: 3.7e-04 3.8e-04 3.0e-04 2.0e-04 ; largest 3.9e-04 ; left whole 0.42 ; became firm at about z = 14
+
+# python clumps_halos.py 96 2
+weight 1.93e-09 eV ; dark matter in a cube of one wave 9.28e-10 suns ; unevenness: largest 0.145 at 2.5 k*, long waves 0.606 (k/k*)^3
+light and matter weigh the same at 1+z = 3372 ; only 0.843 of all matter falls. Growth of long waves up to 1+z = 31, 16, 11: all matter falls [164. 317. 461.], only the dark [ 95. 171. 240.]
+   on paper, all matter falls    : most mass in clumps of 3.3e-07 1.4e-06 3.3e-06 suns at z = 30, 15, 10
+   on paper, only the dark falls : most mass in clumps of 1.1e-07 4.4e-07 7.8e-07 suns at z = 30, 15, 10
+   bodies, all matter falls     z = 30:  2022 clumps with 67 in 100 of the dark matter ; half of it in clumps heavier than 1.8e-07 suns = 0.06 Earths ; most common (by mass) about 4.2e-07   (78 s)
+   bodies, all matter falls     z = 15:  1325 clumps with 71 in 100 of the dark matter ; half of it in clumps heavier than 4.7e-07 suns = 0.16 Earths ; most common (by mass) about 1.3e-06   (78 s)
+   bodies, all matter falls     z = 10:  1019 clumps with 73 in 100 of the dark matter ; half of it in clumps heavier than 9.9e-07 suns = 0.33 Earths ; most common (by mass) about 7.5e-06   (78 s)
+   bodies, only the dark falls  z = 30:  2658 clumps with 60 in 100 of the dark matter ; half of it in clumps heavier than 8.3e-08 suns = 0.03 Earths ; most common (by mass) about 1.3e-07   (141 s)
+   bodies, only the dark falls  z = 15:  1965 clumps with 69 in 100 of the dark matter ; half of it in clumps heavier than 2.1e-07 suns = 0.07 Earths ; most common (by mass) about 4.2e-07   (141 s)
+   bodies, only the dark falls  z = 10:  1573 clumps with 72 in 100 of the dark matter ; half of it in clumps heavier than 3.1e-07 suns = 0.10 Earths ; most common (by mass) about 1.3e-06   (141 s)
+
+# python clumps_weight.py, second part
+2. slant 0.9629, ripples 0.0039: weight 2.656e-09 eV ; starts to swing at 1.49 GeV ; most of it in waves of 6.29e+12 km today, that left the edge 31.6 steps before the end
+2. slant 0.9683, ripples 0.0045: weight 2.171e-09 eV ; starts to swing at 1.35 GeV ; most of it in waves of 6.95e+12 km today, that left the edge 31.8 steps before the end
+2. slant 0.9706, ripples 0.0048: weight 1.992e-09 eV ; starts to swing at 1.29 GeV ; most of it in waves of 7.25e+12 km today, that left the edge 31.9 steps before the end
+2. slant 0.9715, ripples 0.0049: weight 1.926e-09 eV ; starts to swing at 1.27 GeV ; most of it in waves of 7.37e+12 km today, that left the edge 31.9 steps before the end
+2. slant 0.9728, ripples 0.0051: weight 1.834e-09 eV ; starts to swing at 1.24 GeV ; most of it in waves of 7.55e+12 km today, that left the edge 31.9 steps before the end
+2. slant 0.9748, ripples 0.0054: weight 1.705e-09 eV ; starts to swing at 1.20 GeV ; most of it in waves of 7.83e+12 km today, that left the edge 32.0 steps before the end

@@ -56,7 +56,7 @@
 | 13 | [The sixth look means places:](PLACES.md#6-what-must-be-said-against-it) there are readings that can all be made together. *Now with [three](ENDLESS.md#6-why-three-directions) [reasons](RECORDS.md#5-steps-there-and-back) why the sixth and no other* |
 | 14 | [At a place is what is made of its two facts](MIRROR.md#3-what-the-other-two-numbers-are) |
 | 15 | *New:* [the order in which a fact is multiplied does not matter](ENDLESS.md#10-what-must-be-said-against-it) |
-| 16 | **The law has the simplest form:** *only products of what is there, and [no form of motion with a negative direction.](YARDSTICK.md#4-the-law) **The twist comes in only through the circles and through comparing yardsticks, and for that it has a law of its own, W².** Without this sentence [more pieces](https://arxiv.org/abs/2406.11956) would be allowed. They would not change what is foretold. Before, the simplest form was said only in passing. In its place [the balance between matter and room](BENDING.md) is no longer needed: it leads to the same law by another way* |
+| 16 | **The law has the simplest form:** *only products of what is there, and [no form of motion with a negative direction.](YARDSTICK.md#4-the-law) [It can be proven](https://github.com/ryangrvr/TestingGRUT/blob/18d1df4d863ef9e76d034ce57a90c87eac8f18b4/paper_grut_1.0/check/squares.py) that then only the squares of the turning and of the mirrored turning are left. **The twist comes in only through the circles and through comparing yardsticks, and for that it has a law of its own, W².** Without this sentence [more pieces](https://arxiv.org/abs/2406.11956) would be allowed. They would not change what is foretold. Before, the simplest form was said only in passing. In its place [the balance between matter and room](BENDING.md) is no longer needed: it leads to the same law by another way* |
 
 ## 3. The chain
 
@@ -89,8 +89,8 @@
 | [A second weak force, however heavy](SECOND_HALF.md#5-the-neutrino) | 30 December | *It does not have one* |
 | **[Dark matter that a detector can see](YARDSTICK.md#10-what-it-says-written-down-on-31-december-2026)** | 31 December | **No. Most expect one.** *One possible event was seen in September 2026.* *(Before that I had written: no particle of dark matter at all)* |
 | **[Two masses that cannot be tied to each other by gravity alone](COMPARE.md#4-can-two-things-compare-themselves-through-gravity-written-down-on-31-december-2026)** | 31 December | *Most expect it, but it is open.* It can be tested |
-| **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it: 2.4 sigma in our own test, [2.7 to 3.5](https://arxiv.org/abs/2607.27410) for the surveyors, [3.0](https://arxiv.org/abs/2605.27221) for others** |
-| **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **Measured is a slight lean towards it, 1.7 sigma** |
+| **[A growth of empty space that changes](REVIEW.md#5-the-growth-of-empty-space)** | 31 December | Yes. **There is a hint of it: 2.4 sigma in our own test, [2.7 to 3.2](https://arxiv.org/abs/2607.27410) for the surveyors, [3.0](https://arxiv.org/abs/2605.27221) for others** |
+| **[A space bent like a saddle](REVIEW.md#3-the-shape-of-space)** | 31 December | *It leaves it open.* **The measurements lean towards it:** 1.7 sigma in our own test, [2.0 to 2.2](https://arxiv.org/abs/2607.27410) for the surveyors. *By our own rule that is in danger* |
 | [Mirror matter, however heavy](MIRROR.md#6-what-it-forbids-written-down-on-31-december-2026) | 31 December | *It has none.* People look for it |
 | [Large things that become definite only because they are large](STAYS.md#6-when-does-a-maybe-become-a-fact) | 30 December | Yes |
 | **[Long ripples in space that do not go with the slant:](SHAKE.md#7-three-numbers-that-hang-together-written-down-on-31-december-2026)** *0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003* | 31 December | *It leaves it open.* **It can be measured.** *(I have changed this statement twice in one day, with the beginning, and then made it narrower)* |
@@ -135,7 +135,7 @@
 - **[The history as one calculation:](chain.py)** *slant, dark matter, the size of the spots and the age, one from the other*
 - **[All eight times](MAP.md) at which something came into play,** *as far as they are known*
 - **[The beginning](YARDSTICK.md#6-the-beginning) fits,** *slant 0.972 with one number chosen. Ripples 0.0049, not seen yet.* **[The Higgs relation survives it,](SHAKE.md#5-the-shaking)** *in a narrow window*
-- **In danger:** *a growth of empty space that seems to change (2.4 to 3.5 sigma), the shape of space (1.7 to 2 sigma), the kinds of neutrinos (1.1 to 2 sigma), and the weight of all neutrinos together, for which there is hardly any room left*
+- **In danger:** *a growth of empty space that seems to change (2.4 to 3.2 sigma), the shape of space (1.7 to 2.2 sigma), the kinds of neutrinos (1.1 to 2 sigma), and the weight of all neutrinos together, for which there is hardly any room left*
 
 ![GRUT against the oldest light in the sky](sky_grut_burst.png)
 
